@@ -1,0 +1,77 @@
+# Go2 Embodied Rescue | Reproducible MuJoCo Navigation
+
+[中文](README.zh-CN.md) · [Results & failure analysis](docs/RESULTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Asset licenses](docs/ASSETS.md)
+
+Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
+
+## Results
+
+| Native MuJoCo benchmark | Direct goal control | A* + waypoint tracking |
+|---|---:|---:|
+| 4 layouts × 3 seeds | 3/12 (25%) | **9/12 (75%)** |
+| Barrier / slalom contacts | 6/6 | **0/6** |
+| Rubble strip traversals | 0/3 | 0/3 |
+
+The comparisons use the same public PPO actor, physics engine, seed perturbations and evaluation criteria. A* uses known obstacle geometry and simulator-measured pose: this is an **oracle-map baseline**, not sensor-only navigation. Rubble traversal and real-robot validation remain unresolved.
+
+[Watch the actual MuJoCo demo: successful detour and failed rubble traversal](assets/demo.mp4)
+
+![Native MuJoCo detour demonstration](assets/demo_poster.png)
+
+[Offline synthetic A* planning illustration](assets/navigation_demo.svg)
+
+- 27/27 offline unit tests on the independent observed-map A*/DWA implementation.
+- 24 actual physics rollouts, raw metrics and failure analysis: [evidence](evidence/results.json).
+- Independent, procedural MuJoCo layouts: open floor, single barrier, slalom, low rubble strips.
+- Reproducible third-party assets via immutable URLs and SHA-256 verification.
+
+## Quick start
+
+Python 3.12; tested with MuJoCo 3.3.7, ONNX Runtime 1.23.2 and NumPy 2.3.5. Requires Git for the initial asset retrieval. No GPU, ROS, competition resources or physical robot required. Internet access is needed for the first 29 MB asset download.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements-sim.txt
+python -m unittest discover -s tests -v
+python -m benchmark.fetch_assets
+python -m benchmark.physics_benchmark --scenes open --methods astar --seeds 11
+python -m benchmark.physics_benchmark --output benchmark_runs/results.json
+```
+
+To regenerate a simulation clip (requires FFmpeg and working offscreen OpenGL; Linux example):
+
+```bash
+MUJOCO_GL=egl python -m benchmark.physics_benchmark --scenes detour --methods astar --seeds 11 --output benchmark_runs/detour.json --video benchmark_runs/detour.mp4
+```
+
+The offline A*/DWA example remains separate: `python -m examples.synthetic_navigation`.
+
+## Architecture
+
+```text
+Known-layout map + simulator pose
+              │
+        A* global path
+              │
+     body velocity tracker
+              │
+    public 45-input PPO actor
+              │
+  named joint PD → MuJoCo torque → physics
+              │
+     contact, fall, goal evaluator
+```
+
+The extracted observed-map A*/DWA code also implements scan validation, conservative occupancy/terrain classification, rotated footprint and braking-tail checks, and offline command freshness guards. It is an independent development baseline rather than the controller used in the above physics results.
+
+## Scope and next steps
+
+- Replace oracle maps and exact poses with sensor-based map/localization estimates.
+- Add terrain-aware perception and locomotion recovery, then evaluate on more layouts and held-out terrain.
+- Train and compare a project-owned policy; the original private checkpoint is not part of this release.
+- Validate the real robot separately under supervised safety procedures. This code has no DDS or actuator-network output.
+
+## License
+
+Project-owned code, layouts, documentation and evaluation outputs: [Apache-2.0](LICENSE). Upstream robot model and PPO actor keep their BSD-3-Clause terms, source and attribution, downloaded from pinned upstream revisions. See [NOTICE](NOTICE), [asset provenance](docs/ASSETS.md) and [license file](licenses/UNITREE_GO2_BSD-3-Clause.txt). This release is not endorsed by Unitree or the upstream policy author.
