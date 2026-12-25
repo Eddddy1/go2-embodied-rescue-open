@@ -1,0 +1,16 @@
+{
+ "groups":{
+  "train_nominal":[1310,1311,1312,1313,1314,1315,1316,1317,1318,1319,1320,1321],
+  "train_stress":[1410,1411,1412,1413,1414,1415,1416,1417,1418,1419,1420,1421],
+  "cal_nominal":[1510,1511,1512,1513,1514,1515],
+  "cal_stress":[1610,1611,1612,1613,1614,1615],
+  "test_nominal":[1710,1711,1712,1713,1714,1715,1716,1717],
+  "test_stress":[1810,1811,1812,1813,1814,1815,1816,1817]
+ },
+ "frames_per_scene":150,
+ "nominal":{"range_noise_std_m":0.004,"depth_dropout_probability":0.03,"sensor_height_jitter_m":0.025,"roll_pitch_deg":5,"occluder_probability":0.35},
+ "stress":{"range_noise_std_m":0.012,"depth_dropout_probability":0.15,"sensor_height_jitter_m":0.055,"roll_pitch_deg":12,"occluder_probability":0.85},
+ "epochs":55,"checkpoint_every":5,"seed":303,"max_false_supported":0.025,
+ "cal_scene_limit":0.025,"minimum_gate_recall":0.0,
+ "bootstrap_samples":4000
+}

@@ -1,0 +1,645 @@
+{
+  "episodes": [
+    {
+      "layout": "v03_3320",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.9,
+      "goal_error_m": 0.348,
+      "travel_m": 3.651,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3320,
+      "goal": [
+        3.8549374725975163,
+        -0.4562138160022218
+      ]
+    },
+    {
+      "layout": "v03_3321",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 15.06,
+      "goal_error_m": 0.346,
+      "travel_m": 4.625,
+      "odometry_xy_error_m": 0.014,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3321,
+      "goal": [
+        3.9923069916361986,
+        0.23126438212981038
+      ]
+    },
+    {
+      "layout": "v03_3322",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 19.0,
+      "goal_error_m": 0.344,
+      "travel_m": 5.685,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3322,
+      "goal": [
+        3.9128956624841535,
+        0.4583149585238879
+      ]
+    },
+    {
+      "layout": "v03_3323",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 15.58,
+      "goal_error_m": 0.343,
+      "travel_m": 4.784,
+      "odometry_xy_error_m": 0.015,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3323,
+      "goal": [
+        3.9188835693457285,
+        0.2928666661966046
+      ]
+    },
+    {
+      "layout": "v03_3324",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.8,
+      "goal_error_m": 0.35,
+      "travel_m": 3.558,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3324,
+      "goal": [
+        3.8121642180974065,
+        0.40567716385926667
+      ]
+    },
+    {
+      "layout": "v03_3325",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 14.36,
+      "goal_error_m": 0.349,
+      "travel_m": 4.368,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3325,
+      "goal": [
+        3.9244308461057016,
+        0.10751187893330649
+      ]
+    },
+    {
+      "layout": "v03_3326",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.36,
+      "goal_error_m": 0.347,
+      "travel_m": 5.364,
+      "odometry_xy_error_m": 0.016,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3326,
+      "goal": [
+        3.8964330259964117,
+        -0.1358125289862776
+      ]
+    },
+    {
+      "layout": "v03_3327",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 18.26,
+      "goal_error_m": 0.344,
+      "travel_m": 5.488,
+      "odometry_xy_error_m": 0.009,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3327,
+      "goal": [
+        3.9858200278851728,
+        0.09856047257121336
+      ]
+    },
+    {
+      "layout": "v03_3328",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 12.18,
+      "goal_error_m": 0.346,
+      "travel_m": 3.685,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3328,
+      "goal": [
+        3.932987877701189,
+        0.40589488095428194
+      ]
+    },
+    {
+      "layout": "v03_3329",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 13.36,
+      "goal_error_m": 0.346,
+      "travel_m": 4.129,
+      "odometry_xy_error_m": 0.006,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3329,
+      "goal": [
+        3.8523671474540397,
+        0.05409668748379026
+      ]
+    },
+    {
+      "layout": "v03_3330",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.24,
+      "goal_error_m": 0.346,
+      "travel_m": 5.13,
+      "odometry_xy_error_m": 0.011,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3330,
+      "goal": [
+        3.994122611366021,
+        -0.36788818558138325
+      ]
+    },
+    {
+      "layout": "v03_3331",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.12,
+      "goal_error_m": 0.344,
+      "travel_m": 5.378,
+      "odometry_xy_error_m": 0.017,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3331,
+      "goal": [
+        3.887417861944234,
+        -0.47206033854054297
+      ]
+    },
+    {
+      "layout": "v03_3332",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.88,
+      "goal_error_m": 0.347,
+      "travel_m": 3.619,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3332,
+      "goal": [
+        3.843218666120458,
+        -0.30718277911063263
+      ]
+    },
+    {
+      "layout": "v03_3333",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 15.48,
+      "goal_error_m": 0.345,
+      "travel_m": 4.743,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3333,
+      "goal": [
+        3.9122638650335393,
+        -0.3643229853323368
+      ]
+    },
+    {
+      "layout": "v03_3334",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 16.22,
+      "goal_error_m": 0.348,
+      "travel_m": 5.082,
+      "odometry_xy_error_m": 0.015,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3334,
+      "goal": [
+        3.9673345927991566,
+        -0.1980197725652197
+      ]
+    },
+    {
+      "layout": "v03_3335",
+      "seed": 204,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.88,
+      "goal_error_m": 0.348,
+      "travel_m": 5.372,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3335,
+      "goal": [
+        3.9665111487259375,
+        0.09912916603846345
+      ]
+    },
+    {
+      "layout": "v03_3320",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.1,
+      "goal_error_m": 0.349,
+      "travel_m": 3.418,
+      "odometry_xy_error_m": 0.008,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3320,
+      "goal": [
+        3.8549374725975163,
+        -0.4562138160022218
+      ]
+    },
+    {
+      "layout": "v03_3321",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 15.4,
+      "goal_error_m": 0.348,
+      "travel_m": 4.55,
+      "odometry_xy_error_m": 0.009,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3321,
+      "goal": [
+        3.9923069916361986,
+        0.23126438212981038
+      ]
+    },
+    {
+      "layout": "v03_3322",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 18.38,
+      "goal_error_m": 0.344,
+      "travel_m": 5.352,
+      "odometry_xy_error_m": 0.009,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3322,
+      "goal": [
+        3.9128956624841535,
+        0.4583149585238879
+      ]
+    },
+    {
+      "layout": "v03_3323",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 20.44,
+      "goal_error_m": 0.35,
+      "travel_m": 5.908,
+      "odometry_xy_error_m": 0.013,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3323,
+      "goal": [
+        3.9188835693457285,
+        0.2928666661966046
+      ]
+    },
+    {
+      "layout": "v03_3324",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.34,
+      "goal_error_m": 0.346,
+      "travel_m": 3.405,
+      "odometry_xy_error_m": 0.008,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3324,
+      "goal": [
+        3.8121642180974065,
+        0.40567716385926667
+      ]
+    },
+    {
+      "layout": "v03_3325",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 16.0,
+      "goal_error_m": 0.347,
+      "travel_m": 4.726,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3325,
+      "goal": [
+        3.9244308461057016,
+        0.10751187893330649
+      ]
+    },
+    {
+      "layout": "v03_3326",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.84,
+      "goal_error_m": 0.349,
+      "travel_m": 5.483,
+      "odometry_xy_error_m": 0.017,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3326,
+      "goal": [
+        3.8964330259964117,
+        -0.1358125289862776
+      ]
+    },
+    {
+      "layout": "v03_3327",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.62,
+      "goal_error_m": 0.348,
+      "travel_m": 5.19,
+      "odometry_xy_error_m": 0.008,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3327,
+      "goal": [
+        3.9858200278851728,
+        0.09856047257121336
+      ]
+    },
+    {
+      "layout": "v03_3328",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.72,
+      "goal_error_m": 0.348,
+      "travel_m": 3.524,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3328,
+      "goal": [
+        3.932987877701189,
+        0.40589488095428194
+      ]
+    },
+    {
+      "layout": "v03_3329",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 14.16,
+      "goal_error_m": 0.344,
+      "travel_m": 4.253,
+      "odometry_xy_error_m": 0.012,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3329,
+      "goal": [
+        3.8523671474540397,
+        0.05409668748379026
+      ]
+    },
+    {
+      "layout": "v03_3330",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 16.22,
+      "goal_error_m": 0.343,
+      "travel_m": 4.743,
+      "odometry_xy_error_m": 0.007,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3330,
+      "goal": [
+        3.994122611366021,
+        -0.36788818558138325
+      ]
+    },
+    {
+      "layout": "v03_3331",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 17.48,
+      "goal_error_m": 0.349,
+      "travel_m": 5.449,
+      "odometry_xy_error_m": 0.014,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3331,
+      "goal": [
+        3.887417861944234,
+        -0.47206033854054297
+      ]
+    },
+    {
+      "layout": "v03_3332",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 11.04,
+      "goal_error_m": 0.346,
+      "travel_m": 3.401,
+      "odometry_xy_error_m": 0.007,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 0,
+      "layout_seed": 3332,
+      "goal": [
+        3.843218666120458,
+        -0.30718277911063263
+      ]
+    },
+    {
+      "layout": "v03_3333",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 14.02,
+      "goal_error_m": 0.345,
+      "travel_m": 4.08,
+      "odometry_xy_error_m": 0.007,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 1,
+      "layout_seed": 3333,
+      "goal": [
+        3.9122638650335393,
+        -0.3643229853323368
+      ]
+    },
+    {
+      "layout": "v03_3334",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 16.5,
+      "goal_error_m": 0.346,
+      "travel_m": 5.102,
+      "odometry_xy_error_m": 0.015,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 2,
+      "layout_seed": 3334,
+      "goal": [
+        3.9673345927991566,
+        -0.1980197725652197
+      ]
+    },
+    {
+      "layout": "v03_3335",
+      "seed": 205,
+      "method": "continuous_mix",
+      "status": "REACHED",
+      "success": true,
+      "duration_s": 16.78,
+      "goal_error_m": 0.346,
+      "travel_m": 4.993,
+      "odometry_xy_error_m": 0.01,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 0,
+      "obstacle_contact": false,
+      "family": 3,
+      "layout_seed": 3335,
+      "goal": [
+        3.9665111487259375,
+        0.09912916603846345
+      ]
+    }
+  ],
+  "steps": 4919
+}

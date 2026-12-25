@@ -35,3 +35,8 @@ artifacts/
 !datasets/nav_v02_validation.npz
 !datasets/nav_v02_aggregation.npz
 !assets/nav_v02_demo.mp4
+# Exact native simulated arrays, sharded by episode for v0.3.
+!datasets/nav_v03_native/*.npz
+!datasets/nav_v03_validation/*.npz
+!datasets/nav_v03_aggregation/*.npz
+!assets/nav_v03_demo.mp4

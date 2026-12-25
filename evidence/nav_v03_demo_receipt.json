@@ -1,0 +1,18 @@
+{
+  "layout": "v03_3403",
+  "seed": 1801,
+  "method": "v03_bc",
+  "status": "REACHED",
+  "success": true,
+  "duration_s": 17.56,
+  "goal_error_m": 0.345,
+  "travel_m": 5.188,
+  "odometry_xy_error_m": 0.022,
+  "guard_halt_decisions": 0,
+  "detour_side_decisions": 0,
+  "obstacle_contact": false,
+  "goal": [
+    4.001027970094999,
+    0.3750583605932093
+  ]
+}

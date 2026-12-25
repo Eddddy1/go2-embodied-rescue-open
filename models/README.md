@@ -27,3 +27,14 @@ The upstream Go2 model and frozen PPO are obtained using `python -m benchmark.fe
 | [terrain_recovery_v02.npz](terrain_recovery_v02.npz) | [Pause/restart experiment](../docs/TERRAIN_RECOVERY_V02_MODEL_CARD.md), regressed on held-out tests |
 | [support_v02_robust_weights.npz](support_v02_robust_weights.npz) | [Noise-augmented regularized support](../docs/support_v02_robust_model_card.md), improved recall; stress threshold failure |
 | [terrain_feedforward_v02.npz](terrain_feedforward_v02.npz) | [Anticipatory measured-height speed adjustment](../docs/TERRAIN_FEEDFORWARD_V02_MODEL_CARD.md), mixed completion +18.75pp but falls increase |
+
+## v0.3 checkpoints
+
+| Download | Model card / status |
+|---|---|
+| [nav_v03_bc.npz](nav_v03_bc.npz) | [Rotated/new-layout direct GRU](../docs/NAV_V03_MODEL_CARD.md), 24/24 nominal, 8/8 range-noise stress |
+| [nav_v03_dagger.npz](nav_v03_dagger.npz) | [New-layout direct correction](../docs/NAV_V03_MODEL_CARD.md), 24/24 nominal, 8/8 range-noise stress |
+| [support_v03_weights.npz](support_v03_weights.npz) | [Attitude/occlusion-aware measured gate](../docs/support_v03_model_card.md), fails stress target |
+| [terrain_v03.npz](terrain_v03.npz) | [Risk-constrained terrain calibration](../docs/TERRAIN_V03_MODEL_CARD.md), exact zero fallback selected |
+| [terrain_smallguard_v03.npz](terrain_smallguard_v03.npz) | [Tiny speed residual](../docs/TERRAIN_SMALLGUARD_V03_MODEL_CARD.md), validation passes but held-out fails |
+| [support_v03_dual_weights.npz](support_v03_dual_weights.npz) | [Dual-view depth and redundant reference](../docs/support_v03_dual_model_card.md), aggregate stress risk target met but worst scene/interval/recall caveats |

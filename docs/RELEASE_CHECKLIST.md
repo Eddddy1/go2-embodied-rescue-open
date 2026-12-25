@@ -22,3 +22,9 @@ Use an independent Git history from a clean source snapshot. Never change the or
 - [x] Near-ground sensor measurements, scene-level split, calibration and stress-test receipts.
 - [x] Native terrain-ray feedback and documented negative recovery experiment.
 - [ ] Reliable mixed-course terrain locomotion, nominal and stress support safety compliance across all scenes, real-world localization and physical verification.
+
+## v0.3
+- [x] Wider scene families, equal protocol paired evaluation, new data shards and memory fix.
+- [x] Dual-view native depth rig; aggregate stress unsafe point estimate ≤2.5% on independent test.
+- [x] Risk-constrained terrain selection and documented rejection of regressing candidates.
+- [ ] Per-scene support risk, interval target, and real-world sensor robustness; irregular rubble traversal and physical fall recovery unresolved.

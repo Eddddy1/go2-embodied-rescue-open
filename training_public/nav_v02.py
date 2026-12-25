@@ -113,8 +113,16 @@ def archive(path,episodes):
                         side=np.concatenate([e[2] for e in episodes]),lengths=np.array([len(e[0]) for e in episodes],np.int32))
 def restore(path):
     with np.load(path,allow_pickle=False) as f:
-        starts=np.r_[0,np.cumsum(f["lengths"])]
-        return [(f["x"][a:b],f["y"][a:b],f["side"][a:b]) for a,b in zip(starts[:-1],starts[1:])]
+        # Load each compressed array once; repeated f["x"] inside a loop
+        # decompresses the full buffer per episode and retains every backing
+        # allocation through slicing, producing O(episodes × dataset) memory.
+        x,y,side,lengths=(f[k] for k in ("x","y","side","lengths"))
+    if lengths.ndim!=1 or not np.issubdtype(lengths.dtype,np.integer) or np.any(lengths<=0):
+        raise ValueError("invalid episode lengths")
+    if int(lengths.sum())!=len(x) or len(y)!=len(x) or len(side)!=len(x):
+        raise ValueError("episode length mismatch")
+    starts=np.r_[0,np.cumsum(lengths)]
+    return [(x[a:b],y[a:b],side[a:b]) for a,b in zip(starts[:-1],starts[1:])]
 def windows(episodes,T,step=12):
     x=[];y=[];s=[];mask=[]
     for a,b,c in episodes:

@@ -1,0 +1,158 @@
+[
+  {
+    "update": 1,
+    "loss": 0.03971279039978981,
+    "validation": {
+      "normalized_command_mae": [
+        0.031907834112644196,
+        0.14748670160770416,
+        0.14751498401165009
+      ],
+      "auxiliary_side_accuracy": 0.9951698780059814
+    }
+  },
+  {
+    "update": 101,
+    "loss": 0.03123112954199314,
+    "validation": {
+      "normalized_command_mae": [
+        0.02755034901201725,
+        0.06808000802993774,
+        0.06743806600570679
+      ],
+      "auxiliary_side_accuracy": 0.9967799186706543
+    }
+  },
+  {
+    "update": 201,
+    "loss": 0.03928843140602112,
+    "validation": {
+      "normalized_command_mae": [
+        0.026111260056495667,
+        0.07305106520652771,
+        0.07278668880462646
+      ],
+      "auxiliary_side_accuracy": 0.99484783411026
+    }
+  },
+  {
+    "update": 301,
+    "loss": 0.034426771104335785,
+    "validation": {
+      "normalized_command_mae": [
+        0.026264537125825882,
+        0.06687457114458084,
+        0.0665823370218277
+      ],
+      "auxiliary_side_accuracy": 0.9974239468574524
+    }
+  },
+  {
+    "update": 401,
+    "loss": 0.04413846880197525,
+    "validation": {
+      "normalized_command_mae": [
+        0.024899093434214592,
+        0.06582743674516678,
+        0.06535088270902634
+      ],
+      "auxiliary_side_accuracy": 0.9974239468574524
+    }
+  },
+  {
+    "update": 501,
+    "loss": 0.034745797514915466,
+    "validation": {
+      "normalized_command_mae": [
+        0.025318199768662453,
+        0.06698727607727051,
+        0.06625169515609741
+      ],
+      "auxiliary_side_accuracy": 0.9967799186706543
+    }
+  },
+  {
+    "update": 601,
+    "loss": 0.04627017676830292,
+    "validation": {
+      "normalized_command_mae": [
+        0.024492299184203148,
+        0.06434039026498795,
+        0.06404687464237213
+      ],
+      "auxiliary_side_accuracy": 0.996618926525116
+    }
+  },
+  {
+    "update": 701,
+    "loss": 0.026608586311340332,
+    "validation": {
+      "normalized_command_mae": [
+        0.025138599798083305,
+        0.0652533620595932,
+        0.06482275575399399
+      ],
+      "auxiliary_side_accuracy": 0.9967799186706543
+    }
+  },
+  {
+    "update": 801,
+    "loss": 0.0280559491366148,
+    "validation": {
+      "normalized_command_mae": [
+        0.025467442348599434,
+        0.06601804494857788,
+        0.06554892659187317
+      ],
+      "auxiliary_side_accuracy": 0.9967799186706543
+    }
+  },
+  {
+    "update": 901,
+    "loss": 0.03575478121638298,
+    "validation": {
+      "normalized_command_mae": [
+        0.025619858875870705,
+        0.0668874979019165,
+        0.06714842468500137
+      ],
+      "auxiliary_side_accuracy": 0.9969409108161926
+    }
+  },
+  {
+    "update": 1001,
+    "loss": 0.03418933227658272,
+    "validation": {
+      "normalized_command_mae": [
+        0.02379513904452324,
+        0.06661644577980042,
+        0.06651198118925095
+      ],
+      "auxiliary_side_accuracy": 0.9980679154396057
+    }
+  },
+  {
+    "update": 1101,
+    "loss": 0.03236507996916771,
+    "validation": {
+      "normalized_command_mae": [
+        0.024912813678383827,
+        0.07040730863809586,
+        0.07158536463975906
+      ],
+      "auxiliary_side_accuracy": 0.9979069232940674
+    }
+  },
+  {
+    "update": 1200,
+    "loss": 0.030440809205174446,
+    "validation": {
+      "normalized_command_mae": [
+        0.025240881368517876,
+        0.06317510455846786,
+        0.06256284564733505
+      ],
+      "auxiliary_side_accuracy": 0.9972628951072693
+    }
+  }
+]

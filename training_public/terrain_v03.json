@@ -1,0 +1,23 @@
+{
+ "seed_protocol": "train-only grid; top three eligible nonzero candidates plus zero enter strict independent validation; fresh test frozen after selection",
+ "validation_shortlist": 3,
+ "train": {"fixed":[3101,3102,3103,3104,3105],"perturbed":[3111,3112,3113,3114,3115],"irregular":[3121,3122,3123,3124,3125]},
+ "validation": {"fixed":[3201,3202,3203,3204,3205],"perturbed":[3211,3212,3213,3214,3215],"irregular":[3221,3222,3223,3224,3225]},
+ "test": {"fixed":[3301,3302,3303,3304,3305,3306,3307,3308],"perturbed":[3311,3312,3313,3314,3315,3316,3317,3318],"irregular":[3321,3322,3323,3324,3325,3326,3327,3328]},
+ "params": ["slowdown_fraction","rise_mix","tilt_warning_fraction","front_thigh","front_calf","pitch_rate_warning_fraction"],
+ "candidates": [
+  [0,0,0,0,0,0],
+  [0.3,0.5,0,0,0,0],
+  [0.1,0.5,0,0,0,0],
+  [0.2,0.5,0,0,0,0],
+  [0.3,1,0,0,0,0],
+  [0.3,0.25,0,0,0,0],
+  [0.2,0.8,0.1,0,0,0],
+  [0.25,0.5,0.1,0,0,0.1],
+  [0.2,0.5,0,0.1,-0.2,0],
+  [0.15,1,0.15,0.1,-0.15,0],
+  [0.3,0.5,0.1,0,0,0]
+ ],
+ "irregular": {"strip_width_half_m":[0.13,0.26],"strip_y_center_m":[-0.12,0.12],"strip_y_half_m":[0.9,1.1],"additional_height_multiplier":[1.05,1.35],"strip_yaw_rad":[-0.22,0.22]},
+ "course": {"x_success_min_m":3.25,"x_upper_bound_m":5.0,"y_success_abs_max_m":0.35,"y_bound_abs_max_m":0.8,"horizon_s":20.0}
+}

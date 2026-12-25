@@ -1,0 +1,3346 @@
+{
+  "scope": "simulator-only ray/profile tiny forward correction and risk selection; strict bounds",
+  "config": {
+    "selection": "same aggregate train filter, validation aggregate success and per-family falls/corridor gate; no test selection",
+    "validation_shortlist": 3,
+    "train": {
+      "fixed": [
+        3401,
+        3402,
+        3403,
+        3404
+      ],
+      "perturbed": [
+        3411,
+        3412,
+        3413,
+        3414
+      ],
+      "irregular": [
+        3421,
+        3422,
+        3423,
+        3424
+      ]
+    },
+    "validation": {
+      "fixed": [
+        3501,
+        3502,
+        3503,
+        3504
+      ],
+      "perturbed": [
+        3511,
+        3512,
+        3513,
+        3514
+      ],
+      "irregular": [
+        3521,
+        3522,
+        3523,
+        3524
+      ]
+    },
+    "test": {
+      "fixed": [
+        3601,
+        3602,
+        3603,
+        3604,
+        3605,
+        3606
+      ],
+      "perturbed": [
+        3611,
+        3612,
+        3613,
+        3614,
+        3615,
+        3616
+      ],
+      "irregular": [
+        3621,
+        3622,
+        3623,
+        3624,
+        3625,
+        3626
+      ]
+    },
+    "params": [
+      "speed_correction_m_s",
+      "low_speed_threshold_m_s",
+      "rise_mix",
+      "posture_warning_upright"
+    ],
+    "candidates": [
+      [
+        0,
+        0.35,
+        0.5,
+        0.8
+      ],
+      [
+        -0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      [
+        -0.05,
+        0.45,
+        0.5,
+        0.8
+      ],
+      [
+        0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      [
+        0.05,
+        0.45,
+        0.5,
+        0.8
+      ],
+      [
+        0.05,
+        0.3,
+        1,
+        0.85
+      ],
+      [
+        -0.05,
+        0.3,
+        1,
+        0.85
+      ],
+      [
+        0.05,
+        0.5,
+        0.25,
+        0.9
+      ]
+    ]
+  },
+  "train": [
+    {
+      "candidate": 0,
+      "params": [
+        0,
+        0.35,
+        0.5,
+        0.8
+      ],
+      "score": 1.915031537357394,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 5,
+          "stall": 4,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.178507976693177
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 2,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.0377921854161984
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 1,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.7028998035282163
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.7948319411351172
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 194.31467791669647,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.166869540120651,
+            "max_progress_x_m": 2.166869540120651,
+            "lateral_m": -0.49456562704775087,
+            "fallen": true,
+            "reached": false,
+            "steps": 289,
+            "status": "FALL"
+          },
+          {
+            "seed": 3402,
+            "return": 164.59050358381387,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.6031949463157906,
+            "max_progress_x_m": 1.608506783224788,
+            "lateral_m": -0.20326243871480817,
+            "fallen": false,
+            "reached": false,
+            "steps": 448,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 93.69366974269936,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.1244722038171142,
+            "max_progress_x_m": 1.1244722038171142,
+            "lateral_m": -0.4208785029372915,
+            "fallen": true,
+            "reached": false,
+            "steps": 337,
+            "status": "FALL"
+          },
+          {
+            "seed": 3404,
+            "return": 383.64588252334545,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2513202145022406,
+            "max_progress_x_m": 3.2513202145022406,
+            "lateral_m": 0.09732252621169106,
+            "fallen": false,
+            "reached": true,
+            "steps": 456,
+            "status": "SUCCESS"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 386.59711326253534,
+            "friction": 1.065303248285086,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 3.255512095406526,
+            "max_progress_x_m": 3.255512095406526,
+            "lateral_m": -0.007605764589048374,
+            "fallen": false,
+            "reached": true,
+            "steps": 444,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 376.87467788773506,
+            "friction": 0.9926642384149857,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 3.251617862052726,
+            "max_progress_x_m": 3.251617862052726,
+            "lateral_m": -0.06793141357271233,
+            "fallen": false,
+            "reached": true,
+            "steps": 487,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3413,
+            "return": 264.86598428414925,
+            "friction": 1.0062236632651715,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.7104316942491873,
+            "max_progress_x_m": 2.7104316942491873,
+            "lateral_m": -0.30187937382563634,
+            "fallen": true,
+            "reached": false,
+            "steps": 343,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 168.38052992427424,
+            "friction": 0.7600296913686715,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.5866134351167527,
+            "max_progress_x_m": 1.594037562404425,
+            "lateral_m": -0.23906838446950382,
+            "fallen": false,
+            "reached": false,
+            "steps": 464,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 168.62569099717345,
+            "friction": 0.8379741084473303,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.6472160797041155,
+            "max_progress_x_m": 1.7075732588285841,
+            "lateral_m": -0.37703638805890877,
+            "fallen": false,
+            "reached": false,
+            "steps": 491,
+            "status": "STALL"
+          },
+          {
+            "seed": 3422,
+            "return": 119.05947772404338,
+            "friction": 0.7998756730660046,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.4094466965234425,
+            "max_progress_x_m": 1.433761764150015,
+            "lateral_m": -0.3817855844556862,
+            "fallen": true,
+            "reached": false,
+            "steps": 242,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 164.30414203493302,
+            "friction": 0.7648223694118874,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.7281755948808553,
+            "max_progress_x_m": 1.7281755948808553,
+            "lateral_m": 0.15842157104810833,
+            "fallen": true,
+            "reached": false,
+            "steps": 314,
+            "status": "FALL"
+          },
+          {
+            "seed": 3424,
+            "return": 242.76765290143894,
+            "friction": 1.1331293749621039,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.3053850223464836,
+            "max_progress_x_m": 2.3098171466810142,
+            "lateral_m": 0.13341017523862672,
+            "fallen": false,
+            "reached": false,
+            "steps": 564,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "params": [
+        -0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 3.390956454743286,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 4,
+          "fall": 2,
+          "stall": 6,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.2091972754635716
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 0,
+          "stall": 3,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.901234557060162
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 3,
+          "fall": 0,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.8396914398733015
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8866658294572503
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 163.16657124042172,
+            "friction": 0.9,
+            "interventions": 358,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6031447885879866,
+            "max_progress_x_m": 1.6333090513025401,
+            "lateral_m": -0.21224876271840706,
+            "fallen": false,
+            "reached": false,
+            "steps": 448,
+            "status": "STALL"
+          },
+          {
+            "seed": 3402,
+            "return": 164.9771784672103,
+            "friction": 0.9,
+            "interventions": 344,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6054700085277713,
+            "max_progress_x_m": 1.6176163837422044,
+            "lateral_m": -0.19786028132213984,
+            "fallen": false,
+            "reached": false,
+            "steps": 449,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 106.91897106019624,
+            "friction": 0.9,
+            "interventions": 284,
+            "stall_interventions": 180,
+            "progress_x_m": 1.0610099637353454,
+            "max_progress_x_m": 1.1037834837760199,
+            "lateral_m": -0.25873347288735626,
+            "fallen": false,
+            "reached": false,
+            "steps": 364,
+            "status": "STALL"
+          },
+          {
+            "seed": 3404,
+            "return": 383.31759462091975,
+            "friction": 0.9,
+            "interventions": 233,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2502293094198835,
+            "max_progress_x_m": 3.2502293094198835,
+            "lateral_m": 0.11928603002971608,
+            "fallen": false,
+            "reached": true,
+            "steps": 451,
+            "status": "SUCCESS"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 387.16064150425234,
+            "friction": 1.065303248285086,
+            "interventions": 203,
+            "stall_interventions": 0,
+            "progress_x_m": 3.258188040716033,
+            "max_progress_x_m": 3.258188040716033,
+            "lateral_m": 0.013197725758990076,
+            "fallen": false,
+            "reached": true,
+            "steps": 443,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 376.22810209389206,
+            "friction": 0.9926642384149857,
+            "interventions": 265,
+            "stall_interventions": 2,
+            "progress_x_m": 3.2505386224575163,
+            "max_progress_x_m": 3.2505386224575163,
+            "lateral_m": -0.03468249895495875,
+            "fallen": false,
+            "reached": true,
+            "steps": 477,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3413,
+            "return": 381.9043446396164,
+            "friction": 1.0062236632651715,
+            "interventions": 172,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2553194024251826,
+            "max_progress_x_m": 3.2553194024251826,
+            "lateral_m": -0.16552088972319554,
+            "fallen": false,
+            "reached": true,
+            "steps": 392,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3414,
+            "return": 168.45057465495583,
+            "friction": 0.7600296913686715,
+            "interventions": 376,
+            "stall_interventions": 191,
+            "progress_x_m": 1.586808630597673,
+            "max_progress_x_m": 1.5947196938944745,
+            "lateral_m": -0.23759111761153556,
+            "fallen": false,
+            "reached": false,
+            "steps": 465,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 146.30035327158367,
+            "friction": 0.8379741084473303,
+            "interventions": 203,
+            "stall_interventions": 9,
+            "progress_x_m": 1.6551242609687855,
+            "max_progress_x_m": 1.6638638459938009,
+            "lateral_m": -0.4398950933757394,
+            "fallen": true,
+            "reached": false,
+            "steps": 319,
+            "status": "FALL"
+          },
+          {
+            "seed": 3422,
+            "return": 122.58997794376293,
+            "friction": 0.7998756730660046,
+            "interventions": 136,
+            "stall_interventions": 0,
+            "progress_x_m": 1.443950209783309,
+            "max_progress_x_m": 1.443950209783309,
+            "lateral_m": -0.4820391696038734,
+            "fallen": true,
+            "reached": false,
+            "steps": 259,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 232.99586640456036,
+            "friction": 0.7648223694118874,
+            "interventions": 480,
+            "stall_interventions": 251,
+            "progress_x_m": 2.119463477595519,
+            "max_progress_x_m": 2.135370860784081,
+            "lateral_m": -0.271171314427616,
+            "fallen": false,
+            "reached": false,
+            "steps": 634,
+            "status": "STALL"
+          },
+          {
+            "seed": 3424,
+            "return": 241.05826633400392,
+            "friction": 1.1331293749621039,
+            "interventions": 423,
+            "stall_interventions": 181,
+            "progress_x_m": 2.29058974532307,
+            "max_progress_x_m": 2.3034784012678102,
+            "lateral_m": 0.13068404902325448,
+            "fallen": false,
+            "reached": false,
+            "steps": 562,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "params": [
+        -0.05,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 2.1875743775427887,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 3,
+          "stall": 5,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 2.1044740392957633
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 0,
+          "stall": 3,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8999802202684715
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 1,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.5812450214887157
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 1,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 1.8321968761301037
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 163.77694955136027,
+            "friction": 0.9,
+            "interventions": 354,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6103113576441934,
+            "max_progress_x_m": 1.619525051686968,
+            "lateral_m": -0.21074967141905615,
+            "fallen": false,
+            "reached": false,
+            "steps": 447,
+            "status": "STALL"
+          },
+          {
+            "seed": 3402,
+            "return": 165.46390524543372,
+            "friction": 0.9,
+            "interventions": 348,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6077481477000983,
+            "max_progress_x_m": 1.6249086150577698,
+            "lateral_m": -0.18470976483226995,
+            "fallen": false,
+            "reached": false,
+            "steps": 449,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 108.06680691643768,
+            "friction": 0.9,
+            "interventions": 285,
+            "stall_interventions": 180,
+            "progress_x_m": 1.0698686208259918,
+            "max_progress_x_m": 1.1026044568030589,
+            "lateral_m": -0.26748713138379027,
+            "fallen": false,
+            "reached": false,
+            "steps": 364,
+            "status": "STALL"
+          },
+          {
+            "seed": 3404,
+            "return": 383.6363065938196,
+            "friction": 0.9,
+            "interventions": 235,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2528827575260895,
+            "max_progress_x_m": 3.2528827575260895,
+            "lateral_m": 0.10008273492482656,
+            "fallen": false,
+            "reached": true,
+            "steps": 456,
+            "status": "SUCCESS"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 386.90703321055923,
+            "friction": 1.065303248285086,
+            "interventions": 205,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2563205897218728,
+            "max_progress_x_m": 3.2563205897218728,
+            "lateral_m": 0.011726932654123175,
+            "fallen": false,
+            "reached": true,
+            "steps": 443,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 203.2858874260491,
+            "friction": 0.9926642384149857,
+            "interventions": 316,
+            "stall_interventions": 17,
+            "progress_x_m": 2.1544650602442683,
+            "max_progress_x_m": 2.2141466655803947,
+            "lateral_m": -0.4572137775879229,
+            "fallen": true,
+            "reached": false,
+            "steps": 435,
+            "status": "FALL"
+          },
+          {
+            "seed": 3413,
+            "return": 383.59152597245514,
+            "friction": 1.0062236632651715,
+            "interventions": 177,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2519735979534934,
+            "max_progress_x_m": 3.2519735979534934,
+            "lateral_m": -0.01697882907131416,
+            "fallen": false,
+            "reached": true,
+            "steps": 416,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3414,
+            "return": 167.59120224180003,
+            "friction": 0.7600296913686715,
+            "interventions": 379,
+            "stall_interventions": 186,
+            "progress_x_m": 1.5773947830916584,
+            "max_progress_x_m": 1.6025392326991013,
+            "lateral_m": -0.24294274552310813,
+            "fallen": false,
+            "reached": false,
+            "steps": 467,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 84.18255110557679,
+            "friction": 0.8379741084473303,
+            "interventions": 114,
+            "stall_interventions": 0,
+            "progress_x_m": 1.067728182857898,
+            "max_progress_x_m": 1.2025939427387442,
+            "lateral_m": -0.4499849243192288,
+            "fallen": true,
+            "reached": false,
+            "steps": 221,
+            "status": "FALL"
+          },
+          {
+            "seed": 3422,
+            "return": 195.8809312540452,
+            "friction": 0.7998756730660046,
+            "interventions": 237,
+            "stall_interventions": 25,
+            "progress_x_m": 2.11260853702132,
+            "max_progress_x_m": 2.1404078133213753,
+            "lateral_m": 0.15360478365947733,
+            "fallen": true,
+            "reached": false,
+            "steps": 391,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 156.44487288144433,
+            "friction": 0.7648223694118874,
+            "interventions": 156,
+            "stall_interventions": 38,
+            "progress_x_m": 1.6747396007450184,
+            "max_progress_x_m": 1.6747396007450184,
+            "lateral_m": -0.8105619628994231,
+            "fallen": false,
+            "reached": false,
+            "steps": 303,
+            "status": "OUT_OF_CORRIDOR"
+          },
+          {
+            "seed": 3424,
+            "return": 242.33123221105456,
+            "friction": 1.1331293749621039,
+            "interventions": 433,
+            "stall_interventions": 185,
+            "progress_x_m": 2.3035731417984153,
+            "max_progress_x_m": 2.311046147715277,
+            "lateral_m": 0.14931599466873458,
+            "fallen": false,
+            "reached": false,
+            "steps": 565,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "params": [
+        0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 2.200550847379343,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 4,
+          "stall": 5,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.1874164265074088
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.09100691641724
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 1,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.6032240861155866
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8680182769893983
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 372.10685551574545,
+            "friction": 0.9,
+            "interventions": 251,
+            "stall_interventions": 3,
+            "progress_x_m": 3.2590525882250523,
+            "max_progress_x_m": 3.2590525882250523,
+            "lateral_m": -0.07768592807354686,
+            "fallen": false,
+            "reached": true,
+            "steps": 466,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3402,
+            "return": 165.11667097113167,
+            "friction": 0.9,
+            "interventions": 344,
+            "stall_interventions": 180,
+            "progress_x_m": 1.607918936824742,
+            "max_progress_x_m": 1.6147017982206138,
+            "lateral_m": -0.19533889406471058,
+            "fallen": false,
+            "reached": false,
+            "steps": 446,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 112.27345265916605,
+            "friction": 0.9,
+            "interventions": 274,
+            "stall_interventions": 172,
+            "progress_x_m": 1.1194258715458558,
+            "max_progress_x_m": 1.1194258715458558,
+            "lateral_m": -0.3717208190383941,
+            "fallen": false,
+            "reached": false,
+            "steps": 364,
+            "status": "STALL"
+          },
+          {
+            "seed": 3404,
+            "return": 231.53111129764835,
+            "friction": 0.9,
+            "interventions": 301,
+            "stall_interventions": 71,
+            "progress_x_m": 2.370847407677438,
+            "max_progress_x_m": 2.370847407677438,
+            "lateral_m": 0.17846290710487298,
+            "fallen": true,
+            "reached": false,
+            "steps": 460,
+            "status": "FALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 385.3060209385821,
+            "friction": 1.065303248285086,
+            "interventions": 220,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2505060269287713,
+            "max_progress_x_m": 3.2505060269287713,
+            "lateral_m": -0.04849706029948369,
+            "fallen": false,
+            "reached": true,
+            "steps": 449,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 377.0991878812473,
+            "friction": 0.9926642384149857,
+            "interventions": 307,
+            "stall_interventions": 6,
+            "progress_x_m": 3.2500849872753435,
+            "max_progress_x_m": 3.2500849872753435,
+            "lateral_m": -0.09083289125337572,
+            "fallen": false,
+            "reached": true,
+            "steps": 510,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3413,
+            "return": 216.30773991912002,
+            "friction": 1.0062236632651715,
+            "interventions": 175,
+            "stall_interventions": 13,
+            "progress_x_m": 2.2200744334903035,
+            "max_progress_x_m": 2.308778790313734,
+            "lateral_m": -0.31691324081942096,
+            "fallen": true,
+            "reached": false,
+            "steps": 359,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 167.3010189435977,
+            "friction": 0.7600296913686715,
+            "interventions": 380,
+            "stall_interventions": 195,
+            "progress_x_m": 1.5747208989669748,
+            "max_progress_x_m": 1.6035265399444976,
+            "lateral_m": -0.2613135384375853,
+            "fallen": false,
+            "reached": false,
+            "steps": 471,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 168.0660506354884,
+            "friction": 0.8379741084473303,
+            "interventions": 362,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6195803760362188,
+            "max_progress_x_m": 1.6603906635707975,
+            "lateral_m": -0.24189537205811254,
+            "fallen": false,
+            "reached": false,
+            "steps": 469,
+            "status": "STALL"
+          },
+          {
+            "seed": 3422,
+            "return": 129.96741220357345,
+            "friction": 0.7998756730660046,
+            "interventions": 129,
+            "stall_interventions": 0,
+            "progress_x_m": 1.5176351541486142,
+            "max_progress_x_m": 1.5336702032290666,
+            "lateral_m": -0.308925518140645,
+            "fallen": true,
+            "reached": false,
+            "steps": 237,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 219.35339848258482,
+            "friction": 0.7648223694118874,
+            "interventions": 504,
+            "stall_interventions": 251,
+            "progress_x_m": 2.101130786569505,
+            "max_progress_x_m": 2.129893388713017,
+            "lateral_m": -0.42864161662984845,
+            "fallen": true,
+            "reached": false,
+            "steps": 676,
+            "status": "FALL"
+          },
+          {
+            "seed": 3424,
+            "return": 227.99239837367992,
+            "friction": 1.1331293749621039,
+            "interventions": 423,
+            "stall_interventions": 180,
+            "progress_x_m": 2.1445565207740844,
+            "max_progress_x_m": 2.148118852444713,
+            "lateral_m": -0.07273182447903835,
+            "fallen": false,
+            "reached": false,
+            "steps": 535,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "params": [
+        0.05,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 1.3095732306506858,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 2,
+          "fall": 5,
+          "stall": 5,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.12285754540007
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.0436232344262537
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.098876537442804
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 2,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.2260728643311527
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 373.614243126651,
+            "friction": 0.9,
+            "interventions": 259,
+            "stall_interventions": 3,
+            "progress_x_m": 3.251930377469803,
+            "max_progress_x_m": 3.251930377469803,
+            "lateral_m": -0.007200804579042637,
+            "fallen": false,
+            "reached": true,
+            "steps": 470,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3402,
+            "return": 164.86882685918104,
+            "friction": 0.9,
+            "interventions": 346,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6049567142343475,
+            "max_progress_x_m": 1.6266397415036646,
+            "lateral_m": -0.19824784189960165,
+            "fallen": false,
+            "reached": false,
+            "steps": 447,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 112.30558371106969,
+            "friction": 0.9,
+            "interventions": 271,
+            "stall_interventions": 169,
+            "progress_x_m": 1.1210908290312362,
+            "max_progress_x_m": 1.1210908290312362,
+            "lateral_m": -0.4021869756120667,
+            "fallen": false,
+            "reached": false,
+            "steps": 364,
+            "status": "STALL"
+          },
+          {
+            "seed": 3404,
+            "return": 211.33829718710365,
+            "friction": 0.9,
+            "interventions": 241,
+            "stall_interventions": 24,
+            "progress_x_m": 2.174831989700311,
+            "max_progress_x_m": 2.174831989700311,
+            "lateral_m": -0.13307481914165045,
+            "fallen": true,
+            "reached": false,
+            "steps": 402,
+            "status": "FALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 203.20305653480392,
+            "friction": 1.065303248285086,
+            "interventions": 194,
+            "stall_interventions": 0,
+            "progress_x_m": 2.093160104247416,
+            "max_progress_x_m": 2.1265374706254865,
+            "lateral_m": -0.0047720476146688,
+            "fallen": true,
+            "reached": false,
+            "steps": 330,
+            "status": "FALL"
+          },
+          {
+            "seed": 3412,
+            "return": 236.93662056717423,
+            "friction": 0.9926642384149857,
+            "interventions": 443,
+            "stall_interventions": 184,
+            "progress_x_m": 2.22646093251289,
+            "max_progress_x_m": 2.22646093251289,
+            "lateral_m": -0.06853299465498408,
+            "fallen": false,
+            "reached": false,
+            "steps": 564,
+            "status": "STALL"
+          },
+          {
+            "seed": 3413,
+            "return": 241.0656475644427,
+            "friction": 1.0062236632651715,
+            "interventions": 213,
+            "stall_interventions": 39,
+            "progress_x_m": 2.4450319761774506,
+            "max_progress_x_m": 2.4450319761774506,
+            "lateral_m": -0.3224711095710181,
+            "fallen": true,
+            "reached": false,
+            "steps": 396,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 168.97321588070844,
+            "friction": 0.7600296913686715,
+            "interventions": 378,
+            "stall_interventions": 195,
+            "progress_x_m": 1.5923824283388295,
+            "max_progress_x_m": 1.5974757704553875,
+            "lateral_m": -0.24641745630226602,
+            "fallen": false,
+            "reached": false,
+            "steps": 469,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 155.93175567000634,
+            "friction": 0.8379741084473303,
+            "interventions": 213,
+            "stall_interventions": 39,
+            "progress_x_m": 1.739712077232211,
+            "max_progress_x_m": 1.798301701303265,
+            "lateral_m": -0.5004135310180884,
+            "fallen": true,
+            "reached": false,
+            "steps": 351,
+            "status": "FALL"
+          },
+          {
+            "seed": 3422,
+            "return": 133.68409925792534,
+            "friction": 0.7998756730660046,
+            "interventions": 129,
+            "stall_interventions": 0,
+            "progress_x_m": 1.5558506293870593,
+            "max_progress_x_m": 1.5558506293870593,
+            "lateral_m": -0.3759614653131109,
+            "fallen": true,
+            "reached": false,
+            "steps": 238,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 390.5429505322092,
+            "friction": 0.7648223694118874,
+            "interventions": 276,
+            "stall_interventions": 33,
+            "progress_x_m": 3.254699797914834,
+            "max_progress_x_m": 3.254699797914834,
+            "lateral_m": 0.02274178628862639,
+            "fallen": false,
+            "reached": true,
+            "steps": 556,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3424,
+            "return": 237.27550979511113,
+            "friction": 1.1331293749621039,
+            "interventions": 401,
+            "stall_interventions": 182,
+            "progress_x_m": 2.256885226555921,
+            "max_progress_x_m": 2.2954393287194517,
+            "lateral_m": 0.15809645838776712,
+            "fallen": false,
+            "reached": false,
+            "steps": 545,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 5,
+      "params": [
+        0.05,
+        0.3,
+        1,
+        0.85
+      ],
+      "score": 2.113380351586668,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 4,
+          "stall": 5,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.056842472065889
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 0,
+          "stall": 3,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8981657723067884
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 1,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.603809203406398
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.6685524404844811
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 163.55320631091206,
+            "friction": 0.9,
+            "interventions": 255,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6100221351243935,
+            "max_progress_x_m": 1.6199527608092177,
+            "lateral_m": -0.21910003194517977,
+            "fallen": false,
+            "reached": false,
+            "steps": 446,
+            "status": "STALL"
+          },
+          {
+            "seed": 3402,
+            "return": 164.42849680337122,
+            "friction": 0.9,
+            "interventions": 256,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6017174479371725,
+            "max_progress_x_m": 1.6119338520996427,
+            "lateral_m": -0.20825427517482956,
+            "fallen": false,
+            "reached": false,
+            "steps": 450,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 111.59277630944577,
+            "friction": 0.9,
+            "interventions": 213,
+            "stall_interventions": 178,
+            "progress_x_m": 1.1037883171742624,
+            "max_progress_x_m": 1.1049583035033643,
+            "lateral_m": -0.2498292374086052,
+            "fallen": false,
+            "reached": false,
+            "steps": 364,
+            "status": "STALL"
+          },
+          {
+            "seed": 3404,
+            "return": 384.0501941207422,
+            "friction": 0.9,
+            "interventions": 47,
+            "stall_interventions": 0,
+            "progress_x_m": 3.255818172814929,
+            "max_progress_x_m": 3.255818172814929,
+            "lateral_m": 0.09577799644003901,
+            "fallen": false,
+            "reached": true,
+            "steps": 456,
+            "status": "SUCCESS"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 385.9006625094672,
+            "friction": 1.065303248285086,
+            "interventions": 41,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2572839241016514,
+            "max_progress_x_m": 3.2572839241016514,
+            "lateral_m": -0.010771760350352445,
+            "fallen": false,
+            "reached": true,
+            "steps": 445,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 377.4675389503925,
+            "friction": 0.9926642384149857,
+            "interventions": 71,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2555559251967785,
+            "max_progress_x_m": 3.2555559251967785,
+            "lateral_m": -0.07881772885584355,
+            "fallen": false,
+            "reached": true,
+            "steps": 492,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3413,
+            "return": 218.91718525086583,
+            "friction": 1.0062236632651715,
+            "interventions": 32,
+            "stall_interventions": 0,
+            "progress_x_m": 2.2523738081322056,
+            "max_progress_x_m": 2.3070890450577877,
+            "lateral_m": -0.09572856408826141,
+            "fallen": true,
+            "reached": false,
+            "steps": 333,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 168.7941986942513,
+            "friction": 0.7600296913686715,
+            "interventions": 266,
+            "stall_interventions": 190,
+            "progress_x_m": 1.5910742609334736,
+            "max_progress_x_m": 1.595307919269373,
+            "lateral_m": -0.23668572099881305,
+            "fallen": false,
+            "reached": false,
+            "steps": 464,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 164.82857849909223,
+            "friction": 0.8379741084473303,
+            "interventions": 283,
+            "stall_interventions": 175,
+            "progress_x_m": 1.627125815711728,
+            "max_progress_x_m": 1.633293707749945,
+            "lateral_m": -0.41990089894676974,
+            "fallen": false,
+            "reached": false,
+            "steps": 469,
+            "status": "STALL"
+          },
+          {
+            "seed": 3422,
+            "return": 118.27754672819944,
+            "friction": 0.7998756730660046,
+            "interventions": 60,
+            "stall_interventions": 0,
+            "progress_x_m": 1.4006452053688523,
+            "max_progress_x_m": 1.4409571907016379,
+            "lateral_m": -0.42855524669568856,
+            "fallen": true,
+            "reached": false,
+            "steps": 265,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 92.15072074628881,
+            "friction": 0.7648223694118874,
+            "interventions": 65,
+            "stall_interventions": 40,
+            "progress_x_m": 1.0069920529662721,
+            "max_progress_x_m": 1.4049580494138703,
+            "lateral_m": -0.1932785559633857,
+            "fallen": true,
+            "reached": false,
+            "steps": 320,
+            "status": "FALL"
+          },
+          {
+            "seed": 3424,
+            "return": 210.7025298285568,
+            "friction": 1.1331293749621039,
+            "interventions": 55,
+            "stall_interventions": 0,
+            "progress_x_m": 2.184601143786555,
+            "max_progress_x_m": 2.195000814072472,
+            "lateral_m": -0.048652085377689336,
+            "fallen": true,
+            "reached": false,
+            "steps": 459,
+            "status": "FALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 6,
+      "params": [
+        -0.05,
+        0.3,
+        1,
+        0.85
+      ],
+      "score": 4.122781880825493,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 5,
+          "fall": 2,
+          "stall": 5,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.402736245706468
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.903764353823888
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 1,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.7208906002273183
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 0,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.5835537830681985
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 163.77788443743776,
+            "friction": 0.9,
+            "interventions": 252,
+            "stall_interventions": 180,
+            "progress_x_m": 1.610765880009066,
+            "max_progress_x_m": 1.6236478442254685,
+            "lateral_m": -0.2145320224718689,
+            "fallen": false,
+            "reached": false,
+            "steps": 447,
+            "status": "STALL"
+          },
+          {
+            "seed": 3402,
+            "return": 164.92541608415735,
+            "friction": 0.9,
+            "interventions": 253,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6054792105403484,
+            "max_progress_x_m": 1.6133756971310793,
+            "lateral_m": -0.1971427972985783,
+            "fallen": false,
+            "reached": false,
+            "steps": 448,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 93.76809099731075,
+            "friction": 0.9,
+            "interventions": 168,
+            "stall_interventions": 133,
+            "progress_x_m": 1.1245494435086705,
+            "max_progress_x_m": 1.1245494435086705,
+            "lateral_m": -0.4200199643675599,
+            "fallen": true,
+            "reached": false,
+            "steps": 339,
+            "status": "FALL"
+          },
+          {
+            "seed": 3404,
+            "return": 383.8799005164494,
+            "friction": 0.9,
+            "interventions": 44,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2534844304303334,
+            "max_progress_x_m": 3.2534844304303334,
+            "lateral_m": 0.14175154171169435,
+            "fallen": false,
+            "reached": true,
+            "steps": 464,
+            "status": "SUCCESS"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 387.0187065612235,
+            "friction": 1.065303248285086,
+            "interventions": 39,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2572584800910307,
+            "max_progress_x_m": 3.2572584800910307,
+            "lateral_m": 0.0036381361651754945,
+            "fallen": false,
+            "reached": true,
+            "steps": 445,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3412,
+            "return": 377.2928453794687,
+            "friction": 0.9926642384149857,
+            "interventions": 70,
+            "stall_interventions": 0,
+            "progress_x_m": 3.256434096037507,
+            "max_progress_x_m": 3.256434096037507,
+            "lateral_m": -0.024525933146740644,
+            "fallen": false,
+            "reached": true,
+            "steps": 479,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3413,
+            "return": 271.4791120668705,
+            "friction": 1.0062236632651715,
+            "interventions": 32,
+            "stall_interventions": 0,
+            "progress_x_m": 2.775244914219906,
+            "max_progress_x_m": 2.775244914219906,
+            "lateral_m": -0.3350741702953818,
+            "fallen": true,
+            "reached": false,
+            "steps": 343,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 168.88685870862946,
+            "friction": 0.7600296913686715,
+            "interventions": 265,
+            "stall_interventions": 189,
+            "progress_x_m": 1.591792304003807,
+            "max_progress_x_m": 1.594624910560829,
+            "lateral_m": -0.2315245778440437,
+            "fallen": false,
+            "reached": false,
+            "steps": 463,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 167.03356719573276,
+            "friction": 0.8379741084473303,
+            "interventions": 270,
+            "stall_interventions": 180,
+            "progress_x_m": 1.6325096054055697,
+            "max_progress_x_m": 1.646475485493419,
+            "lateral_m": -0.31988458660306646,
+            "fallen": false,
+            "reached": false,
+            "steps": 466,
+            "status": "STALL"
+          },
+          {
+            "seed": 3422,
+            "return": 234.8412771602119,
+            "friction": 0.7998756730660046,
+            "interventions": 294,
+            "stall_interventions": 169,
+            "progress_x_m": 2.1347572936797867,
+            "max_progress_x_m": 2.1819946094017304,
+            "lateral_m": -0.21540319921694245,
+            "fallen": false,
+            "reached": false,
+            "steps": 868,
+            "status": "STALL"
+          },
+          {
+            "seed": 3423,
+            "return": 383.71101604314276,
+            "friction": 0.7648223694118874,
+            "interventions": 80,
+            "stall_interventions": 23,
+            "progress_x_m": 3.2508480880811943,
+            "max_progress_x_m": 3.2508480880811943,
+            "lateral_m": -0.08157470545423165,
+            "fallen": false,
+            "reached": true,
+            "steps": 541,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3424,
+            "return": 375.75230427648654,
+            "friction": 1.1331293749621039,
+            "interventions": 50,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2548969492964495,
+            "max_progress_x_m": 3.2548969492964495,
+            "lateral_m": 0.20702520529622595,
+            "fallen": false,
+            "reached": true,
+            "steps": 444,
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 7,
+      "params": [
+        0.05,
+        0.5,
+        0.25,
+        0.9
+      ],
+      "score": 1.61852154843746,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 2,
+          "fall": 4,
+          "stall": 6,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.118879240344562
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.0392363214755065
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 2,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.9405899641601265
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.3768114353980536
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3401,
+            "return": 371.64347892742455,
+            "friction": 0.9,
+            "interventions": 297,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2507788086988736,
+            "max_progress_x_m": 3.2507788086988736,
+            "lateral_m": -0.048297521572434735,
+            "fallen": false,
+            "reached": true,
+            "steps": 446,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3402,
+            "return": 167.89324169453798,
+            "friction": 0.9,
+            "interventions": 416,
+            "stall_interventions": 202,
+            "progress_x_m": 1.6081749214802725,
+            "max_progress_x_m": 1.6414518208014175,
+            "lateral_m": -0.13271074353472265,
+            "fallen": false,
+            "reached": false,
+            "steps": 475,
+            "status": "STALL"
+          },
+          {
+            "seed": 3403,
+            "return": 92.68979683037917,
+            "friction": 0.9,
+            "interventions": 222,
+            "stall_interventions": 95,
+            "progress_x_m": 1.1215979709330735,
+            "max_progress_x_m": 1.1215979709330735,
+            "lateral_m": -0.43070579754658994,
+            "fallen": true,
+            "reached": false,
+            "steps": 322,
+            "status": "FALL"
+          },
+          {
+            "seed": 3404,
+            "return": 231.32032646272745,
+            "friction": 0.9,
+            "interventions": 354,
+            "stall_interventions": 121,
+            "progress_x_m": 2.143116685468661,
+            "max_progress_x_m": 2.143116685468661,
+            "lateral_m": -0.09544439938895839,
+            "fallen": false,
+            "reached": false,
+            "steps": 505,
+            "status": "STALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3411,
+            "return": 178.5302449224176,
+            "friction": 1.065303248285086,
+            "interventions": 546,
+            "stall_interventions": 350,
+            "progress_x_m": 1.5679259353723152,
+            "max_progress_x_m": 1.5997599528295188,
+            "lateral_m": -0.35561904173487596,
+            "fallen": false,
+            "reached": false,
+            "steps": 625,
+            "status": "STALL"
+          },
+          {
+            "seed": 3412,
+            "return": 200.19296368495046,
+            "friction": 0.9926642384149857,
+            "interventions": 336,
+            "stall_interventions": 13,
+            "progress_x_m": 2.1246170976213135,
+            "max_progress_x_m": 2.224136796008619,
+            "lateral_m": -0.40372087910252263,
+            "fallen": true,
+            "reached": false,
+            "steps": 433,
+            "status": "FALL"
+          },
+          {
+            "seed": 3413,
+            "return": 228.50193246660214,
+            "friction": 1.0062236632651715,
+            "interventions": 218,
+            "stall_interventions": 0,
+            "progress_x_m": 2.343380438165971,
+            "max_progress_x_m": 2.343380438165971,
+            "lateral_m": -0.17610612840815953,
+            "fallen": true,
+            "reached": false,
+            "steps": 346,
+            "status": "FALL"
+          },
+          {
+            "seed": 3414,
+            "return": 166.7845992264188,
+            "friction": 0.7600296913686715,
+            "interventions": 373,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5830154957344544,
+            "max_progress_x_m": 1.5950826696363978,
+            "lateral_m": -0.2483522182665452,
+            "fallen": false,
+            "reached": false,
+            "steps": 436,
+            "status": "STALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3421,
+            "return": 224.48221940625027,
+            "friction": 0.8379741084473303,
+            "interventions": 439,
+            "stall_interventions": 180,
+            "progress_x_m": 2.1446534161692035,
+            "max_progress_x_m": 2.1890932844976656,
+            "lateral_m": -0.25108482954569855,
+            "fallen": false,
+            "reached": false,
+            "steps": 549,
+            "status": "STALL"
+          },
+          {
+            "seed": 3422,
+            "return": 120.45336282830473,
+            "friction": 0.7998756730660046,
+            "interventions": 145,
+            "stall_interventions": 0,
+            "progress_x_m": 1.424745406646615,
+            "max_progress_x_m": 1.4376661649746154,
+            "lateral_m": -0.40608731451132224,
+            "fallen": true,
+            "reached": false,
+            "steps": 240,
+            "status": "FALL"
+          },
+          {
+            "seed": 3423,
+            "return": 290.11777472534726,
+            "friction": 0.7648223694118874,
+            "interventions": 291,
+            "stall_interventions": 35,
+            "progress_x_m": 2.6104424476864434,
+            "max_progress_x_m": 2.6260105825269124,
+            "lateral_m": -0.2652298768530433,
+            "fallen": false,
+            "reached": false,
+            "steps": 806,
+            "status": "STALL"
+          },
+          {
+            "seed": 3424,
+            "return": 380.62483450121306,
+            "friction": 1.1331293749621039,
+            "interventions": 338,
+            "stall_interventions": 15,
+            "progress_x_m": 3.2544757095930215,
+            "max_progress_x_m": 3.2544757095930215,
+            "lateral_m": -0.06339053004092284,
+            "fallen": false,
+            "reached": true,
+            "steps": 519,
+            "status": "SUCCESS"
+          }
+        ]
+      }
+    }
+  ],
+  "validation": [
+    {
+      "candidate": 0,
+      "params": [
+        0,
+        0.35,
+        0.5,
+        0.8
+      ],
+      "score": 0.8512681768510788,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 2,
+          "fall": 6,
+          "stall": 3,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 2.244852506993585
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 0,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.5690411428521953
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.2348423894596996
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 0,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 1.93067398866886
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3501,
+            "return": 170.0107707319825,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.5792199872824548,
+            "max_progress_x_m": 1.614745418141215,
+            "lateral_m": -0.14519062526422352,
+            "fallen": false,
+            "reached": false,
+            "steps": 437,
+            "status": "STALL"
+          },
+          {
+            "seed": 3502,
+            "return": 387.63461815018155,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2526308106108526,
+            "max_progress_x_m": 3.2526308106108526,
+            "lateral_m": 0.14422145183658994,
+            "fallen": false,
+            "reached": true,
+            "steps": 492,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3503,
+            "return": 385.48982619887903,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2515909550449704,
+            "max_progress_x_m": 3.2515909550449704,
+            "lateral_m": 0.0970237358657836,
+            "fallen": false,
+            "reached": true,
+            "steps": 456,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3504,
+            "return": 223.68974946273462,
+            "friction": 0.9,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.1409108560705743,
+            "max_progress_x_m": 2.1571973876117427,
+            "lateral_m": -0.17784552219063796,
+            "fallen": false,
+            "reached": false,
+            "steps": 548,
+            "status": "STALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3511,
+            "return": 248.74697930144143,
+            "friction": 0.8691076269224429,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.471971605817247,
+            "max_progress_x_m": 2.4720951313833517,
+            "lateral_m": -0.600219260613982,
+            "fallen": false,
+            "reached": false,
+            "steps": 549,
+            "status": "STALL"
+          },
+          {
+            "seed": 3512,
+            "return": 199.1787483167443,
+            "friction": 0.9991868715039754,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.0810214520068224,
+            "max_progress_x_m": 2.1132718143522844,
+            "lateral_m": -0.4916842650002537,
+            "fallen": true,
+            "reached": false,
+            "steps": 484,
+            "status": "FALL"
+          },
+          {
+            "seed": 3513,
+            "return": 149.83541754545067,
+            "friction": 0.8915557320994901,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.579066608294977,
+            "max_progress_x_m": 1.669468559518114,
+            "lateral_m": 0.47495073414367356,
+            "fallen": true,
+            "reached": false,
+            "steps": 398,
+            "status": "FALL"
+          },
+          {
+            "seed": 3514,
+            "return": 253.19790950707383,
+            "friction": 1.1134048462271042,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.567146442764359,
+            "max_progress_x_m": 2.6845340525850476,
+            "lateral_m": 0.2884038602579668,
+            "fallen": true,
+            "reached": false,
+            "steps": 436,
+            "status": "FALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3521,
+            "return": 210.7977438442225,
+            "friction": 0.9826775432102867,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.2033577592189824,
+            "max_progress_x_m": 2.2033577592189824,
+            "lateral_m": -0.8014469285074542,
+            "fallen": false,
+            "reached": false,
+            "steps": 566,
+            "status": "OUT_OF_CORRIDOR"
+          },
+          {
+            "seed": 3522,
+            "return": 151.13854625226188,
+            "friction": 1.0829644333105561,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.630155518326431,
+            "max_progress_x_m": 1.6910489906377844,
+            "lateral_m": -0.2795718532316027,
+            "fallen": true,
+            "reached": false,
+            "steps": 279,
+            "status": "FALL"
+          },
+          {
+            "seed": 3523,
+            "return": 144.13016586404115,
+            "friction": 0.8887873342821995,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 1.6480022356872308,
+            "max_progress_x_m": 1.6959390436387385,
+            "lateral_m": -0.33492998043690647,
+            "fallen": true,
+            "reached": false,
+            "steps": 303,
+            "status": "FALL"
+          },
+          {
+            "seed": 3524,
+            "return": 200.85205947137715,
+            "friction": 1.0129543507389691,
+            "interventions": 0,
+            "stall_interventions": 0,
+            "progress_x_m": 2.1024640522431928,
+            "max_progress_x_m": 2.132350161179935,
+            "lateral_m": -0.46148727278654283,
+            "fallen": true,
+            "reached": false,
+            "steps": 461,
+            "status": "FALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 6,
+      "params": [
+        -0.05,
+        0.3,
+        1,
+        0.85
+      ],
+      "score": 1.9973084696471382,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 5,
+          "stall": 4,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.274139052290416
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 0,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.5678747105026725
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 2,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.4030748213077673
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8514676250608062
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3501,
+            "return": 170.20946369406522,
+            "friction": 0.9,
+            "interventions": 223,
+            "stall_interventions": 174,
+            "progress_x_m": 1.5831262004747049,
+            "max_progress_x_m": 1.6119120339188184,
+            "lateral_m": -0.11826608895974264,
+            "fallen": false,
+            "reached": false,
+            "steps": 438,
+            "status": "STALL"
+          },
+          {
+            "seed": 3502,
+            "return": 386.92998667653416,
+            "friction": 0.9,
+            "interventions": 44,
+            "stall_interventions": 0,
+            "progress_x_m": 3.255239744843491,
+            "max_progress_x_m": 3.255239744843491,
+            "lateral_m": 0.10335985945260012,
+            "fallen": false,
+            "reached": true,
+            "steps": 459,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3503,
+            "return": 386.1052020925247,
+            "friction": 0.9,
+            "interventions": 43,
+            "stall_interventions": 0,
+            "progress_x_m": 3.257497211589653,
+            "max_progress_x_m": 3.257497211589653,
+            "lateral_m": 0.09666070515814129,
+            "fallen": false,
+            "reached": true,
+            "steps": 456,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3504,
+            "return": 223.26170362257454,
+            "friction": 0.9,
+            "interventions": 58,
+            "stall_interventions": 0,
+            "progress_x_m": 2.1374545208179545,
+            "max_progress_x_m": 2.146849851658726,
+            "lateral_m": -0.15430445159149217,
+            "fallen": false,
+            "reached": false,
+            "steps": 515,
+            "status": "STALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3511,
+            "return": 168.6256734427287,
+            "friction": 0.8691076269224429,
+            "interventions": 226,
+            "stall_interventions": 176,
+            "progress_x_m": 1.5857845496812066,
+            "max_progress_x_m": 1.588313921374281,
+            "lateral_m": -0.13835477723068626,
+            "fallen": false,
+            "reached": false,
+            "steps": 430,
+            "status": "STALL"
+          },
+          {
+            "seed": 3512,
+            "return": 196.13123835108428,
+            "friction": 0.9991868715039754,
+            "interventions": 29,
+            "stall_interventions": 0,
+            "progress_x_m": 2.082166348278428,
+            "max_progress_x_m": 2.090835698899994,
+            "lateral_m": -0.4630617182072145,
+            "fallen": true,
+            "reached": false,
+            "steps": 399,
+            "status": "FALL"
+          },
+          {
+            "seed": 3513,
+            "return": 387.10200422258276,
+            "friction": 0.8915557320994901,
+            "interventions": 145,
+            "stall_interventions": 72,
+            "progress_x_m": 3.251504856104407,
+            "max_progress_x_m": 3.251504856104407,
+            "lateral_m": 0.11626257406090672,
+            "fallen": false,
+            "reached": true,
+            "steps": 547,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3514,
+            "return": 259.60151666474286,
+            "friction": 1.1134048462271042,
+            "interventions": 48,
+            "stall_interventions": 0,
+            "progress_x_m": 2.6340979081724627,
+            "max_progress_x_m": 2.6816448088523863,
+            "lateral_m": 0.2714608226165433,
+            "fallen": true,
+            "reached": false,
+            "steps": 435,
+            "status": "FALL"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3521,
+            "return": 173.19568607339323,
+            "friction": 0.9826775432102867,
+            "interventions": 23,
+            "stall_interventions": 0,
+            "progress_x_m": 1.8507496070372378,
+            "max_progress_x_m": 1.8804097177543035,
+            "lateral_m": -0.307871917017991,
+            "fallen": true,
+            "reached": false,
+            "steps": 305,
+            "status": "FALL"
+          },
+          {
+            "seed": 3522,
+            "return": 158.64247509160032,
+            "friction": 1.0829644333105561,
+            "interventions": 191,
+            "stall_interventions": 123,
+            "progress_x_m": 1.6449988752398887,
+            "max_progress_x_m": 1.7032431562298387,
+            "lateral_m": -0.4712478797650202,
+            "fallen": true,
+            "reached": false,
+            "steps": 442,
+            "status": "FALL"
+          },
+          {
+            "seed": 3523,
+            "return": 144.39390670967134,
+            "friction": 0.8887873342821995,
+            "interventions": 87,
+            "stall_interventions": 6,
+            "progress_x_m": 1.6509856499842877,
+            "max_progress_x_m": 1.6916920655838066,
+            "lateral_m": -0.32627885002682894,
+            "fallen": true,
+            "reached": false,
+            "steps": 302,
+            "status": "FALL"
+          },
+          {
+            "seed": 3524,
+            "return": 221.96006485864808,
+            "friction": 1.0129543507389691,
+            "interventions": 95,
+            "stall_interventions": 0,
+            "progress_x_m": 2.0439920283339856,
+            "max_progress_x_m": 2.130525560675276,
+            "lateral_m": 0.015138712170317977,
+            "fallen": false,
+            "reached": false,
+            "steps": 569,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 1,
+      "params": [
+        -0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 1.580395936408661,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 3,
+          "fall": 6,
+          "stall": 3,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.237890637982766
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 2,
+          "fall": 2,
+          "stall": 0,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.6926992662453175
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.162881292633931
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 1,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 1.8580913550690499
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3501,
+            "return": 202.88692338360963,
+            "friction": 0.9,
+            "interventions": 204,
+            "stall_interventions": 0,
+            "progress_x_m": 2.1312603355761968,
+            "max_progress_x_m": 2.1312603355761968,
+            "lateral_m": 0.0059293136418257,
+            "fallen": true,
+            "reached": false,
+            "steps": 333,
+            "status": "FALL"
+          },
+          {
+            "seed": 3502,
+            "return": 386.6433751920144,
+            "friction": 0.9,
+            "interventions": 228,
+            "stall_interventions": 0,
+            "progress_x_m": 3.2541039993125795,
+            "max_progress_x_m": 3.2541039993125795,
+            "lateral_m": 0.12550755943211056,
+            "fallen": false,
+            "reached": true,
+            "steps": 457,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3503,
+            "return": 385.78700170707356,
+            "friction": 0.9,
+            "interventions": 227,
+            "stall_interventions": 0,
+            "progress_x_m": 3.252885060242447,
+            "max_progress_x_m": 3.252885060242447,
+            "lateral_m": 0.09921816260582338,
+            "fallen": false,
+            "reached": true,
+            "steps": 453,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3504,
+            "return": 198.42708470945365,
+            "friction": 0.9,
+            "interventions": 294,
+            "stall_interventions": 78,
+            "progress_x_m": 2.106279992303867,
+            "max_progress_x_m": 2.132547669850047,
+            "lateral_m": -0.3686979337512061,
+            "fallen": true,
+            "reached": false,
+            "steps": 497,
+            "status": "FALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3511,
+            "return": 167.06705462336225,
+            "friction": 0.8691076269224429,
+            "interventions": 317,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5697477025938935,
+            "max_progress_x_m": 1.5905251041059476,
+            "lateral_m": -0.15104605546025157,
+            "fallen": false,
+            "reached": false,
+            "steps": 430,
+            "status": "STALL"
+          },
+          {
+            "seed": 3512,
+            "return": 202.31960664106782,
+            "friction": 0.9991868715039754,
+            "interventions": 361,
+            "stall_interventions": 112,
+            "progress_x_m": 2.0846277303293292,
+            "max_progress_x_m": 2.1410266186103275,
+            "lateral_m": -0.40964073893288155,
+            "fallen": true,
+            "reached": false,
+            "steps": 495,
+            "status": "FALL"
+          },
+          {
+            "seed": 3513,
+            "return": 169.92636452557554,
+            "friction": 0.8915557320994901,
+            "interventions": 332,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5673011354400992,
+            "max_progress_x_m": 1.6692601690968327,
+            "lateral_m": 0.34086566641806765,
+            "fallen": false,
+            "reached": false,
+            "steps": 448,
+            "status": "STALL"
+          },
+          {
+            "seed": 3514,
+            "return": 383.73313092419323,
+            "friction": 1.1134048462271042,
+            "interventions": 186,
+            "stall_interventions": 0,
+            "progress_x_m": 3.250713278722616,
+            "max_progress_x_m": 3.250713278722616,
+            "lateral_m": -0.12214400173942534,
+            "fallen": false,
+            "reached": true,
+            "steps": 471,
+            "status": "SUCCESS"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3521,
+            "return": 172.87998601425576,
+            "friction": 0.9826775432102867,
+            "interventions": 156,
+            "stall_interventions": 10,
+            "progress_x_m": 1.8484957877819377,
+            "max_progress_x_m": 1.8795705794257551,
+            "lateral_m": -0.3265815340462228,
+            "fallen": true,
+            "reached": false,
+            "steps": 305,
+            "status": "FALL"
+          },
+          {
+            "seed": 3522,
+            "return": 157.3854964833462,
+            "friction": 1.0829644333105561,
+            "interventions": 236,
+            "stall_interventions": 75,
+            "progress_x_m": 1.6652674417814595,
+            "max_progress_x_m": 1.70189895158859,
+            "lateral_m": -0.47904577934985687,
+            "fallen": true,
+            "reached": false,
+            "steps": 384,
+            "status": "FALL"
+          },
+          {
+            "seed": 3523,
+            "return": 144.26392579510926,
+            "friction": 0.8887873342821995,
+            "interventions": 177,
+            "stall_interventions": 15,
+            "progress_x_m": 1.6493001343584042,
+            "max_progress_x_m": 1.6910159835069403,
+            "lateral_m": -0.3315143972447861,
+            "fallen": true,
+            "reached": false,
+            "steps": 302,
+            "status": "FALL"
+          },
+          {
+            "seed": 3524,
+            "return": 227.12315097364328,
+            "friction": 1.0129543507389691,
+            "interventions": 412,
+            "stall_interventions": 180,
+            "progress_x_m": 2.10429297701756,
+            "max_progress_x_m": 2.159879905754914,
+            "lateral_m": -0.1260068478048224,
+            "fallen": false,
+            "reached": false,
+            "steps": 543,
+            "status": "STALL"
+          }
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "params": [
+        0.025,
+        0.45,
+        0.5,
+        0.8
+      ],
+      "score": 0.9231796356732792,
+      "summary": {
+        "all": {
+          "episodes": 12,
+          "success": 2,
+          "fall": 5,
+          "stall": 4,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 2.025339166544091
+        },
+        "fixed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.164623625056212
+        },
+        "perturbed": {
+          "episodes": 4,
+          "success": 1,
+          "fall": 1,
+          "stall": 2,
+          "out": 0,
+          "timeout": 0,
+          "mean_max_x_m": 2.1563483346781287
+        },
+        "irregular": {
+          "episodes": 4,
+          "success": 0,
+          "fall": 3,
+          "stall": 0,
+          "out": 1,
+          "timeout": 0,
+          "mean_max_x_m": 1.7550455398979328
+        }
+      },
+      "trials": {
+        "fixed": [
+          {
+            "seed": 3501,
+            "return": 170.05378021480178,
+            "friction": 0.9,
+            "interventions": 324,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5796831915191518,
+            "max_progress_x_m": 1.6149604923563021,
+            "lateral_m": -0.14890652706486973,
+            "fallen": false,
+            "reached": false,
+            "steps": 438,
+            "status": "STALL"
+          },
+          {
+            "seed": 3502,
+            "return": 392.1723001169219,
+            "friction": 0.9,
+            "interventions": 282,
+            "stall_interventions": 56,
+            "progress_x_m": 3.2556514484923227,
+            "max_progress_x_m": 3.2556514484923227,
+            "lateral_m": 0.04327992771661164,
+            "fallen": false,
+            "reached": true,
+            "steps": 528,
+            "status": "SUCCESS"
+          },
+          {
+            "seed": 3503,
+            "return": 191.07600603630425,
+            "friction": 0.9,
+            "interventions": 200,
+            "stall_interventions": 2,
+            "progress_x_m": 1.9664462401786038,
+            "max_progress_x_m": 2.17098546377525,
+            "lateral_m": 0.3108631113383555,
+            "fallen": true,
+            "reached": false,
+            "steps": 341,
+            "status": "FALL"
+          },
+          {
+            "seed": 3504,
+            "return": 170.05096785170866,
+            "friction": 0.9,
+            "interventions": 377,
+            "stall_interventions": 204,
+            "progress_x_m": 1.6035780726992817,
+            "max_progress_x_m": 1.616897095600972,
+            "lateral_m": -0.15918530401506542,
+            "fallen": false,
+            "reached": false,
+            "steps": 480,
+            "status": "STALL"
+          }
+        ],
+        "perturbed": [
+          {
+            "seed": 3511,
+            "return": 166.54008702850112,
+            "friction": 0.8691076269224429,
+            "interventions": 316,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5660103880472362,
+            "max_progress_x_m": 1.5928282568569423,
+            "lateral_m": -0.15584086908371383,
+            "fallen": false,
+            "reached": false,
+            "steps": 430,
+            "status": "STALL"
+          },
+          {
+            "seed": 3512,
+            "return": 198.49341538474422,
+            "friction": 0.9991868715039754,
+            "interventions": 348,
+            "stall_interventions": 134,
+            "progress_x_m": 2.0751306133196175,
+            "max_progress_x_m": 2.1081092070459455,
+            "lateral_m": -0.5106448716923485,
+            "fallen": true,
+            "reached": false,
+            "steps": 484,
+            "status": "FALL"
+          },
+          {
+            "seed": 3513,
+            "return": 168.56797335719057,
+            "friction": 0.8915557320994901,
+            "interventions": 332,
+            "stall_interventions": 180,
+            "progress_x_m": 1.5529691476322551,
+            "max_progress_x_m": 1.6743940567398994,
+            "lateral_m": 0.3257821349691444,
+            "fallen": false,
+            "reached": false,
+            "steps": 449,
+            "status": "STALL"
+          },
+          {
+            "seed": 3514,
+            "return": 383.1192037102392,
+            "friction": 1.1134048462271042,
+            "interventions": 236,
+            "stall_interventions": 26,
+            "progress_x_m": 3.250061818069728,
+            "max_progress_x_m": 3.250061818069728,
+            "lateral_m": -0.20318664728186048,
+            "fallen": false,
+            "reached": true,
+            "steps": 488,
+            "status": "SUCCESS"
+          }
+        ],
+        "irregular": [
+          {
+            "seed": 3521,
+            "return": 174.0908108735783,
+            "friction": 0.9826775432102867,
+            "interventions": 157,
+            "stall_interventions": 9,
+            "progress_x_m": 1.860062592204741,
+            "max_progress_x_m": 1.878536464711648,
+            "lateral_m": -0.32120133121151856,
+            "fallen": true,
+            "reached": false,
+            "steps": 303,
+            "status": "FALL"
+          },
+          {
+            "seed": 3522,
+            "return": 151.31374795895883,
+            "friction": 1.0829644333105561,
+            "interventions": 154,
+            "stall_interventions": 0,
+            "progress_x_m": 1.6325443891152578,
+            "max_progress_x_m": 1.6904414475586935,
+            "lateral_m": -0.28547704662311985,
+            "fallen": true,
+            "reached": false,
+            "steps": 278,
+            "status": "FALL"
+          },
+          {
+            "seed": 3523,
+            "return": 143.90364187962993,
+            "friction": 0.8887873342821995,
+            "interventions": 176,
+            "stall_interventions": 10,
+            "progress_x_m": 1.6473310404303845,
+            "max_progress_x_m": 1.698481283122069,
+            "lateral_m": -0.333231498112749,
+            "fallen": true,
+            "reached": false,
+            "steps": 299,
+            "status": "FALL"
+          },
+          {
+            "seed": 3524,
+            "return": 165.6277466664146,
+            "friction": 1.0129543507389691,
+            "interventions": 463,
+            "stall_interventions": 249,
+            "progress_x_m": 1.7398906408961494,
+            "max_progress_x_m": 1.7527229641993205,
+            "lateral_m": -0.8115296525806452,
+            "fallen": false,
+            "reached": false,
+            "steps": 592,
+            "status": "OUT_OF_CORRIDOR"
+          }
+        ]
+      }
+    }
+  ],
+  "selected_candidate": 6,
+  "test": {
+    "fixed": {
+      "baseline": [
+        {
+          "seed": 3601,
+          "return": 163.9810221774004,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.6079198639419354,
+          "max_progress_x_m": 1.6184408892371531,
+          "lateral_m": -0.21331629300888033,
+          "fallen": false,
+          "reached": false,
+          "steps": 449,
+          "status": "STALL"
+        },
+        {
+          "seed": 3602,
+          "return": 193.00776416928053,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.0895410053420864,
+          "max_progress_x_m": 2.170446685163728,
+          "lateral_m": -0.10225152340347562,
+          "fallen": true,
+          "reached": false,
+          "steps": 350,
+          "status": "FALL"
+        },
+        {
+          "seed": 3603,
+          "return": 166.9483059992782,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.5881402360183303,
+          "max_progress_x_m": 1.6219714904097475,
+          "lateral_m": -0.1579032115458175,
+          "fallen": false,
+          "reached": false,
+          "steps": 429,
+          "status": "STALL"
+        },
+        {
+          "seed": 3604,
+          "return": 193.95782990425118,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.080309292994978,
+          "max_progress_x_m": 2.176271749396249,
+          "lateral_m": 0.4529756871784786,
+          "fallen": true,
+          "reached": false,
+          "steps": 393,
+          "status": "FALL"
+        },
+        {
+          "seed": 3605,
+          "return": 166.19434589547484,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.6059064787261401,
+          "max_progress_x_m": 1.616672809406014,
+          "lateral_m": -0.19011676378542622,
+          "fallen": false,
+          "reached": false,
+          "steps": 435,
+          "status": "STALL"
+        },
+        {
+          "seed": 3606,
+          "return": 206.28860385751568,
+          "friction": 0.9,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.1012754781002148,
+          "max_progress_x_m": 2.142823194408136,
+          "lateral_m": -0.2984992438704039,
+          "fallen": true,
+          "reached": false,
+          "steps": 457,
+          "status": "FALL"
+        }
+      ],
+      "selected": [
+        {
+          "seed": 3601,
+          "return": 164.1840980047656,
+          "friction": 0.9,
+          "interventions": 257,
+          "stall_interventions": 180,
+          "progress_x_m": 1.608653535776197,
+          "max_progress_x_m": 1.6239006425287041,
+          "lateral_m": -0.2081770643537779,
+          "fallen": false,
+          "reached": false,
+          "steps": 450,
+          "status": "STALL"
+        },
+        {
+          "seed": 3602,
+          "return": 224.10044429657887,
+          "friction": 0.9,
+          "interventions": 56,
+          "stall_interventions": 0,
+          "progress_x_m": 2.136229232482816,
+          "max_progress_x_m": 2.1481615004489596,
+          "lateral_m": -0.23147349148361443,
+          "fallen": false,
+          "reached": false,
+          "steps": 550,
+          "status": "STALL"
+        },
+        {
+          "seed": 3603,
+          "return": 166.66531724451468,
+          "friction": 0.9,
+          "interventions": 199,
+          "stall_interventions": 159,
+          "progress_x_m": 1.5798178061038903,
+          "max_progress_x_m": 1.6217405285648137,
+          "lateral_m": -0.1146361926593458,
+          "fallen": false,
+          "reached": false,
+          "steps": 429,
+          "status": "STALL"
+        },
+        {
+          "seed": 3604,
+          "return": 195.34048240046644,
+          "friction": 0.9,
+          "interventions": 50,
+          "stall_interventions": 0,
+          "progress_x_m": 2.101701621456458,
+          "max_progress_x_m": 2.170446331382655,
+          "lateral_m": 0.2742572610185895,
+          "fallen": true,
+          "reached": false,
+          "steps": 349,
+          "status": "FALL"
+        },
+        {
+          "seed": 3605,
+          "return": 166.27635190871035,
+          "friction": 0.9,
+          "interventions": 242,
+          "stall_interventions": 180,
+          "progress_x_m": 1.606057392756336,
+          "max_progress_x_m": 1.6172235345149046,
+          "lateral_m": -0.1876312265136951,
+          "fallen": false,
+          "reached": false,
+          "steps": 435,
+          "status": "STALL"
+        },
+        {
+          "seed": 3606,
+          "return": 207.6838322284322,
+          "friction": 0.9,
+          "interventions": 44,
+          "stall_interventions": 0,
+          "progress_x_m": 2.1102110694971494,
+          "max_progress_x_m": 2.13465224377615,
+          "lateral_m": -0.27682431974964333,
+          "fallen": true,
+          "reached": false,
+          "steps": 493,
+          "status": "FALL"
+        }
+      ]
+    },
+    "perturbed": {
+      "baseline": [
+        {
+          "seed": 3611,
+          "return": 377.03327336610243,
+          "friction": 0.9023462099985986,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 3.2521771150678305,
+          "max_progress_x_m": 3.2521771150678305,
+          "lateral_m": -0.307117944005403,
+          "fallen": false,
+          "reached": true,
+          "steps": 602,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3612,
+          "return": 252.73853306794646,
+          "friction": 1.033510543925165,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.597570684594993,
+          "max_progress_x_m": 2.597570684594993,
+          "lateral_m": -0.42347964334779453,
+          "fallen": true,
+          "reached": false,
+          "steps": 488,
+          "status": "FALL"
+        },
+        {
+          "seed": 3613,
+          "return": 384.1306669295152,
+          "friction": 0.9575126075119776,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 3.252118693260836,
+          "max_progress_x_m": 3.252118693260836,
+          "lateral_m": -0.004965728230615859,
+          "fallen": false,
+          "reached": true,
+          "steps": 444,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3614,
+          "return": 384.82921145330425,
+          "friction": 0.8038171013915404,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 3.2554418475616993,
+          "max_progress_x_m": 3.2554418475616993,
+          "lateral_m": 0.0369842502515599,
+          "fallen": false,
+          "reached": true,
+          "steps": 441,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3615,
+          "return": 265.9828053866037,
+          "friction": 0.8684241447665352,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.7652303024312177,
+          "max_progress_x_m": 2.7652303024312177,
+          "lateral_m": -0.37476909140012493,
+          "fallen": true,
+          "reached": false,
+          "steps": 367,
+          "status": "FALL"
+        },
+        {
+          "seed": 3616,
+          "return": 377.0032708631854,
+          "friction": 1.0277524926072477,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 3.251199423554679,
+          "max_progress_x_m": 3.251199423554679,
+          "lateral_m": 0.12271985970477418,
+          "fallen": false,
+          "reached": true,
+          "steps": 456,
+          "status": "SUCCESS"
+        }
+      ],
+      "selected": [
+        {
+          "seed": 3611,
+          "return": 378.94857949078477,
+          "friction": 0.9023462099985986,
+          "interventions": 65,
+          "stall_interventions": 0,
+          "progress_x_m": 3.258978778594618,
+          "max_progress_x_m": 3.258978778594618,
+          "lateral_m": 0.02397333324374408,
+          "fallen": false,
+          "reached": true,
+          "steps": 470,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3612,
+          "return": 269.19707385785625,
+          "friction": 1.033510543925165,
+          "interventions": 35,
+          "stall_interventions": 0,
+          "progress_x_m": 2.5375029600604444,
+          "max_progress_x_m": 2.593761466185562,
+          "lateral_m": -0.27916864356413434,
+          "fallen": false,
+          "reached": false,
+          "steps": 596,
+          "status": "STALL"
+        },
+        {
+          "seed": 3613,
+          "return": 384.54855722428255,
+          "friction": 0.9575126075119776,
+          "interventions": 43,
+          "stall_interventions": 0,
+          "progress_x_m": 3.255704221198399,
+          "max_progress_x_m": 3.255704221198399,
+          "lateral_m": -0.00789895920266022,
+          "fallen": false,
+          "reached": true,
+          "steps": 445,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3614,
+          "return": 384.5581250184457,
+          "friction": 0.8038171013915404,
+          "interventions": 46,
+          "stall_interventions": 0,
+          "progress_x_m": 3.2531720684801146,
+          "max_progress_x_m": 3.2531720684801146,
+          "lateral_m": 0.03633419910520075,
+          "fallen": false,
+          "reached": true,
+          "steps": 440,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3615,
+          "return": 227.54548556120875,
+          "friction": 0.8684241447665352,
+          "interventions": 49,
+          "stall_interventions": 0,
+          "progress_x_m": 2.3862438963797943,
+          "max_progress_x_m": 2.391258718251521,
+          "lateral_m": -0.319468717215847,
+          "fallen": true,
+          "reached": false,
+          "steps": 334,
+          "status": "FALL"
+        },
+        {
+          "seed": 3616,
+          "return": 181.0342878652145,
+          "friction": 1.0277524926072477,
+          "interventions": 63,
+          "stall_interventions": 0,
+          "progress_x_m": 1.9545989482755717,
+          "max_progress_x_m": 2.1055161379665512,
+          "lateral_m": 0.2838445182554337,
+          "fallen": true,
+          "reached": false,
+          "steps": 333,
+          "status": "FALL"
+        }
+      ]
+    },
+    "irregular": {
+      "baseline": [
+        {
+          "seed": 3621,
+          "return": 373.82771680740325,
+          "friction": 0.9447525686183317,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 3.2526497192626715,
+          "max_progress_x_m": 3.2526497192626715,
+          "lateral_m": -0.16925221887342315,
+          "fallen": false,
+          "reached": true,
+          "steps": 628,
+          "status": "SUCCESS"
+        },
+        {
+          "seed": 3622,
+          "return": 111.79605207448101,
+          "friction": 1.0700481042434675,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.0842852446330025,
+          "max_progress_x_m": 1.1251809616444557,
+          "lateral_m": -0.2512022257430803,
+          "fallen": false,
+          "reached": false,
+          "steps": 423,
+          "status": "STALL"
+        },
+        {
+          "seed": 3623,
+          "return": 123.85635778394861,
+          "friction": 1.0664941674250306,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.0845432614410944,
+          "max_progress_x_m": 1.0845432614410944,
+          "lateral_m": -0.020680034017233406,
+          "fallen": false,
+          "reached": false,
+          "steps": 378,
+          "status": "STALL"
+        },
+        {
+          "seed": 3624,
+          "return": 265.7483866605108,
+          "friction": 1.044698630016225,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 2.6093108408106307,
+          "max_progress_x_m": 2.6093108408106307,
+          "lateral_m": -0.4072748523814327,
+          "fallen": true,
+          "reached": false,
+          "steps": 729,
+          "status": "FALL"
+        },
+        {
+          "seed": 3625,
+          "return": 149.2782168982131,
+          "friction": 0.9374707845426489,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 1.5902282404862258,
+          "max_progress_x_m": 1.6264694949665501,
+          "lateral_m": -0.40573664335803133,
+          "fallen": true,
+          "reached": false,
+          "steps": 333,
+          "status": "FALL"
+        },
+        {
+          "seed": 3626,
+          "return": 54.59779997309899,
+          "friction": 0.7864669854377561,
+          "interventions": 0,
+          "stall_interventions": 0,
+          "progress_x_m": 0.5543693442865135,
+          "max_progress_x_m": 0.5543693442865135,
+          "lateral_m": -0.018362015924649727,
+          "fallen": false,
+          "reached": false,
+          "steps": 289,
+          "status": "STALL"
+        }
+      ],
+      "selected": [
+        {
+          "seed": 3621,
+          "return": 146.90501792767162,
+          "friction": 0.9447525686183317,
+          "interventions": 80,
+          "stall_interventions": 6,
+          "progress_x_m": 1.6707543702812724,
+          "max_progress_x_m": 1.6707543702812724,
+          "lateral_m": -0.6729551689166615,
+          "fallen": true,
+          "reached": false,
+          "steps": 317,
+          "status": "FALL"
+        },
+        {
+          "seed": 3622,
+          "return": 111.97767378984663,
+          "friction": 1.0700481042434675,
+          "interventions": 241,
+          "stall_interventions": 176,
+          "progress_x_m": 1.0864335551892297,
+          "max_progress_x_m": 1.1254058298904404,
+          "lateral_m": -0.2502771086327518,
+          "fallen": false,
+          "reached": false,
+          "steps": 423,
+          "status": "STALL"
+        },
+        {
+          "seed": 3623,
+          "return": 123.82703852947475,
+          "friction": 1.0664941674250306,
+          "interventions": 221,
+          "stall_interventions": 180,
+          "progress_x_m": 1.0841908512811957,
+          "max_progress_x_m": 1.0841908512811957,
+          "lateral_m": -0.020515341989948067,
+          "fallen": false,
+          "reached": false,
+          "steps": 378,
+          "status": "STALL"
+        },
+        {
+          "seed": 3624,
+          "return": 147.05442429815255,
+          "friction": 1.044698630016225,
+          "interventions": 102,
+          "stall_interventions": 27,
+          "progress_x_m": 1.574430997660301,
+          "max_progress_x_m": 1.6723689039687197,
+          "lateral_m": -0.4498644760494326,
+          "fallen": true,
+          "reached": false,
+          "steps": 333,
+          "status": "FALL"
+        },
+        {
+          "seed": 3625,
+          "return": 155.7962937550503,
+          "friction": 0.9374707845426489,
+          "interventions": 168,
+          "stall_interventions": 98,
+          "progress_x_m": 1.6216371368751383,
+          "max_progress_x_m": 1.6292549724585887,
+          "lateral_m": -0.5573140605743067,
+          "fallen": true,
+          "reached": false,
+          "steps": 413,
+          "status": "FALL"
+        },
+        {
+          "seed": 3626,
+          "return": 54.54589804337171,
+          "friction": 0.7864669854377561,
+          "interventions": 204,
+          "stall_interventions": 180,
+          "progress_x_m": 0.5539004808450044,
+          "max_progress_x_m": 0.5539004808450044,
+          "lateral_m": -0.018384761118001868,
+          "fallen": false,
+          "reached": false,
+          "steps": 289,
+          "status": "STALL"
+        }
+      ]
+    }
+  }
+}

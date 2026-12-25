@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.3 — broader navigation and explicit risk gates
+
+- **Learned high-level GRU reaches 40/40** over three fresh paired protocols (rotated/multi-barrier 24/24, strong range noise 8/8, previous-family retention 8/8), versus prior v0.2 BC 37/40 and correction 39/40. All use the same frozen public low-level PPO; rule teacher 40/40.
+- Dual-view near-ground simulated depth lowers aggregate noisy/occluded unsafe false-support **2.98%→1.49%** on matched fresh simulated poses; stress recall 45.57%→39.86%, worst scene 2.91%, naive Wilson upper 2.53%, so not a certified gate.
+- 369 native terrain calibration/validation trials; independent risk constraints reject unsafe residual updates, irregular-course traversal remains unresolved. No candidate promoted to default.
+- Lossless new native data shards and a fix for repeated NPZ decompression/memory amplification. [v0.3 report](docs/V03_RESULTS.md) · [Model checkpoints](models/README.md) · [Dataset registry](datasets/README.md) · [Actual replay](assets/nav_v03_demo.mp4).
+
+![v0.3 rotated obstacle navigation](assets/nav_v03_poster.png)
+
 ## v0.2 — direct learned navigation and deeper sensing
 
 **Direct learned high-level navigation improves from 0/18 to 17/18 on the same fresh native physics trials**, with 6/6 additional noisy-sensor trials. v0.2 regresses continuous body velocity commands from range rays, estimated target bearing and recurrence; no teacher, global map, rule steering or obstacle mask is used at high level at evaluation. The public frozen PPO locomotion backend remains separate; the heuristic comparator reaches 18/18.

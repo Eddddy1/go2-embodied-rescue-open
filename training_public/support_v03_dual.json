@@ -1,0 +1,15 @@
+{
+ "groups":{
+  "train_nominal":[1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1921],
+  "train_stress":[2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021],
+  "cal_nominal":[2110,2111,2112,2113,2114,2115],
+  "cal_stress":[2210,2211,2212,2213,2214,2215],
+  "test_nominal":[2310,2311,2312,2313,2314,2315,2316,2317],
+  "test_stress":[2410,2411,2412,2413,2414,2415,2416,2417]
+ },
+ "frames_per_scene":150,
+ "nominal":{"range_noise_std_m":0.004,"depth_dropout_probability":0.03,"sensor_height_jitter_m":0.025,"roll_pitch_deg":5,"occluder_probability":0.35},
+ "stress":{"range_noise_std_m":0.012,"depth_dropout_probability":0.15,"sensor_height_jitter_m":0.055,"roll_pitch_deg":12,"occluder_probability":0.85},
+ "epochs":55,"checkpoint_every":5,"seed":304,"max_false_supported":0.025,
+ "cal_scene_limit":0.025,"minimum_gate_recall":0.0,"bootstrap_samples":4000
+}

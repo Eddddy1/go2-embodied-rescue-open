@@ -1,0 +1,98 @@
+[
+  {
+    "update": 1,
+    "loss": 0.03708688169717789,
+    "validation": {
+      "normalized_command_mae": [
+        0.0257454514503479,
+        0.11724228411912918,
+        0.117313914000988
+      ],
+      "auxiliary_side_accuracy": 0.997101902961731
+    }
+  },
+  {
+    "update": 101,
+    "loss": 0.03426055610179901,
+    "validation": {
+      "normalized_command_mae": [
+        0.02466818317770958,
+        0.06490878015756607,
+        0.0643107146024704
+      ],
+      "auxiliary_side_accuracy": 0.9956528544425964
+    }
+  },
+  {
+    "update": 201,
+    "loss": 0.04439791291952133,
+    "validation": {
+      "normalized_command_mae": [
+        0.023925479501485825,
+        0.06499642878770828,
+        0.06485161930322647
+      ],
+      "auxiliary_side_accuracy": 0.9958139061927795
+    }
+  },
+  {
+    "update": 301,
+    "loss": 0.037043746560811996,
+    "validation": {
+      "normalized_command_mae": [
+        0.024960441514849663,
+        0.062065061181783676,
+        0.0616459995508194
+      ],
+      "auxiliary_side_accuracy": 0.9950088262557983
+    }
+  },
+  {
+    "update": 401,
+    "loss": 0.03684376925230026,
+    "validation": {
+      "normalized_command_mae": [
+        0.024683715775609016,
+        0.06768366694450378,
+        0.06735926866531372
+      ],
+      "auxiliary_side_accuracy": 0.99484783411026
+    }
+  },
+  {
+    "update": 501,
+    "loss": 0.04338473826646805,
+    "validation": {
+      "normalized_command_mae": [
+        0.02383766509592533,
+        0.06216975674033165,
+        0.061757784336805344
+      ],
+      "auxiliary_side_accuracy": 0.99484783411026
+    }
+  },
+  {
+    "update": 601,
+    "loss": 0.04253511503338814,
+    "validation": {
+      "normalized_command_mae": [
+        0.025344472378492355,
+        0.06204689294099808,
+        0.06160818412899971
+      ],
+      "auxiliary_side_accuracy": 0.9956528544425964
+    }
+  },
+  {
+    "update": 700,
+    "loss": 0.03358956053853035,
+    "validation": {
+      "normalized_command_mae": [
+        0.02445467934012413,
+        0.0638660341501236,
+        0.06367162615060806
+      ],
+      "auxiliary_side_accuracy": 0.9950088262557983
+    }
+  }
+]

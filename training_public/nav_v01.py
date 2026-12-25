@@ -310,13 +310,13 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None):
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
-    p0=np.array([0.,0.])+rng.uniform(-.07,.07,2);yaw0=float(rng.uniform(-.1,.1))
+    p0=np.array([0.,0.])+rng.uniform(-start_offset_m,start_offset_m,2);yaw0=float(rng.uniform(-initial_yaw_range,initial_yaw_range))
     d.qpos[:3]=[*p0,.34];d.qpos[3:7]=[math.cos(yaw0/2),0,0,math.sin(yaw0/2)]
     ids=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_JOINT,n) for n in NAMES];qa=m.jnt_qposadr[ids];va=m.jnt_dofadr[ids]
     aids=np.array([mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_ACTUATOR,n.removesuffix("_joint")) for n in NAMES]);d.qpos[qa]=DEFAULT;mujoco.mj_forward(m,d)
-    base=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,"base");goal=np.array([3.6,0.])
+    base=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,"base");goal=np.array([3.6,0.] if goal_override is None else goal_override,dtype=float)
     obs_ids={i for i in range(m.ngeom) if (mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,i) or "").startswith("obstacle_")}
     odom_pos=p0.copy();odom_yaw=yaw0;last=np.zeros(12);hidden=None;cmd=np.zeros(3);status="TIMEOUT";contact=False;travel=0.;old=d.qpos[:2].copy();n_masks=0
     guidance=ReactiveGuidance();teacher=ReactiveGuidance();prev_command=np.zeros(3,dtype=np.float32)
@@ -326,7 +326,7 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
         renderer=mujoco.Renderer(m,width=960,height=540)
         writer=subprocess.Popen(["ffmpeg","-loglevel","error","-y","-f","rawvideo","-pixel_format","rgb24","-video_size","960x540","-framerate","25","-i","-","-c:v","libx264","-pix_fmt","yuv420p",str(video)],stdin=subprocess.PIPE)
     try:
-        for t in range(int(CFG["elapsed_limit_s"]/.02)):
+        for t in range(int((CFG["elapsed_limit_s"] if timeout_s is None else timeout_s)/.02)):
             p=d.qpos[:2].copy();R=d.xmat[base].reshape(3,3)
             travel+=float(np.linalg.norm(p-old));old=p
             if t>15 and (d.qpos[2]<.19 or R[2,2]<.55):status="FALL";break
