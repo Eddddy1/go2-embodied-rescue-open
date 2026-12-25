@@ -88,7 +88,7 @@ def policy_session(cache):
     assert session.get_inputs()[0].shape[-1]==45
     return session
 
-def rollout(m,policy,scene,method,seed,cache,video=None):
+def rollout(m,policy,scene,method,seed,cache,video=None,observer=None,terminal_hold_steps=0):
     d=mujoco.MjData(m)
     rng=np.random.default_rng(seed)
     p0=np.array(SPEC["start"])+rng.uniform(-.07,.07,2);yaw0=float(rng.uniform(-.10,.10))
@@ -105,6 +105,7 @@ def rollout(m,policy,scene,method,seed,cache,video=None):
     session_input=policy.get_inputs()[0].name;last=np.zeros(12);idx=0;status="TIMEOUT";total=0.;previous=d.qpos[:2].copy();min_z=1.;contacts=False
     base=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,"base")
     obs_ids={i for i in range(m.ngeom) if (mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,i) or "").startswith("obstacle_")}
+    terminal_count=0
     renderer=None; writer=None
     if video:
         import subprocess
@@ -117,12 +118,19 @@ def rollout(m,policy,scene,method,seed,cache,video=None):
             min_z=min(min_z,float(d.qpos[2]))
             if t>15 and (d.qpos[2]<.19 or R[2,2]<.55):status="FALL";break
             if contacts: status="OBSTACLE_CONTACT";break
-            if dist<GOAL_TOL and t>25:status="REACHED";break
+            at_goal = dist<GOAL_TOL and t>25
+            if at_goal:
+                if terminal_count>=terminal_hold_steps:status="REACHED";break
+                terminal_count+=1
+            else:
+                terminal_count=0
             if not (SPEC["bounds"][0]<p[0]<SPEC["bounds"][1] and SPEC["bounds"][2]<p[1]<SPEC["bounds"][3]):status="OUT_OF_BOUNDS";break
             cmd,idx=route_command(p,yaw,path,idx)
+            if at_goal:cmd[:]=0.
             if t<25:cmd*=t/25
             vel=np.zeros(6);mujoco.mj_objectVelocity(m,d,mujoco.mjtObj.mjOBJ_BODY,base,vel,1)
             obs=np.r_[vel[:3]*.2,R.T@np.array([0.,0.,-1.]),cmd,d.qpos[qadr]-DEFAULT,d.qvel[vadr]*.05,last].astype(np.float32)
+            if observer is not None: observer(t,d,obs.copy(),cmd.copy(),idx,len(path),bool(at_goal))
             last=policy.run(None,{session_input:obs[None]})[0].reshape(-1).astype(float)
             target=DEFAULT+.25*np.clip(last,-100,100)
             for _ in range(DECIMATION):

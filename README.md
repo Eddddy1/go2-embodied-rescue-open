@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## Training and paper-based methods
+
+The project now includes original competition research implementations and a separately executable public-training pipeline: RGB/LiDAR geometry-supervised perception, GRU behavioral cloning, DAgger-style correction, residual PPO, Net2Net visual expansion, compact recurrent/ONNX deployment, and GIoU target adaptation. [Training methods, commands, literature and actual smoke results](docs/RESEARCH_TRAINING.md).
+
+The new public training run collected **465 native MuJoCo RGB frames**, ran 200 perception updates, 100 GRU updates, and 2,048 residual-PPO environment steps. Offline and failure metrics are reported separately; the original private weights and competition assets are not redistributed.
+
 ## Results
 
 | Native MuJoCo benchmark | Direct goal control | A* + waypoint tracking |

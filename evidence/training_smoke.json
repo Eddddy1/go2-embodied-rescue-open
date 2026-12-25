@@ -1,0 +1,263 @@
+{
+  "scope": "new public-scenario training smoke only; no original competition metrics or checkpoint; no closed-loop learned navigation claim",
+  "dataset": {
+    "scope": "new public MuJoCo demonstration data; geometry labels; no contest replay",
+    "episodes": [
+      {
+        "split": "train",
+        "scene": "open",
+        "seed": 11,
+        "accepted_for_navigation": true,
+        "frames": 130,
+        "status": "REACHED"
+      },
+      {
+        "split": "train",
+        "scene": "detour",
+        "seed": 11,
+        "accepted_for_navigation": true,
+        "frames": 163,
+        "status": "REACHED"
+      },
+      {
+        "split": "validation",
+        "scene": "slalom",
+        "seed": 33,
+        "accepted_for_navigation": true,
+        "frames": 172,
+        "status": "REACHED"
+      }
+    ]
+  },
+  "perception": {
+    "steps": 200,
+    "parameters": 53137,
+    "validation": {
+      "accuracy": 0.9748061895370483,
+      "margin": 3.0,
+      "confusion_actual_by_predicted": [
+        [
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          503,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "false_supported": 13,
+      "unsafe_or_unknown": 13,
+      "supported_recall": 1.0,
+      "supported_count": 503
+    },
+    "history": [
+      {
+        "step": 1,
+        "batch_loss": 0.9932345747947693
+      },
+      {
+        "step": 200,
+        "batch_loss": 0.0
+      }
+    ]
+  },
+  "navigation": {
+    "updates": 100,
+    "parameters": 41255,
+    "validation_curve": [
+      {
+        "update": 0,
+        "loss": 1.8270878791809082,
+        "validation": {
+          "normalized_command_mse": 0.6906290054321289,
+          "command_mae": [
+            0.20987802743911743,
+            0.15611526370048523,
+            0.3926578760147095
+          ],
+          "false_goal_confirmations": 0,
+          "true_goal_confirmations": 0,
+          "stage_accuracy": 0.011627906933426857,
+          "velocity_mae": [
+            0.5350728631019592,
+            0.7766988277435303
+          ],
+          "scope": "expert-trajectory input validation, not closed-loop success"
+        }
+      },
+      {
+        "update": 25,
+        "loss": 0.9857869148254395,
+        "validation": {
+          "normalized_command_mse": 0.38098832964897156,
+          "command_mae": [
+            0.13393929600715637,
+            0.11700859665870667,
+            0.21810877323150635
+          ],
+          "false_goal_confirmations": 0,
+          "true_goal_confirmations": 0,
+          "stage_accuracy": 0.05232558026909828,
+          "velocity_mae": [
+            0.320189505815506,
+            0.24614229798316956
+          ],
+          "scope": "expert-trajectory input validation, not closed-loop success"
+        }
+      },
+      {
+        "update": 50,
+        "loss": 0.5079748630523682,
+        "validation": {
+          "normalized_command_mse": 0.3192136883735657,
+          "command_mae": [
+            0.12517549097537994,
+            0.09138936549425125,
+            0.23475629091262817
+          ],
+          "false_goal_confirmations": 0,
+          "true_goal_confirmations": 0,
+          "stage_accuracy": 0.09302325546741486,
+          "velocity_mae": [
+            0.40867844223976135,
+            0.2773297429084778
+          ],
+          "scope": "expert-trajectory input validation, not closed-loop success"
+        }
+      },
+      {
+        "update": 75,
+        "loss": 0.4605556130409241,
+        "validation": {
+          "normalized_command_mse": 0.2978231906890869,
+          "command_mae": [
+            0.11648829281330109,
+            0.09256401658058167,
+            0.22778192162513733
+          ],
+          "false_goal_confirmations": 0,
+          "true_goal_confirmations": 0,
+          "stage_accuracy": 0.14534883201122284,
+          "velocity_mae": [
+            0.26806679368019104,
+            0.22023609280586243
+          ],
+          "scope": "expert-trajectory input validation, not closed-loop success"
+        }
+      },
+      {
+        "update": 99,
+        "loss": 0.40098825097084045,
+        "validation": {
+          "normalized_command_mse": 0.2845374643802643,
+          "command_mae": [
+            0.11468882858753204,
+            0.08867970108985901,
+            0.2145334929227829
+          ],
+          "false_goal_confirmations": 0,
+          "true_goal_confirmations": 0,
+          "stage_accuracy": 0.1627907007932663,
+          "velocity_mae": [
+            0.27079126238822937,
+            0.23771382868289948
+          ],
+          "scope": "expert-trajectory input validation, not closed-loop success"
+        }
+      }
+    ]
+  },
+  "residual_ppo": {
+    "scope": "short simulation-only residual learning smoke; not original competition policy",
+    "environment_steps": 2048,
+    "train_seed": 7,
+    "eval_seeds": [
+      101,
+      202,
+      303
+    ],
+    "base_policy_frozen": true,
+    "residual_limit_rad": 0.12,
+    "baseline": [
+      {
+        "seed": 101,
+        "return": 190.43,
+        "progress_x_m": 1.5814717242112273,
+        "fallen": false,
+        "reached": false,
+        "steps": 500
+      },
+      {
+        "seed": 202,
+        "return": 132.111,
+        "progress_x_m": 1.1640218410381051,
+        "fallen": true,
+        "reached": false,
+        "steps": 344
+      },
+      {
+        "seed": 303,
+        "return": 136.11,
+        "progress_x_m": 1.2162596794916685,
+        "fallen": true,
+        "reached": false,
+        "steps": 313
+      }
+    ],
+    "trained": [
+      {
+        "seed": 101,
+        "return": 118.333,
+        "progress_x_m": 1.0937940669436055,
+        "fallen": true,
+        "reached": false,
+        "steps": 222
+      },
+      {
+        "seed": 202,
+        "return": 215.451,
+        "progress_x_m": 1.8005821468478393,
+        "fallen": false,
+        "reached": false,
+        "steps": 500
+      },
+      {
+        "seed": 303,
+        "return": 199.781,
+        "progress_x_m": 1.6341209228364322,
+        "fallen": false,
+        "reached": false,
+        "steps": 500
+      }
+    ]
+  },
+  "net2wider": {
+    "scope": "function preserving initialization parity on seeded synthetic probes, no training improvement claim",
+    "old_channels": [
+      12,
+      24,
+      32
+    ],
+    "new_channels": [
+      64,
+      128,
+      256
+    ],
+    "probes": 16,
+    "max_abs_error_fp32": 3.0517578125e-05,
+    "max_abs_error_fp64": 6.679101716144942e-13,
+    "precision_thresholds": {
+      "fp32": 0.0001,
+      "fp64": 1e-10
+    },
+    "old_parameters": 43304,
+    "new_parameters": 636096
+  }
+}

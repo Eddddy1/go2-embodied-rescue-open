@@ -23,3 +23,6 @@ outputs/
 .asset_cache/
 benchmark_runs/
 !assets/demo.mp4
+training_runs/
+data/
+artifacts/

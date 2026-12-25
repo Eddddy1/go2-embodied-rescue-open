@@ -1,0 +1,5 @@
+-r requirements-training.txt
+tensordict==0.8.3
+rsl-rl-lib==5.4.2
+torchvision==0.22.1
+pillow

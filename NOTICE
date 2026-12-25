@@ -21,3 +21,8 @@ They are retrieved by the hash-pinned downloader:
 
 The original private competition archive, dataset, trained models, live robot
 logs, proprietary scene assets and internal documentation are not redistributed.
+
+Restored project-owned competition research source is Apache-2.0; external
+training assets must be obtained under their own licenses. PyTorch, Stable
+Baselines3, Gymnasium, RSL-RL and ONNX are separately installed dependencies
+under their respective licenses. No third-party framework code is vendored.
