@@ -14,3 +14,16 @@ All files below are numeric NPZ tensors, Apache-2.0, newly trained from public p
 | [terrain_corrected_v01.npz](terrain_corrected_v01.npz) | [Corrected-frame structured residual](../docs/TERRAIN_CORRECTED_MODEL_CARD.md); no mixed-course gain |
 
 The upstream Go2 model and frozen PPO are obtained using `python -m benchmark.fetch_assets`, subject to their own license.
+
+## v0.2 checkpoints
+
+| Download | Model card / status |
+|---|---|
+| [nav_v02_bc.npz](nav_v02_bc.npz) | [Direct-command GRU](../docs/NAV_V02_MODEL_CARD.md), 17/18 nominal and 6/6 stress simulation |
+| [nav_v02_dagger.npz](nav_v02_dagger.npz) | [Direct GRU with correction](../docs/NAV_V02_MODEL_CARD.md), 17/18 nominal and 6/6 stress simulation |
+| [support_v02_depth_weights.npz](support_v02_depth_weights.npz) | [Near-ground depth + horizontal LiDAR](../docs/support_v02_model_card.md), nominal target met but stress fails |
+| [support_v02_lidar_weights.npz](support_v02_lidar_weights.npz) | [Horizontal-only ablation](../docs/support_v02_model_card.md) |
+| [terrain_v02.npz](terrain_v02.npz) | [Measured ray terrain residual](../docs/TERRAIN_V02_MODEL_CARD.md), no observed holdout benefit |
+| [terrain_recovery_v02.npz](terrain_recovery_v02.npz) | [Pause/restart experiment](../docs/TERRAIN_RECOVERY_V02_MODEL_CARD.md), regressed on held-out tests |
+| [support_v02_robust_weights.npz](support_v02_robust_weights.npz) | [Noise-augmented regularized support](../docs/support_v02_robust_model_card.md), improved recall; stress threshold failure |
+| [terrain_feedforward_v02.npz](terrain_feedforward_v02.npz) | [Anticipatory measured-height speed adjustment](../docs/TERRAIN_FEEDFORWARD_V02_MODEL_CARD.md), mixed completion +18.75pp but falls increase |

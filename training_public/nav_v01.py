@@ -310,7 +310,7 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.):
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
     p0=np.array([0.,0.])+rng.uniform(-.07,.07,2);yaw0=float(rng.uniform(-.1,.1))
     d.qpos[:3]=[*p0,.34];d.qpos[3:7]=[math.cos(yaw0/2),0,0,math.sin(yaw0/2)]
@@ -319,7 +319,7 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
     base=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,"base");goal=np.array([3.6,0.])
     obs_ids={i for i in range(m.ngeom) if (mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,i) or "").startswith("obstacle_")}
     odom_pos=p0.copy();odom_yaw=yaw0;last=np.zeros(12);hidden=None;cmd=np.zeros(3);status="TIMEOUT";contact=False;travel=0.;old=d.qpos[:2].copy();n_masks=0
-    guidance=ReactiveGuidance();teacher=ReactiveGuidance()
+    guidance=ReactiveGuidance();teacher=ReactiveGuidance();prev_command=np.zeros(3,dtype=np.float32)
     renderer=writer=None
     if video:
         import subprocess
@@ -337,9 +337,30 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
             # Transform the velocity sensor into the base frame, not the inertial frame.
             vel=np.r_[d.qvel[3:6],R.T@d.qvel[:3]]
             if t%5==0:
-                scan=raycast(m,d,base);distance=float(np.linalg.norm(goal-odom_pos))
+                scan=raycast(m,d,base)
+                if range_noise_m or range_dropout:
+                    scan=np.clip(scan+rng.normal(0.,range_noise_m,72),.01,4.)
+                    scan[rng.random(72)<range_dropout]=4.
+                distance=float(np.linalg.norm(goal-odom_pos))
                 goal_angle=wrap(math.atan2(*(goal-odom_pos)[::-1])-odom_yaw)
-                if method=="direct":
+                if method in ("continuous_teacher","continuous_raw","continuous_mix"):
+                    feat=local_features(scan,odom_pos,odom_yaw,goal)
+                    if method != "continuous_raw":
+                        theta,allowed=teacher.step(goal_angle,distance,scan)
+                        target_cmd=command(theta,distance)
+                        if not allowed:target_cmd[:2]=0.
+                        if distance<.24:target_cmd[:]=0.
+                        if command_observer is not None:command_observer(feat.copy(),prev_command.copy(),target_cmd.copy(),teacher.side)
+                    if continuous_model is not None:
+                        with torch.no_grad():pred,hidden=continuous_model.infer(feat,prev_command,hidden)
+                    if method=="continuous_teacher" or (method=="continuous_mix" and rng.random()<teacher_probability):
+                        cmd=target_cmd
+                    else:cmd=pred
+                    # Learned policy directly proposes body commands, no rule-based steering/masking.
+                    # Same goal stop radius as v0.1; bounded actuator command contract.
+                    if distance<.24:cmd[:]=0.
+                    prev_command=cmd.copy().astype(np.float32)
+                elif method=="direct":
                     angle=goal_angle;allowed=True
                 elif method=="heuristic":
                     angle,allowed=guidance.step(goal_angle,distance,scan)
@@ -358,9 +379,10 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                     elif method=="learned_hybrid":angle,allowed=guidance.step(goal_angle,distance,scan,scores)
                     elif method=="learned_guard":angle,allowed=guarded_heading(scores,scan)
                     else:angle,allowed=float(BIN[int(np.argmax(scores))]),True
-                cmd=command(angle,distance)
-                if not allowed:cmd[:2]=0.;n_masks+=1
-                if distance<.24:cmd[:]=0.
+                if method not in ("continuous_teacher","continuous_raw","continuous_mix"):
+                    cmd=command(angle,distance)
+                    if not allowed:cmd[:2]=0.;n_masks+=1
+                    if distance<.24:cmd[:]=0.
             applied=cmd*min(1.,t/25)
             obs=np.r_[vel[:3]*.2,R.T@np.array([0.,0.,-1.]),applied,d.qpos[qa]-DEFAULT,d.qvel[va]*.05,last].astype(np.float32)
             last=ppo.run(None,{ppo.get_inputs()[0].name:obs[None]})[0].reshape(-1).astype(float)

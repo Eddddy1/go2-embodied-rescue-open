@@ -1,0 +1,61 @@
+{
+  "fit": {
+    "seed": 202,
+    "epochs": 65,
+    "check_every": 5,
+    "dropout": 0.12,
+    "weight_decay": 0.004,
+    "class_weights": [
+      2.4,
+      1.0,
+      1.5
+    ],
+    "max_false_support": 0.025
+  },
+  "groups": {
+    "aug_train": [
+      1110,
+      1111,
+      1112,
+      1113,
+      1114,
+      1115,
+      1116,
+      1117
+    ],
+    "aug_cal": [
+      1210,
+      1211,
+      1212,
+      1213
+    ],
+    "fresh_nominal": [
+      910,
+      911,
+      912,
+      913,
+      914,
+      915
+    ],
+    "fresh_stress": [
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015
+    ]
+  },
+  "selected_epoch": 30,
+  "threshold": 0.9299999999999908,
+  "nominal": {
+    "noise_std_m": 0.004,
+    "ray_dropout": 0.03,
+    "height_jitter_m": 0.025
+  },
+  "noisy": {
+    "noise_std_m": 0.012,
+    "ray_dropout": 0.15,
+    "height_jitter_m": 0.055
+  }
+}

@@ -30,3 +30,8 @@ artifacts/
 !models/*.npz
 !datasets/nav_dagger_v01.npz
 !assets/nav_v01_demo.mp4
+# v0.2 newly generated native simulated training trajectories.
+!datasets/nav_v02_native.npz
+!datasets/nav_v02_validation.npz
+!datasets/nav_v02_aggregation.npz
+!assets/nav_v02_demo.mp4

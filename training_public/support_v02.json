@@ -1,0 +1,10 @@
+{
+ "scene_seeds":{"train":[510,511,512,513,514,515,516,517,518,519,520,521],"calibration":[610,611,612,613],"test":[710,711,712,713,714,715]},
+ "frames_per_scene":180,
+ "train_seed":42,
+ "epochs":65,
+ "max_calibration_false_support":0.025,
+ "range_noise_std_m":0.004,
+ "depth_dropout_probability":0.03,
+ "sensor_height_jitter_m":0.025
+}

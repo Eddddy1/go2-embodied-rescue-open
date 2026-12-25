@@ -1,0 +1,63 @@
+{
+  "seed": 124,
+  "kinematic_train_layouts": [
+    2000,
+    2159
+  ],
+  "native_train_layouts": [
+    2200,
+    2215
+  ],
+  "native_train_robot_seeds": [
+    71,
+    82
+  ],
+  "native_validation_layouts": [
+    2400,
+    2405
+  ],
+  "native_validation_robot_seeds": [
+    91
+  ],
+  "aggregation_layouts": [
+    2300,
+    2311
+  ],
+  "aggregation_robot_seeds": [
+    121,
+    132
+  ],
+  "test_layouts": [
+    2501,
+    2502,
+    2503,
+    2504,
+    2505,
+    2506
+  ],
+  "test_robot_seeds": [
+    701,
+    802,
+    903
+  ],
+  "sequence_length": 48,
+  "train_updates": 1400,
+  "aggregation_updates": 650,
+  "teacher_probability": 0.55,
+  "hidden": 64,
+  "batch_sequences": 48,
+  "learning_rate": 0.0008,
+  "stress_layouts": [
+    2601,
+    2602,
+    2603,
+    2604,
+    2605,
+    2606
+  ],
+  "stress_robot_seeds": [
+    1009
+  ],
+  "stress_range_noise_m": 0.035,
+  "stress_dropout": 0.02
+}

@@ -4,6 +4,16 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.2 — direct learned navigation and deeper sensing
+
+**Direct learned high-level navigation improves from 0/18 to 17/18 on the same fresh native physics trials**, with 6/6 additional noisy-sensor trials. v0.2 regresses continuous body velocity commands from range rays, estimated target bearing and recurrence; no teacher, global map, rule steering or obstacle mask is used at high level at evaluation. The public frozen PPO locomotion backend remains separate; the heuristic comparator reaches 18/18.
+
+Measured near-ground support depth and regularization raise held-out recall (same fresh nominal data: 64.49%→88.82%, stress: 42.28%→68.64%); stress false support remains 3.08%. Anticipatory terrain speed adjustment raises mixed held-out completion 7/16→10/16, but falls increase 3→4, so the frozen baseline remains the default. Earlier unsuccessful residual/restart experiments are retained.
+
+[Second-stage results / failures](docs/V02_RESULTS.md) · [Model checkpoints](models/README.md) · [Dataset registry](datasets/README.md) · [Native navigation replay](assets/nav_v02_demo.mp4)
+
+![v0.2 direct learned navigation](assets/nav_v02_poster.png)
+
 ## v0.1 — learned navigation, terrain and support
 
 Newly trained models and measured experiments: **18/18 hybrid navigation trials (9/9 unseen layouts), 0/18 raw GRU**. The map-free hybrid also relies on deterministic ray avoidance and goal tracking; the heuristic matches success. 2,592 native support snapshots plus 576 fresh test frames; calibrated unsafe false acceptance 11/502, but safe recall only 7.22%. Corrected terrain residual fixed-course success 2/6→4/6, mixed success unchanged at 8/12 and falls increased. These are simulation results, not deployment claims.

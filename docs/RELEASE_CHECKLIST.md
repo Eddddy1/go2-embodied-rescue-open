@@ -16,3 +16,9 @@ Use an independent Git history from a clean source snapshot. Never change the or
 - [x] Native map-free hybrid closed-loop evaluation and replay; raw GRU remains unsuccessful.
 - [x] Corrected-frame terrain paired trials; robust residual gains not established.
 - [ ] Safe support recall, fully learned navigation, dynamic localization and real robot validation remain unresolved.
+
+## v0.2
+- [x] Direct-command high-level GRU closes the loop on 17/18 fresh trials; additional noisy-sensor trials 6/6.
+- [x] Near-ground sensor measurements, scene-level split, calibration and stress-test receipts.
+- [x] Native terrain-ray feedback and documented negative recovery experiment.
+- [ ] Reliable mixed-course terrain locomotion, nominal and stress support safety compliance across all scenes, real-world localization and physical verification.

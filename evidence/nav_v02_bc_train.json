@@ -1,0 +1,182 @@
+[
+  {
+    "update": 1,
+    "loss": 0.6952193379402161,
+    "validation": {
+      "normalized_command_mae": [
+        0.9655129909515381,
+        0.33973556756973267,
+        0.2723017632961273
+      ],
+      "auxiliary_side_accuracy": 0.6817864775657654
+    }
+  },
+  {
+    "update": 101,
+    "loss": 0.18512454628944397,
+    "validation": {
+      "normalized_command_mae": [
+        0.07248308509588242,
+        0.20419548451900482,
+        0.2005365490913391
+      ],
+      "auxiliary_side_accuracy": 0.9230053424835205
+    }
+  },
+  {
+    "update": 201,
+    "loss": 0.05594884976744652,
+    "validation": {
+      "normalized_command_mae": [
+        0.048653360456228256,
+        0.092217817902565,
+        0.09264539182186127
+      ],
+      "auxiliary_side_accuracy": 0.9867411255836487
+    }
+  },
+  {
+    "update": 301,
+    "loss": 0.051306404173374176,
+    "validation": {
+      "normalized_command_mae": [
+        0.0456601157784462,
+        0.07380329072475433,
+        0.07370270043611526
+      ],
+      "auxiliary_side_accuracy": 0.992091178894043
+    }
+  },
+  {
+    "update": 401,
+    "loss": 0.038884200155735016,
+    "validation": {
+      "normalized_command_mae": [
+        0.030482333153486252,
+        0.06902021914720535,
+        0.06894641369581223
+      ],
+      "auxiliary_side_accuracy": 0.9955803751945496
+    }
+  },
+  {
+    "update": 501,
+    "loss": 0.053924404084682465,
+    "validation": {
+      "normalized_command_mae": [
+        0.02773910015821457,
+        0.06957469880580902,
+        0.0700903907418251
+      ],
+      "auxiliary_side_accuracy": 0.9965108036994934
+    }
+  },
+  {
+    "update": 601,
+    "loss": 0.03237359598278999,
+    "validation": {
+      "normalized_command_mae": [
+        0.025763018056750298,
+        0.06308620423078537,
+        0.06373616307973862
+      ],
+      "auxiliary_side_accuracy": 0.997441291809082
+    }
+  },
+  {
+    "update": 701,
+    "loss": 0.04408460482954979,
+    "validation": {
+      "normalized_command_mae": [
+        0.02650810033082962,
+        0.06417414546012878,
+        0.06406072527170181
+      ],
+      "auxiliary_side_accuracy": 0.9976738691329956
+    }
+  },
+  {
+    "update": 801,
+    "loss": 0.037487346678972244,
+    "validation": {
+      "normalized_command_mae": [
+        0.027551917359232903,
+        0.06261429935693741,
+        0.061617325991392136
+      ],
+      "auxiliary_side_accuracy": 0.9976738691329956
+    }
+  },
+  {
+    "update": 901,
+    "loss": 0.0373258963227272,
+    "validation": {
+      "normalized_command_mae": [
+        0.026899637654423714,
+        0.07186905294656754,
+        0.07072968035936356
+      ],
+      "auxiliary_side_accuracy": 0.997906506061554
+    }
+  },
+  {
+    "update": 1001,
+    "loss": 0.03942842036485672,
+    "validation": {
+      "normalized_command_mae": [
+        0.024569150060415268,
+        0.06661392003297806,
+        0.06561719626188278
+      ],
+      "auxiliary_side_accuracy": 0.9976738691329956
+    }
+  },
+  {
+    "update": 1101,
+    "loss": 0.038423195481300354,
+    "validation": {
+      "normalized_command_mae": [
+        0.02546398714184761,
+        0.0653628334403038,
+        0.06359921395778656
+      ],
+      "auxiliary_side_accuracy": 0.997441291809082
+    }
+  },
+  {
+    "update": 1201,
+    "loss": 0.031813863664865494,
+    "validation": {
+      "normalized_command_mae": [
+        0.025639303028583527,
+        0.06480157375335693,
+        0.06361618638038635
+      ],
+      "auxiliary_side_accuracy": 0.997441291809082
+    }
+  },
+  {
+    "update": 1301,
+    "loss": 0.027907216921448708,
+    "validation": {
+      "normalized_command_mae": [
+        0.026407262310385704,
+        0.06444233655929565,
+        0.06339741498231888
+      ],
+      "auxiliary_side_accuracy": 0.997906506061554
+    }
+  },
+  {
+    "update": 1400,
+    "loss": 0.03585543856024742,
+    "validation": {
+      "normalized_command_mae": [
+        0.023835819214582443,
+        0.061768967658281326,
+        0.06082719936966896
+      ],
+      "auxiliary_side_accuracy": 0.997906506061554
+    }
+  }
+]

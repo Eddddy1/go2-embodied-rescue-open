@@ -1,0 +1,14 @@
+{
+  "layout": "holdout_2503",
+  "seed": 701,
+  "method": "continuous_raw",
+  "status": "REACHED",
+  "success": true,
+  "duration_s": 19.96,
+  "goal_error_m": 0.347,
+  "travel_m": 5.954,
+  "odometry_xy_error_m": 0.005,
+  "guard_halt_decisions": 0,
+  "detour_side_decisions": 0,
+  "obstacle_contact": false
+}
