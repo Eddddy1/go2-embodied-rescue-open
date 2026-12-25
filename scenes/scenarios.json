@@ -1,0 +1,11 @@
+{
+  "bounds": [-1.5, 5.0, -2.5, 2.5],
+  "start": [0, 0],
+  "goal": [3.6, 0],
+  "scenes": {
+    "open": {"obstacles": [], "terrain": [], "description":"Flat open floor"},
+    "detour": {"obstacles": [[1.55,0,0.18,0.62,0.22]], "terrain": [], "description":"Single barrier requires lateral detour"},
+    "slalom": {"obstacles": [[1.2,-0.3,0.18,0.58,0.24],[2.4,0.45,0.18,0.55,0.24]], "terrain": [], "description":"Two staggered obstacles"},
+    "rubble": {"obstacles": [], "terrain":[[1.0,0,0.23,1.2,0.025],[1.5,0,0.22,1.2,0.045],[2.0,0,0.22,1.2,0.065],[2.5,0,0.22,1.2,0.035]], "description":"Four low transverse raised box strips (5 to 13 cm); oracle map assumes traversable"}
+  }
+}

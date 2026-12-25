@@ -1,0 +1,23 @@
+Go2 Embodied Rescue — project contributors, 2026.
+Project-owned source, original procedural scene definitions, benchmark scripts,
+documentation and generated evaluation outputs: Apache License 2.0.
+
+External assets are not included in the repository or release source archive.
+They are retrieved by the hash-pinned downloader:
+
+1. Unitree Go2 MJCF and OBJ meshes, MuJoCo Menagerie:
+   https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/unitree_go2
+   BSD-3-Clause; original copyright and terms retained in
+   licenses/UNITREE_GO2_BSD-3-Clause.txt and downloaded LICENSE.
+2. DiasAiMaster, Unitree Go2 rough locomotion policy, revision
+   d745846a54d9c101038158f7779cb163a16ebbed:
+   https://huggingface.co/diasAiMaster/unitree-go2-walk-rough-isaaclab/tree/d745846a54d9c101038158f7779cb163a16ebbed
+   The upstream model card declares BSD-3-Clause; model card and configuration
+   are downloaded verbatim with the ONNX and external data file. The policy is
+   third-party work, not trained by this project. Do not imply endorsement or
+   relicense external files under the project's Apache-2.0 license.
+3. MuJoCo, ONNX Runtime and NumPy are installed separately via their respective
+   package distributions; their own licenses apply.
+
+The original private competition archive, dataset, trained models, live robot
+logs, proprietary scene assets and internal documentation are not redistributed.
