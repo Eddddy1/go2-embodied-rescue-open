@@ -40,3 +40,8 @@ artifacts/
 !datasets/nav_v03_validation/*.npz
 !datasets/nav_v03_aggregation/*.npz
 !assets/nav_v03_demo.mp4
+# Numeric labels from reproducible public simulation and attributed teacher.
+!datasets/terrain_distill_v04_train/*.npz
+!datasets/terrain_distill_v04_validation/*.npz
+!datasets/terrain_distill_v04_aggregation/*.npz
+!assets/terrain_v04_demo.mp4

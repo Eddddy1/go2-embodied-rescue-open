@@ -46,7 +46,12 @@ def scene_xml(scene):
 
 def make_model(scene,cache):
     p=cache/"go2"/f"rescue_{scene}.xml"
-    p.write_text(scene_xml(scene))
+    # Several parallel environment workers can generate the same scene.
+    # Publish a complete file atomically so another worker never parses a
+    # partially-written XML while keeping includes relative to cache/go2.
+    temp=p.with_name(f"{p.name}.{os.getpid()}.tmp")
+    temp.write_text(scene_xml(scene))
+    os.replace(temp,p)
     m=mujoco.MjModel.from_xml_path(str(p))
     assert m.nq==19 and m.nv==18 and m.nu==12
     return m

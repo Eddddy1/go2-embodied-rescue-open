@@ -1,0 +1,15 @@
+{
+ "ppo_seed": 4101,
+ "layout_rng_seed": 4102,
+ "train_layout_seed_range": [10000000,20000000],
+ "steps_per_stage": 8192,
+ "rollout_steps": 512,
+ "curriculum_height_scale": [0.65,0.85,1.0],
+ "validation": {"fixed":[4201,4202,4203],"perturbed":[4211,4212,4213],"irregular":[4221,4222,4223]},
+ "test": {"fixed":[4301,4302,4303,4304,4305,4306],"perturbed":[4311,4312,4313,4314,4315,4316],"irregular":[4321,4322,4323,4324,4325,4326]},
+ "gate": "strict total success improvement and no per-family fall or out-of-corridor increase",
+ "actor_architecture": [74,64,64,12],
+ "residual_limit_rad_by_leg": [0.08,0.12,0.12],
+ "stance_multiplier": 0.6,
+ "note": "Both arms have identical observation dimension with masked ray channels in proprio-contact arm, identical training budget, action and reward."
+}

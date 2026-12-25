@@ -1,0 +1,14 @@
+{
+ "calibration_seeds": [4410,4411,4412],
+ "calibration_gains": [
+  {"cross_gain":1.2,"yaw_gain":1.8,"cross_limit":0.4,"integral_gain":0.0},
+  {"cross_gain":1.2,"yaw_gain":1.8,"cross_limit":0.4,"integral_gain":0.45}
+ ],
+ "test": {
+  "fixed": [4500,4501,4502,4503,4504,4505,4506,4507],
+  "perturbed": [4508,4509,4510,4511,4512,4513,4514,4515],
+  "irregular": [4516,4517,4518,4519,4520,4521,4522,4523]
+ },
+ "order": "type_FLFRRLRR",
+ "selection": "calibration-only successful flat trials then contact-free tracking; chosen controller shared by all fresh test arms"
+}

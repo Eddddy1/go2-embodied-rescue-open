@@ -26,3 +26,15 @@ Restored project-owned competition research source is Apache-2.0; external
 training assets must be obtained under their own licenses. PyTorch, Stable
 Baselines3, Gymnasium, RSL-RL and ONNX are separately installed dependencies
 under their respective licenses. No third-party framework code is vendored.
+
+v0.4 cross-backend reference and student supervision:
+4. Tatsuya Ogawa, IsaacSim_pretrained_models, revision
+   0af4c8bfd2d049e67ba99886c5e35d3e926a8248
+   https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models/tree/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough
+   Copyright 2026 Tatsuya Ogawa. Upstream declares Apache-2.0 for repository-owned
+   weights, configs and docs. External ONNX and parameter files are fetched
+   separately by the new hash lock; no Isaac Sim USD, binaries, third-party
+   assets or original ONNX tensors are redistributed. v0.4 student numerical
+   weights are newly optimized from simulated teacher-labelled observations;
+   they are derivative training artifacts with this attribution, not from-scratch
+   independently invented teacher targets, not the original teacher checkpoint.

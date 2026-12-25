@@ -28,3 +28,9 @@ Use an independent Git history from a clean source snapshot. Never change the or
 - [x] Dual-view native depth rig; aggregate stress unsafe point estimate ≤2.5% on independent test.
 - [x] Risk-constrained terrain selection and documented rejection of regressing candidates.
 - [ ] Per-scene support risk, interval target, and real-world sensor robustness; irregular rubble traversal and physical fall recovery unresolved.
+
+## v0.4
+- [x] Native 50 Hz failure instrumentation and exact baseline replay.
+- [x] Pinned 235D external terrain-scan reference and paired scan ablation.
+- [x] Actual learned joint/foot/direct PPO and student trials, numeric checkpoints, validation and negative outcomes.
+- [ ] No fall/corridor per-family regression gate passed for candidate promotion; true stand-up and physical terrain validation unresolved.

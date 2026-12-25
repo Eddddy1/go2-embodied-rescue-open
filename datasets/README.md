@@ -31,3 +31,11 @@ python -m training_public.nav_v03_dataset join --input datasets/nav_v03_native -
 Join validation and aggregation similarly. For full training also generate the analytical data using the documented collection command in a separate folder; the original data generation command reproduces all training data without external downloads beyond the pinned assets. [Model card](../docs/NAV_V03_MODEL_CARD.md).
 - [Primary attitude/occlusion support](../docs/support_v03_model_card.md) and [dual-view follow-up](../docs/support_v03_dual_model_card.md) each regenerate 7,800 static native snapshots across 52 disjoint layout groups; full per-scene evidence and hashes are provided. No real robot camera data.
 - [Risk-constrained terrain](../docs/TERRAIN_V03_MODEL_CARD.md) and [tiny guard](../docs/TERRAIN_SMALLGUARD_V03_MODEL_CARD.md) regenerate 369 train/validation and 42 paired test conditions.
+
+## v0.4 locomotion
+
+- [Train](terrain_distill_v04_train): 24 native teacher-labelled episodes / 7,542 235D-observation → 12D raw-action pairs, six numeric shards.
+- [Validation](terrain_distill_v04_validation): six independent teacher episodes / 1,864 pairs, two shards.
+- [Aggregation](terrain_distill_v04_aggregation): 12 independent mixed-rollout episodes / 3,549 pairs, three shards.
+  All arrays use native simulated observations and actions of the attributed teacher, not physical robot or competition data. Failed episodes remain included. Exact per-array parity with the original collection verified. Restore each using `python -m training_public.terrain_distill_dataset_v04 join --input datasets/terrain_distill_v04_train --output training_runs/terrain_distill_v04/train.npz` and analogous paths for validation and aggregation.
+- [Contact diagnostic CSV.gz](../evidence/terrain_v04_contact_traces.csv.gz): 50 Hz native diagnostic traces on 24 previously recorded baseline cases (not fresh holdout); [contact diagnostics](../evidence/terrain_v04_contact_diagnostics.json).

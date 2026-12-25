@@ -1,0 +1,8 @@
+{
+ "seed": 405, "training_steps": 18432, "n_envs": 3, "n_steps":256, "batch_size":128, "n_epochs":4, "learning_rate":0.000025,
+ "validation":{"fixed":[4830,4831,4832],"perturbed":[4840,4841,4842],"irregular":[4850,4851,4852]},
+ "test":{"fixed":[4860,4861,4862,4863,4864,4865],"perturbed":[4870,4871,4872,4873,4874,4875],"irregular":[4880,4881,4882,4883,4884,4885]},
+ "train_base_seed": 48000,
+ "action_clip":16.0,
+ "selection":"validation candidate must improve completion vs frozen and not increase falls/corridor exits per family; retain original baseline otherwise"
+}

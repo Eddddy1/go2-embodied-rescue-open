@@ -38,3 +38,16 @@ The upstream Go2 model and frozen PPO are obtained using `python -m benchmark.fe
 | [terrain_v03.npz](terrain_v03.npz) | [Risk-constrained terrain calibration](../docs/TERRAIN_V03_MODEL_CARD.md), exact zero fallback selected |
 | [terrain_smallguard_v03.npz](terrain_smallguard_v03.npz) | [Tiny speed residual](../docs/TERRAIN_SMALLGUARD_V03_MODEL_CARD.md), validation passes but held-out fails |
 | [support_v03_dual_weights.npz](support_v03_dual_weights.npz) | [Dual-view depth and redundant reference](../docs/support_v03_dual_model_card.md), aggregate stress risk target met but worst scene/interval/recall caveats |
+
+## v0.4 terrain checkpoints (all experimental)
+
+| Download | Model card / status |
+|---|---|
+| [terrain_joint_proprio_v04.npz](terrain_joint_proprio_v04.npz) | [Contact/proprio joint PPO](../docs/TERRAIN_JOINT_PPO_V04_MODEL_CARD.md), matched-budget no aggregate improvement |
+| [terrain_joint_ray_v04.npz](terrain_joint_ray_v04.npz) | [Ray/contact joint PPO](../docs/TERRAIN_JOINT_PPO_V04_MODEL_CARD.md), generalized result regressed |
+| [terrain_footspace_v04.npz](terrain_footspace_v04.npz) | [Cartesian foot-space PPO](../docs/TERRAIN_FOOTSPACE_V04_MODEL_CARD.md), reduced snag and stalls, fell safety gate |
+| [terrain_distill_bc_v04.npz](terrain_distill_bc_v04.npz) | [Direct student BC](../docs/TERRAIN_DISTILL_V04_MODEL_CARD.md), teacher-derived targets, failed |
+| [terrain_distill_dagger_v04.npz](terrain_distill_dagger_v04.npz) | [Direct student correction](../docs/TERRAIN_DISTILL_V04_MODEL_CARD.md), failed |
+| [terrain_transfer_ppo_v04.npz](terrain_transfer_ppo_v04.npz) | [Direct full-actor PPO transfer](../docs/TERRAIN_TRANSFER_PPO_V04_MODEL_CARD.md), derivative initialized from attributed reference, exit regression |
+
+The 235D external teacher remains separately fetched under the new asset lock, not a downloadable project-trained checkpoint.

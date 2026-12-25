@@ -1,0 +1,451 @@
+{
+  "parity_max_abs": 8.344650268554688e-07,
+  "steps": 18432,
+  "rollouts": [
+    {
+      "step": 768,
+      "mean_reward": 0.8409199714660645,
+      "episodes": 1,
+      "successes": 0,
+      "falls": 0
+    },
+    {
+      "step": 1536,
+      "mean_reward": 0.7254608273506165,
+      "episodes": 3,
+      "successes": 0,
+      "falls": 0
+    },
+    {
+      "step": 2304,
+      "mean_reward": 0.32688581943511963,
+      "episodes": 5,
+      "successes": 1,
+      "falls": 0
+    },
+    {
+      "step": 3072,
+      "mean_reward": 0.7164110541343689,
+      "episodes": 8,
+      "successes": 2,
+      "falls": 0
+    },
+    {
+      "step": 3840,
+      "mean_reward": 0.8257398009300232,
+      "episodes": 11,
+      "successes": 3,
+      "falls": 2
+    },
+    {
+      "step": 4608,
+      "mean_reward": 0.8583178520202637,
+      "episodes": 13,
+      "successes": 4,
+      "falls": 3
+    },
+    {
+      "step": 5376,
+      "mean_reward": 0.8153407573699951,
+      "episodes": 17,
+      "successes": 6,
+      "falls": 5
+    },
+    {
+      "step": 6144,
+      "mean_reward": 0.718299925327301,
+      "episodes": 17,
+      "successes": 6,
+      "falls": 5
+    },
+    {
+      "step": 6912,
+      "mean_reward": 0.9422599673271179,
+      "episodes": 20,
+      "successes": 9,
+      "falls": 5
+    },
+    {
+      "step": 7680,
+      "mean_reward": 0.9714148044586182,
+      "episodes": 23,
+      "successes": 11,
+      "falls": 5
+    },
+    {
+      "step": 8448,
+      "mean_reward": 0.8031068444252014,
+      "episodes": 25,
+      "successes": 13,
+      "falls": 5
+    },
+    {
+      "step": 9216,
+      "mean_reward": 0.943061113357544,
+      "episodes": 27,
+      "successes": 14,
+      "falls": 6
+    },
+    {
+      "step": 9984,
+      "mean_reward": 0.8938062787055969,
+      "episodes": 30,
+      "successes": 16,
+      "falls": 6
+    },
+    {
+      "step": 10752,
+      "mean_reward": 0.8243982195854187,
+      "episodes": 32,
+      "successes": 18,
+      "falls": 6
+    },
+    {
+      "step": 11520,
+      "mean_reward": 0.7209504246711731,
+      "episodes": 35,
+      "successes": 20,
+      "falls": 6
+    },
+    {
+      "step": 12288,
+      "mean_reward": 0.8340194821357727,
+      "episodes": 38,
+      "successes": 22,
+      "falls": 7
+    },
+    {
+      "step": 13056,
+      "mean_reward": 0.7931933403015137,
+      "episodes": 39,
+      "successes": 23,
+      "falls": 7
+    },
+    {
+      "step": 13824,
+      "mean_reward": 0.9651749730110168,
+      "episodes": 41,
+      "successes": 25,
+      "falls": 7
+    },
+    {
+      "step": 14592,
+      "mean_reward": 0.46928128600120544,
+      "episodes": 44,
+      "successes": 26,
+      "falls": 8
+    },
+    {
+      "step": 15360,
+      "mean_reward": 0.6975449919700623,
+      "episodes": 45,
+      "successes": 26,
+      "falls": 9
+    },
+    {
+      "step": 16128,
+      "mean_reward": 0.7533783912658691,
+      "episodes": 48,
+      "successes": 27,
+      "falls": 10
+    },
+    {
+      "step": 16896,
+      "mean_reward": 0.7916571497917175,
+      "episodes": 51,
+      "successes": 28,
+      "falls": 11
+    },
+    {
+      "step": 17664,
+      "mean_reward": 0.9159941673278809,
+      "episodes": 53,
+      "successes": 30,
+      "falls": 11
+    },
+    {
+      "step": 18432,
+      "mean_reward": 0.6587404608726501,
+      "episodes": 55,
+      "successes": 31,
+      "falls": 11
+    }
+  ],
+  "episodes": [
+    {
+      "step": 588,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 1.469704933163247
+    },
+    {
+      "step": 996,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 3.713292321033037
+    },
+    {
+      "step": 1368,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 5.009812623164578
+    },
+    {
+      "step": 1974,
+      "status": "SUCCESS",
+      "progress": 3.2510284227348434
+    },
+    {
+      "step": 2190,
+      "status": "STALL",
+      "progress": 2.78113208844653
+    },
+    {
+      "step": 2550,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 1.8101100679497175
+    },
+    {
+      "step": 2799,
+      "status": "SUCCESS",
+      "progress": 3.2641695967454054
+    },
+    {
+      "step": 2967,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 2.352207771948632
+    },
+    {
+      "step": 3243,
+      "status": "FALL",
+      "progress": 2.371732523551609
+    },
+    {
+      "step": 3714,
+      "status": "FALL",
+      "progress": 2.1908139389177865
+    },
+    {
+      "step": 3723,
+      "status": "SUCCESS",
+      "progress": 3.251204449733249
+    },
+    {
+      "step": 4185,
+      "status": "SUCCESS",
+      "progress": 3.2539207621020516
+    },
+    {
+      "step": 4296,
+      "status": "FALL",
+      "progress": 1.7362148763120193
+    },
+    {
+      "step": 4680,
+      "status": "FALL",
+      "progress": 2.6157410035098483
+    },
+    {
+      "step": 5211,
+      "status": "SUCCESS",
+      "progress": 3.253132137567858
+    },
+    {
+      "step": 5310,
+      "status": "SUCCESS",
+      "progress": 3.8354608612270504
+    },
+    {
+      "step": 5316,
+      "status": "FALL",
+      "progress": 1.9179971499092066
+    },
+    {
+      "step": 6288,
+      "status": "SUCCESS",
+      "progress": 3.251225400678279
+    },
+    {
+      "step": 6543,
+      "status": "SUCCESS",
+      "progress": 3.337686693662794
+    },
+    {
+      "step": 6591,
+      "status": "SUCCESS",
+      "progress": 3.259101512365604
+    },
+    {
+      "step": 7104,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 3.0742619297040052
+    },
+    {
+      "step": 7422,
+      "status": "SUCCESS",
+      "progress": 3.257596419776296
+    },
+    {
+      "step": 7470,
+      "status": "SUCCESS",
+      "progress": 3.2540675087283133
+    },
+    {
+      "step": 8328,
+      "status": "SUCCESS",
+      "progress": 3.3668661732127276
+    },
+    {
+      "step": 8385,
+      "status": "SUCCESS",
+      "progress": 3.26174613817875
+    },
+    {
+      "step": 8589,
+      "status": "SUCCESS",
+      "progress": 3.2561552843001484
+    },
+    {
+      "step": 9171,
+      "status": "FALL",
+      "progress": 1.851689019409105
+    },
+    {
+      "step": 9267,
+      "status": "SUCCESS",
+      "progress": 3.2572296604953634
+    },
+    {
+      "step": 9300,
+      "status": "SUCCESS",
+      "progress": 3.2567779868198983
+    },
+    {
+      "step": 9897,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 1.6662774926108912
+    },
+    {
+      "step": 10083,
+      "status": "SUCCESS",
+      "progress": 3.2515703251385943
+    },
+    {
+      "step": 10317,
+      "status": "SUCCESS",
+      "progress": 3.3895474007351347
+    },
+    {
+      "step": 10986,
+      "status": "SUCCESS",
+      "progress": 3.712825769134986
+    },
+    {
+      "step": 11007,
+      "status": "STALL",
+      "progress": 1.1121234943403229
+    },
+    {
+      "step": 11277,
+      "status": "SUCCESS",
+      "progress": 3.256446580307714
+    },
+    {
+      "step": 11712,
+      "status": "FALL",
+      "progress": 2.1699098832389714
+    },
+    {
+      "step": 12171,
+      "status": "SUCCESS",
+      "progress": 3.2515193072596915
+    },
+    {
+      "step": 12258,
+      "status": "SUCCESS",
+      "progress": 3.8619261440675143
+    },
+    {
+      "step": 12975,
+      "status": "SUCCESS",
+      "progress": 3.255443304885737
+    },
+    {
+      "step": 13218,
+      "status": "SUCCESS",
+      "progress": 3.252061876268742
+    },
+    {
+      "step": 13224,
+      "status": "SUCCESS",
+      "progress": 3.255980707170267
+    },
+    {
+      "step": 14121,
+      "status": "FALL",
+      "progress": 3.424266417151849
+    },
+    {
+      "step": 14313,
+      "status": "SUCCESS",
+      "progress": 3.250164970836507
+    },
+    {
+      "step": 14436,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 2.042288724652318
+    },
+    {
+      "step": 14721,
+      "status": "FALL",
+      "progress": 1.2251066296608828
+    },
+    {
+      "step": 15423,
+      "status": "SUCCESS",
+      "progress": 3.6992128779491233
+    },
+    {
+      "step": 15594,
+      "status": "FALL",
+      "progress": 1.543318341125061
+    },
+    {
+      "step": 15750,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 4.780044200523746
+    },
+    {
+      "step": 16233,
+      "status": "FALL",
+      "progress": 1.8767019906858458
+    },
+    {
+      "step": 16275,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 2.6534654026234334
+    },
+    {
+      "step": 16803,
+      "status": "SUCCESS",
+      "progress": 3.2509336650130973
+    },
+    {
+      "step": 17253,
+      "status": "SUCCESS",
+      "progress": 3.2594763539431795
+    },
+    {
+      "step": 17307,
+      "status": "SUCCESS",
+      "progress": 3.909735382333948
+    },
+    {
+      "step": 17796,
+      "status": "OUT_OF_CORRIDOR",
+      "progress": 1.4204453545595745
+    },
+    {
+      "step": 17922,
+      "status": "SUCCESS",
+      "progress": 3.257616948735411
+    }
+  ]
+}

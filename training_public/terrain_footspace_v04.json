@@ -1,0 +1,14 @@
+{
+ "ppo_seed": 4702,
+ "layout_rng_seed": 4701,
+ "training_seed_range": [20000000,30000000],
+ "steps_per_stage": 8192,
+ "curriculum_height_scale": [0.65,0.85,1.0],
+ "validation": {"fixed":[4601,4602,4603],"perturbed":[4611,4612,4613],"irregular":[4621,4622,4623]},
+ "test": {"fixed":[4801,4802,4803,4804,4805,4806],"perturbed":[4811,4812,4813,4814,4815,4816],"irregular":[4821,4822,4823,4824,4825,4826]},
+ "actor_architecture": [82,64,64,12],
+ "foot_displacement_max_m": [0.035,0.020,0.055],
+ "joint_delta_max_rad": [0.10,0.22,0.25],
+ "dls_damping": 0.055,
+ "gate": "strict aggregate completion improvement plus no fall/corridor regression in every terrain family; no test selection"
+}

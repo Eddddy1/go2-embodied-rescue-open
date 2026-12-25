@@ -1,0 +1,18 @@
+{
+ "calibration_seeds": [4400, 4401, 4402],
+ "calibration_orders": ["type_FLFRRLRR", "type_FRFLRRRL", "leg_FLFRRLRR", "leg_FRFLRRRL"],
+ "test": {
+  "fixed": [4500,4501,4502,4503,4504,4505,4506,4507],
+  "perturbed": [4508,4509,4510,4511,4512,4513,4514,4515],
+  "irregular": [4516,4517,4518,4519,4520,4521,4522,4523]
+ },
+ "command_speed": 0.70,
+ "input_scan_shape": [11,17],
+ "scan_resolution_m": 0.1,
+ "scan_size_m": [1.6,1.0],
+ "scan_height_offset_m": 0.5,
+ "scan_clip": [-1.0,1.0],
+ "actuator_effort_limit_Nm": 23.5,
+ "actuator_velocity_limit_rad_s": 30.0,
+ "action_scale_rad": 0.25
+}

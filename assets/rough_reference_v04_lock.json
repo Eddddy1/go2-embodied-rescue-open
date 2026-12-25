@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "revision": "0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+  "source": "https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models",
+  "license": "Apache-2.0 (repository-owned policy artifacts only)",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/LICENSE",
+      "sha256": "c21948c992b187f263315f7315e081d98bb4b8e37db69ad4888a7d86e9598611",
+      "bytes": 11343
+    },
+    {
+      "path": "LICENSE-NOTICE.md",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/LICENSE-NOTICE.md",
+      "sha256": "cb1da814c4801b567dea2a0367bcb880164f3ac0ce86624caf2d56e5368f7de2",
+      "bytes": 2470
+    },
+    {
+      "path": "unitree_go2_rough/params/env.yaml",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/params/env.yaml",
+      "sha256": "e8716ee14cc348e26e24172ee69f431ac6e613ac936bd2cc7d47b045f6e1b4a7",
+      "bytes": 28493
+    },
+    {
+      "path": "unitree_go2_rough/exported/policy.onnx",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/exported/policy.onnx",
+      "sha256": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+      "bytes": 11320
+    },
+    {
+      "path": "unitree_go2_rough/exported/policy.onnx.data",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/exported/policy.onnx.data",
+      "sha256": "48c2e1ea4fb3cad2acc36ce2989cea9ac674c1ccd1e93544611860a673237e3e",
+      "bytes": 1146368
+    }
+  ]
+}

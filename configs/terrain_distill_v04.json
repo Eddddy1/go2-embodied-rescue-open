@@ -1,0 +1,15 @@
+{
+ "seed": 404,
+ "train": {"fixed":[4600,4601,4602,4603,4604,4605,4606,4607],"perturbed":[4610,4611,4612,4613,4614,4615,4616,4617],"irregular":[4620,4621,4622,4623,4624,4625,4626,4627]},
+ "validation":{"fixed":[4630,4631],"perturbed":[4640,4641],"irregular":[4650,4651]},
+ "aggregation":{"fixed":[4660,4661,4662,4663],"perturbed":[4670,4671,4672,4673],"irregular":[4680,4681,4682,4683]},
+ "test":{"fixed":[4700,4701,4702,4703,4704,4705],"perturbed":[4710,4711,4712,4713,4714,4715],"irregular":[4720,4721,4722,4723,4724,4725]},
+ "updates": 2000,
+ "aggregation_updates": 1000,
+ "batch": 256,
+ "teacher_probability": 0.55,
+ "widths": [192,128,64],
+ "learning_rate": 0.0006,
+ "shared_guidance": {"cross_gain":1.2,"yaw_gain":1.8,"cross_limit":0.4,"integral_gain":0.45},
+ "joint_order": "type_FLFRRLRR"
+}

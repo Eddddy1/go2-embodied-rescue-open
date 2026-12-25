@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.4 — terrain locomotion, contact diagnosis and full-actor transfer
+
+- Replayed 24 actual baseline failure cases at 50 Hz: stalls correlate with loaded non-foot strip contact and little sustained slip; falls with high loaded-foot slip and non-foot force.
+- New pinned 235D terrain-scan locomotion reference under a shared course follower: paired completion 9/24→15/24, falls 6→2, irregular success 1/8→5/8; exits increase, not promoted.
+- New contact/ray joint-space, Cartesian foot-space, and direct full-actor PPO: **92,160 actual simulator PPO steps**. Foot-space completion 2/18→7/18 and non-foot load 28.07→10.14 N; falls increase. Warm-start direct full actor 2/18→8/18, falls 8→2 but exits 0→7; scratch distillation failed. Retain the frozen default.
+- [v0.4 complete report](docs/V04_RESULTS.md) · [6 numeric checkpoints](models/README.md) · [50 Hz traces](evidence/terrain_v04_contact_traces.csv.gz) · [Dataset registry](datasets/README.md) · [Native terrain replay](assets/terrain_v04_demo.mp4).
+
+![Native irregular terrain reference](assets/terrain_v04_poster.png)
+
 ## v0.3 — broader navigation and explicit risk gates
 
 - **Learned high-level GRU reaches 40/40** over three fresh paired protocols (rotated/multi-barrier 24/24, strong range noise 8/8, previous-family retention 8/8), versus prior v0.2 BC 37/40 and correction 39/40. All use the same frozen public low-level PPO; rule teacher 40/40.
