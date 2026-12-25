@@ -1,0 +1,93 @@
+{
+  "scope": "new public MuJoCo demonstration data; geometry labels; no contest replay",
+  "episodes": [
+    {
+      "split": "train",
+      "scene": "open",
+      "seed": 11,
+      "accepted_for_navigation": true,
+      "frames": 130,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "open",
+      "seed": 22,
+      "accepted_for_navigation": true,
+      "frames": 131,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "open",
+      "seed": 44,
+      "accepted_for_navigation": true,
+      "frames": 129,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "open",
+      "seed": 55,
+      "accepted_for_navigation": true,
+      "frames": 124,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "detour",
+      "seed": 11,
+      "accepted_for_navigation": true,
+      "frames": 163,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "detour",
+      "seed": 22,
+      "accepted_for_navigation": true,
+      "frames": 155,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "detour",
+      "seed": 44,
+      "accepted_for_navigation": true,
+      "frames": 153,
+      "status": "REACHED"
+    },
+    {
+      "split": "train",
+      "scene": "detour",
+      "seed": 55,
+      "accepted_for_navigation": true,
+      "frames": 145,
+      "status": "REACHED"
+    },
+    {
+      "split": "validation",
+      "scene": "slalom",
+      "seed": 33,
+      "accepted_for_navigation": true,
+      "frames": 172,
+      "status": "REACHED"
+    },
+    {
+      "split": "validation",
+      "scene": "slalom",
+      "seed": 66,
+      "accepted_for_navigation": false,
+      "frames": 200,
+      "status": "TIMEOUT"
+    },
+    {
+      "split": "validation",
+      "scene": "slalom",
+      "seed": 77,
+      "accepted_for_navigation": true,
+      "frames": 168,
+      "status": "REACHED"
+    }
+  ]
+}

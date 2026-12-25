@@ -26,3 +26,7 @@ benchmark_runs/
 training_runs/
 data/
 artifacts/
+# Newly trained project-owned numerical weights and simulated data only.
+!models/*.npz
+!datasets/nav_dagger_v01.npz
+!assets/nav_v01_demo.mp4

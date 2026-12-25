@@ -1,0 +1,16 @@
+{
+  "physics_dt_s": 0.002,
+  "policy_dt_s": 0.02,
+  "horizon_s": 20,
+  "course_success": {"x_min_m": 3.25, "abs_y_max_m": 0.35, "abs_y_corridor_m": 0.8},
+  "residual_joint_limit_rad": 0.15,
+  "command_speed_reference_m_s": 0.7,
+  "residual_speed_limit_m_s": 0.25,
+  "height_profile_dx_m": [-0.25, 0.0, 0.15, 0.30, 0.45, 0.60],
+  "height_profile_normalizer_m": 0.13,
+  "terrain_center_jitter_m": 0.075,
+  "terrain_height_multiplier": [0.85, 1.12],
+  "ppo": {"train_seed": 17, "steps_per_stage": 8192, "terrain_scale": [0.5,0.75,1.0], "eval_seeds": [101,202,303,404,505,606]},
+  "cem": {"seed": 31, "generations": 5, "population": 10, "train_seeds": [51,52,53], "eval_seeds": [701,802,903,1004,1105,1206]},
+  "note": "Protocol record; commands use matching explicit defaults. PPO evaluation includes three development seeds; search evaluation seeds were not used in either training or speed probe."
+}

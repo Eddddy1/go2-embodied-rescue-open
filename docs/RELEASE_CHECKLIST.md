@@ -10,3 +10,9 @@
 - [ ] Sensor-based perception/localization, real robot and debris locomotion robustness remain research work.
 
 Use an independent Git history from a clean source snapshot. Never change the original archival repository's visibility. Generated cache and raw private material must not be committed.
+
+## v0.1
+- [x] New project-trained numeric checkpoints, model cards, reproducible generators, held-out data and failure receipts.
+- [x] Native map-free hybrid closed-loop evaluation and replay; raw GRU remains unsuccessful.
+- [x] Corrected-frame terrain paired trials; robust residual gains not established.
+- [ ] Safe support recall, fully learned navigation, dynamic localization and real robot validation remain unresolved.

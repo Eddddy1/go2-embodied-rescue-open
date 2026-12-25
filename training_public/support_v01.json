@@ -1,0 +1,7 @@
+{
+  "scene_seeds":{"train":[110,111,112,113,114,115,116,117,118,119],"calibration":[210,211,212,213],"test":[310,311,312,313]},
+  "frames_per_scene":144,
+  "training_seed":42,
+  "epochs":45,
+  "max_calibration_false_support":0.025
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "new simulation DAgger-style mixed teacher/student relabelling; no claim of contest reproduction",
+  "native_samples": 1810,
+  "native_sequences": 365,
+  "analytical_sequences": 960,
+  "updates": 400,
+  "history": [
+    {
+      "update": 1,
+      "loss": 2.410187244415283,
+      "analytical_validation": {
+        "cross_entropy": 0.6210616827011108,
+        "heading_mae_deg": 13.606770515441895,
+        "within_30deg": 0.9006076455116272
+      }
+    },
+    {
+      "update": 101,
+      "loss": 1.2745404243469238,
+      "analytical_validation": {
+        "cross_entropy": 0.856963038444519,
+        "heading_mae_deg": 13.785807609558105,
+        "within_30deg": 0.8971354365348816
+      }
+    },
+    {
+      "update": 201,
+      "loss": 0.9267832636833191,
+      "analytical_validation": {
+        "cross_entropy": 0.8299554586410522,
+        "heading_mae_deg": 13.753254890441895,
+        "within_30deg": 0.8997395634651184
+      }
+    },
+    {
+      "update": 301,
+      "loss": 1.052714228630066,
+      "analytical_validation": {
+        "cross_entropy": 0.8444945812225342,
+        "heading_mae_deg": 14.000651359558105,
+        "within_30deg": 0.9019097089767456
+      }
+    },
+    {
+      "update": 400,
+      "loss": 1.0609508752822876,
+      "analytical_validation": {
+        "cross_entropy": 0.7954143285751343,
+        "heading_mae_deg": 13.649088859558105,
+        "within_30deg": 0.9019097089767456
+      }
+    }
+  ],
+  "fresh_test_layouts_excluded_from_training": [
+    1005,
+    1006,
+    1007
+  ]
+}

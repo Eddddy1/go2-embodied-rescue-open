@@ -4,6 +4,15 @@
 
 本项目是面向四足机器人的灾害环境导航研究原型。本独立公开版本由自研导航模块、公开 Go2 MJCF 物理模型、第三方已开源的 PPO 运控策略组成，未将原私有比赛模型、场景和日志重新公开。
 
+## v0.1 自研模型与闭环实验
+
+- 无预置全局地图的 GRU 混合导航：18/18 成功，未见布局 9/9；纯 GRU 0/18，对照启发式亦为 18/18。混合方法仍依赖确定性避障和目标跟踪。
+- 支撑感知：2,592 帧 RGB/LiDAR + 576 帧额外独立测试；校准后不安全误接受 11/502，安全召回仅 7.22%，尚不可用作唯一安全门控。
+- 碎石运控：修正机体坐标系后，残差固定场景成功 2/6→4/6，扰动场景 6/6→4/6，总计仍为 8/12，跌倒增加。
+- [完整结果/失败分析](docs/V01_RESULTS.md) · [8 份自研权重及模型卡](models/README.md) · [训练数据](datasets/README.md) · [真实仿真回放](assets/nav_v01_demo.mp4)。均为仿真，非真机实验。
+
+![未见布局闭环回放](assets/nav_v01_poster.png)
+
 ## 自研训练与论文技术路线
 
 已恢复原比赛自研训练源码：RGB+LiDAR 支撑分类、GRU 行为克隆、DAgger 式纠错、残差 PPO、Net2Net 扩容、循环状态部署与 GIoU 目标框优化。公开场景新采集465帧，实际跑通感知训练200步、GRU 100次更新和残差PPO 2,048步环境交互。具体论文、数据与失败结果见[训练说明](docs/RESEARCH_TRAINING.md)。
@@ -28,7 +37,8 @@
 
 ```bash
 python -m pip install -r requirements-sim.txt
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p "test_astar_dwa_navigation.py" -v
+python -m unittest discover -s tests -p "test_real_robot*.py" -v
 python -m benchmark.fetch_assets
 python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 ```

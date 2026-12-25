@@ -4,6 +4,14 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.1 — learned navigation, terrain and support
+
+Newly trained models and measured experiments: **18/18 hybrid navigation trials (9/9 unseen layouts), 0/18 raw GRU**. The map-free hybrid also relies on deterministic ray avoidance and goal tracking; the heuristic matches success. 2,592 native support snapshots plus 576 fresh test frames; calibrated unsafe false acceptance 11/502, but safe recall only 7.22%. Corrected terrain residual fixed-course success 2/6→4/6, mixed success unchanged at 8/12 and falls increased. These are simulation results, not deployment claims.
+
+[Full results and failure analysis](docs/V01_RESULTS.md) · [Download eight checkpoints](models/README.md) · [Dataset registry](datasets/README.md) · [Native simulation replay](assets/nav_v01_demo.mp4)
+
+![Held-out hybrid navigation](assets/nav_v01_poster.png)
+
 ## Training and paper-based methods
 
 The project now includes original competition research implementations and a separately executable public-training pipeline: RGB/LiDAR geometry-supervised perception, GRU behavioral cloning, DAgger-style correction, residual PPO, Net2Net visual expansion, compact recurrent/ONNX deployment, and GIoU target adaptation. [Training methods, commands, literature and actual smoke results](docs/RESEARCH_TRAINING.md).
@@ -39,7 +47,8 @@ Python 3.12; tested with MuJoCo 3.3.7, ONNX Runtime 1.23.2 and NumPy 2.3.5. Requ
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements-sim.txt
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -p "test_astar_dwa_navigation.py" -v
+python -m unittest discover -s tests -p "test_real_robot*.py" -v
 python -m benchmark.fetch_assets
 python -m benchmark.physics_benchmark --scenes open --methods astar --seeds 11
 python -m benchmark.physics_benchmark --output benchmark_runs/results.json
