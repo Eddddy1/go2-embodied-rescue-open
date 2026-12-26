@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.19 — verified isolated Cartesian footstep (experimental)
+
+- 16 native train states, 64 actual successful profile branches, 102,960 physics substeps, 450 supervised updates (all labels profile1).
+- Independent flat12/12 and unseen 2.6/4.0cm landing-pad12/12, frozen joint hold0/12; selected profile ties fixed analytic. Isolated low terrain only, no promotion.
+- [Full report](docs/V19_RESULTS.md) · [Actual heldout pad replay](evidence/terrain_cartesian_step_demo_v19.mp4).
+
 ## v0.18 — independent physical-domain stress and live integration (experimental)
 
 - 250 actual normal-start native route attempts, 1,442,204 physical substeps; five matched controller arms across nominal/friction/mass/strip/combined domains.

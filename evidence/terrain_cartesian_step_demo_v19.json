@@ -1,0 +1,25 @@
+{
+  "seed": 191061,
+  "leg": "FR",
+  "layout": {
+    "height_m": 0.04,
+    "xy": [
+      0.2860809253076671,
+      -0.1644102555136785
+    ],
+    "halfsize_xy": [
+      0.045,
+      0.06
+    ]
+  },
+  "profile": 1,
+  "trace_sha256": "ce50262797a6e02a87882cc2c844279adf16bd0498e8dcbc05ac8672ae90781c",
+  "exact_replay": true,
+  "success": true,
+  "on_pad": true,
+  "lift_m": 0.08498965685275042,
+  "forward_m": 0.126956993343919,
+  "dwell": 10,
+  "duration_s": 4.4399999999999995,
+  "scope": "selected heldout pad trial; isolated skill, not route or hardware"
+}
