@@ -1,8 +1,35 @@
-import unittest,json,hashlib
+import unittest,json,hashlib,math
 import numpy as np
 import torch
 from training_public import terrain_joint_world_v31 as v
 from training_public.terrain_response_world_pack_v28 import read_courses,read_pairs
+
+# Offline metrics are accumulated with FP32 kernels, whose final bits can
+# differ across CPU instruction paths. These limits are only for comparing
+# aggregate continuous error measurements, never for native records,
+# classification counts/accuracies, or the predeclared qualification gates.
+CONTINUOUS = {
+    'xy_mae_m':1e-7, 'z_mae_m':1e-7, 'joint_mae_rad':1e-7,
+    'velocity_mae':1e-7, 'contact_joint_mae_rad':1e-7,
+    'swing_joint_mae_rad':1e-7, 'response_joint_mae_rad':1e-7,
+    'response_xy_mae_m':1e-7, 'mean_pred_abs_response_rad':1e-7,
+    'log_load_mae':1e-6, 'orientation_mae_deg':1e-4,
+}
+
+def assert_cross_runner_metrics(test,actual,archive,path=()):
+    test.assertIs(type(actual),type(archive),path)
+    if isinstance(archive,dict):
+        test.assertEqual(actual.keys(),archive.keys(),path)
+        for k in archive:assert_cross_runner_metrics(test,actual[k],archive[k],path+(k,))
+    elif isinstance(archive,list):
+        test.assertEqual(len(actual),len(archive),path)
+        for i,(a,b) in enumerate(zip(actual,archive)):assert_cross_runner_metrics(test,a,b,path+(i,))
+    elif isinstance(archive,float) and path and path[-1] in CONTINUOUS:
+        atol=CONTINUOUS[path[-1]]
+        test.assertTrue(math.isfinite(actual) and math.isfinite(archive),path)
+        test.assertTrue(math.isclose(actual,archive,rel_tol=1e-6,abs_tol=atol),
+                        f'{path}: actual={actual}, archive={archive}, abs_tol={atol}, rel_tol=1e-6')
+    else:test.assertEqual(actual,archive,path)
 
 class JointWorldTests(unittest.TestCase):
     def test_disjoint_seed_groups(self):
@@ -47,10 +74,23 @@ class JointWorldTests(unittest.TestCase):
         self.assertTrue(j['gates']['joint']['qualified'])
         self.assertTrue(j['gates']['no_anchor']['qualified'])
         self.assertFalse(j['route_promotion'])
-        # Exact replay of all numeric offline evaluation metrics from archive.
+        # Exact same-runner repeat; compare FP32 continuous metrics to the
+        # immutable archive at explicit cross-CPU tolerances. Discrete outcomes,
+        # counts, native data, sign/contact classification rates, and the full
+        # recomputed gate structure remain exact (no threshold changes).
         torch.set_num_threads(1)
         replay=v.evaluate(v.MODELS,eps,pairs,j['training'])
+        repeat=v.evaluate(v.MODELS,eps,pairs,j['training'])
         for key in ('test_native','test_state','test_response','test_response_strata','gates'):
-            self.assertEqual(replay[key],j[key])
+            self.assertEqual(replay[key],repeat[key])
+            if key in ('test_native','gates'):self.assertEqual(replay[key],j[key])
+            else:assert_cross_runner_metrics(self,replay[key],j[key],(key,))
+        assert_cross_runner_metrics(self,{'xy_mae_m':0.003483721},{'xy_mae_m':0.003483720})
+        with self.assertRaises(AssertionError):
+            assert_cross_runner_metrics(self,{'xy_mae_m':0.003484},{'xy_mae_m':0.0034837})
+        with self.assertRaises(AssertionError):
+            assert_cross_runner_metrics(self,{'sign_accuracy':0.999},{'sign_accuracy':1.0})
+        with self.assertRaises(AssertionError):
+            assert_cross_runner_metrics(self,{'qualified':False},{'qualified':True})
 
 if __name__=='__main__':unittest.main()
