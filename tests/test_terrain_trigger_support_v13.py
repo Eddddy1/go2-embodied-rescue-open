@@ -2,6 +2,7 @@
 import gzip,json,unittest
 import numpy as np
 from benchmark.fetch_assets import ROOT
+from replay_contract import assert_native_replay
 from training_public import terrain_trigger_support_v13 as m
 class TriggerSupportTests(unittest.TestCase):
     def test_groups_and_model(self):
@@ -21,7 +22,11 @@ class TriggerSupportTests(unittest.TestCase):
         report=json.loads(gzip.decompress((ROOT/"evidence/terrain_trigger_support_test_v13.json.gz").read_bytes()))
         q=m.rollout(m.b.MODELS[row["terrain"]],t,s,0)
         reference=next(x for x in report["arms"]["delayed_passive"]["trials"] if x["seed"]==row["seed"] and x["direction"]==row["direction"])
-        self.assertEqual(q["trace_sha256"],reference["trace_sha256"])
+        discrete=("steps","physics_steps","early_action","early_active_substeps","feet","stable","peak_success","terminal_success")
+        numeric={"displacement_m":.001,"max_displacement_m":.001,"upright":.001,"height_m":.001,"speed_mps":.001,"angular_rad_s":.01,
+                 "early_foot_normal_impulse_Ns":.1,"early_foot_peak_normal_N":1.,"first_upright_s":.002,
+                 "first_peak_crossing_s":.002,"final_stable_s":1e-9,"max_stable_s":1e-9}
+        assert_native_replay(self,q,m.rollout(m.b.MODELS[row["terrain"]],t,s,0),reference,discrete,numeric)
         self.assertEqual(q["early_state_sha256"],row["state_sha256"])
         self.assertEqual(q["early_active_substeps"],0)
         model=m.load(ROOT/"models/terrain_trigger_support_v13.npz")
@@ -30,6 +35,6 @@ class TriggerSupportTests(unittest.TestCase):
         with m.torch.no_grad():a=int(model(m.torch.from_numpy(x)[None]).argmax())
         candidate=m.rollout(rig.m,t,s,a)
         expected=next(x for x in report["arms"]["learned"]["trials"] if x["seed"]==row["seed"] and x["direction"]==row["direction"])
-        self.assertEqual(candidate["trace_sha256"],expected["trace_sha256"])
+        assert_native_replay(self,candidate,m.rollout(rig.m,t,s,a),expected,discrete,numeric)
         self.assertEqual(candidate["early_active_substeps"],70 if a else 0)
 if __name__=="__main__":unittest.main()

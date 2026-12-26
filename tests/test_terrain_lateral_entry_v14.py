@@ -1,3 +1,4 @@
+import unittest
 import numpy as np
 from types import SimpleNamespace
 from training_public import terrain_lateral_entry_v14 as v
@@ -23,10 +24,16 @@ def test_archive():
     import hashlib,lzma,json
     from pathlib import Path
     a=Path(v.ROOT)/'evidence/terrain_lateral_entry_v14.json.xz'
-    if not a.exists():return
+    assert a.exists(), 'missing frozen native receipt'
     raw=lzma.decompress(a.read_bytes())
     assert hashlib.sha256(raw).hexdigest()=='084388db6b1a51f96213aecf9f4acfbdb8e3f9865a3a7cc89460a24761485afe'
     report=json.loads(raw);assert not report['validation_gate'] and not report['test_gate']
     assert sum(len(q['trials']) for q in report['development'])+sum(len(q['trials']) for split in ('validation','test') for q in report[split].values())==58
+class LateralEntryV14Tests(unittest.TestCase):
+    def test_split_and_gate(self):test_split_and_gate()
+    def test_rate_limit(self):test_rate_limit()
+    def test_entrance(self):test_entrance()
+    def test_archive(self):test_archive()
+
 if __name__=='__main__':
     test_split_and_gate();test_rate_limit();test_entrance();test_archive();print('4 tests passed')

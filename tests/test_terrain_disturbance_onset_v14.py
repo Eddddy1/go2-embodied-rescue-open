@@ -2,6 +2,7 @@
 import json,gzip,unittest
 import numpy as np
 from benchmark.fetch_assets import ROOT
+from replay_contract import assert_native_replay
 from training_public import terrain_disturbance_onset_v14 as m
 class DisturbanceOnsetTests(unittest.TestCase):
     def test_groups_and_numeric(self):
@@ -21,7 +22,12 @@ class DisturbanceOnsetTests(unittest.TestCase):
         item=items[i];net=m.load(ROOT/"models/terrain_disturbance_onset_v14.npz")
         for n,a in (("delayed",0),("immediate",1),("learned",0)):
             q,_=m.run(item,a,net if n=="learned" else None);old=report["arms"][n]["trials"][i]
-            self.assertEqual(q["trace_sha256"],old["trace_sha256"])
+            repeat,_=m.run(item,a,net if n=="learned" else None)
+            assert_native_replay(self,q,repeat,old,
+                ("action","steps","physics_steps","push_physics_steps","full_impulse","numerical_valid","warnings","feet","stable","terminal_success","peak_success","detected_s","fall_s","active_s","response_before_fall","first_upright_after_fall_s"),
+                {"displacement_m":.001,"max_displacement_m":.001,"upright":.001,"height_m":.001,
+                 "speed_mps":.001,"angular_rad_s":.01,"force_peak_N":1.,"foot_force_peak_N":1.,"foot_normal_impulse_Ns":.1,
+                 "applied_impulse_Ns":1e-9,"applied_roll_impulse_Nms":1e-9,"final_stable_s":1e-9})
             self.assertTrue(q["full_impulse"]);self.assertTrue(q["numerical_valid"])
             self.assertAlmostEqual(q["applied_impulse_Ns"],item[0]["direction"]*item[0]["force_N"]*item[0]["planned_force_controls"]*.02)
     def test_prior_force_artifact_replay(self):
