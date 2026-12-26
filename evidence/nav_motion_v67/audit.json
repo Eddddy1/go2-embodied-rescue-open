@@ -1,0 +1,325 @@
+{
+  "development": {
+    "heuristic": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 2
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 2,
+        "3": 0
+      },
+      "timeout_n": 2,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.008,
+      "mean_goal_error_m": 1.642625
+    },
+    "gru": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 2
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 2,
+        "2": 2,
+        "3": 0
+      },
+      "timeout_n": 0,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.010624999999999999,
+      "mean_goal_error_m": 1.3672499999999999
+    },
+    "memory_grid": {
+      "goals_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 8,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.0011250000000000001,
+      "mean_goal_error_m": 3.587875
+    },
+    "scan_lookahead": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 6,
+      "timeout_counts": {
+        "turn": 670,
+        "translate": 635,
+        "blocked": 959,
+        "no_target": 16
+      },
+      "timeout_blocked_fraction": 0.4206140350877193,
+      "mean_odom_xy_error_m": 0.006,
+      "mean_goal_error_m": 2.3129999999999997
+    },
+    "memory_lookahead": {
+      "goals_by_family": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 7,
+      "timeout_counts": {
+        "translate": 434,
+        "blocked": 1910,
+        "turn": 312,
+        "no_target": 4
+      },
+      "timeout_blocked_fraction": 0.7180451127819549,
+      "mean_odom_xy_error_m": 0.0033750000000000004,
+      "mean_goal_error_m": 2.67
+    }
+  },
+  "validation": {
+    "heuristic": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 2
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "timeout_n": 3,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.008,
+      "mean_goal_error_m": 1.67375
+    },
+    "gru": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 2,
+        "3": 2
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 2,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 0,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.013500000000000002,
+      "mean_goal_error_m": 0.969125
+    },
+    "memory_grid": {
+      "goals_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 8,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.00075,
+      "mean_goal_error_m": 3.6475
+    },
+    "scan_lookahead": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 6,
+      "timeout_counts": {
+        "turn": 479,
+        "blocked": 1166,
+        "translate": 484,
+        "no_target": 44,
+        "no_path": 107
+      },
+      "timeout_blocked_fraction": 0.5114035087719299,
+      "mean_odom_xy_error_m": 0.005,
+      "mean_goal_error_m": 2.2675
+    },
+    "memory_lookahead": {
+      "goals_by_family": {
+        "0": 2,
+        "1": 0,
+        "2": 0,
+        "3": 1
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 5,
+      "timeout_counts": {
+        "turn": 291,
+        "blocked": 1175,
+        "translate": 433,
+        "no_target": 1
+      },
+      "timeout_blocked_fraction": 0.618421052631579,
+      "mean_odom_xy_error_m": 0.010875000000000001,
+      "mean_goal_error_m": 1.8605
+    }
+  },
+  "test": {
+    "heuristic": {
+      "goals_by_family": {
+        "0": 4,
+        "1": 0,
+        "2": 0,
+        "3": 4
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 3,
+        "3": 0
+      },
+      "timeout_n": 5,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.009062499999999998,
+      "mean_goal_error_m": 1.667
+    },
+    "gru": {
+      "goals_by_family": {
+        "0": 4,
+        "1": 0,
+        "2": 1,
+        "3": 4
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 4,
+        "2": 3,
+        "3": 0
+      },
+      "timeout_n": 0,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.01225,
+      "mean_goal_error_m": 1.2824375
+    },
+    "memory_grid": {
+      "goals_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 16,
+      "timeout_counts": {},
+      "timeout_blocked_fraction": null,
+      "mean_odom_xy_error_m": 0.0013124999999999999,
+      "mean_goal_error_m": 3.6585
+    },
+    "scan_lookahead": {
+      "goals_by_family": {
+        "0": 3,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 13,
+      "timeout_counts": {
+        "turn": 1166,
+        "translate": 1231,
+        "blocked": 2375,
+        "no_target": 60,
+        "no_path": 108
+      },
+      "timeout_blocked_fraction": 0.4807692307692308,
+      "mean_odom_xy_error_m": 0.006749999999999999,
+      "mean_goal_error_m": 2.33075
+    },
+    "memory_lookahead": {
+      "goals_by_family": {
+        "0": 3,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "unsafe_by_family": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "timeout_n": 13,
+      "timeout_counts": {
+        "turn": 610,
+        "translate": 605,
+        "blocked": 3722,
+        "no_target": 3
+      },
+      "timeout_blocked_fraction": 0.7534412955465587,
+      "mean_odom_xy_error_m": 0.0041875,
+      "mean_goal_error_m": 2.7195625000000003
+    }
+  }
+}

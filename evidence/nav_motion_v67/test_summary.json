@@ -1,0 +1,92 @@
+{
+  "config": {
+    "lookahead_m": 0.8,
+    "minimum_clearance_m": 0.48,
+    "advance_check_m": 0.42,
+    "heading_rad": 0.3,
+    "forward_m_s": 0.48,
+    "turn_rad_s": 0.8,
+    "waypoint_reach_m": 0.16
+  },
+  "seeds": [
+    69000,
+    69001,
+    69002,
+    69003,
+    69004,
+    69005,
+    69006,
+    69007,
+    69008,
+    69009,
+    69010,
+    69011,
+    69012,
+    69013,
+    69014,
+    69015
+  ],
+  "results": {
+    "heuristic": {
+      "n": 16,
+      "status": {
+        "REACHED": 8,
+        "TIMEOUT": 5,
+        "OUT_OF_BOUNDS": 3
+      },
+      "success": 8,
+      "unsafe": 3,
+      "native_steps": 186960,
+      "numeric_valid": 16,
+      "mean_travel_m": 3.8424375
+    },
+    "gru": {
+      "n": 16,
+      "status": {
+        "REACHED": 9,
+        "OBSTACLE_CONTACT": 7
+      },
+      "success": 9,
+      "unsafe": 7,
+      "native_steps": 114720,
+      "numeric_valid": 16,
+      "mean_travel_m": 4.2090625
+    },
+    "memory_grid": {
+      "n": 16,
+      "status": {
+        "TIMEOUT": 16
+      },
+      "success": 0,
+      "unsafe": 0,
+      "native_steps": 304000,
+      "numeric_valid": 16,
+      "mean_travel_m": 0.7786875
+    },
+    "scan_lookahead": {
+      "n": 16,
+      "status": {
+        "REACHED": 3,
+        "TIMEOUT": 13
+      },
+      "success": 3,
+      "unsafe": 0,
+      "native_steps": 275830,
+      "numeric_valid": 16,
+      "mean_travel_m": 3.258375
+    },
+    "memory_lookahead": {
+      "n": 16,
+      "status": {
+        "REACHED": 3,
+        "TIMEOUT": 13
+      },
+      "success": 3,
+      "unsafe": 0,
+      "native_steps": 277620,
+      "numeric_valid": 16,
+      "mean_travel_m": 2.07475
+    }
+  },
+  "promoted": false
+}
