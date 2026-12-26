@@ -1,0 +1,41 @@
+{
+  "seed": 18202,
+  "domain": "nominal",
+  "arm": "integrated",
+  "exact_receipt": true,
+  "duration_s": 15.54,
+  "native_substeps": 7270,
+  "peak_body_edge_m": 0.7773694257514813,
+  "peak_obstacle_force_N": 0.0,
+  "interventions": {
+    "step": 0,
+    "snag": 28,
+    "heuristic": 0
+  },
+  "events": [
+    {
+      "event": "start",
+      "kind": "snag",
+      "time_s": 9.479999999999835,
+      "x": 2.039075316836942
+    },
+    {
+      "event": "finish",
+      "kind": "snag",
+      "time_s": 10.080000000000036,
+      "x": 2.0853357385971556,
+      "reason": "phase_budget_complete"
+    }
+  ],
+  "initial_xy": [
+    -0.06600390968848241,
+    -0.01395616770546778
+  ],
+  "final_xy": [
+    3.275349069785972,
+    -0.490105411112357
+  ],
+  "second_trace_sha256": "4cd1593b414f430eba914d3b080dfef1d7671fc5b022b71f2692b94886091508",
+  "baseline_also_success": true,
+  "scope": "retained nominal test success, not higher test rate and not full rescue"
+}

@@ -1,0 +1,52 @@
+{
+  "validation_baseline": {
+    "file": "validation_baseline.json.xz",
+    "sha256": "097f8b5081c2ef16bbd10c6b04dd97b03fc0ca98d869efdaddd0988b17e7c833",
+    "source_sha256": "b757a38ea73a485c2406e6d37cc2894cb9a20c440474fd40a6a65941cd785b2a"
+  },
+  "validation_v15_heuristic": {
+    "file": "validation_v15_heuristic.json.xz",
+    "sha256": "9bae6dae2aa588f609b7ab68fd06feb98c703ff2d57e5431d0980b771a2d9006",
+    "source_sha256": "b5dbfa803a5a208bd5c83fe1e60e62fde948e6b36440ca1b644c4201f669a98d"
+  },
+  "validation_step_only": {
+    "file": "validation_step_only.json.xz",
+    "sha256": "356619c70649c39e76d278d42956fe67b39b1a17e3df3f199bb48aeee4b4a252",
+    "source_sha256": "8fc00e6b454124a297ee69fe93d2b690d85d84ae1851c80685632829a64e04b7"
+  },
+  "validation_snag_only": {
+    "file": "validation_snag_only.json.xz",
+    "sha256": "0e1c3a633c83e8159faee16358950316dc0ed128e5342c7ff594b95192ca4648",
+    "source_sha256": "52e1c2c8f9c80c2971d510e769f5543c963c9d7e1d17b5ff9225187cbeb44aa1"
+  },
+  "validation_integrated": {
+    "file": "validation_integrated.json.xz",
+    "sha256": "6d8e4ca709aedae76b03ad092a7bd9c90ce1585375ce10f82918433805f329e0",
+    "source_sha256": "f95d2ff944a29da46fbc9582481e29adea0d65035c1bdccf00d5c9f7ad95d363"
+  },
+  "test_baseline": {
+    "file": "test_baseline.json.xz",
+    "sha256": "0816330b87a8e1bd1d3f20513b920d48610b4b51ea982cde1825033878e46fe6",
+    "source_sha256": "3dcd8e97131ebc69c2f9715392fbc4c1a4e902393cd64893d4929486688c4ff2"
+  },
+  "test_v15_heuristic": {
+    "file": "test_v15_heuristic.json.xz",
+    "sha256": "eb421d4392cf33312ff4f3c72a99f7de93e0c4e6aa7601616ea21b0ff7a113b5",
+    "source_sha256": "ac9a00a888b56a570193ce222d0bac54d4a735d07b30b7a26073fca73c8f477c"
+  },
+  "test_step_only": {
+    "file": "test_step_only.json.xz",
+    "sha256": "acb2d1a1e38a43e891c67fd57631f44c7be8dc690519ae4fdb001a749bc153ad",
+    "source_sha256": "e1dcd3ee152770d5a141c9b4dca06895db733bec0428d57697717659eaba221f"
+  },
+  "test_snag_only": {
+    "file": "test_snag_only.json.xz",
+    "sha256": "201f3d83c5789998d150039e2d57a0276ed4394c6a02423c450d9337166d9b28",
+    "source_sha256": "c4a4020509fb27d3806b7af8a9592832fcbc61ecf76b6e9f79ce950f80900a6d"
+  },
+  "test_integrated": {
+    "file": "test_integrated.json.xz",
+    "sha256": "d92fddd9ae85902038afc7ef4e8ee5463264fdef36f71a7a8a293de41df27412",
+    "source_sha256": "034b5022d7877fa4b657fce01b9dddfdd5fc804bfdf856208e709c30a389a4d3"
+  }
+}

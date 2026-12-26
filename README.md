@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.18 — independent physical-domain stress and live integration (experimental)
+
+- 250 actual normal-start native route attempts, 1,442,204 physical substeps; five matched controller arms across nominal/friction/mass/strip/combined domains.
+- Integrated test4/30 ties baseline4/30; contacts3→4, body exits12→14, no new successes; validation4→3/20. Numeric anomaly attempts separately retained; no promotion.
+- [Complete results](docs/V18_RESULTS.md) · [retained test success replay, not an improvement claim](assets/terrain_domain_v18_demo.mp4).
+
 ## v0.17 — measured native snag release (experimental)
 
 - 16 actual snag states from 7 distinct train seeds, 80 native branch trajectories, 95,014 physics substeps, 450 updates.

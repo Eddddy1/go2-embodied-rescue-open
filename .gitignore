@@ -109,3 +109,6 @@ artifacts/
 # v0.17 generated native snag-release labels and exact paired replay.
 !evidence/terrain_snag_release_labels_v17.npz
 !evidence/terrain_snag_release_demo_v17.mp4
+
+# v0.18 native integrated test replay, simulation-only.
+!assets/terrain_domain_v18_demo.mp4
