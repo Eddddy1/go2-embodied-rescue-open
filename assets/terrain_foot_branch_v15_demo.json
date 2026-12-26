@@ -1,0 +1,21 @@
+{
+  "seed": 15568,
+  "split": "test",
+  "arm": "heuristic",
+  "exact_receipt": true,
+  "duration_s": 19.32,
+  "native_substeps": 9170,
+  "peak_body_edge_m": 0.7535346129093682,
+  "peak_obstacle_force_N": 0.0,
+  "nonzero_residual_controls": 129,
+  "initial_xy": [
+    -0.03695800225707247,
+    0.062028431545246454
+  ],
+  "final_xy": [
+    3.259796270113138,
+    -0.5527770138705811
+  ],
+  "second_trace_sha256": "8d11aa092899eb681211e5b9932605201f0c0417c1130cc4897f538545171cf0",
+  "scope": "selected original fixed terrain test from normal reset; no full rescue or learned policy claim; heuristic not promoted"
+}

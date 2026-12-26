@@ -1,0 +1,616 @@
+{
+  "scope": "Follow-up diagnostic: restrict low-level residual to third-strip approach.\n\nA guarded residual and a contact-aware single-leg step-initiation mode address\nthe retrospective v14 stagnation analysis. No additional model fit. Fresh\ndevelopment, validation, test seeds; v15 student and PPO results are separate.\n",
+  "seeds": {
+    "development": [
+      15600,
+      15601,
+      15602,
+      15603,
+      15604,
+      15605,
+      15606,
+      15607
+    ],
+    "validation": [
+      15620,
+      15621,
+      15622,
+      15623,
+      15624,
+      15625,
+      15626,
+      15627
+    ],
+    "test": [
+      15640,
+      15641,
+      15642,
+      15643,
+      15644,
+      15645,
+      15646,
+      15647,
+      15648,
+      15649,
+      15650,
+      15651
+    ]
+  },
+  "development": {
+    "baseline": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 2,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.2469473542155995,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 105,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.7872306232956157,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 0,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.7066640851355834,
+        "statuses": {
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 105,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 3.047503704132659,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 105,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      }
+    },
+    "guard": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 2,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.130779665671617,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.7872306232956157,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 0,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.4743287080476177,
+        "statuses": {
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.737723201348705,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82
+      }
+    },
+    "step_initiation": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 2,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.130779665671617,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.7872306232956157,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 0,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.4743287080476177,
+        "statuses": {
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.737723201348705,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 94,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 82
+      }
+    }
+  },
+  "selected": "guard",
+  "development_gate": false,
+  "validation": {
+    "baseline": {
+      "all": {
+        "n": 8,
+        "first_pass": 6,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.138814172439351,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 1106,
+        "strip_stalled_controls": 876,
+        "nonzero_residual_controls": 0,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 4,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.384611164447491,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 655,
+        "strip_stalled_controls": 512,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 2,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.89301718043121,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 451,
+        "strip_stalled_controls": 364,
+        "nonzero_residual_controls": 0
+      },
+      "conditional": {
+        "n": 6,
+        "first_pass": 6,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.351432697806338,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 1106,
+        "strip_stalled_controls": 876,
+        "nonzero_residual_controls": 0
+      }
+    },
+    "guard": {
+      "all": {
+        "n": 8,
+        "first_pass": 6,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 7,
+        "falls": 0,
+        "mean_final_x": 2.1473354945512284,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 5,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 390,
+        "strip_stalled_controls": 138,
+        "nonzero_residual_controls": 371,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 4,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.2265861465462615,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 4
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 309,
+        "strip_stalled_controls": 123,
+        "nonzero_residual_controls": 262
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 2,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.0680848425561957,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 81,
+        "strip_stalled_controls": 15,
+        "nonzero_residual_controls": 109
+      },
+      "conditional": {
+        "n": 6,
+        "first_pass": 6,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.362794460622175,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 5,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 390,
+        "strip_stalled_controls": 138,
+        "nonzero_residual_controls": 371
+      }
+    }
+  },
+  "validation_gate": false,
+  "test": {
+    "baseline": {
+      "all": {
+        "n": 12,
+        "first_pass": 7,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 8,
+        "falls": 0,
+        "mean_final_x": 2.2507077272662865,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 4,
+          "SECOND_TIMEOUT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 757,
+        "strip_stalled_controls": 494,
+        "nonzero_residual_controls": 0,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 4,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.2174584740878927,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_TIMEOUT": 2
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 646,
+        "strip_stalled_controls": 494,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.2839569804446813,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 111,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 0
+      },
+      "conditional": {
+        "n": 7,
+        "first_pass": 7,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.5933636845560497,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 4,
+          "SECOND_TIMEOUT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 757,
+        "strip_stalled_controls": 494,
+        "nonzero_residual_controls": 0
+      }
+    },
+    "guard": {
+      "all": {
+        "n": 12,
+        "first_pass": 7,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 7,
+        "falls": 1,
+        "mean_final_x": 2.283149054851544,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_FALL": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 703,
+        "strip_stalled_controls": 450,
+        "nonzero_residual_controls": 665,
+        "phase_count": 0,
+        "phase_controls": 0
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 4,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 1,
+        "mean_final_x": 2.241079355969415,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_FALL": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 602,
+        "strip_stalled_controls": 448,
+        "nonzero_residual_controls": 597
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.3252187537336746,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 101,
+        "strip_stalled_controls": 2,
+        "nonzero_residual_controls": 68
+      },
+      "conditional": {
+        "n": 7,
+        "first_pass": 7,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 1,
+        "mean_final_x": 2.6489773889879205,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_FALL": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 703,
+        "strip_stalled_controls": 450,
+        "nonzero_residual_controls": 665
+      }
+    }
+  },
+  "test_gate": false,
+  "strict_gate": false,
+  "route_promotion": false
+}

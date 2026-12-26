@@ -97,3 +97,8 @@ artifacts/
 !evidence/terrain_disturbance_onset_labels_v14.npz
 !evidence/terrain_lateral_entry_demo_v14.mp4
 !assets/terrain_supported_continuation_v14_demo.mp4
+
+# v0.15 native footspace learning and exact diagnostic replay.
+!datasets/foot_branch_v15/*.npz
+!assets/terrain_foot_branch_v15_demo.mp4
+!evidence/terrain_foot_gap_demo_v15.mp4

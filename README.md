@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.15 — native Cartesian foot residual training (experimental)
+
+- Exact retrospective v14 stall diagnosis: commanded .376–.416m/s, actual .0068–.0120m/s, negligible torque saturation; foot snag and ineffective step initiation are distinct.
+- 18,432 native PPO controls; first-gap test2/12 remains unchanged. Second-gap 222 native teacher labels/1,200 updates; student test0/12, heuristic0→2/12 but new exits. Guarded residual fails strict gate. No default promotion.
+- [Full evidence](docs/V15_RESULTS.md) · [Actual heldout two-gap heuristic replay](assets/terrain_foot_branch_v15_demo.mp4) · [Actual PPO validation first-gap replay](evidence/terrain_foot_gap_demo_v15.mp4).
+
 ## v0.14 — continuous two-gap passage and full-duration disturbance (experimental)
 
 - Same native normal-start first-gap prefix; envelope feedback continuation improves independent two-box completion 0/12→3/12 (one fixed, two irregular), with body exits 8→3 and contacts 1→2. Strict gate fails; no default change.

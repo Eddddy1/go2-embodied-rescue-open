@@ -1,0 +1,230 @@
+[
+  {
+    "seed": 14504,
+    "terrain": "fixed",
+    "status": "SECOND_TIMEOUT",
+    "archived_v14_parity": true,
+    "diagnostics": {
+      "samples": 480,
+      "strip_window_controls": 433,
+      "strip_stalled_controls": 398,
+      "strip_mean_vx": 0.011968240086813096,
+      "strip_mean_nonfoot_N": 78.37565104426048,
+      "strip_mean_loaded_feet": 2.8244803695150114,
+      "strip_mean_torque_saturation": 0.0,
+      "nonzero_residual_controls": 0
+    },
+    "strip_leg_diagnostics": {
+      "mean_load_N": [
+        42.20832703062243,
+        0.399073978848509,
+        47.82327903420959,
+        35.54713197576887
+      ],
+      "mean_slip_mps": [
+        0.0025600594790114286,
+        0.003210776983160044,
+        0.00322061076424078,
+        0.006641707399947437
+      ],
+      "mean_nonfoot_contact_N": [
+        0.0,
+        70.33848416710377,
+        5.706943288061251,
+        2.3302235890954686
+      ],
+      "mean_clearance_m": [
+        -0.012975530792142313,
+        0.0018070739827718008,
+        -0.012100934332122488,
+        0.08696119056288257
+      ],
+      "mean_preview_rise_m": [
+        0.0,
+        0.07000000000000021,
+        0.13000000000000067,
+        0.13000000000000067
+      ],
+      "mean_forward_foot_velocity_mps": [
+        0.002100211262125464,
+        0.0020581016811688797,
+        -0.0021300700869568844,
+        -0.0001358848573329458
+      ],
+      "mean_command_vx": 0.37588181531314385,
+      "mean_actual_vx": 0.011968240086813096
+    },
+    "native_substeps": 8850
+  },
+  {
+    "seed": 14506,
+    "terrain": "fixed",
+    "status": "SECOND_TIMEOUT",
+    "archived_v14_parity": true,
+    "diagnostics": {
+      "samples": 480,
+      "strip_window_controls": 458,
+      "strip_stalled_controls": 443,
+      "strip_mean_vx": 0.006778615550398822,
+      "strip_mean_nonfoot_N": 1.5120512393189074,
+      "strip_mean_loaded_feet": 3.960698689956332,
+      "strip_mean_torque_saturation": 0.0,
+      "nonzero_residual_controls": 0
+    },
+    "strip_leg_diagnostics": {
+      "mean_load_N": [
+        70.42777613582662,
+        55.71580715964134,
+        34.15636676224374,
+        42.24970007417377
+      ],
+      "mean_slip_mps": [
+        0.0022221003738499656,
+        0.008055867590153976,
+        0.0074318895623211876,
+        0.0004906384449146732
+      ],
+      "mean_nonfoot_contact_N": [
+        0.0,
+        0.0,
+        0.916748139478843,
+        0.5953030998400645
+      ],
+      "mean_clearance_m": [
+        -0.01400104027262563,
+        -0.013511511721436362,
+        0.09598100822057005,
+        -0.013007160453869706
+      ],
+      "mean_preview_rise_m": [
+        0.0,
+        0.0,
+        0.13000000000000078,
+        0.13000000000000078
+      ],
+      "mean_forward_foot_velocity_mps": [
+        0.003022746996443806,
+        0.006450872797413465,
+        0.0003451536890514385,
+        0.00022162528272158278
+      ],
+      "mean_command_vx": 0.4101968278358182,
+      "mean_actual_vx": 0.006778615550398822
+    },
+    "native_substeps": 8850
+  },
+  {
+    "seed": 14510,
+    "terrain": "fixed",
+    "status": "SECOND_TIMEOUT",
+    "archived_v14_parity": true,
+    "diagnostics": {
+      "samples": 480,
+      "strip_window_controls": 459,
+      "strip_stalled_controls": 433,
+      "strip_mean_vx": 0.01136088896280623,
+      "strip_mean_nonfoot_N": 112.21645610071572,
+      "strip_mean_loaded_feet": 2.128540305010893,
+      "strip_mean_torque_saturation": 0.0001633986928104575,
+      "nonzero_residual_controls": 0
+    },
+    "strip_leg_diagnostics": {
+      "mean_load_N": [
+        7.370077318069142,
+        17.67841309640904,
+        40.82598365280989,
+        61.41979251600188
+      ],
+      "mean_slip_mps": [
+        0.006080466379988372,
+        0.009589997243788258,
+        0.008672437373458176,
+        0.007818970356297965
+      ],
+      "mean_nonfoot_contact_N": [
+        50.72292415498364,
+        29.637353679843997,
+        9.128196720719972,
+        22.72798154516816
+      ],
+      "mean_clearance_m": [
+        0.017333976757400386,
+        0.04715478548813062,
+        0.07055902809252475,
+        -0.002630707703974056
+      ],
+      "mean_preview_rise_m": [
+        0.05074074074074087,
+        0.04976034858387813,
+        0.13000000000000078,
+        0.12549019607843206
+      ],
+      "mean_forward_foot_velocity_mps": [
+        0.02386703428960635,
+        0.015072661481816428,
+        0.0036069707365358737,
+        0.008108195886967996
+      ],
+      "mean_command_vx": 0.4159277570380434,
+      "mean_actual_vx": 0.01136088896280623
+    },
+    "native_substeps": 8830
+  },
+  {
+    "seed": 14505,
+    "terrain": "irregular",
+    "status": "SUCCESS",
+    "archived_v14_parity": true,
+    "diagnostics": {
+      "samples": 245,
+      "strip_window_controls": 30,
+      "strip_stalled_controls": 0,
+      "strip_mean_vx": 0.368639200762895,
+      "strip_mean_nonfoot_N": 5.436895240601283,
+      "strip_mean_loaded_feet": 2.2666666666666666,
+      "strip_mean_torque_saturation": 0.006666666666666667,
+      "nonzero_residual_controls": 0
+    },
+    "strip_leg_diagnostics": {
+      "mean_load_N": [
+        50.13449406423108,
+        57.874739057280614,
+        28.405255689767348,
+        12.982261308589043
+      ],
+      "mean_slip_mps": [
+        0.026285276551653105,
+        0.14445795629806504,
+        0.15591904177275856,
+        0.029107857645040904
+      ],
+      "mean_nonfoot_contact_N": [
+        0.0,
+        5.436895240601283,
+        0.0,
+        0.0
+      ],
+      "mean_clearance_m": [
+        0.010532931670002707,
+        0.02152006438583638,
+        -0.005993044611646749,
+        0.02074461598471026
+      ],
+      "mean_preview_rise_m": [
+        -0.017027620005014534,
+        0.05185242029877778,
+        0.0,
+        0.00950314143959042
+      ],
+      "mean_forward_foot_velocity_mps": [
+        0.5696965645512553,
+        0.35810523028919067,
+        0.2945372320657704,
+        0.4834900925273385
+      ],
+      "mean_command_vx": 0.4123040087581312,
+      "mean_actual_vx": 0.368639200762895
+    },
+    "native_substeps": 7150
+  }
+]

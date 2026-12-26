@@ -1,0 +1,72 @@
+{
+  "test_baseline": {
+    "parts": [
+      {
+        "file": "test_baseline_0.json.xz",
+        "sha256": "bf496741005b9dbcf0948e358cef02764d4d23d56e0bd391388ef809087f906d",
+        "n": 12
+      }
+    ],
+    "source_sha256": "b492ae5be304afc6526e589b959462080187e39d0dcf2d772afb817c388aefd9"
+  },
+  "test_heuristic": {
+    "parts": [
+      {
+        "file": "test_heuristic_0.json.xz",
+        "sha256": "9b593e9d584cc66e86d0f14c6a14a129f9ae7f2f6439ce0e6ff1c4f87c3f084e",
+        "n": 12
+      }
+    ],
+    "source_sha256": "e6623ad65b8b2f1b01c8b96711c1c11fd3aac429a3922768677e5b4e3e1f369b"
+  },
+  "test_student": {
+    "parts": [
+      {
+        "file": "test_student_0.json.xz",
+        "sha256": "2b7f972a93db2c1563e69ab12fdbeafa78ebc495cd36fb6efb51d24cc7229a26",
+        "n": 12
+      }
+    ],
+    "source_sha256": "bf6421615a25073750b6f835e5346f73c251b966d2112d96d6e7f4aac287ec25"
+  },
+  "train_teacher": {
+    "parts": [
+      {
+        "file": "train_teacher_0.json.xz",
+        "sha256": "3043e916f79adaed04472e00ec405ab4cc7d056142703915055e7bbc29d2a9d8",
+        "n": 16
+      }
+    ],
+    "source_sha256": "0897d2b0242762e103024993dd45383c9dc62b4e22a0a5ddb763e0870ab05aa0"
+  },
+  "validation_baseline": {
+    "parts": [
+      {
+        "file": "validation_baseline_0.json.xz",
+        "sha256": "3905e5e6b3a2257917f62cc20d66259384113d81d35e6184d3c67982da577861",
+        "n": 8
+      }
+    ],
+    "source_sha256": "c29d228ecc928315cbac735c515ebb666c94cc93e8fd7ccb1e0d658a255ff980"
+  },
+  "validation_heuristic": {
+    "parts": [
+      {
+        "file": "validation_heuristic_0.json.xz",
+        "sha256": "7b259664d428d96d6b4ca7f2c54f82d353b411764eaa42cfb8ca2121a00e720a",
+        "n": 8
+      }
+    ],
+    "source_sha256": "08cad23615f2fa37cfcd73d795b14b875a098de11f237487c5ffbe5ea3e68879"
+  },
+  "validation_student": {
+    "parts": [
+      {
+        "file": "validation_student_0.json.xz",
+        "sha256": "d728a6f9b4c0f46e39b6dbfcdd29d86d1ecf0431fe23d7bd07d63a9cc87ebe4e",
+        "n": 8
+      }
+    ],
+    "source_sha256": "a953116433a9cb53d79c6f10c4e367994ce16cd5c45422a0ef5a09e89c9f6734"
+  }
+}

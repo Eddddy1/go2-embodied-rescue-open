@@ -1,0 +1,694 @@
+{
+  "scope": "native original first-gap and supported second-strip continuation, fixed v14 higher-level command, actual 4-leg bounded DLS residual, native branch teacher train only; ideal map/pose, no full rescue claim",
+  "seeds": {
+    "train": [
+      15500,
+      15501,
+      15502,
+      15503,
+      15504,
+      15505,
+      15506,
+      15507,
+      15508,
+      15509,
+      15510,
+      15511,
+      15512,
+      15513,
+      15514,
+      15515
+    ],
+    "validation": [
+      15540,
+      15541,
+      15542,
+      15543,
+      15544,
+      15545,
+      15546,
+      15547
+    ],
+    "test": [
+      15560,
+      15561,
+      15562,
+      15563,
+      15564,
+      15565,
+      15566,
+      15567,
+      15568,
+      15569,
+      15570,
+      15571
+    ]
+  },
+  "modes": [
+    "zero",
+    "small_lift",
+    "lift_forward",
+    "single_foot",
+    "snag_retract"
+  ],
+  "window_controls": 10,
+  "train": {
+    "summary": {
+      "all": {
+        "n": 16,
+        "first_pass": 8,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 8,
+        "falls": 0,
+        "mean_final_x": 2.117981391677394,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 5,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 1583,
+        "strip_stalled_controls": 1358,
+        "nonzero_residual_controls": 498
+      },
+      "fixed": {
+        "n": 8,
+        "first_pass": 5,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.201994881571565,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 1434,
+        "strip_stalled_controls": 1316,
+        "nonzero_residual_controls": 463
+      },
+      "irregular": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.033967901783223,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 149,
+        "strip_stalled_controls": 42,
+        "nonzero_residual_controls": 35
+      },
+      "conditional": {
+        "n": 8,
+        "first_pass": 8,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.503404847637269,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 1583,
+        "strip_stalled_controls": 1358,
+        "nonzero_residual_controls": 498
+      }
+    },
+    "labels": 222,
+    "class_counts": [
+      168,
+      47,
+      6,
+      1,
+      0
+    ],
+    "updates": 1200,
+    "loss_curve": [
+      [
+        1,
+        1.5345488786697388
+      ],
+      [
+        101,
+        0.09001357853412628
+      ],
+      [
+        201,
+        0.017635008320212364
+      ],
+      [
+        301,
+        0.012617390602827072
+      ],
+      [
+        401,
+        0.004159578587859869
+      ],
+      [
+        501,
+        0.004838456865400076
+      ],
+      [
+        601,
+        0.0016042342176660895
+      ],
+      [
+        701,
+        0.0032622574362903833
+      ],
+      [
+        801,
+        0.0009894162649288774
+      ],
+      [
+        901,
+        0.001239960198290646
+      ],
+      [
+        1001,
+        0.0011619162978604436
+      ],
+      [
+        1101,
+        0.0014041963731870055
+      ],
+      [
+        1200,
+        0.001386720105074346
+      ]
+    ],
+    "branch_substeps": 110439,
+    "live_substeps": 90113,
+    "array_hashes": {
+      "seed": "51570c541303e03a4d552742be32a5190c67d965091c336609a2e659016a254d",
+      "window": "4d7231c1dbf731f102031386f4deb426b0d2edb90fe1d0ec688ff2d6a4d2419d",
+      "x": "55e2f3b0297e08067457f80321768cf7f5f06f5ac85fd2116daf54119e35bb86",
+      "action": "1d54dd9b8c36624ee35aa05f8b279a9a9b61cce435509d4d4720156252f0db16",
+      "scores": "54793f7f6eb519fa128e5fc856b89b823505379fee91591dccfde45e59c37ea4",
+      "qualities": "85df91f4d0950e0c51a3b0e1a2c3ff9f7382e299cd8ab723351cd5f56232ddd7"
+    }
+  },
+  "validation": {
+    "baseline": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.046321331067631,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 2
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 847,
+        "strip_stalled_controls": 667,
+        "nonzero_residual_controls": 0
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 2,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.2591440025970186,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 394,
+        "strip_stalled_controls": 261,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 1,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 1.8334986595382439,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 453,
+        "strip_stalled_controls": 406,
+        "nonzero_residual_controls": 0
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.463839727573728,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 2
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 847,
+        "strip_stalled_controls": 667,
+        "nonzero_residual_controls": 0
+      }
+    },
+    "heuristic": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.26775214616827,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 202,
+        "strip_stalled_controls": 73,
+        "nonzero_residual_controls": 304
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 2,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.5659781345204484,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 162,
+        "strip_stalled_controls": 71,
+        "nonzero_residual_controls": 182
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 1,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.9695261578160914,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 40,
+        "strip_stalled_controls": 2,
+        "nonzero_residual_controls": 122
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 3.0543219011754315,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 202,
+        "strip_stalled_controls": 73,
+        "nonzero_residual_controls": 304
+      }
+    },
+    "student": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.045441140507913,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 573,
+        "strip_stalled_controls": 416,
+        "nonzero_residual_controls": 468
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 2,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.258278415641692,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 168,
+        "strip_stalled_controls": 71,
+        "nonzero_residual_controls": 59
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 1,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 1.8326038653741341,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 405,
+        "strip_stalled_controls": 345,
+        "nonzero_residual_controls": 409
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.4614925527478135,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 573,
+        "strip_stalled_controls": 416,
+        "nonzero_residual_controls": 468
+      }
+    }
+  },
+  "validation_gate": true,
+  "test": {
+    "baseline": {
+      "all": {
+        "n": 12,
+        "first_pass": 5,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 7,
+        "falls": 0,
+        "mean_final_x": 1.8061639280405488,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 7,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 4
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1869,
+        "strip_stalled_controls": 1725,
+        "nonzero_residual_controls": 0
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.6534847238289838,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 3
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1376,
+        "strip_stalled_controls": 1314,
+        "nonzero_residual_controls": 0
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 2,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 1.9588431322521143,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 493,
+        "strip_stalled_controls": 411,
+        "nonzero_residual_controls": 0
+      },
+      "conditional": {
+        "n": 5,
+        "first_pass": 5,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.175647524911134,
+        "statuses": {
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 4
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1869,
+        "strip_stalled_controls": 1725,
+        "nonzero_residual_controls": 0
+      }
+    },
+    "heuristic": {
+      "all": {
+        "n": 12,
+        "first_pass": 5,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 9,
+        "falls": 0,
+        "mean_final_x": 2.084895513506441,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 7,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 590,
+        "strip_stalled_controls": 411,
+        "nonzero_residual_controls": 373
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.0529963711101082,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 2,
+        "strip_window_controls": 524,
+        "strip_stalled_controls": 411,
+        "nonzero_residual_controls": 329
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 2,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.116794655902774,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_CONTACT": 1
+        },
+        "strip_rear_clear": 1,
+        "strip_window_controls": 66,
+        "strip_stalled_controls": 0,
+        "nonzero_residual_controls": 44
+      },
+      "conditional": {
+        "n": 5,
+        "first_pass": 5,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.8446033300292757,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 2
+        },
+        "strip_rear_clear": 3,
+        "strip_window_controls": 590,
+        "strip_stalled_controls": 411,
+        "nonzero_residual_controls": 373
+      }
+    },
+    "student": {
+      "all": {
+        "n": 12,
+        "first_pass": 5,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 7,
+        "falls": 0,
+        "mean_final_x": 1.8112230302638619,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 7,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 4
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1868,
+        "strip_stalled_controls": 1699,
+        "nonzero_residual_controls": 249
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.6529267828921768,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 3
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1375,
+        "strip_stalled_controls": 1311,
+        "nonzero_residual_controls": 20
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 2,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 1.9695192776355475,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 493,
+        "strip_stalled_controls": 388,
+        "nonzero_residual_controls": 229
+      },
+      "conditional": {
+        "n": 5,
+        "first_pass": 5,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.187789370247086,
+        "statuses": {
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 4
+        },
+        "strip_rear_clear": 0,
+        "strip_window_controls": 1868,
+        "strip_stalled_controls": 1699,
+        "nonzero_residual_controls": 249
+      }
+    }
+  },
+  "test_gate": false,
+  "student_gate": false,
+  "route_promotion": false
+}

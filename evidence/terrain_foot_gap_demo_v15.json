@@ -1,0 +1,12 @@
+{
+  "scope": "exact selected continuous native normal reset first-gap success; not full route",
+  "seed": 16043,
+  "split": "validation",
+  "native_substeps": 4150,
+  "post_handoff_substeps": 2550,
+  "peak_body_edge_m": 0.7688745003870697,
+  "peak_obstacle_force_N": 0.0,
+  "fps": 25,
+  "duration_s": 9.28,
+  "exact_receipt": true
+}
