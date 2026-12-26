@@ -193,3 +193,6 @@ python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 
 ### v0.22 — 连续原生步态参考（独立实验）
 参考 MimicNow 的可靠域思想，基于 v19 生成连续六步物理轨迹，步间不重置。两种方法独立测试均为 11/16，原狭窄碎石场景未满足物理准备条件，不升级。[实验报告](docs/V22_RESULTS.md) · [真实仿真回放](evidence/mimic_sequence_v22/continuous_pad_demo.mp4)。
+
+### v0.23 — 失败状态缓存与纠错学习（独立实验）
+两轮真实闭环纠错学习、160 次原生状态分支；Thompson 安全纠错接受 76/80，均匀采样 61/80；独立测试风险 9/16 对 16/16，均 0/16 严格成功，不升级。[实验报告](docs/V23_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_FAILURE_CACHE_V23.md)。

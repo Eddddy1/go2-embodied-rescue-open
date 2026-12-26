@@ -126,3 +126,6 @@ artifacts/
 # v0.22 generated native continuous reference sequences only.
 !evidence/mimic_sequence_v22/reference/*.npz
 !evidence/mimic_sequence_v22/continuous_pad_demo.mp4
+
+# v0.23 simulated numerical domain table.
+!evidence/terrain_failure_cache_data_v23/domains.npz

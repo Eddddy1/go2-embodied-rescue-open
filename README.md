@@ -240,3 +240,6 @@ Project-owned code, layouts, documentation and evaluation outputs: [Apache-2.0](
 
 ### v0.22 — continuous native motion references (experimental)
 MimicNow-inspired geometry projection and six consecutive physical steps, no resets between steps. Both variants completed 11/16 held-out attempts; the original narrow rubble placement never reached physical readiness. No promotion. [Results](docs/V22_RESULTS.md) · [Actual held-out pad replay](evidence/mimic_sequence_v22/continuous_pad_demo.mp4).
+
+### v0.23 — carried failure-state correction (experimental)
+Two actual closed-loop corrective learning rounds, 160 exact native-state branches; Thompson sampling yields 76/80 safe corrections versus uniform 61/80. Locked test risks 9/16 vs 16/16, strict success 0/16 in both, no promotion. [Results](docs/V23_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_FAILURE_CACHE_V23.md).
