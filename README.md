@@ -297,3 +297,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.41 — measured contact-history / action-conditioned risk ranker (experimental)
 92 native parent courses, 3,267 actual branch plans, 966,877 physics steps. Two 1,600-update models use measured history and action sequences, with auxiliary future support/contact/tracking predictions versus matched direct-risk ablation. Test mixed-risk safe choices contact5/5, direct3/5, v38 4/5, frozen v31 5/5; contact risk recall .421 versus v31 .526; validation's only mixed group defeats all models. Trivial contact persistence remains competitive. No qualification or online use. [Model card and results](docs/MODEL_CARD_TERRAIN_CONTACT_RANKER_V41.md).
+
+### v0.42 — second-stage bounded joint tracking lead (experimental)
+99 native routes, 571,598 physics steps; same v32 prefix and v37 second/goal recovery. Test full goal control5/20, stall-lead4/20, near-lead2/20; low-friction2/8,2/8,0/8. Modest nominal tracking RMS decrease does not translate to route robustness. One numeric-valid mass-high paired case reaches goal with 77 real lead controls; both alternatives regress overall. No promotion. [Report](docs/V42_RESULTS.md) · [Actual selected common-valid paired success](evidence/tracking_lead_v42/active_tracking_valid_pair.mp4).

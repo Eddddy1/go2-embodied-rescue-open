@@ -174,3 +174,7 @@ artifacts/
 
 # v0.40 native generated replay.
 !evidence/contact_release_v40/train_step_course_timeout_demo.mp4
+
+# v0.42 actual selected native simulation replays.
+!evidence/tracking_lead_v42/active_tracking_success.mp4
+!evidence/tracking_lead_v42/active_tracking_valid_pair.mp4

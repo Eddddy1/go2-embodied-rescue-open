@@ -1,0 +1,47 @@
+{
+  "seed": 42440,
+  "domain": "mass_high",
+  "arm": "near_lead",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 9130,
+  "duration_s": 19.259999999999998,
+  "goal_distance_m": 0.046997365928741014,
+  "final_xy": [
+    3.579694927806424,
+    0.04238462513050756
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7624911716039816,
+  "goal_stable_controls": 15,
+  "tracking_lead": {
+    "controls": 221,
+    "eligible": 78,
+    "active": 77,
+    "tracking_rmse_rad": 0.26629625503998944,
+    "active_tracking_rmse_rad": 0.2439537434551073,
+    "correction_mean_abs_rad": 0.011754701101851001,
+    "correction_max_abs_rad": 0.03500000000000003
+  },
+  "second_controller": {
+    "profile": "recovery",
+    "controls": 221,
+    "terminal_controls": 21,
+    "terminal_before_rear": 0,
+    "margin_controls": 0,
+    "slowed_controls": 0,
+    "stall_starts": 0,
+    "stall_controls": 0,
+    "stall_aborts": 0,
+    "stall_completed": 0,
+    "stall_events": [],
+    "recover_starts": 0,
+    "recover_reverse_controls": 0,
+    "recover_retry_controls": 0,
+    "recover_aborts": 0,
+    "recover_completed": 0,
+    "recover_events": []
+  },
+  "scope": "selected native heldout simulation; no hardware, victim-search or broad success claim"
+}

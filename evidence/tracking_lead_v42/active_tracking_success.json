@@ -1,0 +1,62 @@
+{
+  "seed": 42421,
+  "domain": "low_friction",
+  "arm": "stall_lead",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 9880,
+  "duration_s": 20.759999999999998,
+  "goal_distance_m": 0.15360418430724565,
+  "final_xy": [
+    3.59206962184481,
+    -0.15339933030821867
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7122527147058129,
+  "goal_stable_controls": 15,
+  "tracking_lead": {
+    "controls": 388,
+    "eligible": 62,
+    "active": 25,
+    "tracking_rmse_rad": 0.25973042248905537,
+    "active_tracking_rmse_rad": 0.24852400882465028,
+    "correction_mean_abs_rad": 0.006795602203036841,
+    "correction_max_abs_rad": 0.03500000000000003
+  },
+  "second_controller": {
+    "profile": "recovery",
+    "controls": 388,
+    "terminal_controls": 22,
+    "terminal_before_rear": 0,
+    "margin_controls": 5,
+    "slowed_controls": 0,
+    "stall_starts": 0,
+    "stall_controls": 0,
+    "stall_aborts": 0,
+    "stall_completed": 0,
+    "stall_events": [],
+    "recover_starts": 2,
+    "recover_reverse_controls": 23,
+    "recover_retry_controls": 30,
+    "recover_aborts": 1,
+    "recover_completed": 1,
+    "recover_events": [
+      {
+        "x": 2.1784560837495976,
+        "time": 10.280000000000102,
+        "margin": 0.04939656177680521,
+        "loaded": 2,
+        "nonfoot": 48.028281871671645
+      },
+      {
+        "x": 2.126736094944797,
+        "time": 11.14000000000039,
+        "margin": 0.0350955404037758,
+        "loaded": 3,
+        "nonfoot": 15.121732279968443
+      }
+    ]
+  },
+  "scope": "selected native heldout simulation; no hardware, victim-search or broad success claim"
+}
