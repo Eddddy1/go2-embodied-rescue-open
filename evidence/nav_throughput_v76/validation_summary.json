@@ -1,0 +1,245 @@
+{
+  "config": {
+    "fast_vx_m_s": 0.55,
+    "extra_segment_m": 0.55,
+    "extra_live_margin_m": 0.6,
+    "max_heading_rad": 0.15,
+    "goal_min_m": 0.65,
+    "base": {
+      "stall_ticks": 10,
+      "stall_displacement_m": 0.035,
+      "reselect_cooldown_ticks": 10,
+      "target_diff_m": 0.12,
+      "target_min_m": 0.25,
+      "alignment_min_rad": 0.055,
+      "turn_clearance_m": 0.6,
+      "max_align_ticks": 8,
+      "base": {
+        "hard_radius_m": 0.55,
+        "soft_radius_m": 1.0,
+        "soft_weight": 4.0,
+        "soft_decay_m": 0.16,
+        "live_guard_m": 0.48,
+        "tracker": {
+          "lookahead_m": 0.8,
+          "minimum_clearance_m": 0.48,
+          "advance_check_m": 0.42,
+          "heading_rad": 0.3,
+          "forward_m_s": 0.48,
+          "turn_rad_s": 0.8,
+          "waypoint_reach_m": 0.16
+        }
+      }
+    }
+  },
+  "seeds": [
+    77000,
+    77001,
+    77002,
+    77003,
+    77004,
+    77005,
+    77006,
+    77007
+  ],
+  "results": {
+    "heuristic": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 2,
+        "OUT_OF_BOUNDS": 2
+      },
+      "success": 4,
+      "unsafe": 2,
+      "native_steps": 86260,
+      "numeric_valid": 8,
+      "mean_travel_m": 3.9645,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "mean_remaining_goal_m": 1.67325,
+      "speed_counts": {},
+      "interventions": {},
+      "executed_forward": {},
+      "fast_travel_m": 0.0,
+      "ordinary_travel_m": 0.0,
+      "actual_upgraded_routes": 0
+    },
+    "gru": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "OBSTACLE_CONTACT": 3
+      },
+      "success": 5,
+      "unsafe": 3,
+      "native_steps": 58940,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.3393749999999995,
+      "goals_by_family": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "mean_remaining_goal_m": 1.1755,
+      "speed_counts": {},
+      "interventions": {},
+      "executed_forward": {},
+      "fast_travel_m": 0.0,
+      "ordinary_travel_m": 0.0,
+      "actual_upgraded_routes": 0
+    },
+    "memory_cost": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "TIMEOUT": 3
+      },
+      "success": 5,
+      "unsafe": 0,
+      "native_steps": 127010,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.225375,
+      "goals_by_family": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "mean_remaining_goal_m": 1.6287500000000001,
+      "speed_counts": {
+        "heading": 238,
+        "near_target_or_goal": 730,
+        "eligible": 130,
+        "extra_live": 4
+      },
+      "interventions": {
+        "target_ray_clear": 319,
+        "target_ray_clear_turn_safe": 319
+      },
+      "executed_forward": {
+        "0.48": 1102
+      },
+      "fast_travel_m": 0.0,
+      "ordinary_travel_m": 29.790122166946386,
+      "actual_upgraded_routes": 0
+    },
+    "align": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "TIMEOUT": 3
+      },
+      "success": 5,
+      "unsafe": 0,
+      "native_steps": 127010,
+      "numeric_valid": 8,
+      "mean_travel_m": 5.169125,
+      "goals_by_family": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "mean_remaining_goal_m": 1.1912500000000001,
+      "speed_counts": {
+        "heading": 272,
+        "near_target_or_goal": 908,
+        "eligible": 178,
+        "extra_live": 4
+      },
+      "interventions": {
+        "target_ray_clear": 4,
+        "target_ray_clear_turn_safe": 4,
+        "align_turn": 4
+      },
+      "executed_forward": {
+        "0.48": 1362
+      },
+      "fast_travel_m": 0.0,
+      "ordinary_travel_m": 36.681326839922,
+      "actual_upgraded_routes": 0
+    },
+    "speed": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "TIMEOUT": 3
+      },
+      "success": 5,
+      "unsafe": 0,
+      "native_steps": 126210,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.229125,
+      "goals_by_family": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "mean_remaining_goal_m": 1.6292499999999999,
+      "speed_counts": {
+        "heading": 228,
+        "near_target_or_goal": 730,
+        "eligible": 121,
+        "upgraded": 121,
+        "extra_live": 5
+      },
+      "interventions": {
+        "target_ray_clear": 319,
+        "target_ray_clear_turn_safe": 319
+      },
+      "executed_forward": {
+        "0.48": 963,
+        "0.55": 121
+      },
+      "fast_travel_m": 3.8206416547270465,
+      "ordinary_travel_m": 25.97233842498627,
+      "actual_upgraded_routes": 5
+    },
+    "align_speed": {
+      "n": 8,
+      "status": {
+        "REACHED": 6,
+        "TIMEOUT": 2
+      },
+      "success": 6,
+      "unsafe": 0,
+      "native_steps": 125520,
+      "numeric_valid": 8,
+      "mean_travel_m": 5.1765,
+      "goals_by_family": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "mean_remaining_goal_m": 1.1835,
+      "speed_counts": {
+        "heading": 262,
+        "near_target_or_goal": 916,
+        "eligible": 157,
+        "upgraded": 157,
+        "extra_live": 6
+      },
+      "interventions": {
+        "target_ray_clear": 4,
+        "target_ray_clear_turn_safe": 4,
+        "align_turn": 4
+      },
+      "executed_forward": {
+        "0.48": 1184,
+        "0.55": 157
+      },
+      "fast_travel_m": 4.878418604708791,
+      "ordinary_travel_m": 31.92753162657428,
+      "actual_upgraded_routes": 6
+    }
+  },
+  "promoted": false
+}
