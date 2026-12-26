@@ -1,0 +1,301 @@
+{
+  "config": {
+    "old_cap_m": 3.85,
+    "new_cap_m": 3.68,
+    "sentinel_m": 4.0,
+    "map_far_proxy_m": 0.2,
+    "sample_every": 20,
+    "unchanged_guard_m": 0.48,
+    "unchanged_map_radius_m": 0.55
+  },
+  "domains": {
+    "nominal": [
+      0.025,
+      0.025
+    ],
+    "extreme": [
+      0.08,
+      0.2
+    ]
+  },
+  "seeds": [
+    82000,
+    82001,
+    82002,
+    82003,
+    82004,
+    82005,
+    82006,
+    82007
+  ],
+  "results": {
+    "nominal": {
+      "frozen": {
+        "n": 8,
+        "success": 5,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 5,
+          "TIMEOUT": 3
+        },
+        "native_steps": 125650,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.969625000000001,
+        "goals_by_family": {
+          "L": 2,
+          "U": 1,
+          "compact": 2,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 181080,
+          "sentinel": 134374,
+          "dropped": 4506,
+          "true_hit": 46706,
+          "true_near_hit": 46564,
+          "sentinel_old_hit": 0,
+          "sentinel_new_hit": 0,
+          "true_old_hit": 45523,
+          "true_new_hit": 45523,
+          "near_old_hit": 45385,
+          "near_new_hit": 45385
+        },
+        "executed": {
+          "turn": 568,
+          "translate": 1264,
+          "no_path": 664,
+          "blocked": 1,
+          "no_target": 5,
+          "align_turn": 13
+        },
+        "map_geometry": {
+          "cell_samples": 10452,
+          "far_proxy_cell_samples": 0
+        }
+      },
+      "censor": {
+        "n": 8,
+        "success": 5,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 5,
+          "TIMEOUT": 3
+        },
+        "native_steps": 125650,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.969625000000001,
+        "goals_by_family": {
+          "L": 2,
+          "U": 1,
+          "compact": 2,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 181080,
+          "sentinel": 134374,
+          "dropped": 4506,
+          "true_hit": 46706,
+          "true_near_hit": 46564,
+          "sentinel_old_hit": 0,
+          "sentinel_new_hit": 0,
+          "true_old_hit": 45523,
+          "true_new_hit": 45523,
+          "near_old_hit": 45385,
+          "near_new_hit": 45385
+        },
+        "executed": {
+          "turn": 568,
+          "translate": 1264,
+          "no_path": 664,
+          "blocked": 1,
+          "no_target": 5,
+          "align_turn": 13
+        },
+        "map_geometry": {
+          "cell_samples": 10452,
+          "far_proxy_cell_samples": 0
+        }
+      },
+      "censor_unknown": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 126220,
+        "numeric_valid": 8,
+        "mean_travel_m": 5.010625,
+        "goals_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 181872,
+          "sentinel": 134543,
+          "dropped": 4525,
+          "true_hit": 47329,
+          "true_near_hit": 47188,
+          "sentinel_old_hit": 0,
+          "sentinel_new_hit": 0,
+          "true_old_hit": 46133,
+          "true_new_hit": 46133,
+          "near_old_hit": 45994,
+          "near_new_hit": 45994
+        },
+        "executed": {
+          "turn": 551,
+          "translate": 1279,
+          "blocked": 5,
+          "align_turn": 27,
+          "no_path": 664
+        },
+        "map_geometry": {
+          "cell_samples": 10745,
+          "far_proxy_cell_samples": 0
+        }
+      }
+    },
+    "extreme": {
+      "frozen": {
+        "n": 8,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 6,
+          "REACHED": 2
+        },
+        "native_steps": 141670,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.0873749999999998,
+        "goals_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 204048,
+          "sentinel": 152584,
+          "dropped": 40775,
+          "true_hit": 51464,
+          "true_near_hit": 51259,
+          "sentinel_old_hit": 3740,
+          "sentinel_new_hit": 5,
+          "true_old_hit": 41092,
+          "true_new_hit": 41092,
+          "near_old_hit": 40923,
+          "near_new_hit": 40923
+        },
+        "executed": {
+          "turn": 518,
+          "translate": 748,
+          "no_path": 1544,
+          "no_target": 5,
+          "blocked": 6,
+          "align_turn": 13
+        },
+        "map_geometry": {
+          "cell_samples": 17582,
+          "far_proxy_cell_samples": 2076
+        }
+      },
+      "censor": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 127590,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.75225,
+        "goals_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 183816,
+          "sentinel": 135338,
+          "dropped": 36676,
+          "true_hit": 48478,
+          "true_near_hit": 48275,
+          "sentinel_old_hit": 3335,
+          "sentinel_new_hit": 3,
+          "true_old_hit": 38756,
+          "true_new_hit": 38756,
+          "near_old_hit": 38588,
+          "near_new_hit": 38588
+        },
+        "executed": {
+          "turn": 584,
+          "translate": 1200,
+          "no_target": 5,
+          "blocked": 7,
+          "align_turn": 13,
+          "no_path": 744
+        },
+        "map_geometry": {
+          "cell_samples": 15347,
+          "far_proxy_cell_samples": 9
+        }
+      },
+      "censor_unknown": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 128550,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.44775,
+        "goals_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "offline_clearance_feasible": 6,
+        "rays": {
+          "rays": 185184,
+          "sentinel": 135091,
+          "dropped": 36996,
+          "true_hit": 50093,
+          "true_near_hit": 49922,
+          "sentinel_old_hit": 3329,
+          "sentinel_new_hit": 3,
+          "true_old_hit": 40055,
+          "true_new_hit": 40055,
+          "near_old_hit": 39926,
+          "near_new_hit": 39926
+        },
+        "executed": {
+          "turn": 660,
+          "translate": 1104,
+          "blocked": 10,
+          "align_turn": 45,
+          "no_target": 9,
+          "no_path": 744
+        },
+        "map_geometry": {
+          "cell_samples": 15872,
+          "far_proxy_cell_samples": 12
+        }
+      }
+    }
+  },
+  "promoted": false
+}

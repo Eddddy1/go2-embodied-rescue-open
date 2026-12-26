@@ -310,7 +310,7 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None,range_observer=None):
     native_steps=0;numeric_valid=True
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
     p0=np.array([0.,0.] if start_xy is None else start_xy,dtype=float)+rng.uniform(-start_offset_m,start_offset_m,2)
@@ -344,9 +344,14 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
             vel=np.r_[d.qvel[3:6],R.T@d.qvel[:3]]
             if t%5==0:
                 scan=raycast(m,d,base)
+                if range_observer is not None:clean_scan=scan.copy();drop_mask=np.zeros(72,dtype=bool)
                 if range_noise_m or range_dropout:
                     scan=np.clip(scan+rng.normal(0.,range_noise_m,72),.01,4.)
-                    scan[rng.random(72)<range_dropout]=4.
+                    drop_mask=rng.random(72)<range_dropout
+                    scan[drop_mask]=4.
+                if range_observer is not None:
+                    # Offline receipt only; independent copies, never passed to policy.
+                    range_observer(clean_scan,scan.copy(),drop_mask.copy(),odom_pos.copy(),float(odom_yaw))
                 distance=float(np.linalg.norm(goal-odom_pos))
                 goal_angle=wrap(math.atan2(*(goal-odom_pos)[::-1])-odom_yaw)
                 if method in ("continuous_teacher","continuous_raw","continuous_mix"):
