@@ -116,3 +116,6 @@ artifacts/
 # v0.19 native Cartesian step labels and actual selected pad replay.
 !evidence/terrain_cartesian_step_labels_v19.npz
 !evidence/terrain_cartesian_step_demo_v19.mp4
+
+# v0.20 generated numerical teacher labels, raw source hash indexed.
+!evidence/terrain_direct_distill_labels_v20_*.npz

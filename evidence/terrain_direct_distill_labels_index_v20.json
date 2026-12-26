@@ -1,0 +1,50 @@
+{
+  "terrain_direct_distill_labels_v20_0.npz": {
+    "rows": 702,
+    "seeds": [
+      204000,
+      204001,
+      204002,
+      204003,
+      204004
+    ],
+    "bytes": 196506,
+    "sha256": "2687251bf0402c70a7bcb565e5d9a0b18a985820318769b316c1d96ffb80cdb8"
+  },
+  "terrain_direct_distill_labels_v20_1.npz": {
+    "rows": 680,
+    "seeds": [
+      204005,
+      204006,
+      204007,
+      204008,
+      204009
+    ],
+    "bytes": 190454,
+    "sha256": "7eb68c556c7569526af009bb999656045d0501da3858f68b43522a0b5da78f82"
+  },
+  "terrain_direct_distill_labels_v20_2.npz": {
+    "rows": 702,
+    "seeds": [
+      204010,
+      204011,
+      204012,
+      204013,
+      204014
+    ],
+    "bytes": 196395,
+    "sha256": "c493ce9808a7c7b6a0f97e8f27435472cc12e805f25b57dc07312647ac72c27c"
+  },
+  "terrain_direct_distill_labels_v20_3.npz": {
+    "rows": 719,
+    "seeds": [
+      204015,
+      204016,
+      204017,
+      204018,
+      204019
+    ],
+    "bytes": 201783,
+    "sha256": "b428160f3b83516df10aa6494bee15e97f416e9d2debad7e32662975b258e36d"
+  }
+}

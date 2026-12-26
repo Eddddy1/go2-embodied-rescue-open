@@ -1,0 +1,38 @@
+{
+  "raw_sha256": "8aa3b35901e4850cf2dfd29e44b9a4c98fc99f7d485df3ce15906f733b3f9f86",
+  "top_level_keys": [
+    "scope",
+    "seeds",
+    "BC",
+    "stages",
+    "curve",
+    "episodes",
+    "prefix_failures",
+    "steps",
+    "selected",
+    "validation",
+    "test",
+    "qualified",
+    "route_promotion"
+  ],
+  "parts": [
+    {
+      "part": "training",
+      "file": "terrain_direct_distill_v20_training.json.xz",
+      "sha256": "b9bc1903e0d9bdd8b509e9ac3a0f449e3192caa46931fdcbd1e3da99b091fe34",
+      "bytes": 21860
+    },
+    {
+      "part": "validation",
+      "file": "terrain_direct_distill_v20_validation.json.xz",
+      "sha256": "ece54dab992d2ba785d088dc2844c1d27720bc18ea40535c9627bb6bee9b97e3",
+      "bytes": 307128
+    },
+    {
+      "part": "test",
+      "file": "terrain_direct_distill_v20_test.json.xz",
+      "sha256": "53f4aa99a7791936b5d857c4e878fcc9a95fb6e9c3e3d501fd0cd9f6562499c8",
+      "bytes": 471304
+    }
+  ]
+}

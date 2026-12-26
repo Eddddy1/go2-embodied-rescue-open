@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.20 — direct low-layer curriculum (experimental)
+
+- Two independent direct joint-target PPO attempts, 18,432 actual native transitions; teacher-initialized branch additionally 2,803 actual labels and 1,800 BC updates.
+- Both stopped at flat progression gate. Flat teacher12/12, BC/PPO0/12 all fall; PPO mean progress .196→.487m versus BC, not locomotion success. 300 heldout arms audited, no promotion.
+- [Full report](docs/V20_RESULTS.md).
+
 ## v0.19 — verified isolated Cartesian footstep (experimental)
 
 - 16 native train states, 64 actual successful profile branches, 102,960 physics substeps, 450 supervised updates (all labels profile1).
