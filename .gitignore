@@ -165,3 +165,6 @@ artifacts/
 
 # v0.36 exact selected native sim replay only.
 !evidence/low_friction_reserve_v36/active_inward_slip_demo.mp4
+
+# v0.37 actual selected failure replay, simulation only.
+!evidence/second_handoff_v37/recovery_timeout_demo.mp4

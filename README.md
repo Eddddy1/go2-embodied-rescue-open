@@ -282,3 +282,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.36 — conditional clearance reserve and slip-aware full-course evaluation (experimental)
 338 native attempts, 1,707,519 2-ms physics substeps including pilot and supplemental frozen selector. Locked low-friction goals baseline 2/12, v32 0/12, reserve 1/12, slip 2/12, frozen v35 0/12. Analytic variants reduce some exits but increase falls; frozen v35 has no active-profile test goal. No promotion. [Results](docs/V36_RESULTS.md) · [Selected actual simulation success](evidence/low_friction_reserve_v36/active_inward_slip_demo.mp4).
+
+### v0.37 — measured second-obstacle handoff and recovery (experimental)
+240 matched normal-origin courses, 1,294,629 native physics steps. Locked first/goal v32 8/24 and 2/24; terminal and recovery tie, adaptive 1 goal. Six real reverse/retry attempts on three test routes all end in second-stage timeout; no policy promotion. [Results](docs/V37_RESULTS.md) · [Actual recovery failure replay](evidence/second_handoff_v37/recovery_timeout_demo.mp4).
