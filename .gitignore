@@ -153,3 +153,7 @@ artifacts/
 !evidence/success_selector_v32/labels_*.npz
 !evidence/success_selector_v32/reference/*.npz
 !evidence/success_selector_v32/active_first_pass_demo.mp4
+
+# v0.33 exact successful native selector replays only.
+!assets/terrain_success_selector_mass_v33.mp4
+!assets/terrain_success_selector_combined_v33.mp4

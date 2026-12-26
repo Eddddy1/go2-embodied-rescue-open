@@ -1,0 +1,21 @@
+{
+  "seed": 33440,
+  "domain": "mass_high",
+  "arm": "learned_v32_lower",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 8170,
+  "duration_s": 17.34,
+  "goal_distance_m": 0.0832634959664895,
+  "final_xy": [
+    3.573354736468997,
+    0.07888497760616411
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7223873216697023,
+  "goal_stable_controls": 15,
+  "learned_controls": 50,
+  "capture_controller": null,
+  "scope": "selected actual heldout simulation replay; not hardware or victim detection; no promotion"
+}
