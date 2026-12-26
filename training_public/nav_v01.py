@@ -310,7 +310,8 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None):
+    native_steps=0;numeric_valid=True
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
     p0=np.array([0.,0.] if start_xy is None else start_xy,dtype=float)+rng.uniform(-start_offset_m,start_offset_m,2)
     yaw0=float((0. if start_yaw is None else start_yaw)+rng.uniform(-initial_yaw_range,initial_yaw_range))
@@ -391,6 +392,11 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                 if range_command_guard is not None:
                     cmd,intervened=range_command_guard(scan,cmd,goal_angle,distance,vel)
                     n_masks+=int(intervened)
+                if navigation_override is not None:
+                    replacement=np.asarray(navigation_override(scan.copy(),odom_pos.copy(),float(odom_yaw),goal.copy(),cmd.copy()),dtype=float)
+                    if replacement.shape!=(3,) or not np.isfinite(replacement).all():
+                        raise ValueError("invalid navigation override")
+                    cmd=replacement
             applied=cmd*min(1.,t/25)
             if terrain_command_adapter is not None:
                 if terrain_policy is None:raise ValueError('adapter requires terrain policy')
@@ -412,7 +418,8 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                 if terrain_policy is not None:
                     effort=rough_cfg["actuator_effort_limit_Nm"];limit=rough_cfg["actuator_velocity_limit_rad_s"]
                     u=np.clip(u,np.clip(-effort*(1+v/limit),-effort,0.),np.clip(effort*(1-v/limit),0.,effort))
-                d.ctrl[aids]=np.clip(u,m.actuator_ctrlrange[aids,0],m.actuator_ctrlrange[aids,1]);mujoco.mj_step(m,d)
+                d.ctrl[aids]=np.clip(u,m.actuator_ctrlrange[aids,0],m.actuator_ctrlrange[aids,1]);mujoco.mj_step(m,d);native_steps+=1
+                if physics_receipt is not None:numeric_valid &= bool(np.isfinite(d.qpos).all() and np.isfinite(d.qvel).all())
                 if any(c.geom1 in obs_ids or c.geom2 in obs_ids for c in d.contact[:d.ncon]):contact=True
             # integrate simulated body velocity and yaw gyroscope, not qpos XY
             c,s=math.cos(odom_yaw),math.sin(odom_yaw)
@@ -424,6 +431,8 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
     finally:
         if renderer is not None:renderer.close()
         if writer is not None:writer.stdin.close();assert writer.wait()==0
+    if physics_receipt is not None:
+        physics_receipt.update(native_steps=native_steps,numeric_valid=numeric_valid,warnings=[int(w.number) for w in d.warning],dt_s=float(m.opt.timestep))
     return {"layout":name,"seed":seed,"method":method,"status":status,"success":status=="REACHED","duration_s":round(float(d.time),3),"goal_error_m":round(float(np.linalg.norm(goal-d.qpos[:2])),3),"travel_m":round(travel,3),"odometry_xy_error_m":round(float(np.linalg.norm(odom_pos-d.qpos[:2])),3),"guard_halt_decisions":n_masks,"detour_side_decisions":int(guidance.decisions),"obstacle_contact":contact}
 
 def evaluate(output,weights,cache,scenes,seeds,methods,video):

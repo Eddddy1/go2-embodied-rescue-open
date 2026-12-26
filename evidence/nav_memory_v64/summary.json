@@ -1,0 +1,192 @@
+{
+  "config": {
+    "resolution_m": 0.1,
+    "inflation_m": 0.43,
+    "unknown_cost": 2.0,
+    "lookahead_m": 0.45,
+    "replan_every": 4,
+    "hit_threshold": 2,
+    "velocity_max": 0.48,
+    "heading_turn_rad": 0.7,
+    "noise_m": 0.025,
+    "dropout": 0.025
+  },
+  "groups": {
+    "development": [
+      64000,
+      64001,
+      64002,
+      64003,
+      64004,
+      64005,
+      64006,
+      64007
+    ],
+    "validation": [
+      65000,
+      65001,
+      65002,
+      65003,
+      65004,
+      65005,
+      65006,
+      65007
+    ],
+    "test": [
+      66000,
+      66001,
+      66002,
+      66003,
+      66004,
+      66005,
+      66006,
+      66007,
+      66008,
+      66009,
+      66010,
+      66011,
+      66012,
+      66013,
+      66014,
+      66015
+    ]
+  },
+  "results": {
+    "development": {
+      "heuristic": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 2,
+          "OUT_OF_BOUNDS": 2
+        },
+        "success": 4,
+        "unsafe": 2,
+        "native_steps": 94890,
+        "numeric_valid": 8
+      },
+      "gru": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "OBSTACLE_CONTACT": 4
+        },
+        "success": 4,
+        "unsafe": 4,
+        "native_steps": 54060,
+        "numeric_valid": 8
+      },
+      "scan_grid": {
+        "n": 8,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 152000,
+        "numeric_valid": 8
+      },
+      "memory_grid": {
+        "n": 8,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 152000,
+        "numeric_valid": 8
+      }
+    },
+    "validation": {
+      "heuristic": {
+        "n": 8,
+        "status": {
+          "REACHED": 5,
+          "TIMEOUT": 2,
+          "OUT_OF_BOUNDS": 1
+        },
+        "success": 5,
+        "unsafe": 1,
+        "native_steps": 89580,
+        "numeric_valid": 8
+      },
+      "gru": {
+        "n": 8,
+        "status": {
+          "REACHED": 5,
+          "OBSTACLE_CONTACT": 3
+        },
+        "success": 5,
+        "unsafe": 3,
+        "native_steps": 58000,
+        "numeric_valid": 8
+      },
+      "scan_grid": {
+        "n": 8,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 152000,
+        "numeric_valid": 8
+      },
+      "memory_grid": {
+        "n": 8,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 152000,
+        "numeric_valid": 8
+      }
+    },
+    "test": {
+      "heuristic": {
+        "n": 16,
+        "status": {
+          "REACHED": 8,
+          "TIMEOUT": 5,
+          "OUT_OF_BOUNDS": 3
+        },
+        "success": 8,
+        "unsafe": 3,
+        "native_steps": 183390,
+        "numeric_valid": 16
+      },
+      "gru": {
+        "n": 16,
+        "status": {
+          "REACHED": 10,
+          "OBSTACLE_CONTACT": 6
+        },
+        "success": 10,
+        "unsafe": 6,
+        "native_steps": 114780,
+        "numeric_valid": 16
+      },
+      "scan_grid": {
+        "n": 16,
+        "status": {
+          "TIMEOUT": 16
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 304000,
+        "numeric_valid": 16
+      },
+      "memory_grid": {
+        "n": 16,
+        "status": {
+          "TIMEOUT": 16
+        },
+        "success": 0,
+        "unsafe": 0,
+        "native_steps": 304000,
+        "numeric_valid": 16
+      }
+    }
+  },
+  "promoted": false
+}
