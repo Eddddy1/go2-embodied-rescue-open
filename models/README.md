@@ -114,3 +114,6 @@ The qualified isolated terminal recenter controller is a **deterministic composi
 ## v0.12 candidates
 - [terrain_arrival_student_v12.npz](terrain_arrival_student_v12.npz) — imitation command selector, 1,500 updates, strict gates failed; restricted predictive teacher (uses frozen v11 response model) passed isolated gates. [Card](../docs/TERRAIN_ARRIVAL_V12.md).
 - [Short selected/BC/DAgger](terrain_learned_contact_brake_v12.npz) and [long selected/BC/DAgger](terrain_learned_contact_long_v12.npz) — 57D native contact brake action classifiers; separate checkpoints and action configs, both strict peak gates fail. [Short card](../docs/terrain_learned_contact_brake_v12_model_card.md), [long card](../docs/terrain_learned_contact_long_v12_model_card.md).
+
+## v0.13 candidates
+[terrain_second_gap_student_v13.npz](terrain_second_gap_student_v13.npz): bounded command-class learner, 480 labels and 1,000 updates; no second-gap success. [Card](../docs/TERRAIN_SECOND_GAP_V13.md). [terrain_trigger_support_v13.npz](terrain_trigger_support_v13.npz): initial trigger-time mode classifier, 48 train-only labels/450 updates; trigger-origin test improves, validation fails. [Card](../docs/terrain_trigger_support_v13.md). Neither is promoted.

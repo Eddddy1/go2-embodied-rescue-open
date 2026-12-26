@@ -74,3 +74,8 @@ Fresh generated dynamic-fall capture groups under [evidence/dynamic_fall_v08_dat
 - [Arrival train](arrival_v12/train.npz): 533 actual native model-teacher visited-state commands, 48 simulated episodes, train-only.
 - [Short contact label arrays](../evidence/terrain_learned_contact_labels_v12.npz) and [long](../evidence/terrain_learned_contact_long_labels_v12.npz): 278 and 279 57D labels, all actual matched branch outcomes; BC and on-policy DAgger, not PPO.
 - [Six compact native fall groups](../evidence/dynamic_fall_v12_data): 116 fresh attempts, 110 eligible, separate training, aggregation, validation and heldouts. No private data or original external raw tensors.
+
+## v0.13 native second gap and trigger support
+- [Second-gap training labels](second_gap_v13/train.npz): 480 actual matched native branch teacher labels and six-way scores, train-only.
+- [Early support labels](../evidence/terrain_trigger_support_labels_v13.npz): 48 actual six-way full native branch choices, no heldout states.
+- [Three compact trigger/settled integration-state shards](../evidence/dynamic_fall_v13_support_data): 52 fresh attempted, 46 eligible, train/validation/test separate; earlier trigger-origin protocol distinguished from original post-settle protocol.

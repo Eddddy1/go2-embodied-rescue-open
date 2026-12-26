@@ -84,3 +84,10 @@ artifacts/
 !assets/terrain_gap_v12_demo.mp4
 !evidence/terrain_learned_contact_labels_v12.npz
 !evidence/terrain_learned_contact_long_labels_v12.npz
+
+# v0.13 public procedural simulation state/label archives and actual replay.
+!datasets/second_gap_v13/*.npz
+!evidence/terrain_trigger_support_labels_v13.npz
+!evidence/dynamic_fall_v13_support_data/*/states.npz
+!evidence/terrain_origin_gap_demo_v13.mp4
+!assets/terrain_crab_v13_demo.mp4

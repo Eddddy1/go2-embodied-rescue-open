@@ -1,0 +1,106 @@
+{
+  "source_sha256": "919f643beaa2fc707ed35c7109d3aa0b9b54d177be8ca21c0f6b56f9f95fac4d",
+  "order": [
+    "scope",
+    "seeds",
+    "classes",
+    "horizon_controls",
+    "train",
+    "validation",
+    "validation_gate",
+    "test",
+    "test_gate",
+    "isolated_gate",
+    "route_promotion"
+  ],
+  "phase_files": {
+    "train": {
+      "file": "train.json.gz",
+      "sha256": "3327aeb1644ac3dc65c5b72ccf845c4ec23067c3c395ed74fcc8647e7e53f113"
+    },
+    "validation": {
+      "file": "validation.json.gz",
+      "sha256": "7ee8ad773b5211c8367393ad7fcb74a5d477a75923d3fb924da804558dad793a"
+    },
+    "test": {
+      "file": "test.json.gz",
+      "sha256": "77ed3fd6f83e97a56b188a4923bb2eb792261c0b3a83da500abb23f1902a8ed4"
+    }
+  },
+  "base": {
+    "scope": "isolated original second gap; legacy height vs corrected nonpenetrating initial state; native branch teacher only train; no live resets or route claim",
+    "seeds": {
+      "train": [
+        13900,
+        13901,
+        13902,
+        13903,
+        13904,
+        13905,
+        13906,
+        13907
+      ],
+      "validation": [
+        13920,
+        13921,
+        13922,
+        13923,
+        13924,
+        13925
+      ],
+      "test": [
+        13940,
+        13941,
+        13942,
+        13943,
+        13944,
+        13945,
+        13946,
+        13947
+      ]
+    },
+    "classes": [
+      [
+        0.42,
+        2.3,
+        0.0,
+        2.0
+      ],
+      [
+        0.62,
+        2.3,
+        0.25,
+        2.0
+      ],
+      [
+        0.72,
+        1.8,
+        0.22,
+        2.4
+      ],
+      [
+        0.52,
+        3.2,
+        0.45,
+        2.5
+      ],
+      [
+        0.32,
+        2.8,
+        0.5,
+        2.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "horizon_controls": 8,
+    "validation_gate": false,
+    "test_gate": false,
+    "isolated_gate": false,
+    "route_promotion": false
+  }
+}

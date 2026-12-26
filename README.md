@@ -4,6 +4,13 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.13 — original first gap from normal origin (experimental)
+
+- Independent matched original first-gap test: v12 0/8 → analytic sideways approach 4/8, but one contact/two body clearance exits. Mean final X .452→1.670m; no global promotion.
+- Second gap initial geometry penetration audit, corrected initial pose and 480 native label/1,000 update student: all test arms 0/16; risk gates failed.
+- Earlier measured fall-trigger intervention: 48 train-only labels, 288 native branches, 60,229 control steps, 450 updates; trigger-origin test2→6/22 but validation3→2/14; no promotion, negative0/12.
+- [Full evidence](docs/V13_RESULTS.md) · [Actual first-gap test replay from normal reset](assets/terrain_crab_v13_demo.mp4).
+
 ## v0.12 — restricted precision arrival, physical gap probes, learned braking (experimental)
 
 - Native predictive arrival teacher and imitation student: 533 labels, 1,500 updates; wide-domain risk gate fails. Fresh restricted .345–.395m teacher 11/20→18/20, 6.74→2.87cm error with zero falls/exits, both gates pass.
