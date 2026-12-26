@@ -190,3 +190,6 @@ python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 ```
 
 固定上游版本和 SHA-256，首次自动下载约29 MB Go2 与运控模型。第三方资产保持 BSD-3-Clause，项目源码 Apache-2.0。无真机执行接口。
+
+### v0.22 — 连续原生步态参考（独立实验）
+参考 MimicNow 的可靠域思想，基于 v19 生成连续六步物理轨迹，步间不重置。两种方法独立测试均为 11/16，原狭窄碎石场景未满足物理准备条件，不升级。[实验报告](docs/V22_RESULTS.md) · [真实仿真回放](evidence/mimic_sequence_v22/continuous_pad_demo.mp4)。

@@ -122,3 +122,7 @@ artifacts/
 
 # v0.21 actual native goal-course replay.
 !assets/terrain_goal_course_v21_demo.mp4
+
+# v0.22 generated native continuous reference sequences only.
+!evidence/mimic_sequence_v22/reference/*.npz
+!evidence/mimic_sequence_v22/continuous_pad_demo.mp4

@@ -1,0 +1,457 @@
+{
+  "scope": "project-generated native train-only reference traces; heldout never used; all ready projected train episodes retained",
+  "controls": 13399,
+  "native_substeps": 133990,
+  "episodes": [
+    {
+      "seed": 220700,
+      "scene": "flat",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "c02583352b57866c064a1d527d5ec499e4589ff31cf60eef0b6bf915f1612781",
+      "files": [
+        {
+          "file": "flat_220700_projected_0000.npz",
+          "sha256": "14912b9a2f19597e902ec0a2a5b042d78258d2b223efbbeff9ac6130069609d3",
+          "count": 300,
+          "bytes": 200203
+        },
+        {
+          "file": "flat_220700_projected_0300.npz",
+          "sha256": "b1c1c3de99f6b3c76f664064c1683eeb06e34f3b6a8054feba2e933b906ac8d9",
+          "count": 300,
+          "bytes": 198301
+        },
+        {
+          "file": "flat_220700_projected_0600.npz",
+          "sha256": "05e54cc4a3ed98599c6a49592a23e62b42fe26ea3902456a3cdadefd977b09dd",
+          "count": 300,
+          "bytes": 199439
+        },
+        {
+          "file": "flat_220700_projected_0900.npz",
+          "sha256": "71feb9e39621ea8778fe322c46e0157103b1774d1c6790b01630d72e4becd39e",
+          "count": 217,
+          "bytes": 143449
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220701,
+      "scene": "flat",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "e115e23b3257c6af3cc83193cd3f8ddb958b8c415a62e7a1fcbe00d005cdf5b2",
+      "files": [
+        {
+          "file": "flat_220701_projected_0000.npz",
+          "sha256": "4ffdd295bc1416e4a84c4829213a010f1419695a35c12abdc7c9e0dacc5e63e8",
+          "count": 300,
+          "bytes": 200174
+        },
+        {
+          "file": "flat_220701_projected_0300.npz",
+          "sha256": "906702592a1b78c4dc898ed4225e93b539eacc64eedfb83f2dc276b90853923a",
+          "count": 300,
+          "bytes": 198496
+        },
+        {
+          "file": "flat_220701_projected_0600.npz",
+          "sha256": "aeb053ee453b15fc3fb21d69900afd5fc81385b32469fc6307efab5a49f5089d",
+          "count": 300,
+          "bytes": 199386
+        },
+        {
+          "file": "flat_220701_projected_0900.npz",
+          "sha256": "28711472e12031b21b4acf0b97a6b40234f627899de76d745d5d2bdd93924f75",
+          "count": 216,
+          "bytes": 142876
+        }
+      ],
+      "controls": 1116
+    },
+    {
+      "seed": 220702,
+      "scene": "flat",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "3128623c0fada0a570d220bb690e86196c70ccb365b9a88ef4836a3ae2a2ee71",
+      "files": [
+        {
+          "file": "flat_220702_projected_0000.npz",
+          "sha256": "977fceee24cb169a696ad4983c4278584cc9e811bb7800d08d01ae8d78725d9f",
+          "count": 300,
+          "bytes": 200059
+        },
+        {
+          "file": "flat_220702_projected_0300.npz",
+          "sha256": "205d0a5a4a50ad6aeeae3d2774db7e22215987e9d833a451e8ff5f89f0d7c7b6",
+          "count": 300,
+          "bytes": 198365
+        },
+        {
+          "file": "flat_220702_projected_0600.npz",
+          "sha256": "e928af25cbc1e6a057ecabd1570c27b68f08e8d461c0212c12f763cfc8dd6457",
+          "count": 300,
+          "bytes": 199315
+        },
+        {
+          "file": "flat_220702_projected_0900.npz",
+          "sha256": "343b132d02cffc6f196c50aeb4b82c819426d06cf9a27bb1d72e2961fe987815",
+          "count": 217,
+          "bytes": 143480
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220703,
+      "scene": "flat",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "0d6e75240a4da89a07e2b515cd1ee94c69d75286ca7e6d192b84c6d9efecff51",
+      "files": [
+        {
+          "file": "flat_220703_projected_0000.npz",
+          "sha256": "eefdf41e4bbc177f4950f0e5bb7658c6291f0e26b89092483a9bfb43f84f838c",
+          "count": 300,
+          "bytes": 200208
+        },
+        {
+          "file": "flat_220703_projected_0300.npz",
+          "sha256": "d1f24995675d38dcdcde876cb1fc461d417acbcc6801d73b35d4f9e8c3f4558f",
+          "count": 300,
+          "bytes": 198355
+        },
+        {
+          "file": "flat_220703_projected_0600.npz",
+          "sha256": "057fad8a235a8e648d9acc8c5bd96ef987efa6efedbaa845f1731304f146cc9c",
+          "count": 300,
+          "bytes": 199432
+        },
+        {
+          "file": "flat_220703_projected_0900.npz",
+          "sha256": "fb41c853287bbf72975d0983076245471918e7d23b2b1e0595e7e8787330c6d1",
+          "count": 217,
+          "bytes": 143481
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220710,
+      "scene": "pad",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "75895768886c96b7f1485133e519027c428d6773aa5261519f8e1e1343f3132a",
+      "files": [
+        {
+          "file": "pad_220710_projected_0000.npz",
+          "sha256": "69b35c25b9b0b5c737d4209d8fa003b4999c1a6d3f6f44552b94d4bdcbf92979",
+          "count": 300,
+          "bytes": 200298
+        },
+        {
+          "file": "pad_220710_projected_0300.npz",
+          "sha256": "9d037dbf4c49124183aad5df40ace9c424d00be78a7870560450b392696d16ae",
+          "count": 300,
+          "bytes": 198310
+        },
+        {
+          "file": "pad_220710_projected_0600.npz",
+          "sha256": "f90f823ed73502d236ec278712191ebf6b16bc19aa8d0a7e03249ed48d123293",
+          "count": 300,
+          "bytes": 199427
+        },
+        {
+          "file": "pad_220710_projected_0900.npz",
+          "sha256": "0ac20e8424f1a9ff4b42084ec7e261803321de54ce1675282e022d14900bf7d3",
+          "count": 221,
+          "bytes": 146290
+        }
+      ],
+      "controls": 1121
+    },
+    {
+      "seed": 220711,
+      "scene": "pad",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "86ed2d426140015fe8de833cfd66babbff0326fb3f0f76b4de7083e5f612e302",
+      "files": [
+        {
+          "file": "pad_220711_projected_0000.npz",
+          "sha256": "a7eb6e5eb4eb7097e509b2baae5ef853e0559bd6f4aef1edf900d137bb4ef8a5",
+          "count": 300,
+          "bytes": 200143
+        },
+        {
+          "file": "pad_220711_projected_0300.npz",
+          "sha256": "c2cd6f72fb66d31bab9a3abfa15b3ba31638a1796ff059e00a22fde897d2767d",
+          "count": 300,
+          "bytes": 198545
+        },
+        {
+          "file": "pad_220711_projected_0600.npz",
+          "sha256": "96c1240c4fe738e2a19091107e3dd0493beb8cebefac8d23cf4ad2431074481f",
+          "count": 300,
+          "bytes": 199464
+        },
+        {
+          "file": "pad_220711_projected_0900.npz",
+          "sha256": "a7efdd351528e89d563ab5fa4c10a00d143558febc1416ec28642c83aeaf304b",
+          "count": 214,
+          "bytes": 141756
+        }
+      ],
+      "controls": 1114
+    },
+    {
+      "seed": 220712,
+      "scene": "pad",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "c3f73a5decff11fe3d596e5a6a381d54061e51913b80fb9edff0645ee0eb39a7",
+      "files": [
+        {
+          "file": "pad_220712_projected_0000.npz",
+          "sha256": "9c89837fdfcdeed7e41d0b6342a264edbc7f5cfbfaccef1f331157760d11607b",
+          "count": 300,
+          "bytes": 200153
+        },
+        {
+          "file": "pad_220712_projected_0300.npz",
+          "sha256": "b996d11f61fce5674964f7a5c8378fe7055d0ac8c304943a367d5c05887a110b",
+          "count": 300,
+          "bytes": 198480
+        },
+        {
+          "file": "pad_220712_projected_0600.npz",
+          "sha256": "1413aa2e45b57bdbef09ab98b027866ee7fa27d0d5f6b52fbda60e18429e6937",
+          "count": 300,
+          "bytes": 199543
+        },
+        {
+          "file": "pad_220712_projected_0900.npz",
+          "sha256": "772a01a91898d56d8666f951abcaa4c3c1628dc37ba5417d0b46db5890e18994",
+          "count": 214,
+          "bytes": 141758
+        }
+      ],
+      "controls": 1114
+    },
+    {
+      "seed": 220713,
+      "scene": "pad",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "7032b8e24903a6f57f7c8b1c0e7f8813ee17a86f7c33b40d82b0df6d91c0db54",
+      "files": [
+        {
+          "file": "pad_220713_projected_0000.npz",
+          "sha256": "c22d048f2b10e1bad04d2e53885879443101cff09abbd88e5bb1227fc98bc036",
+          "count": 300,
+          "bytes": 200339
+        },
+        {
+          "file": "pad_220713_projected_0300.npz",
+          "sha256": "063d2511859d6dbb85a2c8e83536fe0c4dac8c86a67cdacd35434970d5769f04",
+          "count": 300,
+          "bytes": 198339
+        },
+        {
+          "file": "pad_220713_projected_0600.npz",
+          "sha256": "b230ea6fe74b76b47eb69aa68e74beb1ef43ce8e66deb2a959a7e2b486ca51ad",
+          "count": 300,
+          "bytes": 199499
+        },
+        {
+          "file": "pad_220713_projected_0900.npz",
+          "sha256": "57afcdffa8f3c32bc02683c0e4509734bfa88810243c8d0562f3afc93fb05ad2",
+          "count": 215,
+          "bytes": 142614
+        }
+      ],
+      "controls": 1115
+    },
+    {
+      "seed": 220720,
+      "scene": "wide",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "c7212e4ba115f9ba05af47fdb0882e979d0d4f2d5bc07a8dc07df42c4fe82b04",
+      "files": [
+        {
+          "file": "wide_220720_projected_0000.npz",
+          "sha256": "0dbfa5628e7b1dab531377f29e7fdec9bc67db9b8f24d70658d187131176a0a4",
+          "count": 300,
+          "bytes": 200635
+        },
+        {
+          "file": "wide_220720_projected_0300.npz",
+          "sha256": "114dac1489d67941867f69613e34ce1cbf165d057d84f58a369edb6629bdb7c7",
+          "count": 300,
+          "bytes": 198792
+        },
+        {
+          "file": "wide_220720_projected_0600.npz",
+          "sha256": "2c8d416f04365045b9748b03f4f6d053b201fc72a265a975d582f627aa0dbed0",
+          "count": 300,
+          "bytes": 199805
+        },
+        {
+          "file": "wide_220720_projected_0900.npz",
+          "sha256": "5939cde96c6eb81f46764e92ace0779f9bdd64e8cc554da0c3896147f37a9504",
+          "count": 217,
+          "bytes": 143859
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220721,
+      "scene": "wide",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "eff0525a8387a662288b0156ea5e111ff7e14f9ec449d9a120722824de3fc526",
+      "files": [
+        {
+          "file": "wide_220721_projected_0000.npz",
+          "sha256": "053e1a0c2949e86d73e68e2a07bce87c0db85baea6a344efdbc05faa85493527",
+          "count": 300,
+          "bytes": 200642
+        },
+        {
+          "file": "wide_220721_projected_0300.npz",
+          "sha256": "6ba8c50455e0da3f7c6b849ade0383d5cf51ebba6ea462176a1008ea9d9ca555",
+          "count": 300,
+          "bytes": 198836
+        },
+        {
+          "file": "wide_220721_projected_0600.npz",
+          "sha256": "f28427a9a5d8ad2b4b6a05d71a944f8a4718a4940a75207c1a0144af2fa77a1f",
+          "count": 300,
+          "bytes": 199892
+        },
+        {
+          "file": "wide_220721_projected_0900.npz",
+          "sha256": "20c2c9aff96e58140b3625e0a185fd7a828f0c1cb2645b97b5dbfe40e4c46797",
+          "count": 217,
+          "bytes": 143939
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220722,
+      "scene": "wide",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "4888450dd0338f5ee3bdb8e06d78a5f2d8b6db80970bb67c5f7a9a0486a8122a",
+      "files": [
+        {
+          "file": "wide_220722_projected_0000.npz",
+          "sha256": "f69c3cd280543430fa2b09b7ef29560f5c444f86f85356981753093d9a0ad20d",
+          "count": 300,
+          "bytes": 200643
+        },
+        {
+          "file": "wide_220722_projected_0300.npz",
+          "sha256": "9f27dc26bec7f050760bb58bf8d14274033eabce2a83761913ac4de1b292b1fb",
+          "count": 300,
+          "bytes": 198888
+        },
+        {
+          "file": "wide_220722_projected_0600.npz",
+          "sha256": "928efe3aa01d38d55229c454e0d763d2274abe0eb60d03bfbb390a57e22d6c63",
+          "count": 300,
+          "bytes": 199794
+        },
+        {
+          "file": "wide_220722_projected_0900.npz",
+          "sha256": "3aec8696913f8c68ee1231247e985eca783006e53252d55a7adaa82764cab265",
+          "count": 217,
+          "bytes": 143883
+        }
+      ],
+      "controls": 1117
+    },
+    {
+      "seed": 220723,
+      "scene": "wide",
+      "arm": "projected",
+      "success_6": true,
+      "risk": "NONE",
+      "complete_steps": 6,
+      "state_sha256": "8fb3ea325a6ff72998f33a339c6a83e5b554330585f3af74df5374c4c6074a1c",
+      "files": [
+        {
+          "file": "wide_220723_projected_0000.npz",
+          "sha256": "e2d5d7003d2018b0e4e518eb600552ef3c29869ac8433a1d045f94b6c0ba9128",
+          "count": 300,
+          "bytes": 200554
+        },
+        {
+          "file": "wide_220723_projected_0300.npz",
+          "sha256": "fd20b3dea764d9f221f39b5a65ef185e81c8f75f02ec9140488a92667456a502",
+          "count": 300,
+          "bytes": 198810
+        },
+        {
+          "file": "wide_220723_projected_0600.npz",
+          "sha256": "00a1b806a772b84e783c1cfff29b8ec436f907b31d414ed40c2ff70bb1a63ae7",
+          "count": 300,
+          "bytes": 199667
+        },
+        {
+          "file": "wide_220723_projected_0900.npz",
+          "sha256": "86b651d831a851fb52f5e4a43a9afaf2bf49c4e3788d1131cb24c46427ff9d32",
+          "count": 217,
+          "bytes": 143799
+        }
+      ],
+      "controls": 1117
+    }
+  ],
+  "phases": [
+    "SHIFT",
+    "LIFT",
+    "REACH",
+    "LOWER",
+    "RECONTACT",
+    "HOLD"
+  ],
+  "schema": {
+    "state_chain": "float64 [N+1,mjSTATE_INTEGRATION], consecutive pre/post states",
+    "target": "float32 [N,12] absolute motor joint targets",
+    "contact_load": "float32 [N,4] pre-control foot normal forces N",
+    "phase": "int8 [N]",
+    "margin": "float32 [N,2] actual lateral body AABB clearance m",
+    "feature": "float32 [N,23] v19 observed feature, selected leg one-hot",
+    "step": "int16 [N] zero-index reference step",
+    "gains": "float32 [N,2] kp,kd"
+  }
+}

@@ -237,3 +237,6 @@ The extracted observed-map A*/DWA code also implements scan validation, conserva
 ## License
 
 Project-owned code, layouts, documentation and evaluation outputs: [Apache-2.0](LICENSE). Upstream robot model and PPO actor keep their BSD-3-Clause terms, source and attribution, downloaded from pinned upstream revisions. See [NOTICE](NOTICE), [asset provenance](docs/ASSETS.md) and [license file](licenses/UNITREE_GO2_BSD-3-Clause.txt). This release is not endorsed by Unitree or the upstream policy author.
+
+### v0.22 — continuous native motion references (experimental)
+MimicNow-inspired geometry projection and six consecutive physical steps, no resets between steps. Both variants completed 11/16 held-out attempts; the original narrow rubble placement never reached physical readiness. No promotion. [Results](docs/V22_RESULTS.md) · [Actual held-out pad replay](evidence/mimic_sequence_v22/continuous_pad_demo.mp4).
