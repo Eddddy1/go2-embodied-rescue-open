@@ -4,6 +4,13 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.14 — continuous two-gap passage and full-duration disturbance (experimental)
+
+- Same native normal-start first-gap prefix; envelope feedback continuation improves independent two-box completion 0/12→3/12 (one fixed, two irregular), with body exits 8→3 and contacts 1→2. Strict gate fails; no default change.
+- First-gap tracking improves dynamic entry capture but strict test remains 1/12 and risk regresses.
+- Full fixed-duration disturbance: 144 native training branches, 345,600 substeps, 450 updates; heldout common-valid 0/23 strict, no promotion. Contact numerical anomaly audited with all-attempt evidence.
+- [Full evidence](docs/V14_RESULTS.md) · [Exact native two-gap irregular test replay](assets/terrain_supported_continuation_v14_demo.mp4).
+
 ## v0.13 — original first gap from normal origin (experimental)
 
 - Independent matched original first-gap test: v12 0/8 → analytic sideways approach 4/8, but one contact/two body clearance exits. Mean final X .452→1.670m; no global promotion.

@@ -91,3 +91,9 @@ artifacts/
 !evidence/dynamic_fall_v13_support_data/*/states.npz
 !evidence/terrain_origin_gap_demo_v13.mp4
 !assets/terrain_crab_v13_demo.mp4
+
+# v0.14 generated native simulation receipts and actual replay.
+!evidence/disturbance_onset_v14_data/*/states.npz
+!evidence/terrain_disturbance_onset_labels_v14.npz
+!evidence/terrain_lateral_entry_demo_v14.mp4
+!assets/terrain_supported_continuation_v14_demo.mp4

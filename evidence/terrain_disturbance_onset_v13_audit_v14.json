@@ -1,0 +1,1324 @@
+{
+  "row": {
+    "seed": 130971,
+    "direction": 1,
+    "terrain": "rubble",
+    "status": "DYNAMIC_FALL",
+    "prewalk_steps": 105,
+    "prewalk_displacement_m": 0.6801069257102305,
+    "displacement_before_settle_m": 0.7112239476099271,
+    "force_N": 188.64424698778035,
+    "roll_torque_Nm": 73.83444102981667,
+    "planned_pulse_steps": 9,
+    "applied_force_steps": 5,
+    "force_impulse_Ns": 18.864424698778034,
+    "roll_angular_impulse_Nms": 7.3834441029816675,
+    "fall_step": 110,
+    "settle_steps": 7,
+    "initial_recovery_upright": 0.7464449036029428,
+    "initial_recovery_height_m": 0.2285554056395231,
+    "initial_recovery_xyz": [
+      0.757873297856896,
+      0.20899232894967676,
+      0.2285554056395231
+    ],
+    "state_sha256": "73c71c34e5f8aeb75480d805acfb59eaefec78af83502aed47c38a6109927344",
+    "history_sha256": "416e0b9c3659efb8900bd3be4d1c1f4ac684e803cb7b68746c9639353fc649fd",
+    "settle_sha256": "8091fd330c4c08cafdf59406dad8d525f8cd237c1dfd73a3a99f0a1bda008f66",
+    "state_at_trigger_sha256": "82b94fcfe82236f6225fdd18e5f304a0cc587779890b65f38da9b91076f06bdc"
+  },
+  "passive_exact_settled_replay": true,
+  "peak": {
+    "step": 62,
+    "total_normal_N": 654712.4249866195,
+    "foot_normal_N": 651207.0730903458,
+    "maximum_contact": [
+      36,
+      1,
+      -0.02281889820396587,
+      327540.8824338019
+    ],
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "peak_geom_names": [
+    "FR",
+    "terrain_0"
+  ],
+  "model_timestep": 0.002,
+  "all_substeps": [
+    {
+      "step": 1,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 2,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 3,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 4,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 5,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 6,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 7,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 8,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 9,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 10,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 11,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 12,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 13,
+      "total_normal_N": 490.029519634151,
+      "foot_normal_N": 0.0,
+      "maximum_contact": [
+        0,
+        42,
+        -0.0007643668208135862,
+        490.029519634151
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 14,
+      "total_normal_N": 449.0985416919511,
+      "foot_normal_N": 0.0,
+      "maximum_contact": [
+        0,
+        42,
+        -0.0019465582819058608,
+        449.0985416919511
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 15,
+      "total_normal_N": 406.24037037606377,
+      "foot_normal_N": 0.0,
+      "maximum_contact": [
+        0,
+        42,
+        -0.002019938108199143,
+        406.24037037606377
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 16,
+      "total_normal_N": 362.2431513677561,
+      "foot_normal_N": 0.0,
+      "maximum_contact": [
+        0,
+        42,
+        -0.0012446709027083558,
+        362.2431513677561
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 17,
+      "total_normal_N": 316.78966433040404,
+      "foot_normal_N": 0.0,
+      "maximum_contact": [
+        0,
+        42,
+        0.00020700268030253433,
+        316.78966433040404
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 18,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 19,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 20,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 21,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 22,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 23,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 24,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 25,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 26,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 27,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 28,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 29,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 30,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 31,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 32,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 33,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 34,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 35,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 36,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 37,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 38,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 39,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 40,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 41,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 42,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 43,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 44,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 45,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 46,
+      "total_normal_N": 0.0,
+      "foot_normal_N": 0.0,
+      "maximum_contact": null,
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 47,
+      "total_normal_N": 68.5853739619171,
+      "foot_normal_N": 68.5853739619171,
+      "maximum_contact": [
+        36,
+        1,
+        -0.004476267483074371,
+        68.5853739619171
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 48,
+      "total_normal_N": 346.7975587356397,
+      "foot_normal_N": 346.7975587356397,
+      "maximum_contact": [
+        36,
+        1,
+        -0.01806605658351898,
+        346.7975587356397
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 49,
+      "total_normal_N": 356.64994215351857,
+      "foot_normal_N": 356.64994215351857,
+      "maximum_contact": [
+        36,
+        1,
+        -0.028761684501612518,
+        356.64994215351857
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 50,
+      "total_normal_N": 352.3582307785995,
+      "foot_normal_N": 352.3582307785995,
+      "maximum_contact": [
+        36,
+        1,
+        -0.036970464634457474,
+        352.3582307785995
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 51,
+      "total_normal_N": 348.1482440362373,
+      "foot_normal_N": 348.1482440362373,
+      "maximum_contact": [
+        36,
+        1,
+        -0.043118128120912196,
+        348.1482440362373
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 52,
+      "total_normal_N": 5380.691475536801,
+      "foot_normal_N": 2359.155019636669,
+      "maximum_contact": [
+        36,
+        1,
+        -0.04644036348410792,
+        2359.155019636669
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 53,
+      "total_normal_N": 5272.925662047724,
+      "foot_normal_N": 2331.098662033124,
+      "maximum_contact": [
+        36,
+        1,
+        -0.04259187727230892,
+        2328.1842830670303
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 54,
+      "total_normal_N": 6220.226789901064,
+      "foot_normal_N": 2627.683043662476,
+      "maximum_contact": [
+        36,
+        1,
+        -0.03923355174513603,
+        2614.5756277533255
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 55,
+      "total_normal_N": 5696.374940526504,
+      "foot_normal_N": 2495.1807859291484,
+      "maximum_contact": [
+        36,
+        1,
+        -0.036293989059117,
+        2460.257815067447
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 56,
+      "total_normal_N": 5331.6489948205035,
+      "foot_normal_N": 2453.870716981464,
+      "maximum_contact": [
+        36,
+        1,
+        -0.03369933485610665,
+        2368.8032796382554
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 57,
+      "total_normal_N": 5216.950862927844,
+      "foot_normal_N": 2572.447303970638,
+      "maximum_contact": [
+        36,
+        1,
+        -0.031390272761942555,
+        2382.177725702442
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 58,
+      "total_normal_N": 5630.880613481171,
+      "foot_normal_N": 3031.9324588652976,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02931939019093483,
+        2614.1183351509285
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 59,
+      "total_normal_N": 7153.659503435854,
+      "foot_normal_N": 4345.632205024879,
+      "maximum_contact": [
+        36,
+        1,
+        -0.027450745011253497,
+        3223.2953906534535
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 60,
+      "total_normal_N": 10394.253564750541,
+      "foot_normal_N": 7553.398596724264,
+      "maximum_contact": [
+        36,
+        1,
+        -0.025761822241837547,
+        4923.001222595121
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 61,
+      "total_normal_N": 30689.81683365249,
+      "foot_normal_N": 26601.73564872649,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02422758289885075,
+        15235.503929369313
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 62,
+      "total_normal_N": 654712.4249866195,
+      "foot_normal_N": 651207.0730903458,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02281889820396587,
+        327540.8824338019
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 63,
+      "total_normal_N": 654391.4813231826,
+      "foot_normal_N": 651194.2070345447,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02169208822260498,
+        327319.5329624637
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 64,
+      "total_normal_N": 366640.400325529,
+      "foot_normal_N": 365391.54255054845,
+      "maximum_contact": [
+        36,
+        1,
+        -0.020804300952683118,
+        183281.44317764087
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 65,
+      "total_normal_N": 47539.6556279706,
+      "foot_normal_N": 46944.50496075274,
+      "maximum_contact": [
+        36,
+        1,
+        -0.020208040247874696,
+        23578.72921999084
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 66,
+      "total_normal_N": 28473.067780799276,
+      "foot_normal_N": 27924.576345435275,
+      "maximum_contact": [
+        36,
+        1,
+        -0.01995994042251483,
+        14063.595832277928
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 67,
+      "total_normal_N": 30865.792573894265,
+      "foot_normal_N": 30340.502469511746,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02000411978891984,
+        15287.443386826997
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 68,
+      "total_normal_N": 57196.549948960375,
+      "foot_normal_N": 56668.096921947086,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02028509312870496,
+        28487.709416610003
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 69,
+      "total_normal_N": 283687.8045238931,
+      "foot_normal_N": 282794.88579488936,
+      "maximum_contact": [
+        36,
+        1,
+        -0.020747477383872996,
+        141848.29956140483
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "step": 70,
+      "total_normal_N": 652715.5246931874,
+      "foot_normal_N": 651121.8191645358,
+      "maximum_contact": [
+        36,
+        1,
+        -0.02127896220714006,
+        326513.3287060939
+      ],
+      "warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

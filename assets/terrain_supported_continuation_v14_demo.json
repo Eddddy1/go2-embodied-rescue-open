@@ -1,0 +1,37 @@
+{
+  "split": "test",
+  "arm": "envelope",
+  "seed": 14505,
+  "native_substeps": 7150,
+  "exact_receipt": true,
+  "duration_s": 15.299999999999999,
+  "initial_xy": [
+    -0.02196964626569474,
+    -0.04543422653502054
+  ],
+  "final_xy": [
+    3.2727138633115875,
+    -0.4978741490907793
+  ],
+  "handoff": {
+    "time_s": 9.399999999999809,
+    "xy": [
+      1.9059082654480932,
+      -0.4672058268982408
+    ],
+    "z": 0.46424338595099907,
+    "speed": 0.020121078901535878,
+    "upright": 0.9996199697799933,
+    "min_ground_contact_m": -0.013728771382888173,
+    "foot_contact_bodies": 4,
+    "foot_normal_force_N": 149.22947405713248,
+    "body_y_bounds": [
+      -0.6301355062927141,
+      -0.30365269274493173
+    ],
+    "state_sha256": "a9d753ed7bdb85363291df1242c432fe0a584459ec491a4996eb5b8fd18008aa"
+  },
+  "peak_body_edge_m": 0.7537833261492112,
+  "peak_obstacle_force_N": 0.0,
+  "scope": "actual simulation from normal reset through both original tall boxes, no reset; not full rescue"
+}

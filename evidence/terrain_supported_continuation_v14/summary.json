@@ -1,0 +1,567 @@
+{
+  "scope": "two original tall obstacles, fresh normal reset, identical first gap analytic v13, then continuous second-gap command; no resets or state injection, no push, ideal pose/map; not complete rescue",
+  "seeds": {
+    "development": [
+      14460,
+      14461,
+      14462,
+      14463,
+      14464,
+      14465,
+      14466,
+      14467
+    ],
+    "validation": [
+      14480,
+      14481,
+      14482,
+      14483,
+      14484,
+      14485,
+      14486,
+      14487
+    ],
+    "test": [
+      14500,
+      14501,
+      14502,
+      14503,
+      14504,
+      14505,
+      14506,
+      14507,
+      14508,
+      14509,
+      14510,
+      14511
+    ]
+  },
+  "target_x": [
+    1.8900000000000001,
+    3.24
+  ],
+  "arms": [
+    "baseline",
+    "fast",
+    "envelope",
+    "envelope_fast"
+  ],
+  "development": {
+    "baseline": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.7621961992657855,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 2
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.0705463527214083,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 2
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.453846045810163,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 1
+        }
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.210355941729179,
+        "statuses": {
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 2
+        }
+      }
+    },
+    "fast": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.013166377000429,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 1
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.572486708190696,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 1
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.453846045810163,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 1
+        }
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.879609749021563,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 1
+        }
+      }
+    },
+    "envelope": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 0,
+        "mean_final_x": 2.120643169116392,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 2.78744029242262,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.453846045810163,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 1
+        }
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 1,
+        "falls": 0,
+        "mean_final_x": 3.1662145279974614,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 1,
+          "SUCCESS": 2
+        }
+      }
+    },
+    "envelope_fast": {
+      "all": {
+        "n": 8,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.00755996552371,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.561273885237257,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 0,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 1.453846045810163,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 3,
+          "FIRST_GAP_TIMEOUT": 1
+        }
+      },
+      "conditional": {
+        "n": 3,
+        "first_pass": 3,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.8646593184169773,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1
+        }
+      }
+    }
+  },
+  "selected": "envelope",
+  "development_gate": false,
+  "validation": {
+    "baseline": {
+      "all": {
+        "n": 8,
+        "first_pass": 5,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 4,
+        "falls": 1,
+        "mean_final_x": 2.274380900662771,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_FALL": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 4,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 1,
+        "mean_final_x": 2.8132600480824874,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_FALL": 1,
+          "SUCCESS": 1
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 1,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 1.7355017532430543,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_TIMEOUT": 1
+        }
+      },
+      "conditional": {
+        "n": 5,
+        "first_pass": 5,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 1,
+        "mean_final_x": 2.6659043131474034,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_FALL": 1,
+          "SECOND_TIMEOUT": 1,
+          "SUCCESS": 1
+        }
+      }
+    },
+    "envelope": {
+      "all": {
+        "n": 8,
+        "first_pass": 5,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.201359979248234,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 2
+        }
+      },
+      "fixed": {
+        "n": 4,
+        "first_pass": 4,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.371529433585984,
+        "statuses": {
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 1
+        }
+      },
+      "irregular": {
+        "n": 4,
+        "first_pass": 1,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 0,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.031190524910485,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SUCCESS": 1
+        }
+      },
+      "conditional": {
+        "n": 5,
+        "first_pass": 5,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 0,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.549070838884145,
+        "statuses": {
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 2
+        }
+      }
+    }
+  },
+  "validation_gate": true,
+  "test": {
+    "baseline": {
+      "all": {
+        "n": 12,
+        "first_pass": 9,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 8,
+        "falls": 0,
+        "mean_final_x": 2.274851796529337,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 7,
+          "SECOND_TIMEOUT": 2
+        }
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 5,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.365341347587099,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 3,
+          "SECOND_TIMEOUT": 2
+        }
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 4,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 1,
+        "exits": 5,
+        "falls": 0,
+        "mean_final_x": 2.1843622454715765,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 4
+        }
+      },
+      "conditional": {
+        "n": 9,
+        "first_pass": 9,
+        "second_pass": 0,
+        "second_passed_x": 0,
+        "contacts": 0,
+        "exits": 7,
+        "falls": 0,
+        "mean_final_x": 2.523745580116904,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 7,
+          "SECOND_TIMEOUT": 2
+        }
+      }
+    },
+    "envelope": {
+      "all": {
+        "n": 12,
+        "first_pass": 9,
+        "second_pass": 3,
+        "second_passed_x": 3,
+        "contacts": 2,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.363747523010373,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 3
+        }
+      },
+      "fixed": {
+        "n": 6,
+        "first_pass": 5,
+        "second_pass": 1,
+        "second_passed_x": 1,
+        "contacts": 1,
+        "exits": 0,
+        "falls": 0,
+        "mean_final_x": 2.2869377185812008,
+        "statuses": {
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 1
+        }
+      },
+      "irregular": {
+        "n": 6,
+        "first_pass": 4,
+        "second_pass": 2,
+        "second_passed_x": 2,
+        "contacts": 1,
+        "exits": 3,
+        "falls": 0,
+        "mean_final_x": 2.440557327439546,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SUCCESS": 2
+        }
+      },
+      "conditional": {
+        "n": 9,
+        "first_pass": 9,
+        "second_pass": 3,
+        "second_passed_x": 3,
+        "contacts": 1,
+        "exits": 2,
+        "falls": 0,
+        "mean_final_x": 2.6422732154249515,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "SECOND_CONTACT": 1,
+          "SECOND_TIMEOUT": 3,
+          "SUCCESS": 3
+        }
+      }
+    }
+  },
+  "test_gate": false,
+  "two_gap_gate": false,
+  "route_promotion": false
+}
