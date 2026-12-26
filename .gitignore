@@ -65,3 +65,6 @@ artifacts/
 # v0.8 native compact state archives and measured paired replay
 !evidence/dynamic_fall_v08_data/*/states.npz
 !assets/terrain_route_replan_v08_demo.mp4
+
+# v0.9 new generated compact integration vectors (public simulation).
+!evidence/dynamic_fall_v09_data/*/states.npz

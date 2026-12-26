@@ -58,3 +58,6 @@ All observations/corrected command labels are newly generated in native public M
 ## v0.8 constrained recovery state cohorts
 
 Fresh generated dynamic-fall capture groups under [evidence/dynamic_fall_v08_data](../evidence/dynamic_fall_v08_data) are compact native integration-state vectors with all attempted rows, provenance, earlier full-history hashes and explicit state restore verification. PPO train uses newly generated and only previously authorized v0.7 training/aggregation states. Validation and tests are separate. See [model card](../docs/terrain_dynamic_residual_v08_model_card.md). No imported private or third-party raw checkpoints or physical robot data.
+
+## v0.9 fresh dynamic fall states and route receipts
+[Three compact v0.9 state shards](../evidence/dynamic_fall_v09_data): 44 actual attempts, 42 eligible, exact trigger/post-settle state vectors and full original state/history hashes. [Peak report](../evidence/terrain_peak_recovery_v09.json.gz) and [42 paired route report](../evidence/terrain_obstacle_route_v09.json.gz) retain all actual simulator receipts. No private or real-world data.

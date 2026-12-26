@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.9 — peak and physical-obstacle experiments (no promotion)
+
+- Actual GitHub-hosted native CEM search: 192 candidate rollouts, 25,381 control updates, 44 fresh dynamic-fall attempts. Peak-constrained test 9/19 unchanged; v08 terminal-only 15/19. Negative-direction peak gate fails.
+- Actual 42 paired obstacle-route trials: each arm 0/6 fresh test completion; contacts 5/6→3/6 for map/range, but exits 0→3/6. No default change.
+- [Results and full receipts](docs/V09_RESULTS.md) · [Protocol](docs/V09_EXPERIMENT_PROTOCOL.md).
+
 ## v0.8 — terminal-bounded recovery and actual-state replanning
 
 - Refined native recovery composition (upright → recenter → ramped stable stance): fresh strict terminal recovery **19/39→28/39** and validation11/23→21/23, both direction/family gates pass. Negative-force 9/20 vs0/20; **all20 still exceed .65m at peak**, later recenter. Not pathwise safety or real robot.

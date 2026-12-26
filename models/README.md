@@ -100,3 +100,6 @@ All dynamic states are generated from public native simulation. No original teac
 | [nav_terrain_dagger_v08.npz](nav_terrain_dagger_v08.npz) | [Terrain-gait DAgger adaptation](../docs/NAV_TERRAIN_TRAIN_V08_MODEL_CARD.md), validation failed |
 
 The qualified isolated terminal recenter controller is a **deterministic composition** around the unchanged v06 prior plus frozen gait and direct stance, not a new trained checkpoint. See [controller config](../configs/terrain_dynamic_recenter_stand_v08.json). Actual live route combination does not pass overall route criteria. No original external tensors are included.
+
+## v0.9 peak recovery search
+[Six numeric CEM parameters](terrain_peak_recovery_v09_candidate.npz) selected the exact no-change vector. This is not a new trained neural actor. Both validation and test peak gates fail; [full result](../docs/V09_RESULTS.md).
