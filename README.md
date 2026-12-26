@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.17 — measured native snag release (experimental)
+
+- 16 actual snag states from 7 distinct train seeds, 80 native branch trajectories, 95,014 physics substeps, 450 updates.
+- Independent local-release trial success2/10→3/10 common eligible, but one new fall; validation ties heuristic. No promotion, not full route.
+- [Full experiment](docs/V17_RESULTS.md) · [Exact paired validation replay](evidence/terrain_snag_release_demo_v17.mp4).
+
 ## v0.16 — supported single-foot phase initiation (experimental)
 
 - 25 genuine support labels / 200 native branches / 176,000 physics steps; 1,000 supervised updates. Original-strip heldout strict step success remains 0/14.

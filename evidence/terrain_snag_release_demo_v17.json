@@ -1,0 +1,22 @@
+{
+  "seed": 170948,
+  "scope": "selected validation native onset replay, not full route or reliable learned skill",
+  "exact_replay": true,
+  "arms": [
+    {
+      "arm": 0,
+      "trace_sha256": "a17d75d296c1c7d883af8bf6d14fdb9cd8ec54b46b92260d27270c496065402c",
+      "progress_m": -0.12263033359885989,
+      "success": false,
+      "strip_rear_clear": false
+    },
+    {
+      "arm": 2,
+      "trace_sha256": "aa8bf638595c83eaef6142261c93d30e0523620722a55894e2085f5a5096fad7",
+      "progress_m": 0.6206662523852127,
+      "success": true,
+      "strip_rear_clear": true
+    }
+  ],
+  "duration_s": 3.1199999999999997
+}

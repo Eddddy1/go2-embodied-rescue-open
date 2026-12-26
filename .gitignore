@@ -105,3 +105,7 @@ artifacts/
 
 # v0.16 generated native support-state phase labels only.
 !evidence/terrain_supported_step_labels_v16.npz
+
+# v0.17 generated native snag-release labels and exact paired replay.
+!evidence/terrain_snag_release_labels_v17.npz
+!evidence/terrain_snag_release_demo_v17.mp4
