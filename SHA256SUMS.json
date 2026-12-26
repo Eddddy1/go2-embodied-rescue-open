@@ -1,5 +1,6 @@
 {
   ".github/workflows/ci.yml": "1ca4254f3941ee12ef295906f10e86eeda74ec5dbe7b50ce9d8a58b3c5025f96",
+  ".github/workflows/experiment-v09.yml": "260693d72f7665fc86e059f7253c3cb89e2cc28dc1e24afdc3fa164423b22476",
   ".github/workflows/training-smoke.yml": "c038c8fd34f6c5dae41318e2c1e47e8588d10f2925633f503c8f3c5627e743ec",
   ".gitignore": "13a13c33ead103d8feef0008ac0806026360639af5c8e74595018e157c39e95d",
   "CONTRIBUTING.md": "e14ea306390645aebb96a520c3d4f394e1a0324b8900ecfd7c7d8415e0e898aa",
@@ -144,6 +145,7 @@
   "docs/V06_RESULTS.md": "9a4058014e5f147da3e092dc810729b6adc4de865ad58a1cfba9247335868e73",
   "docs/V07_RESULTS.md": "fe1d2a78ecc6ee2e97783229d4ab89f6c475e53e0fda283085143b31b99086fd",
   "docs/V08_RESULTS.md": "1f77cf7c4e22bdb448754dbd4b1f72ecce2181766c261fcb79ee7d1a30234e17",
+  "docs/V09_EXPERIMENT_PROTOCOL.md": "58056284ed580fb4238703f1e54a3c55d97775a9bbdbae29d5f82e03aa240a6b",
   "docs/support_v01_candidate_model_card.md": "0357a7b1fd56c5b12baf4f13340163772b0552c7725064b6e2f19b9d2ef20a06",
   "docs/support_v01_model_card.md": "da642a4475747421b4a1f19f7b3760435c3d730fd4b72d7f3a65667b0a64fa9c",
   "docs/support_v02_model_card.md": "6796b2f03feede78267335d2725bd3d17c71682dfdb0cb21bc745481c969fd8d",
@@ -540,6 +542,8 @@
   "training_public/terrain_guidance_v05.py": "a4ac9cdad7d15c61c3a016b69248a0c09f51bd7be3d46bb31ab448cc80a9969b",
   "training_public/terrain_joint_ppo_v04.json": "0a284e9f7be3de03bef01015233b74576fe008bddbe8a1cadf540a586cfaf203",
   "training_public/terrain_joint_ppo_v04.py": "32f9a3d8116d2890dbb8edddc3afbd0c2b7c4a5a3f8e0cb531942b34fee069db",
+  "training_public/terrain_obstacle_route_v09.py": "ba9405c590f22aa18e8d90ba74892bf259f27b5665379cab97373d8c1df9acec",
+  "training_public/terrain_peak_recovery_v09.py": "d8afa1315878356cd9d45e719bbffc637f5c90133b6ff66137dee5696cb6fbed",
   "training_public/terrain_plot_v05.py": "2c493b8512ac8bb160ba63d5452c6b9e469ca0bd05c53d4f37153a7d14b67b94",
   "training_public/terrain_recovery_handoff_scan_v06.py": "341309d5d4f65908bda579738d6a67804716a0bcd3378ef27266b7487976c529",
   "training_public/terrain_recovery_handoff_v06.py": "4a162dfc293367d5ae2521cb9b0fe78d95df248e530d6a736ad6784bcad7166f",

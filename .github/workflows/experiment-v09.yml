@@ -1,0 +1,64 @@
+name: v0.9 native simulation experiment
+on:
+  push:
+    branches:
+      - experiment/v09-peak-and-obstacles
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  peak-recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements-residual.txt
+      - run: python -m compileall -q training_public
+      - run: python -m benchmark.fetch_assets
+      - name: Run peak-constrained recovery search and matched native validation/test
+        run: python -m training_public.terrain_peak_recovery_v09 --output training_runs/peak_v09 --population 8 --generations 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v09-peak-recovery
+          path: training_runs/peak_v09/
+          if-no-files-found: warn
+          retention-days: 14
+  obstacle-route:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements-residual.txt
+      - run: python -m compileall -q training_public
+      - run: python -m benchmark.fetch_assets
+      - run: python -c "from benchmark.fetch_assets import ROOT; from training_public.rough_reference_v04 import fetch_reference; fetch_reference(ROOT / '.asset_cache' / 'rough_reference_v04')"
+      - name: Run paired physical obstacle routes
+        run: python -m training_public.terrain_obstacle_route_v09 --reference-cache .asset_cache/rough_reference_v04 --output training_runs/terrain_obstacle_route_v09
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v09-obstacle-route
+          path: training_runs/terrain_obstacle_route_v09/
+          if-no-files-found: warn
+          retention-days: 14
