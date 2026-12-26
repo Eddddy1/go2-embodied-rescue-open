@@ -140,3 +140,7 @@ artifacts/
 # v0.27 measured native course replays (simulation only).
 !assets/terrain_corridor_lower_v27.mp4
 !assets/terrain_corridor_upper_v27.mp4
+
+# v0.29 simulated on-policy prior anchors and native branch archives.
+!evidence/progress_correction_v29/anchor_*.npz
+!evidence/progress_correction_v29/pairs/*.zip

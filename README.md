@@ -258,3 +258,6 @@ Matched native corrective branches: v26a 26/80 useful vs uniform18 and Thompson1
 
 ### v0.28 — actual contact-transition response identification (experimental)
 Train balanced 240 native +/- action pairs; fresh 240 matched pairs with 100% response directions, all four 4/8-step response MAE bins improve v24/v25, including loaded-foot response. State retention 8-step xy .004320m vs .004100m v25 (+5.36%, >5% predefined); overall gate fails. No actor BPTT or promotion. [Results](docs/V28_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_RESPONSE_WORLD_V28.md).
+
+### v0.29 — progress-aware correction and fixed reference blend (experimental)
+Warm-start historical v26b. 96 real queries, 11,028 recorded native controls / 110,280 substeps; progress-aware correction doubles mean accepted local gain (.026→.052m) but test risk8/16 vs prior5/16, strict0. Fixed α=.15 blend selected on development only reduces independent test risk to1/16, 15 timeouts, strict0; no separately trained residual and no promotion. [Learning report](docs/V29_RESULTS.md) · [Blend report](docs/V29B_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_PROGRESS_CORRECTION_V29.md).

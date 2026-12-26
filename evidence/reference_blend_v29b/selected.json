@@ -1,0 +1,8 @@
+{
+  "alpha": 0.15,
+  "train_arm": "blend15",
+  "validation_gate": false,
+  "test_gate": false,
+  "model": "v29 progress_aware checkpoint",
+  "scope": "fixed blend diagnostic only, no separately trained residual"
+}
