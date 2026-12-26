@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.5 — risk-aware terrain tracking and posture recovery
+
+- New bounded neural joint residual: **24,576 PPO transitions**, matched test completion 6/18→15/18 against frozen and 10/18→15/18 against terrain reference; irregular 2/6→5/6 against reference. Mean cross-track error .1720→.1226 m. Strict risk gate fails; no promotion.
+- Independent decoupled yaw/lateral guidance calibration: 108 actual native runs; validation 11/12, no falls or exits; fresh test 12/18→14/18 vs terrain reference, exits 3→0, but fixed fall 0→1. Retain frozen default.
+- New posture recovery benchmark: 1,424 CEM training rollouts and 24,576 recovery PPO transitions. All tested candidates fail full side recovery (0/64 distinct candidate side trials); no hardware claim.
+- [v0.5 detailed results](docs/V05_RESULTS.md) · [Models](models/README.md) · [Selected paired replay](assets/terrain_guidance_v05_demo.mp4) · [Raw receipts](evidence/).
+
+![Selected paired irregular-terrain replay](assets/terrain_guidance_v05_poster.png)
+
 ## v0.4 — terrain locomotion, contact diagnosis and full-actor transfer
 
 - Replayed 24 actual baseline failure cases at 50 Hz: stalls correlate with loaded non-foot strip contact and little sustained slip; falls with high loaded-foot slip and non-foot force.

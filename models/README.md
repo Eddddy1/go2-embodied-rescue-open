@@ -51,3 +51,16 @@ The upstream Go2 model and frozen PPO are obtained using `python -m benchmark.fe
 | [terrain_transfer_ppo_v04.npz](terrain_transfer_ppo_v04.npz) | [Direct full-actor PPO transfer](../docs/TERRAIN_TRANSFER_PPO_V04_MODEL_CARD.md), derivative initialized from attributed reference, exit regression |
 
 The 235D external teacher remains separately fetched under the new asset lock, not a downloadable project-trained checkpoint.
+
+
+## v0.5 checkpoints — all experimental, frozen default retained
+
+| Download | Model card / status |
+|---|---|
+| [terrain_yaw_v05.npz](terrain_yaw_v05.npz) | [Bounded learned joint residual](../docs/TERRAIN_YAW_V05_MODEL_CARD.md), 15/18 test; strict risk gate fails |
+| [terrain_guidance_v05.npz](terrain_guidance_v05.npz) | [Seven command coefficients](../docs/TERRAIN_GUIDANCE_V05_MODEL_CARD.md), 14/18; independent fixed-course fall regression |
+| [terrain_getup_v05.npz](terrain_getup_v05.npz) | [Two-keyframe CEM](../docs/TERRAIN_GETUP_V05_MODEL_CARD.md), full side 0/24 |
+| [terrain_getup_dynamic_v05.npz](terrain_getup_dynamic_v05.npz) | [Three-keyframe CEM](../docs/TERRAIN_GETUP_V05_MODEL_CARD.md), full side 0/24 |
+| [terrain_getup_ppo_v05.npz](terrain_getup_ppo_v05.npz) | [Proprioceptive PPO](../docs/TERRAIN_GETUP_V05_MODEL_CARD.md), full side 0/16 |
+
+The first two require the separately fetched attributed terrain-scan reference; neither contains its tensors. All five numerical checkpoints were generated from the public simulator, not private inputs.

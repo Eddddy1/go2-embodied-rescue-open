@@ -1,0 +1,23 @@
+{
+  "selected_paired_replay_only": true,
+  "seed": 5381,
+  "terrain": "irregular",
+  "reference": {
+    "progress_x_m": 1.9214657188363273,
+    "max_progress_x_m": 1.9214657188363273,
+    "lateral_m": -0.8117226408837257,
+    "fallen": false,
+    "reached": false,
+    "steps": 210,
+    "status": "OUT_OF_CORRIDOR"
+  },
+  "decoupled": {
+    "progress_x_m": 3.2517727352876844,
+    "max_progress_x_m": 3.2517727352876844,
+    "lateral_m": -0.1532341074298727,
+    "fallen": false,
+    "reached": true,
+    "steps": 380,
+    "status": "SUCCESS"
+  }
+}

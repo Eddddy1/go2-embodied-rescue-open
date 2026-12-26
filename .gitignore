@@ -45,3 +45,6 @@ artifacts/
 !datasets/terrain_distill_v04_validation/*.npz
 !datasets/terrain_distill_v04_aggregation/*.npz
 !assets/terrain_v04_demo.mp4
+
+# v0.5 measured simulation-only paired replay
+!assets/terrain_guidance_v05_demo.mp4

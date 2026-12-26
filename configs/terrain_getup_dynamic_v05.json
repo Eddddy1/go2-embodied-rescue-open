@@ -1,0 +1,11 @@
+{
+ "optimizer_seed": 52700,
+ "population": 18,
+ "generations": 6,
+ "elite": 5,
+ "workers": 3,
+ "train_seeds": [52710,52711,52712,52713],
+ "validation_seeds": [52720,52721,52722,52723,52724,52725],
+ "test_seeds": [52730,52731,52732,52733,52734,52735,52736,52737,52738,52739,52740,52741],
+ "selection": "single CEM best from train only; aggregate strict and per-condition nonregression on validation; fresh test only for reporting"
+}

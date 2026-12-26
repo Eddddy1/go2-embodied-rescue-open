@@ -1,0 +1,14 @@
+{
+  "optimizer_seed": 52501,
+  "population": 14,
+  "generations": 5,
+  "elite": 4,
+  "workers": 3,
+  "train_seeds": [52510,52511,52512,52513],
+  "validation_seeds": [52520,52521,52522,52523,52524,52525],
+  "test_seeds": [52530,52531,52532,52533,52534,52535,52536,52537,52538,52539,52540,52541],
+  "initial_conditions": ["crouched","side_left","side_right"],
+  "selection": "train CEM; select best on training only; evaluate one selected checkpoint vs direct stand on independent paired validation, then untouched paired test; require per-condition nonregression and aggregate improvement",
+  "sim_seconds": 4.4,
+  "stable_seconds": 1.0
+}

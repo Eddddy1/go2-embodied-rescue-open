@@ -1,0 +1,12 @@
+{
+ "seed":52900,
+ "train_base_seed":5290000,
+ "training_steps":24576,
+ "n_steps":256,
+ "batch_size":128,
+ "n_epochs":5,
+ "learning_rate":0.00025,
+ "validation":[52920,52921,52922,52923],
+ "test":[52930,52931,52932,52933,52934,52935,52936,52937],
+ "selection":"candidate strictly improves total stable recovery and is noninferior in all initial pose families on independent validation; held-out test is descriptive and any regression precludes default promotion"
+}

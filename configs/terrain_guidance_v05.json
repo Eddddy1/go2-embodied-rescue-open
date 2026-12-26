@@ -1,0 +1,21 @@
+{
+ "train":{"fixed":[5301,5302,5303],"perturbed":[5311,5312,5313],"irregular":[5321,5322,5323]},
+ "validation":{"fixed":[5331,5332,5333,5334],"perturbed":[5341,5342,5343,5344],"irregular":[5351,5352,5353,5354]},
+ "test":{"fixed":[5361,5362,5363,5364,5365,5366],"perturbed":[5371,5372,5373,5374,5375,5376],"irregular":[5381,5382,5383,5384,5385,5386]},
+ "candidates":[
+ [1.2,0.4,0.45,1.8,0.4,0.0,0.0],
+ [1.5,0.5,0.25,2.0,0.4,0.0,0.0],
+ [2.0,0.8,0.20,2.4,0.4,0.0,0.0],
+ [1.2,0.5,0.25,1.8,0.4,0.25,0.0],
+ [2.0,0.8,0.20,2.0,0.4,0.25,0.0],
+ [2.5,1.0,0.10,2.5,0.4,0.35,0.0],
+ [1.5,0.6,0.25,1.8,0.35,0.0,0.35],
+ [2.0,1.0,0.25,2.4,0.4,0.0,0.35],
+ [1.5,0.6,0.25,1.8,0.4,0.25,0.35],
+ [2.0,1.0,0.25,2.4,0.4,0.25,0.35],
+ [2.5,1.0,0.0,2.4,0.35,0.40,0.50],
+ [2.0,0.6,0.35,2.0,0.4,0.50,0.65]
+ ],
+ "shortlist":3,
+ "selection":"train rank: success, falls, exits, progress; validation gate strictly improves success vs both frozen and measured reference, with no per-family fall/exit regression against either; if none pass retain frozen default and test only best validation candidate as research"
+}
