@@ -182,3 +182,7 @@ artifacts/
 # v55–57 reproducible numeric evidence (all self-generated static simulation).
 !evidence/support_view_uncertainty_v55/*_weights.npz
 !evidence/support_view_uncertainty_v55/test_*/predictions.npz
+
+# v58–60 independently generated static sensing features and adapter weights.
+!evidence/support_residual_v58/*_weights.npz
+!evidence/support_residual_v58/test_*/predictions.npz
