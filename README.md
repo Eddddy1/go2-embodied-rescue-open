@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.16 — supported single-foot phase initiation (experimental)
+
+- 25 genuine support labels / 200 native branches / 176,000 physics steps; 1,000 supervised updates. Original-strip heldout strict step success remains 0/14.
+- Explicit support-weight-transfer diagnostic: test mean lift .00237→.03154m and unload0→1/4; full step0/10, new body exit. No promotion.
+- [Full experiments](docs/V16_RESULTS.md).
+
 ## v0.15 — native Cartesian foot residual training (experimental)
 
 - Exact retrospective v14 stall diagnosis: commanded .376–.416m/s, actual .0068–.0120m/s, negligible torque saturation; foot snag and ineffective step initiation are distinct.

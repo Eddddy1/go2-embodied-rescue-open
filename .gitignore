@@ -102,3 +102,6 @@ artifacts/
 !datasets/foot_branch_v15/*.npz
 !assets/terrain_foot_branch_v15_demo.mp4
 !evidence/terrain_foot_gap_demo_v15.mp4
+
+# v0.16 generated native support-state phase labels only.
+!evidence/terrain_supported_step_labels_v16.npz
