@@ -100,10 +100,10 @@ These failures stay in the denominator.
 The one actual U success 72001 reached in 37.74 s and traveled
 8.131 m (116 turn ticks and 262 translate ticks). The other three U
 cases remain blocked, 308/304/313 grid veto ticks respectively;
-each recorded just one target change. Their physical goal distances
-were .691/.466/.416 m at timeout, but actual goal criterion .35 m
-was not met: they are failures, not almost-successes counted as
-completion. Next investigate stable-target lock and heading/forward
+each recorded just one target change. Their physical travel distances were .691/.466/.416 m, while
+remaining goal distances were 3.758/3.705/3.780 m at timeout.
+They are failures near launch, not near-goal failures. (Corrected
+against named fields in the preserved raw v72 receipts.) Next investigate stable-target lock and heading/forward
 segment disagreement with a new independent cohort (keep live guard
 and hard envelope), before additional learning. Test wider course
 layouts independently instead of claiming .55m circular grid

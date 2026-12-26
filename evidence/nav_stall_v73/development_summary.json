@@ -1,0 +1,247 @@
+{
+  "config": {
+    "stall_ticks": 10,
+    "stall_displacement_m": 0.035,
+    "reselect_cooldown_ticks": 10,
+    "target_diff_m": 0.12,
+    "target_min_m": 0.25,
+    "alignment_min_rad": 0.055,
+    "turn_clearance_m": 0.6,
+    "max_align_ticks": 8,
+    "base": {
+      "hard_radius_m": 0.55,
+      "soft_radius_m": 1.0,
+      "soft_weight": 4.0,
+      "soft_decay_m": 0.16,
+      "live_guard_m": 0.48,
+      "tracker": {
+        "lookahead_m": 0.8,
+        "minimum_clearance_m": 0.48,
+        "advance_check_m": 0.42,
+        "heading_rad": 0.3,
+        "forward_m_s": 0.48,
+        "turn_rad_s": 0.8,
+        "waypoint_reach_m": 0.16
+      }
+    }
+  },
+  "seeds": [
+    73000,
+    73001,
+    73002,
+    73003,
+    73004,
+    73005,
+    73006,
+    73007
+  ],
+  "results": {
+    "heuristic": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 2,
+        "OUT_OF_BOUNDS": 2
+      },
+      "success": 4,
+      "unsafe": 2,
+      "native_steps": 87270,
+      "numeric_valid": 8,
+      "mean_travel_m": 3.941125,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {},
+      "timeout_executed": {},
+      "interventions": {},
+      "timeout_interventions": {}
+    },
+    "gru": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "OBSTACLE_CONTACT": 3
+      },
+      "success": 5,
+      "unsafe": 3,
+      "native_steps": 56390,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.19775,
+      "goals_by_family": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "timeout_guards": {},
+      "timeout_executed": {},
+      "interventions": {},
+      "timeout_interventions": {}
+    },
+    "memory_cost": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 126540,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.248125,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 612,
+        "grid_veto": 301,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_executed": {
+        "turn": 274,
+        "blocked": 301,
+        "translate": 311,
+        "no_path": 634
+      },
+      "interventions": {
+        "target_ray_clear": 301,
+        "target_ray_clear_turn_safe": 297
+      },
+      "timeout_interventions": {
+        "target_ray_clear": 301,
+        "target_ray_clear_turn_safe": 297
+      }
+    },
+    "reselect": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 126540,
+      "numeric_valid": 8,
+      "mean_travel_m": 5.110875,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 554,
+        "grid_veto": 10,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_executed": {
+        "turn": 332,
+        "blocked": 9,
+        "reselect_hold": 1,
+        "translate": 544,
+        "no_path": 634
+      },
+      "interventions": {
+        "target_ray_clear": 10,
+        "target_ray_clear_turn_safe": 10,
+        "reselect_attempt": 1,
+        "reselect_changed": 1
+      },
+      "timeout_interventions": {
+        "target_ray_clear": 10,
+        "target_ray_clear_turn_safe": 10,
+        "reselect_attempt": 1,
+        "reselect_changed": 1
+      }
+    },
+    "align": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 126540,
+      "numeric_valid": 8,
+      "mean_travel_m": 5.1423749999999995,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 553,
+        "grid_veto": 1,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_executed": {
+        "turn": 333,
+        "align_turn": 1,
+        "translate": 552,
+        "no_path": 634
+      },
+      "interventions": {
+        "target_ray_clear": 1,
+        "target_ray_clear_turn_safe": 1,
+        "align_turn": 1
+      },
+      "timeout_interventions": {
+        "target_ray_clear": 1,
+        "target_ray_clear_turn_safe": 1,
+        "align_turn": 1
+      }
+    },
+    "combined": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 126540,
+      "numeric_valid": 8,
+      "mean_travel_m": 5.1423749999999995,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 553,
+        "grid_veto": 1,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_executed": {
+        "turn": 333,
+        "align_turn": 1,
+        "translate": 552,
+        "no_path": 634
+      },
+      "interventions": {
+        "target_ray_clear": 1,
+        "target_ray_clear_turn_safe": 1,
+        "align_turn": 1
+      },
+      "timeout_interventions": {
+        "target_ray_clear": 1,
+        "target_ray_clear_turn_safe": 1,
+        "align_turn": 1
+      }
+    }
+  },
+  "promoted": false
+}
