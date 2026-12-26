@@ -294,3 +294,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.40 — native contact-supported second-strip foot release (experimental)
 144 native courses / 745,866 physics steps. Both analytic profiles achieved one strict actual lift/reach/recontact/dwell on the same genuine training snag; conservative profile cleared the strip rear but timed out. Locked validation 2→3/12 goals vs old reverse; test 2→2/24, exits 15→16, zero strict local steps on locked cohorts. No promotion. [Results](docs/V40_RESULTS.md) · [Actual training local-step / course-timeout replay](evidence/contact_release_v40/train_step_course_timeout_demo.mp4).
+
+### v0.41 — measured contact-history / action-conditioned risk ranker (experimental)
+92 native parent courses, 3,267 actual branch plans, 966,877 physics steps. Two 1,600-update models use measured history and action sequences, with auxiliary future support/contact/tracking predictions versus matched direct-risk ablation. Test mixed-risk safe choices contact5/5, direct3/5, v38 4/5, frozen v31 5/5; contact risk recall .421 versus v31 .526; validation's only mixed group defeats all models. Trivial contact persistence remains competitive. No qualification or online use. [Model card and results](docs/MODEL_CARD_TERRAIN_CONTACT_RANKER_V41.md).

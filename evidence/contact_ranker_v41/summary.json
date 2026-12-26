@@ -1,0 +1,4665 @@
+{
+  "scope": "Action-conditioned temporal contact/stability auxiliary learning on actual carried SECOND states.",
+  "seed_groups": {
+    "train": {
+      "nominal": [
+        410000,
+        410001,
+        410002,
+        410003
+      ],
+      "low_friction": [
+        410040,
+        410041,
+        410042,
+        410043,
+        410044,
+        410045,
+        410046
+      ],
+      "mass_high": [
+        410080,
+        410081,
+        410082,
+        410083
+      ],
+      "strip_high": [
+        410120,
+        410121,
+        410122,
+        410123
+      ]
+    },
+    "validation": {
+      "nominal": [
+        411000,
+        411001
+      ],
+      "low_friction": [
+        411040,
+        411041,
+        411042,
+        411043
+      ],
+      "mass_high": [
+        411080,
+        411081
+      ],
+      "strip_high": [
+        411120,
+        411121
+      ]
+    },
+    "test": {
+      "nominal": [
+        412000,
+        412001,
+        412002
+      ],
+      "low_friction": [
+        412040,
+        412041,
+        412042,
+        412043,
+        412044
+      ],
+      "mass_high": [
+        412080,
+        412081,
+        412082
+      ],
+      "strip_high": [
+        412120,
+        412121,
+        412122
+      ],
+      "combined": [
+        412160,
+        412161,
+        412162
+      ]
+    }
+  },
+  "arms": [
+    "v32_lower",
+    "v32_recovery"
+  ],
+  "horizon": 12,
+  "online_promotion": false,
+  "split": {
+    "train": {
+      "native": {
+        "courses": 38,
+        "numeric_courses": 38,
+        "course_substeps": 228570,
+        "groups": 130,
+        "plans": 1170,
+        "branch_substeps": 135445,
+        "statuses": {
+          "RUNNING": 1104,
+          "BODY_CLEARANCE_EXIT": 57,
+          "CONTACT": 9
+        },
+        "torque_saturation": 4161,
+        "target_clip_count": 7905,
+        "peak_normal_N": 2461.0089887042536,
+        "groups_per_domain": {
+          "nominal": 28,
+          "low_friction": 69,
+          "mass_high": 12,
+          "strip_high": 21
+        },
+        "mixed_groups": 5,
+        "all_safe_groups": 119,
+        "all_risk_groups": 6
+      },
+      "ranking": {
+        "fixed": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3484848484848485,
+            "risk_topk_precision": 0.05897435897435897,
+            "chosen_safe": 123,
+            "chosen_useful": 87,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.010523550933407198,
+            "abstention": 0,
+            "abstain_chosen_safe": 123,
+            "abstain_chosen_useful": 87,
+            "abstain_progress_regret_m": 0.010523550933407198
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.4166666666666667,
+            "risk_topk_precision": 0.3333333333333333,
+            "chosen_safe": 4,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.023674964904785156,
+            "abstention": 0,
+            "abstain_chosen_safe": 4,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.023674964904785156
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 84,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.009970970514441738,
+            "abstention": 0,
+            "abstain_chosen_safe": 119,
+            "abstain_chosen_useful": 84,
+            "abstain_progress_regret_m": 0.009970970514441738
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.009574089731488909,
+              "abstention": 0,
+              "abstain_chosen_safe": 28,
+              "abstain_chosen_useful": 19,
+              "abstain_progress_regret_m": 0.009574089731488909
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.32142857142857145,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 66,
+              "chosen_useful": 48,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.011036675367782365,
+              "abstention": 0,
+              "abstain_chosen_safe": 66,
+              "abstain_chosen_useful": 48,
+              "abstain_progress_regret_m": 0.011036675367782365
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.008033370971679688,
+              "abstention": 0,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.008033370971679688
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 13,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.011423939152767784,
+              "abstention": 0,
+              "abstain_chosen_safe": 19,
+              "abstain_chosen_useful": 13,
+              "abstain_progress_regret_m": 0.011423939152767784
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "geometry": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3484848484848485,
+            "risk_topk_precision": 0.05897435897435897,
+            "chosen_safe": 123,
+            "chosen_useful": 87,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.010523550933407198,
+            "abstention": 26,
+            "abstain_chosen_safe": 99,
+            "abstain_chosen_useful": 74,
+            "abstain_progress_regret_m": 0.018169772240423387
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.4166666666666667,
+            "risk_topk_precision": 0.3333333333333333,
+            "chosen_safe": 4,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.023674964904785156,
+            "abstention": 0,
+            "abstain_chosen_safe": 4,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.023674964904785156
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 84,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.009970970514441738,
+            "abstention": 24,
+            "abstain_chosen_safe": 95,
+            "abstain_chosen_useful": 71,
+            "abstain_progress_regret_m": 0.017938461624273733
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 2,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.009574089731488909,
+              "abstention": 2,
+              "abstain_chosen_safe": 26,
+              "abstain_chosen_useful": 19,
+              "abstain_progress_regret_m": 0.010973146983555384
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.32142857142857145,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 66,
+              "chosen_useful": 48,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.011036675367782365,
+              "abstention": 20,
+              "abstain_chosen_safe": 48,
+              "abstain_chosen_useful": 35,
+              "abstain_progress_regret_m": 0.02452874183654785
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.008033370971679688,
+              "abstention": 1,
+              "abstain_chosen_safe": 9,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.0080322265625
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 13,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.011423939152767784,
+              "abstention": 3,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 13,
+              "abstain_progress_regret_m": 0.01168714071574964
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "cv": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3484848484848485,
+            "risk_topk_precision": 0.05897435897435897,
+            "chosen_safe": 123,
+            "chosen_useful": 87,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.010523550933407198,
+            "abstention": 31,
+            "abstain_chosen_safe": 98,
+            "abstain_chosen_useful": 74,
+            "abstain_progress_regret_m": 0.01813267700133785
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.4166666666666667,
+            "risk_topk_precision": 0.3333333333333333,
+            "chosen_safe": 4,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.023674964904785156,
+            "abstention": 1,
+            "abstain_chosen_safe": 4,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.023674964904785156
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 84,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.009970970514441738,
+            "abstention": 25,
+            "abstain_chosen_safe": 94,
+            "abstain_chosen_useful": 71,
+            "abstain_progress_regret_m": 0.01789980776169721
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 5,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.009574089731488909,
+              "abstention": 2,
+              "abstain_chosen_safe": 26,
+              "abstain_chosen_useful": 19,
+              "abstain_progress_regret_m": 0.010973146983555384
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.32142857142857145,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 66,
+              "chosen_useful": 48,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.011036675367782365,
+              "abstention": 22,
+              "abstain_chosen_safe": 47,
+              "abstain_chosen_useful": 35,
+              "abstain_progress_regret_m": 0.02446008796122537
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.008033370971679688,
+              "abstention": 2,
+              "abstain_chosen_safe": 9,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.0080322265625
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 13,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.011423939152767784,
+              "abstention": 5,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 13,
+              "abstain_progress_regret_m": 0.01168714071574964
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "v31": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3181818181818182,
+            "risk_topk_precision": 0.05384615384615385,
+            "chosen_safe": 123,
+            "chosen_useful": 89,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.004538276503162999,
+            "abstention": 30,
+            "abstain_chosen_safe": 99,
+            "abstain_chosen_useful": 75,
+            "abstain_progress_regret_m": 0.012135693142491003
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.25,
+            "risk_topk_precision": 0.2,
+            "chosen_safe": 4,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.021832704544067383,
+            "abstention": 0,
+            "abstain_chosen_safe": 4,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.021832704544067383
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 86,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.0038116198627888656,
+            "abstention": 24,
+            "abstain_chosen_safe": 95,
+            "abstain_chosen_useful": 72,
+            "abstain_progress_regret_m": 0.011728255688643255
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 6,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.0031956604548863004,
+              "abstention": 2,
+              "abstain_chosen_safe": 26,
+              "abstain_chosen_useful": 19,
+              "abstain_progress_regret_m": 0.004120962960379464
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.32142857142857145,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 66,
+              "chosen_useful": 49,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.006053027822010552,
+              "abstention": 20,
+              "abstain_chosen_safe": 48,
+              "abstain_chosen_useful": 35,
+              "abstain_progress_regret_m": 0.019707222483051356
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.0011703968048095703,
+              "abstention": 3,
+              "abstain_chosen_safe": 9,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.0012400150299072266
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.09523809523809523,
+              "chosen_safe": 19,
+              "chosen_useful": 14,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.0029479453438206724,
+              "abstention": 5,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 14,
+              "abstain_progress_regret_m": 0.0029818384270918997
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "action": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.06153846153846154,
+            "chosen_safe": 122,
+            "chosen_useful": 83,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.008779708416231217,
+            "abstention": 4,
+            "abstain_chosen_safe": 121,
+            "abstain_chosen_useful": 82,
+            "abstain_progress_regret_m": 0.009727274217913228
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.5,
+            "risk_topk_precision": 0.4,
+            "chosen_safe": 3,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.041499662399291995,
+            "abstention": 0,
+            "abstain_chosen_safe": 3,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.041499662399291995
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 83,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.007404920433749671,
+            "abstention": 1,
+            "abstain_chosen_safe": 118,
+            "abstain_chosen_useful": 82,
+            "abstain_progress_regret_m": 0.008392299924577986
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 3,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.007269305842263358,
+              "abstention": 1,
+              "abstain_chosen_safe": 27,
+              "abstain_chosen_useful": 18,
+              "abstain_progress_regret_m": 0.011465668678283691
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.35714285714285715,
+              "risk_topk_precision": 0.04830917874396135,
+              "chosen_safe": 65,
+              "chosen_useful": 46,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.01002401380396601,
+              "abstention": 2,
+              "abstain_chosen_safe": 65,
+              "abstain_chosen_useful": 46,
+              "abstain_progress_regret_m": 0.01002401380396601
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.0077372312545776365,
+              "abstention": 1,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.0077372312545776365
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 11,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.0071664232956735715,
+              "abstention": 0,
+              "abstain_chosen_safe": 19,
+              "abstain_chosen_useful": 11,
+              "abstain_progress_regret_m": 0.0071664232956735715
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "state": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3484848484848485,
+            "risk_topk_precision": 0.05897435897435897,
+            "chosen_safe": 123,
+            "chosen_useful": 87,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.010284061393430155,
+            "abstention": 20,
+            "abstain_chosen_safe": 109,
+            "abstain_chosen_useful": 77,
+            "abstain_progress_regret_m": 0.018205384092946208
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.4166666666666667,
+            "risk_topk_precision": 0.3333333333333333,
+            "chosen_safe": 4,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.023674964904785156,
+            "abstention": 4,
+            "abstain_chosen_safe": 1,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08465218544006348
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 84,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.009721418388751374,
+            "abstention": 11,
+            "abstain_chosen_safe": 108,
+            "abstain_chosen_useful": 77,
+            "abstain_progress_regret_m": 0.015413501683403464
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 5,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 19,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.009574089731488909,
+              "abstention": 1,
+              "abstain_chosen_safe": 27,
+              "abstain_chosen_useful": 18,
+              "abstain_progress_regret_m": 0.014179740633283342
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.32142857142857145,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 66,
+              "chosen_useful": 48,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.010593440995287539,
+              "abstention": 14,
+              "abstain_chosen_safe": 55,
+              "abstain_chosen_useful": 41,
+              "abstain_progress_regret_m": 0.020297575352796866
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 7,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.008033370971679688,
+              "abstention": 1,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 7,
+              "abstain_progress_regret_m": 0.008033370971679688
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 13,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.011423939152767784,
+              "abstention": 4,
+              "abstain_chosen_safe": 17,
+              "abstain_chosen_useful": 11,
+              "abstain_progress_regret_m": 0.022113875338905735
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "contact": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3787878787878788,
+            "risk_topk_precision": 0.0641025641025641,
+            "chosen_safe": 124,
+            "chosen_useful": 93,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.005429879311592349,
+            "abstention": 6,
+            "abstain_chosen_safe": 124,
+            "abstain_chosen_useful": 93,
+            "abstain_progress_regret_m": 0.005429879311592349
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.5833333333333334,
+            "risk_topk_precision": 0.4666666666666667,
+            "chosen_safe": 5,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.0022649288177490233,
+            "abstention": 0,
+            "abstain_chosen_safe": 5,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.0022649288177490233
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 90,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.005562860424779043,
+            "abstention": 0,
+            "abstain_chosen_safe": 119,
+            "abstain_chosen_useful": 90,
+            "abstain_progress_regret_m": 0.005562860424779043
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 6,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 21,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.006190691675458636,
+              "abstention": 0,
+              "abstain_chosen_safe": 28,
+              "abstain_chosen_useful": 21,
+              "abstain_progress_regret_m": 0.006190691675458636
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.39285714285714285,
+              "risk_topk_precision": 0.05314009661835749,
+              "chosen_safe": 67,
+              "chosen_useful": 50,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.005218562795155084,
+              "abstention": 2,
+              "abstain_chosen_safe": 67,
+              "abstain_chosen_useful": 50,
+              "abstain_progress_regret_m": 0.005218562795155084
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.008882498741149903,
+              "abstention": 2,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.008882498741149903
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 14,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.003236682791458933,
+              "abstention": 2,
+              "abstain_chosen_safe": 19,
+              "abstain_chosen_useful": 14,
+              "abstain_progress_regret_m": 0.003236682791458933
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "direct": {
+          "all": {
+            "groups": 130,
+            "plans": 1170,
+            "actual_risks": 66,
+            "risk_topk_recall": 0.3787878787878788,
+            "risk_topk_precision": 0.0641025641025641,
+            "chosen_safe": 124,
+            "chosen_useful": 93,
+            "oracle_safe_groups": 124,
+            "oracle_useful_groups": 94,
+            "progress_regret_m": 0.006271735314399966,
+            "abstention": 6,
+            "abstain_chosen_safe": 124,
+            "abstain_chosen_useful": 93,
+            "abstain_progress_regret_m": 0.006271735314399966
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 12,
+            "risk_topk_recall": 0.5833333333333334,
+            "risk_topk_precision": 0.4666666666666667,
+            "chosen_safe": 5,
+            "chosen_useful": 3,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.0012620925903320313,
+            "abstention": 0,
+            "abstain_chosen_safe": 5,
+            "abstain_chosen_useful": 3,
+            "abstain_progress_regret_m": 0.0012620925903320313
+          },
+          "all_safe": {
+            "groups": 119,
+            "plans": 1071,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 119,
+            "chosen_useful": 90,
+            "oracle_safe_groups": 119,
+            "oracle_useful_groups": 91,
+            "progress_regret_m": 0.006482224504486853,
+            "abstention": 0,
+            "abstain_chosen_safe": 119,
+            "abstain_chosen_useful": 90,
+            "abstain_progress_regret_m": 0.006482224504486853
+          },
+          "all_risk": {
+            "groups": 6,
+            "plans": 54,
+            "actual_risks": 54,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 6,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 28,
+              "plans": 252,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 28,
+              "chosen_useful": 21,
+              "oracle_safe_groups": 28,
+              "oracle_useful_groups": 21,
+              "progress_regret_m": 0.008491720472063338,
+              "abstention": 0,
+              "abstain_chosen_safe": 28,
+              "abstain_chosen_useful": 21,
+              "abstain_progress_regret_m": 0.008491720472063338
+            },
+            "low_friction": {
+              "groups": 69,
+              "plans": 621,
+              "actual_risks": 28,
+              "risk_topk_recall": 0.39285714285714285,
+              "risk_topk_precision": 0.05314009661835749,
+              "chosen_safe": 67,
+              "chosen_useful": 50,
+              "oracle_safe_groups": 67,
+              "oracle_useful_groups": 51,
+              "progress_regret_m": 0.006346905409400143,
+              "abstention": 2,
+              "abstain_chosen_safe": 67,
+              "abstain_chosen_useful": 50,
+              "abstain_progress_regret_m": 0.006346905409400143
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 18,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.16666666666666666,
+              "chosen_safe": 10,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.0041489839553833004,
+              "abstention": 2,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.0041489839553833004
+            },
+            "strip_high": {
+              "groups": 21,
+              "plans": 189,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.12698412698412698,
+              "chosen_safe": 19,
+              "chosen_useful": 14,
+              "oracle_safe_groups": 19,
+              "oracle_useful_groups": 14,
+              "progress_regret_m": 0.00385234230443051,
+              "abstention": 2,
+              "abstain_chosen_safe": 19,
+              "abstain_chosen_useful": 14,
+              "abstain_progress_regret_m": 0.00385234230443051
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        }
+      },
+      "aux": {
+        "contact": {
+          "contact_f1": [
+            0.935702509617146,
+            0.9350983636697923,
+            0.9257122250270465
+          ],
+          "contact_counts": [
+            4500,
+            4492,
+            4420
+          ],
+          "contact_positive": [
+            2685,
+            2666,
+            2719
+          ],
+          "event_f1": [
+            0.5423728813559322,
+            0.6792690611216131
+          ],
+          "event_counts": [
+            4420,
+            4420
+          ],
+          "event_positive": [
+            722,
+            950
+          ],
+          "regression_mae_SI": [
+            0.008727592864097694,
+            0.028950797411111687,
+            0.05282202741019746,
+            0.06966012869125758,
+            0.13576295560496485
+          ],
+          "regression_counts": [
+            1170,
+            1170,
+            1170,
+            1170,
+            1170
+          ]
+        },
+        "direct": {
+          "contact_f1": [
+            0.6103343465045593,
+            0.53213313795269,
+            0.7117197225680242
+          ],
+          "contact_counts": [
+            4500,
+            4492,
+            4420
+          ],
+          "contact_positive": [
+            2685,
+            2666,
+            2719
+          ],
+          "event_f1": [
+            0.21771467207572684,
+            0.2720425343376163
+          ],
+          "event_counts": [
+            4420,
+            4420
+          ],
+          "event_positive": [
+            722,
+            950
+          ],
+          "regression_mae_SI": [
+            0.005510206301497598,
+            0.9889392569126226,
+            2.438078022166195,
+            1.395428530477051,
+            2.4220752100659233
+          ],
+          "regression_counts": [
+            1170,
+            1170,
+            1170,
+            1170,
+            1170
+          ]
+        }
+      },
+      "paired_layout_mixed_ci": {
+        "v31": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.2,
+            0.0,
+            -0.01956777572631836
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.04701733589172363,
+              0.0
+            ]
+          ]
+        },
+        "action": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.4,
+            0.6,
+            -0.03923473358154297
+          ],
+          "ci95": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -0.10100507736206055,
+              0.0005557537078857422
+            ]
+          ]
+        },
+        "direct": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            0.0010028362274169921
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0031850337982177734
+            ]
+          ]
+        },
+        "fixed": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.2,
+            0.0,
+            -0.021410036087036132
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.5
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.04180645942687988,
+              0.0007722377777099609
+            ]
+          ]
+        }
+      },
+      "times": {
+        "fixed": 0.001404382008331595,
+        "geometry": 0.017593512995517813,
+        "cv": 0.33382614200218086,
+        "v31": 1.47610171100132,
+        "action": 0.028564853003445023,
+        "state": 0.015986354997039598,
+        "contact": 0.09180687499974738,
+        "direct": 0.0927171340026689
+      }
+    },
+    "validation": {
+      "native": {
+        "courses": 20,
+        "numeric_courses": 19,
+        "course_substeps": 133832,
+        "groups": 85,
+        "plans": 765,
+        "branch_substeps": 88193,
+        "statuses": {
+          "RUNNING": 694,
+          "BODY_CLEARANCE_EXIT": 71
+        },
+        "torque_saturation": 4211,
+        "target_clip_count": 5041,
+        "peak_normal_N": 1769.1963523384982,
+        "groups_per_domain": {
+          "nominal": 19,
+          "low_friction": 46,
+          "mass_high": 14,
+          "strip_high": 6
+        },
+        "mixed_groups": 1,
+        "all_safe_groups": 77,
+        "all_risk_groups": 7
+      },
+      "ranking": {
+        "fixed": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.3380281690140845,
+            "risk_topk_precision": 0.09411764705882353,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.01082465893182999,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 60,
+            "abstain_progress_regret_m": 0.01082465893182999
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.375,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.009901904440545416,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 60,
+            "abstain_progress_regret_m": 0.009901904440545416
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0068320631980896,
+              "abstention": 0,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.0068320631980896
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.021739130434782608,
+              "chosen_safe": 45,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.012096897415492846,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 39,
+              "abstain_progress_regret_m": 0.012096897415492846
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.010632133483886719,
+              "abstention": 0,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.010632133483886719
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.012038628260294596,
+              "abstention": 0,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.012038628260294596
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "geometry": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.3380281690140845,
+            "risk_topk_precision": 0.09411764705882353,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.01082465893182999,
+            "abstention": 13,
+            "abstain_chosen_safe": 67,
+            "abstain_chosen_useful": 55,
+            "abstain_progress_regret_m": 0.014423211415608725
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.375,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.009901904440545416,
+            "abstention": 10,
+            "abstain_chosen_safe": 67,
+            "abstain_chosen_useful": 55,
+            "abstain_progress_regret_m": 0.013547191372165432
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 3,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0068320631980896,
+              "abstention": 5,
+              "abstain_chosen_safe": 12,
+              "abstain_chosen_useful": 9,
+              "abstain_progress_regret_m": 0.011030241847038269
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.021739130434782608,
+              "chosen_safe": 45,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.012096897415492846,
+              "abstention": 4,
+              "abstain_chosen_safe": 41,
+              "abstain_chosen_useful": 35,
+              "abstain_progress_regret_m": 0.016379978345788044
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.010632133483886719,
+              "abstention": 2,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.010632133483886719
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.012038628260294596,
+              "abstention": 2,
+              "abstain_chosen_safe": 4,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.014787713686625162
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "cv": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.3380281690140845,
+            "risk_topk_precision": 0.09411764705882353,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.01082465893182999,
+            "abstention": 18,
+            "abstain_chosen_safe": 66,
+            "abstain_chosen_useful": 54,
+            "abstain_progress_regret_m": 0.01478903721540402
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.375,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.009901904440545416,
+            "abstention": 11,
+            "abstain_chosen_safe": 66,
+            "abstain_chosen_useful": 54,
+            "abstain_progress_regret_m": 0.013917768156373656
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 7,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0068320631980896,
+              "abstention": 8,
+              "abstain_chosen_safe": 11,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.012813642621040344
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.021739130434782608,
+              "chosen_safe": 45,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.012096897415492846,
+              "abstention": 4,
+              "abstain_chosen_safe": 41,
+              "abstain_chosen_useful": 35,
+              "abstain_progress_regret_m": 0.016379978345788044
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.010632133483886719,
+              "abstention": 4,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.010632133483886719
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.012038628260294596,
+              "abstention": 2,
+              "abstain_chosen_safe": 4,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.014787713686625162
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "v31": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.323943661971831,
+            "risk_topk_precision": 0.09019607843137255,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.004135284668360001,
+            "abstention": 17,
+            "abstain_chosen_safe": 65,
+            "abstain_chosen_useful": 55,
+            "abstain_progress_regret_m": 0.008527572338397685
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.25,
+            "risk_topk_precision": 0.6666666666666666,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.0031256551866407517,
+            "abstention": 12,
+            "abstain_chosen_safe": 65,
+            "abstain_chosen_useful": 55,
+            "abstain_progress_regret_m": 0.007574985553691914
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 5,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 9,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.003178909420967102,
+              "abstention": 8,
+              "abstain_chosen_safe": 11,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.008733987808227539
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.25,
+              "risk_topk_precision": 0.014492753623188406,
+              "chosen_safe": 45,
+              "chosen_useful": 40,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.003695145897243334,
+              "abstention": 4,
+              "abstain_chosen_safe": 41,
+              "abstain_chosen_useful": 36,
+              "abstain_progress_regret_m": 0.008643497591433317
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.003291034698486328,
+              "abstention": 2,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.003291034698486328
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 2,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.0114670991897583,
+              "abstention": 3,
+              "abstain_chosen_safe": 3,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.0158159335454305
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "action": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.3380281690140845,
+            "risk_topk_precision": 0.09411764705882353,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.007779362874153333,
+            "abstention": 1,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.007779362874153333
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.375,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.006817059083418412,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.006817059083418412
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 1,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.007018357515335083,
+              "abstention": 1,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.007018357515335083
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.021739130434782608,
+              "chosen_safe": 45,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.009209223415540613,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 39,
+              "abstain_progress_regret_m": 0.009209223415540613
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0026172637939453126,
+              "abstention": 0,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.0026172637939453126
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 2,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.007449944814046224,
+              "abstention": 0,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 2,
+              "abstain_progress_regret_m": 0.007449944814046224
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "state": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.3380281690140845,
+            "risk_topk_precision": 0.09411764705882353,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.011019624196566068,
+            "abstention": 8,
+            "abstain_chosen_safe": 74,
+            "abstain_chosen_useful": 58,
+            "abstain_progress_regret_m": 0.013068877733670749
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.375,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 60,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.010099401721706638,
+            "abstention": 3,
+            "abstain_chosen_safe": 74,
+            "abstain_chosen_useful": 58,
+            "abstain_progress_regret_m": 0.01217526894111138
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 5,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.00727573037147522,
+              "abstention": 2,
+              "abstain_chosen_safe": 15,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.007380694150924683
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.021739130434782608,
+              "chosen_safe": 45,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.01217663288116455,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 39,
+              "abstain_progress_regret_m": 0.01217663288116455
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.010632133483886719,
+              "abstention": 6,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.026448369026184082
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.012778759002685547,
+              "abstention": 0,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.012778759002685547
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "contact": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.323943661971831,
+            "risk_topk_precision": 0.09019607843137255,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.006591208470173371,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.006591208470173371
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.25,
+            "risk_topk_precision": 0.6666666666666666,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.005613474102763387,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.005613474102763387
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0073301419615745544,
+              "abstention": 0,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.0073301419615745544
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.25,
+              "risk_topk_precision": 0.014492753623188406,
+              "chosen_safe": 45,
+              "chosen_useful": 40,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.0068584887877754545,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 40,
+              "abstain_progress_regret_m": 0.0068584887877754545
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.0013870716094970704,
+              "abstention": 0,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.0013870716094970704
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.011245131492614746,
+              "abstention": 0,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.011245131492614746
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        },
+        "direct": {
+          "all": {
+            "groups": 85,
+            "plans": 765,
+            "actual_risks": 71,
+            "risk_topk_recall": 0.323943661971831,
+            "risk_topk_precision": 0.09019607843137255,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 78,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.008033941953610152,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.008033941953610152
+          },
+          "mixed": {
+            "groups": 1,
+            "plans": 9,
+            "actual_risks": 8,
+            "risk_topk_recall": 0.25,
+            "risk_topk_precision": 0.6666666666666666,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 1,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": 0.08187675476074219,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.08187675476074219
+          },
+          "all_safe": {
+            "groups": 77,
+            "plans": 693,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 77,
+            "chosen_useful": 61,
+            "oracle_safe_groups": 77,
+            "oracle_useful_groups": 64,
+            "progress_regret_m": 0.007074944384686359,
+            "abstention": 0,
+            "abstain_chosen_safe": 77,
+            "abstain_chosen_useful": 61,
+            "abstain_progress_regret_m": 0.007074944384686359
+          },
+          "all_risk": {
+            "groups": 7,
+            "plans": 63,
+            "actual_risks": 63,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 19,
+              "plans": 171,
+              "actual_risks": 27,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.15789473684210525,
+              "chosen_safe": 16,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 16,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.005679324269294739,
+              "abstention": 0,
+              "abstain_chosen_safe": 16,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.005679324269294739
+            },
+            "low_friction": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 8,
+              "risk_topk_recall": 0.25,
+              "risk_topk_precision": 0.014492753623188406,
+              "chosen_safe": 45,
+              "chosen_useful": 40,
+              "oracle_safe_groups": 46,
+              "oracle_useful_groups": 40,
+              "progress_regret_m": 0.009293069010195524,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 40,
+              "abstain_progress_regret_m": 0.009293069010195524
+            },
+            "mass_high": {
+              "groups": 14,
+              "plans": 126,
+              "actual_risks": 36,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.2857142857142857,
+              "chosen_safe": 10,
+              "chosen_useful": 10,
+              "oracle_safe_groups": 10,
+              "oracle_useful_groups": 10,
+              "progress_regret_m": 0.005261087417602539,
+              "abstention": 0,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 10,
+              "abstain_progress_regret_m": 0.005261087417602539
+            },
+            "strip_high": {
+              "groups": 6,
+              "plans": 54,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 6,
+              "chosen_useful": 1,
+              "oracle_safe_groups": 6,
+              "oracle_useful_groups": 4,
+              "progress_regret_m": 0.009281039237976074,
+              "abstention": 0,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.009281039237976074
+            },
+            "combined": {
+              "groups": 0,
+              "plans": 0,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": null,
+              "chosen_safe": 0,
+              "chosen_useful": 0,
+              "oracle_safe_groups": 0,
+              "oracle_useful_groups": 0,
+              "progress_regret_m": null,
+              "abstention": 0,
+              "abstain_chosen_safe": 0,
+              "abstain_chosen_useful": 0,
+              "abstain_progress_regret_m": null
+            }
+          }
+        }
+      },
+      "aux": {
+        "contact": {
+          "contact_f1": [
+            0.8678845644691554,
+            0.8651041666666667,
+            0.8416822930618805
+          ],
+          "contact_counts": [
+            2916,
+            2916,
+            2776
+          ],
+          "contact_positive": [
+            1916,
+            1927,
+            1868
+          ],
+          "event_f1": [
+            0.13360323886639677,
+            0.4116504854368932
+          ],
+          "event_counts": [
+            2776,
+            2776
+          ],
+          "event_positive": [
+            363,
+            641
+          ],
+          "regression_mae_SI": [
+            0.020606106398931515,
+            0.04772067426856047,
+            0.07750106761658115,
+            0.07129795309764887,
+            0.23758933964897605
+          ],
+          "regression_counts": [
+            765,
+            765,
+            765,
+            765,
+            765
+          ]
+        },
+        "direct": {
+          "contact_f1": [
+            0.6170717249555424,
+            0.5230085687083466,
+            0.7367540435025097
+          ],
+          "contact_counts": [
+            2916,
+            2916,
+            2776
+          ],
+          "contact_positive": [
+            1916,
+            1927,
+            1868
+          ],
+          "event_f1": [
+            0.22840909090909092,
+            0.27848101265822783
+          ],
+          "event_counts": [
+            2776,
+            2776
+          ],
+          "event_positive": [
+            363,
+            641
+          ],
+          "regression_mae_SI": [
+            0.01990797888998892,
+            1.056594157250099,
+            2.5985234029931963,
+            1.4327533700107749,
+            2.4395706750209034
+          ],
+          "regression_counts": [
+            765,
+            765,
+            765,
+            765,
+            765
+          ]
+        }
+      },
+      "paired_layout_mixed_ci": {
+        "v31": {
+          "seed_clusters": 1,
+          "n": 1,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "action": {
+          "seed_clusters": 1,
+          "n": 1,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "direct": {
+          "seed_clusters": 1,
+          "n": 1,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "fixed": {
+          "seed_clusters": 1,
+          "n": 1,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "times": {
+        "fixed": 0.0008397530073125381,
+        "geometry": 0.011742167996089847,
+        "cv": 0.21686007000789687,
+        "v31": 0.9730927780019556,
+        "action": 0.01904015299896855,
+        "state": 0.010465362998729688,
+        "contact": 0.07008838499859849,
+        "direct": 0.06998540199674608
+      }
+    },
+    "test": {
+      "native": {
+        "courses": 34,
+        "numeric_courses": 32,
+        "course_substeps": 224359,
+        "groups": 148,
+        "plans": 1332,
+        "branch_substeps": 156478,
+        "statuses": {
+          "RUNNING": 1277,
+          "CONTACT": 21,
+          "BODY_CLEARANCE_EXIT": 34
+        },
+        "torque_saturation": 2312,
+        "target_clip_count": 11726,
+        "peak_normal_N": 1863.5076833982262,
+        "groups_per_domain": {
+          "nominal": 46,
+          "low_friction": 49,
+          "mass_high": 12,
+          "strip_high": 33,
+          "combined": 8
+        },
+        "mixed_groups": 5,
+        "all_safe_groups": 139,
+        "all_risk_groups": 4
+      },
+      "ranking": {
+        "fixed": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 141,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.009540898932351006,
+            "abstention": 0,
+            "abstain_chosen_safe": 141,
+            "abstain_chosen_useful": 101,
+            "abstain_progress_regret_m": 0.009540898932351006
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 2,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.030295896530151366,
+            "abstention": 0,
+            "abstain_chosen_safe": 2,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.030295896530151366
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.008794316284948115,
+            "abstention": 0,
+            "abstain_chosen_safe": 139,
+            "abstain_chosen_useful": 101,
+            "abstain_progress_regret_m": 0.008794316284948115
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 41,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.01049306175925515,
+              "abstention": 0,
+              "abstain_chosen_safe": 44,
+              "abstain_chosen_useful": 41,
+              "abstain_progress_regret_m": 0.01049306175925515
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 45,
+              "chosen_useful": 23,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.008836325178755091,
+              "abstention": 0,
+              "abstain_chosen_safe": 45,
+              "abstain_chosen_useful": 23,
+              "abstain_progress_regret_m": 0.008836325178755091
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 11,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.016923526922861736,
+              "abstention": 0,
+              "abstain_chosen_safe": 11,
+              "abstain_chosen_useful": 3,
+              "abstain_progress_regret_m": 0.016923526922861736
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 26,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.00680059375184955,
+              "abstention": 0,
+              "abstain_chosen_safe": 33,
+              "abstain_chosen_useful": 26,
+              "abstain_progress_regret_m": 0.00680059375184955
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00867319107055664,
+              "abstention": 0,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.00867319107055664
+            }
+          }
+        },
+        "geometry": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 141,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.009540898932351006,
+            "abstention": 56,
+            "abstain_chosen_safe": 88,
+            "abstain_chosen_useful": 71,
+            "abstain_progress_regret_m": 0.021701387233204313
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 2,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.030295896530151366,
+            "abstention": 0,
+            "abstain_chosen_safe": 2,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.030295896530151366
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.008794316284948115,
+            "abstention": 53,
+            "abstain_chosen_safe": 86,
+            "abstain_chosen_useful": 71,
+            "abstain_progress_regret_m": 0.021392232222522765
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 3,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 41,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.01049306175925515,
+              "abstention": 12,
+              "abstain_chosen_safe": 34,
+              "abstain_chosen_useful": 31,
+              "abstain_progress_regret_m": 0.02495254711671309
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 45,
+              "chosen_useful": 23,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.008836325178755091,
+              "abstention": 23,
+              "abstain_chosen_safe": 23,
+              "abstain_chosen_useful": 16,
+              "abstain_progress_regret_m": 0.01776515169346586
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 11,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.016923526922861736,
+              "abstention": 5,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 2,
+              "abstain_progress_regret_m": 0.02158033847808838
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 26,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.00680059375184955,
+              "abstention": 12,
+              "abstain_chosen_safe": 21,
+              "abstain_chosen_useful": 18,
+              "abstain_progress_regret_m": 0.020158673777724758
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00867319107055664,
+              "abstention": 4,
+              "abstain_chosen_safe": 4,
+              "abstain_chosen_useful": 4,
+              "abstain_progress_regret_m": 0.033490657806396484
+            }
+          }
+        },
+        "cv": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 141,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.009540898932351006,
+            "abstention": 65,
+            "abstain_chosen_safe": 81,
+            "abstain_chosen_useful": 70,
+            "abstain_progress_regret_m": 0.022378323806656733
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 2,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.030295896530151366,
+            "abstention": 3,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.043871164321899414
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.008794316284948115,
+            "abstention": 58,
+            "abstain_chosen_safe": 81,
+            "abstain_chosen_useful": 70,
+            "abstain_progress_regret_m": 0.02160520004711563
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 4,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 41,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.01049306175925515,
+              "abstention": 14,
+              "abstain_chosen_safe": 32,
+              "abstain_chosen_useful": 31,
+              "abstain_progress_regret_m": 0.026495191183957188
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 45,
+              "chosen_useful": 23,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.008836325178755091,
+              "abstention": 26,
+              "abstain_chosen_safe": 21,
+              "abstain_chosen_useful": 16,
+              "abstain_progress_regret_m": 0.018093864968482483
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 11,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.016923526922861736,
+              "abstention": 9,
+              "abstain_chosen_safe": 3,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.022759755452473957
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 26,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.00680059375184955,
+              "abstention": 12,
+              "abstain_chosen_safe": 21,
+              "abstain_chosen_useful": 18,
+              "abstain_progress_regret_m": 0.020158673777724758
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00867319107055664,
+              "abstention": 4,
+              "abstain_chosen_safe": 4,
+              "abstain_chosen_useful": 4,
+              "abstain_progress_regret_m": 0.033490657806396484
+            }
+          }
+        },
+        "v31": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.4,
+            "risk_topk_precision": 0.04954954954954955,
+            "chosen_safe": 144,
+            "chosen_useful": 103,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.0038227861126263938,
+            "abstention": 61,
+            "abstain_chosen_safe": 87,
+            "abstain_chosen_useful": 68,
+            "abstain_progress_regret_m": 0.019502870738506317
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.5263157894736842,
+            "risk_topk_precision": 0.6666666666666666,
+            "chosen_safe": 5,
+            "chosen_useful": 2,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.0048485279083251955,
+            "abstention": 3,
+            "abstain_chosen_safe": 2,
+            "abstain_chosen_useful": 2,
+            "abstain_progress_regret_m": 0.029456186294555663
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.003785888925730753,
+            "abstention": 54,
+            "abstain_chosen_safe": 85,
+            "abstain_chosen_useful": 66,
+            "abstain_progress_regret_m": 0.019144837804835477
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 4,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.057971014492753624,
+              "chosen_safe": 44,
+              "chosen_useful": 42,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.0031274015253240414,
+              "abstention": 12,
+              "abstain_chosen_safe": 34,
+              "abstain_chosen_useful": 32,
+              "abstain_progress_regret_m": 0.01916138150475242
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 47,
+              "chosen_useful": 24,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.0053377861672259394,
+              "abstention": 27,
+              "abstain_chosen_safe": 22,
+              "abstain_chosen_useful": 14,
+              "abstain_progress_regret_m": 0.018181734896720723
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 12,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.0035233894983927407,
+              "abstention": 6,
+              "abstain_chosen_safe": 6,
+              "abstain_chosen_useful": 2,
+              "abstain_progress_regret_m": 0.02033156156539917
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 28,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.0027357701099280157,
+              "abstention": 12,
+              "abstain_chosen_safe": 21,
+              "abstain_chosen_useful": 18,
+              "abstain_progress_regret_m": 0.01789708932240804
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 6,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.003679811954498291,
+              "abstention": 4,
+              "abstain_chosen_safe": 4,
+              "abstain_chosen_useful": 2,
+              "abstain_progress_regret_m": 0.03452354669570923
+            }
+          }
+        },
+        "action": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 143,
+            "chosen_useful": 97,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.007691280709372627,
+            "abstention": 7,
+            "abstain_chosen_safe": 137,
+            "abstain_chosen_useful": 94,
+            "abstain_progress_regret_m": 0.008917166127098931
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 4,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.04039473533630371,
+            "abstention": 0,
+            "abstain_chosen_safe": 4,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.04039473533630371
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 97,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.0065148974494110765,
+            "abstention": 6,
+            "abstain_chosen_safe": 133,
+            "abstain_chosen_useful": 94,
+            "abstain_progress_regret_m": 0.00778487946489732
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 1,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.4,
+              "risk_topk_precision": 0.057971014492753624,
+              "chosen_safe": 44,
+              "chosen_useful": 39,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.007283270359039307,
+              "abstention": 0,
+              "abstain_chosen_safe": 44,
+              "abstain_chosen_useful": 39,
+              "abstain_progress_regret_m": 0.007283270359039307
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 47,
+              "chosen_useful": 21,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.00820291295964667,
+              "abstention": 6,
+              "abstain_chosen_safe": 42,
+              "abstain_chosen_useful": 19,
+              "abstain_progress_regret_m": 0.010873525700670607
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.0,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 11,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.01510852575302124,
+              "abstention": 1,
+              "abstain_chosen_safe": 10,
+              "abstain_chosen_useful": 2,
+              "abstain_progress_regret_m": 0.019359250863393147
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 26,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.005021853880448775,
+              "abstention": 0,
+              "abstain_chosen_safe": 33,
+              "abstain_chosen_useful": 26,
+              "abstain_progress_regret_m": 0.005021853880448775
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.006815016269683838,
+              "abstention": 0,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.006815016269683838
+            }
+          }
+        },
+        "state": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 141,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.00960540771484375,
+            "abstention": 16,
+            "abstain_chosen_safe": 127,
+            "abstain_chosen_useful": 92,
+            "abstain_progress_regret_m": 0.015206045574612088
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 2,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.030295896530151366,
+            "abstention": 2,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": 0.043871164321899414
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 101,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.008861145527242757,
+            "abstention": 12,
+            "abstain_chosen_safe": 127,
+            "abstain_chosen_useful": 92,
+            "abstain_progress_regret_m": 0.014174926195213263
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 2,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 41,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.010539152405478737,
+              "abstention": 2,
+              "abstain_chosen_safe": 42,
+              "abstain_chosen_useful": 41,
+              "abstain_progress_regret_m": 0.012081796472722834
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 45,
+              "chosen_useful": 23,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.008906815914397544,
+              "abstention": 11,
+              "abstain_chosen_safe": 36,
+              "abstain_chosen_useful": 17,
+              "abstain_progress_regret_m": 0.021780049547236016
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 11,
+              "chosen_useful": 3,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.016923526922861736,
+              "abstention": 2,
+              "abstain_chosen_safe": 9,
+              "abstain_chosen_useful": 1,
+              "abstain_progress_regret_m": 0.023485859235127766
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 26,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.00692023652972597,
+              "abstention": 1,
+              "abstain_chosen_safe": 32,
+              "abstain_chosen_useful": 25,
+              "abstain_progress_regret_m": 0.008581616661765358
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00867319107055664,
+              "abstention": 0,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.00867319107055664
+            }
+          }
+        },
+        "contact": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.36363636363636365,
+            "risk_topk_precision": 0.04504504504504504,
+            "chosen_safe": 144,
+            "chosen_useful": 108,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.006393667724397447,
+            "abstention": 2,
+            "abstain_chosen_safe": 142,
+            "abstain_chosen_useful": 107,
+            "abstain_progress_regret_m": 0.00690728591548072
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.42105263157894735,
+            "risk_topk_precision": 0.5333333333333333,
+            "chosen_safe": 5,
+            "chosen_useful": 2,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.0043313026428222655,
+            "abstention": 0,
+            "abstain_chosen_safe": 5,
+            "abstain_chosen_useful": 2,
+            "abstain_progress_regret_m": 0.0043313026428222655
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 106,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.006467853518698713,
+            "abstention": 2,
+            "abstain_chosen_safe": 137,
+            "abstain_chosen_useful": 105,
+            "abstain_progress_regret_m": 0.006999947184281384
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 0,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 44,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.007796742699363015,
+              "abstention": 0,
+              "abstain_chosen_safe": 44,
+              "abstain_chosen_useful": 44,
+              "abstain_progress_regret_m": 0.007796742699363015
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 47,
+              "chosen_useful": 24,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.00583123653493029,
+              "abstention": 1,
+              "abstain_chosen_safe": 46,
+              "abstain_chosen_useful": 24,
+              "abstain_progress_regret_m": 0.006485051297126932
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.6666666666666666,
+              "risk_topk_precision": 0.05555555555555555,
+              "chosen_safe": 12,
+              "chosen_useful": 4,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.006908198197682698,
+              "abstention": 1,
+              "abstain_chosen_safe": 11,
+              "abstain_chosen_useful": 3,
+              "abstain_progress_regret_m": 0.010510842005411783
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 28,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.004774570465087891,
+              "abstention": 0,
+              "abstain_chosen_safe": 33,
+              "abstain_chosen_useful": 28,
+              "abstain_progress_regret_m": 0.004774570465087891
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00788801908493042,
+              "abstention": 0,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.00788801908493042
+            }
+          }
+        },
+        "direct": {
+          "all": {
+            "groups": 148,
+            "plans": 1332,
+            "actual_risks": 55,
+            "risk_topk_recall": 0.34545454545454546,
+            "risk_topk_precision": 0.04279279279279279,
+            "chosen_safe": 142,
+            "chosen_useful": 104,
+            "oracle_safe_groups": 144,
+            "oracle_useful_groups": 113,
+            "progress_regret_m": 0.006375891466935475,
+            "abstention": 3,
+            "abstain_chosen_safe": 140,
+            "abstain_chosen_useful": 103,
+            "abstain_progress_regret_m": 0.006847347650263045
+          },
+          "mixed": {
+            "groups": 5,
+            "plans": 45,
+            "actual_risks": 19,
+            "risk_topk_recall": 0.3684210526315789,
+            "risk_topk_precision": 0.4666666666666667,
+            "chosen_safe": 3,
+            "chosen_useful": 2,
+            "oracle_safe_groups": 5,
+            "oracle_useful_groups": 3,
+            "progress_regret_m": 0.0005825519561767578,
+            "abstention": 0,
+            "abstain_chosen_safe": 3,
+            "abstain_chosen_useful": 2,
+            "abstain_progress_regret_m": 0.0005825519561767578
+          },
+          "all_safe": {
+            "groups": 139,
+            "plans": 1251,
+            "actual_risks": 0,
+            "risk_topk_recall": null,
+            "risk_topk_precision": 0.0,
+            "chosen_safe": 139,
+            "chosen_useful": 102,
+            "oracle_safe_groups": 139,
+            "oracle_useful_groups": 110,
+            "progress_regret_m": 0.006584284974516724,
+            "abstention": 2,
+            "abstain_chosen_safe": 137,
+            "abstain_chosen_useful": 101,
+            "abstain_progress_regret_m": 0.007072700013359674
+          },
+          "all_risk": {
+            "groups": 4,
+            "plans": 36,
+            "actual_risks": 36,
+            "risk_topk_recall": 0.3333333333333333,
+            "risk_topk_precision": 1.0,
+            "chosen_safe": 0,
+            "chosen_useful": 0,
+            "oracle_safe_groups": 0,
+            "oracle_useful_groups": 0,
+            "progress_regret_m": null,
+            "abstention": 1,
+            "abstain_chosen_safe": 0,
+            "abstain_chosen_useful": 0,
+            "abstain_progress_regret_m": null
+          },
+          "domains": {
+            "nominal": {
+              "groups": 46,
+              "plans": 414,
+              "actual_risks": 20,
+              "risk_topk_recall": 0.3,
+              "risk_topk_precision": 0.043478260869565216,
+              "chosen_safe": 44,
+              "chosen_useful": 41,
+              "oracle_safe_groups": 44,
+              "oracle_useful_groups": 44,
+              "progress_regret_m": 0.007554124702106823,
+              "abstention": 0,
+              "abstain_chosen_safe": 44,
+              "abstain_chosen_useful": 41,
+              "abstain_progress_regret_m": 0.007554124702106823
+            },
+            "low_friction": {
+              "groups": 49,
+              "plans": 441,
+              "actual_risks": 32,
+              "risk_topk_recall": 0.375,
+              "risk_topk_precision": 0.08163265306122448,
+              "chosen_safe": 45,
+              "chosen_useful": 22,
+              "oracle_safe_groups": 47,
+              "oracle_useful_groups": 27,
+              "progress_regret_m": 0.006469924399193297,
+              "abstention": 2,
+              "abstain_chosen_safe": 44,
+              "abstain_chosen_useful": 22,
+              "abstain_progress_regret_m": 0.006994561946138423
+            },
+            "mass_high": {
+              "groups": 12,
+              "plans": 108,
+              "actual_risks": 3,
+              "risk_topk_recall": 0.3333333333333333,
+              "risk_topk_precision": 0.027777777777777776,
+              "chosen_safe": 12,
+              "chosen_useful": 5,
+              "oracle_safe_groups": 12,
+              "oracle_useful_groups": 6,
+              "progress_regret_m": 0.0038790504137674966,
+              "abstention": 1,
+              "abstain_chosen_safe": 11,
+              "abstain_chosen_useful": 4,
+              "abstain_progress_regret_m": 0.007481694221496582
+            },
+            "strip_high": {
+              "groups": 33,
+              "plans": 297,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 33,
+              "chosen_useful": 28,
+              "oracle_safe_groups": 33,
+              "oracle_useful_groups": 28,
+              "progress_regret_m": 0.005076614293185147,
+              "abstention": 0,
+              "abstain_chosen_safe": 33,
+              "abstain_chosen_useful": 28,
+              "abstain_progress_regret_m": 0.005076614293185147
+            },
+            "combined": {
+              "groups": 8,
+              "plans": 72,
+              "actual_risks": 0,
+              "risk_topk_recall": null,
+              "risk_topk_precision": 0.0,
+              "chosen_safe": 8,
+              "chosen_useful": 8,
+              "oracle_safe_groups": 8,
+              "oracle_useful_groups": 8,
+              "progress_regret_m": 0.00844794511795044,
+              "abstention": 0,
+              "abstain_chosen_safe": 8,
+              "abstain_chosen_useful": 8,
+              "abstain_progress_regret_m": 0.00844794511795044
+            }
+          }
+        }
+      },
+      "aux": {
+        "contact": {
+          "contact_f1": [
+            0.8067670339903772,
+            0.7930768042033689,
+            0.7921225382932167
+          ],
+          "contact_counts": [
+            5220,
+            5220,
+            5108
+          ],
+          "contact_positive": [
+            3286,
+            3274,
+            3188
+          ],
+          "event_f1": [
+            0.27829002514668905,
+            0.3823870220162225
+          ],
+          "event_counts": [
+            5108,
+            5108
+          ],
+          "event_positive": [
+            825,
+            953
+          ],
+          "regression_mae_SI": [
+            0.02672878966831767,
+            0.03728926331252307,
+            0.08194555842482651,
+            0.09412130118311346,
+            0.2645304707569761
+          ],
+          "regression_counts": [
+            1332,
+            1332,
+            1332,
+            1332,
+            1332
+          ]
+        },
+        "direct": {
+          "contact_f1": [
+            0.5971563981042654,
+            0.5378478993086332,
+            0.6762835427330541
+          ],
+          "contact_counts": [
+            5220,
+            5220,
+            5108
+          ],
+          "contact_positive": [
+            3286,
+            3274,
+            3188
+          ],
+          "event_f1": [
+            0.23198594024604569,
+            0.23642439431913115
+          ],
+          "event_counts": [
+            5108,
+            5108
+          ],
+          "event_positive": [
+            825,
+            953
+          ],
+          "regression_mae_SI": [
+            0.02294047654525296,
+            0.8989468051148606,
+            2.2242176219149754,
+            1.2366212811824437,
+            2.1199701421253674
+          ],
+          "regression_counts": [
+            1332,
+            1332,
+            1332,
+            1332,
+            1332
+          ]
+        }
+      },
+      "paired_layout_mixed_ci": {
+        "v31": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.0,
+            0.0,
+            -0.0005172252655029297
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0032927989959716797,
+              0.003999471664428711
+            ]
+          ]
+        },
+        "action": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.2,
+            0.4,
+            -0.036063432693481445
+          ],
+          "ci95": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -0.13378310203552246,
+              0.0
+            ]
+          ]
+        },
+        "direct": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.4,
+            0.0,
+            0.0037487506866455077
+          ],
+          "ci95": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.007372140884399414
+            ]
+          ]
+        },
+        "fixed": {
+          "seed_clusters": 3,
+          "n": 5,
+          "metrics": [
+            "safe_rate_difference",
+            "useful_rate_difference",
+            "regret_difference_m"
+          ],
+          "point": [
+            0.6,
+            0.4,
+            -0.0259645938873291
+          ],
+          "ci95": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              0.0,
+              1.0
+            ],
+            [
+              -0.13378310203552246,
+              0.007372140884399414
+            ]
+          ]
+        }
+      },
+      "times": {
+        "fixed": 0.0016587919935773243,
+        "geometry": 0.01935151200996188,
+        "cv": 0.3709646040051666,
+        "v31": 1.6907132940023075,
+        "action": 0.03242700299870194,
+        "state": 0.018027060992608313,
+        "contact": 0.10622184200474294,
+        "direct": 0.10361357600231713
+      }
+    }
+  },
+  "fit": {
+    "contact": {
+      "updates": 1600,
+      "curve": [
+        [
+          1,
+          2.5211291313171387,
+          1.3786580562591553,
+          0.6952032446861267,
+          0.48387178778648376,
+          0.35419929027557373
+        ],
+        [
+          101,
+          0.7219256162643433,
+          0.36719632148742676,
+          0.4860226809978485,
+          0.0592174269258976,
+          0.03261752799153328
+        ],
+        [
+          201,
+          0.3196529746055603,
+          0.03169512376189232,
+          0.4340883493423462,
+          0.04610826075077057,
+          0.014882948249578476
+        ],
+        [
+          301,
+          0.2544138431549072,
+          0.0525689460337162,
+          0.3128291666507721,
+          0.022185763344168663,
+          0.009241065010428429
+        ],
+        [
+          401,
+          0.179438516497612,
+          0.00630184356123209,
+          0.25033682584762573,
+          0.031053636223077774,
+          0.019897112622857094
+        ],
+        [
+          501,
+          0.1648699939250946,
+          0.005565077997744083,
+          0.23537787795066833,
+          0.030656106770038605,
+          0.009514936245977879
+        ],
+        [
+          601,
+          0.17258326709270477,
+          0.0469767265021801,
+          0.18459492921829224,
+          0.02311576157808304,
+          0.009879734367132187
+        ],
+        [
+          701,
+          0.1665051281452179,
+          0.03665583208203316,
+          0.1948731392621994,
+          0.01990371383726597,
+          0.008818966336548328
+        ],
+        [
+          801,
+          0.20834136009216309,
+          0.07105035334825516,
+          0.21494221687316895,
+          0.014475895091891289,
+          0.004024351015686989
+        ],
+        [
+          901,
+          0.13718897104263306,
+          0.003687005490064621,
+          0.20129609107971191,
+          0.023816026747226715,
+          0.0044598947279155254
+        ],
+        [
+          1001,
+          0.1290157437324524,
+          0.02497338503599167,
+          0.15906091034412384,
+          0.012868565507233143,
+          0.006255181971937418
+        ],
+        [
+          1101,
+          0.1666230857372284,
+          0.015508783049881458,
+          0.23451273143291473,
+          0.014364121481776237,
+          0.008761461824178696
+        ],
+        [
+          1201,
+          0.12245893478393555,
+          0.005777705926448107,
+          0.17701278626918793,
+          0.01970229670405388,
+          0.003571875859051943
+        ],
+        [
+          1301,
+          0.10568047314882278,
+          0.00029007706325501204,
+          0.16387884318828583,
+          0.009999966248869896,
+          0.005695642903447151
+        ],
+        [
+          1401,
+          0.20224729180335999,
+          0.07008708268404007,
+          0.20648834109306335,
+          0.015340707264840603,
+          0.0030306808184832335
+        ],
+        [
+          1501,
+          0.09755504131317139,
+          0.0016318494454026222,
+          0.1475435197353363,
+          0.013507961295545101,
+          0.0029299575835466385
+        ],
+        [
+          1600,
+          0.0579451285302639,
+          0.000649605761282146,
+          0.08685103803873062,
+          0.007760986685752869,
+          0.003760972758755088
+        ]
+      ],
+      "mixed_groups": 5,
+      "safe": 1104,
+      "unsafe": 66,
+      "useful": 757,
+      "contact_target_count": 22252,
+      "positive_contact_targets": 9742,
+      "weight_sha256": "eb5ccd69eeacef1b23a82e08a26d238311df1adc3631b52ad640ad608f4cc604"
+    },
+    "direct": {
+      "updates": 1600,
+      "curve": [
+        [
+          1,
+          1.8862648010253906,
+          1.3786580562591553,
+          0.6952032446861267,
+          0.48387178778648376,
+          0.35419929027557373
+        ],
+        [
+          101,
+          0.3823106586933136,
+          0.3542839288711548,
+          0.7307727336883545,
+          1.4862565994262695,
+          0.0375700518488884
+        ],
+        [
+          201,
+          0.0324164517223835,
+          0.02474406734108925,
+          0.8099545240402222,
+          1.94123375415802,
+          0.017009306699037552
+        ],
+        [
+          301,
+          0.07876785099506378,
+          0.07346837967634201,
+          0.7379918694496155,
+          1.7966980934143066,
+          0.011771934106945992
+        ],
+        [
+          401,
+          0.008550621569156647,
+          0.004304422531276941,
+          0.8370730876922607,
+          2.10831880569458,
+          0.009434187784790993
+        ],
+        [
+          501,
+          0.006946515291929245,
+          0.002437444869428873,
+          0.87217116355896,
+          2.505727767944336,
+          0.010019597597420216
+        ],
+        [
+          601,
+          0.050906289368867874,
+          0.04799441248178482,
+          0.9504497051239014,
+          2.5883750915527344,
+          0.006470479071140289
+        ],
+        [
+          701,
+          0.03737621754407883,
+          0.03549666330218315,
+          0.8708999156951904,
+          2.4834883213043213,
+          0.004176688380539417
+        ],
+        [
+          801,
+          0.05425924062728882,
+          0.05324728786945343,
+          0.8813151717185974,
+          2.314500570297241,
+          0.0022486248053610325
+        ],
+        [
+          901,
+          0.0033257915638387203,
+          0.0015513976104557514,
+          0.9036268591880798,
+          3.0160107612609863,
+          0.003942972514778376
+        ],
+        [
+          1001,
+          0.009891677647829056,
+          0.00819235946983099,
+          0.918723464012146,
+          2.031963586807251,
+          0.0037761542480438948
+        ],
+        [
+          1101,
+          0.006699955556541681,
+          0.00591240543872118,
+          0.9064022302627563,
+          2.513713836669922,
+          0.0017500288086012006
+        ],
+        [
+          1201,
+          0.004138882737606764,
+          0.002655690535902977,
+          1.0147303342819214,
+          2.3473434448242188,
+          0.0032959533855319023
+        ],
+        [
+          1301,
+          0.0015720210503786802,
+          0.0003680450317915529,
+          0.9862494468688965,
+          2.717694044113159,
+          0.0026754848659038544
+        ],
+        [
+          1401,
+          0.01698918268084526,
+          0.015908222645521164,
+          0.919637143611908,
+          1.765290379524231,
+          0.0024021181743592024
+        ],
+        [
+          1501,
+          0.0009559441823512316,
+          0.0003030889783985913,
+          0.9340812563896179,
+          2.810220956802368,
+          0.0014507626183331013
+        ],
+        [
+          1600,
+          0.0013240488478913903,
+          0.00031636658241041005,
+          0.9253190159797668,
+          2.651383399963379,
+          0.002239282475784421
+        ]
+      ],
+      "mixed_groups": 5,
+      "safe": 1104,
+      "unsafe": 66,
+      "useful": 757,
+      "contact_target_count": 22252,
+      "positive_contact_targets": 9742,
+      "weight_sha256": "29cd4c9510000d89ab7f1e91be257cb9bbad7570f97f08849fb843f97d840940"
+    }
+  },
+  "screening_gate": false
+}
