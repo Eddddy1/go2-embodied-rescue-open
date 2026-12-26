@@ -77,3 +77,10 @@ artifacts/
 !datasets/motion_model_v11/*.npz
 !evidence/dynamic_fall_v11_data/*/states.npz
 !assets/terrain_turn_v11_demo.mp4
+
+# v0.12 generated public native simulations and learned numerical labels only.
+!datasets/arrival_v12/*.npz
+!evidence/dynamic_fall_v12_data/*/states.npz
+!assets/terrain_gap_v12_demo.mp4
+!evidence/terrain_learned_contact_labels_v12.npz
+!evidence/terrain_learned_contact_long_labels_v12.npz

@@ -110,3 +110,7 @@ The qualified isolated terminal recenter controller is a **deterministic composi
 
 ## v0.11 native command response MLP
 [terrain_motion_model_v11.npz](terrain_motion_model_v11.npz) — native short-horizon dynamics predictor, 1,800 train-only updates; learned turn-only isolated gates pass, obstacle route fails. [Model card](../docs/TERRAIN_MOTION_MODEL_V11.md). Separately searched actuator-only braking parameters are [capture-point config](../configs/terrain_contact_brake_v11.json) and [early torque config](../configs/terrain_contact_torque_brake_v11.json), engineering controller candidates, no neural weights or promotion.
+
+## v0.12 candidates
+- [terrain_arrival_student_v12.npz](terrain_arrival_student_v12.npz) — imitation command selector, 1,500 updates, strict gates failed; restricted predictive teacher (uses frozen v11 response model) passed isolated gates. [Card](../docs/TERRAIN_ARRIVAL_V12.md).
+- [Short selected/BC/DAgger](terrain_learned_contact_brake_v12.npz) and [long selected/BC/DAgger](terrain_learned_contact_long_v12.npz) — 57D native contact brake action classifiers; separate checkpoints and action configs, both strict peak gates fail. [Short card](../docs/terrain_learned_contact_brake_v12_model_card.md), [long card](../docs/terrain_learned_contact_long_v12_model_card.md).

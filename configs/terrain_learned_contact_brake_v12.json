@@ -1,0 +1,118 @@
+{
+  "config": {
+    "seed": 120901,
+    "train": [
+      120700,
+      120701,
+      120702,
+      120703,
+      120704,
+      120705,
+      120706,
+      120707,
+      120708,
+      120709
+    ],
+    "dagger": [
+      120800,
+      120801,
+      120802,
+      120803,
+      120804,
+      120805,
+      120806,
+      120807
+    ],
+    "validation": [
+      120940,
+      120941,
+      120942,
+      120943,
+      120944,
+      120945,
+      120946,
+      120947
+    ],
+    "test": [
+      120960,
+      120961,
+      120962,
+      120963,
+      120964,
+      120965,
+      120966,
+      120967,
+      120968,
+      120969,
+      120970,
+      120971
+    ],
+    "block": 4,
+    "duration": 22,
+    "epochs": 100,
+    "dagger_epochs": 60,
+    "batch": 64
+  },
+  "actions": [
+    {
+      "kv": 0,
+      "kp": 0,
+      "cap_N": 0,
+      "cap_tau": 0,
+      "preload": 0,
+      "min_contacts": 1
+    },
+    {
+      "kv": 100,
+      "kp": 16,
+      "cap_N": 150,
+      "cap_tau": 10,
+      "preload": 0,
+      "min_contacts": 1
+    },
+    {
+      "kv": 170,
+      "kp": 16,
+      "cap_N": 150,
+      "cap_tau": 10,
+      "preload": 0,
+      "min_contacts": 1
+    },
+    {
+      "kv": 300,
+      "kp": 24,
+      "cap_N": 220,
+      "cap_tau": 14,
+      "preload": 0,
+      "min_contacts": 1
+    },
+    {
+      "kv": 450,
+      "kp": 35,
+      "cap_N": 260,
+      "cap_tau": 18,
+      "preload": 0,
+      "min_contacts": 1
+    },
+    {
+      "kv": 300,
+      "kp": 24,
+      "cap_N": 220,
+      "cap_tau": 14,
+      "preload": 60,
+      "min_contacts": 1
+    },
+    {
+      "kv": 170,
+      "kp": 16,
+      "cap_N": 180,
+      "cap_tau": 12,
+      "preload": 100,
+      "min_contacts": 1
+    }
+  ],
+  "selected_candidate": "bc",
+  "validation_gate": false,
+  "test_gate": false,
+  "selected": "v06"
+}

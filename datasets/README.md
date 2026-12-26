@@ -69,3 +69,8 @@ Fresh generated dynamic-fall capture groups under [evidence/dynamic_fall_v08_dat
 ## v0.11 native command-response and braking states
 - [Response dataset](motion_model_v11): 1,064 native aligned 0.2s command and motion windows on 76 episodes; separate train/validation/test. [Model card](../docs/TERRAIN_MOTION_MODEL_V11.md).
 - [Dynamic-fall and brake-entry states](../evidence/dynamic_fall_v11_data): 100 new walking-fall attempts, 97 eligible in 5 groups; plus 19 post-selection train trigger integration snapshots. Trigger entries are evidence, not training/tuning data. [Recovery card](../docs/terrain_contact_brake_v11_model_card.md).
+
+## v0.12 native arrival and contact label datasets
+- [Arrival train](arrival_v12/train.npz): 533 actual native model-teacher visited-state commands, 48 simulated episodes, train-only.
+- [Short contact label arrays](../evidence/terrain_learned_contact_labels_v12.npz) and [long](../evidence/terrain_learned_contact_long_labels_v12.npz): 278 and 279 57D labels, all actual matched branch outcomes; BC and on-policy DAgger, not PPO.
+- [Six compact native fall groups](../evidence/dynamic_fall_v12_data): 116 fresh attempts, 110 eligible, separate training, aggregation, validation and heldouts. No private data or original external raw tensors.

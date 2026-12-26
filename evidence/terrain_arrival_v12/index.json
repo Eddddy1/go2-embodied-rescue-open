@@ -1,0 +1,195 @@
+{
+  "source_sha256": "03c21465a840465b86f1cc3482aaafff967b64bab5fb7dc5b6e3003dec6c51ff",
+  "order": [
+    "scope",
+    "seeds",
+    "target_distances_m",
+    "teacher_grid",
+    "development",
+    "chosen_teacher",
+    "development_gate",
+    "train",
+    "validation",
+    "validation_gates",
+    "test",
+    "test_gates",
+    "isolated_candidates_passed",
+    "route_promotion"
+  ],
+  "phase_files": {
+    "development": {
+      "file": "development.json.gz",
+      "sha256": "f1146d27d4650b88e90cced1fb985a3ae0fa16793365cb9ce5e63d8f6699b506"
+    },
+    "train": {
+      "file": "train.json.gz",
+      "sha256": "b6162b1c41c2612409dab0b53bec388b20052aa041479e1f150fc347baccae79"
+    },
+    "validation": {
+      "file": "validation.json.gz",
+      "sha256": "cba3bc629d6f81c14ed1c018b7b798bf43238213101ba2f99752e42038cc0e88"
+    },
+    "test": {
+      "file": "test.json.gz",
+      "sha256": "9572b7d90b54839281832459cff20caa2cf5bdf43deabf19b5f171365a3becef"
+    }
+  },
+  "base": {
+    "scope": "native known short waypoint arrival; no tall obstacle or hardware claim; model-based teacher vs analytic vs imitation student",
+    "seeds": {
+      "development": [
+        13200,
+        13201,
+        13202,
+        13203,
+        13204,
+        13205,
+        13206,
+        13207,
+        13208,
+        13209,
+        13210,
+        13211,
+        13212,
+        13213,
+        13214,
+        13215
+      ],
+      "train": [
+        13300,
+        13301,
+        13302,
+        13303,
+        13304,
+        13305,
+        13306,
+        13307,
+        13308,
+        13309,
+        13310,
+        13311,
+        13312,
+        13313,
+        13314,
+        13315,
+        13316,
+        13317,
+        13318,
+        13319,
+        13320,
+        13321,
+        13322,
+        13323,
+        13324,
+        13325,
+        13326,
+        13327,
+        13328,
+        13329,
+        13330,
+        13331,
+        13332,
+        13333,
+        13334,
+        13335,
+        13336,
+        13337,
+        13338,
+        13339,
+        13340,
+        13341,
+        13342,
+        13343,
+        13344,
+        13345,
+        13346,
+        13347
+      ],
+      "validation": [
+        13400,
+        13401,
+        13402,
+        13403,
+        13404,
+        13405,
+        13406,
+        13407,
+        13408,
+        13409,
+        13410,
+        13411,
+        13412,
+        13413,
+        13414,
+        13415
+      ],
+      "test": [
+        13500,
+        13501,
+        13502,
+        13503,
+        13504,
+        13505,
+        13506,
+        13507,
+        13508,
+        13509,
+        13510,
+        13511,
+        13512,
+        13513,
+        13514,
+        13515,
+        13516,
+        13517,
+        13518,
+        13519,
+        13520,
+        13521,
+        13522,
+        13523
+      ]
+    },
+    "target_distances_m": [
+      0.24,
+      0.37,
+      0.52,
+      0.66
+    ],
+    "teacher_grid": [
+      {
+        "decel": 0.75,
+        "damping": 0.17,
+        "near_weight": 2.5,
+        "regularization": 0.08
+      },
+      {
+        "decel": 1.2,
+        "damping": 0.13,
+        "near_weight": 3.5,
+        "regularization": 0.1
+      },
+      {
+        "decel": 0.55,
+        "damping": 0.22,
+        "near_weight": 4.0,
+        "regularization": 0.12
+      }
+    ],
+    "chosen_teacher": 1,
+    "development_gate": false,
+    "validation_gates": {
+      "teacher": false,
+      "student": false
+    },
+    "test_gates": {
+      "teacher": false,
+      "student": false
+    },
+    "isolated_candidates_passed": {
+      "teacher": false,
+      "student": false
+    },
+    "route_promotion": false
+  }
+}

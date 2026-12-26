@@ -4,6 +4,13 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.12 — restricted precision arrival, physical gap probes, learned braking (experimental)
+
+- Native predictive arrival teacher and imitation student: 533 labels, 1,500 updates; wide-domain risk gate fails. Fresh restricted .345–.395m teacher 11/20→18/20, 6.74→2.87cm error with zero falls/exits, both gates pass.
+- Original route 52 trials, contacts on independent test 4→0/8 but all0/8 complete. Actual-pose replan0/6. Original isolated gap entry probe 5/8 first obstacle and 0/8 second, not route success.
+- New native contact BC/DAgger: 557 labels, 49,538 actual controls and 1,080 supervised updates; both peak gates fail.
+- [Full results](docs/V12_RESULTS.md) · [Exact isolated first-gap replay](assets/terrain_gap_v12_demo.mp4).
+
 ## v0.11 — learned turn primitives and contact-aware braking (experimental)
 
 - Native response MLP (1,064 windows, 1,800 updates): fresh endpoint prediction error 4.12→0.81cm. Turn-only adapter passes fresh isolated gates, 19/24→23/24, turning 4/8→8/8. Continuous turn-straight-brake 6/12→12/12.
