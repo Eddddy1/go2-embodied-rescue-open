@@ -264,3 +264,6 @@ Warm-start historical v26b. 96 real queries, 11,028 recorded native controls / 1
 
 ### v0.30 — selective first-gap feedback and actual continuation (experimental)
 60 first-only dev attempts and 180 full native validation/test courses (including validation-motivated continuation ablation), 1,199,793 physics substeps in total. First passage independent 10/20 ties baseline; full test 6/20 vs baseline4/20 and v27 lower5/20, with new fall/numeric regressions. No promotion. [Results](docs/V30_RESULTS.md) · [Selected first-gap rescue and baseline continuation](assets/terrain_first_gap_reacquire_v30.mp4) · [Selected lower feedback success](assets/terrain_first_gap_feedback_v30.mp4).
+
+### v0.31 — jointly retained physics state and action response (experimental)
+Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 matched action pairs. Both heads pass unchanged state, strict action-response and native pair risk gates. Joint 8-step xy .003484m vs v25 .003785m; loaded/swing response improves v25/v24. Qualified for offline known-action dynamics prediction only, no actor BPTT/default/risk-screen promotion. [Results](docs/V31_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_JOINT_WORLD_V31.md).
