@@ -285,3 +285,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.37 — measured second-obstacle handoff and recovery (experimental)
 240 matched normal-origin courses, 1,294,629 native physics steps. Locked first/goal v32 8/24 and 2/24; terminal and recovery tie, adaptive 1 goal. Six real reverse/retry attempts on three test routes all end in second-stage timeout; no policy promotion. [Results](docs/V37_RESULTS.md) · [Actual recovery failure replay](evidence/second_handoff_v37/recovery_timeout_demo.mp4).
+
+### v0.38 — learned second-stage counterfactual risk ranking (experimental)
+72 parent courses, 1,782 native action branches, 582,923 physical steps; 7/4/5 mixed-risk train/validation/test groups. Action-conditioned and state-only MLPs each 1,200 matched updates, no simulator condition inputs to learned models. Test action model safe choices3/5 ties v31 but useful0 vs1 and worse risk recall/regret; no screening qualification or online promotion. [Results](docs/V38_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_BRANCH_RANKER_V38.md).
