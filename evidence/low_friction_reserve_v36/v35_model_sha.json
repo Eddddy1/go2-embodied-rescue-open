@@ -1,0 +1,5 @@
+{
+  "arm": "learned_v35_lower",
+  "checkpoint_sha256": "75e9aebc6078f626f804fe1046cc4be553bc3cfa57321016c558e3c756756074",
+  "scope": "fixed v35 checkpoint, no weight or selection change based on v36 heldout"
+}

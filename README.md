@@ -279,3 +279,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.35 — measured slip-context profile selection (experimental)
 108 native training attempts; 24 strict first-pass references and 10 distinct preference labels. Frozen selector test first/goal 8/14 and 4/14 ties v32, low-friction goal 3/6 each; one actual active learned full goal, but contacts and numerical eligibility regress. No promotion. [Results](docs/V35_RESULTS.md) · [Model Card](docs/MODEL_CARD_TERRAIN_SLIP_SELECTOR_V35.md) · [Selected actual simulation replay](evidence/slip_selector_v35/active_low_friction_goal_demo.mp4).
+
+### v0.36 — conditional clearance reserve and slip-aware full-course evaluation (experimental)
+338 native attempts, 1,707,519 2-ms physics substeps including pilot and supplemental frozen selector. Locked low-friction goals baseline 2/12, v32 0/12, reserve 1/12, slip 2/12, frozen v35 0/12. Analytic variants reduce some exits but increase falls; frozen v35 has no active-profile test goal. No promotion. [Results](docs/V36_RESULTS.md) · [Selected actual simulation success](evidence/low_friction_reserve_v36/active_inward_slip_demo.mp4).

@@ -1,0 +1,42 @@
+{
+  "seed": 36426,
+  "domain": "low_friction",
+  "arm": "inward_slip",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 8200,
+  "duration_s": 17.4,
+  "goal_distance_m": 0.03809422631702085,
+  "final_xy": [
+    3.5636465228655188,
+    -0.011383970261958103
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7590575871698704,
+  "goal_stable_controls": 15,
+  "reserve_controller": {
+    "approach_controls": 120,
+    "traverse_controls": 295,
+    "entry_accepted": true,
+    "reacquire_entries": 0,
+    "reacquire_releases": 0,
+    "reacquire_controls": 0,
+    "first_rear_clear": true,
+    "learned_controls": 94,
+    "guard_controls": 94,
+    "ood_fallback": 0,
+    "tight_margin_floor": 0,
+    "outside_guard": 182,
+    "reserve_controls": 36,
+    "slowed_controls": 6,
+    "peak_loaded_slip_mps": 1.40479412913219,
+    "mean_target_bias_m": 0.019326836638332713,
+    "bias_total": 0.6957661189799776,
+    "min_inner_margin_m": 0.07080109164300505,
+    "min_outer_margin_m": 0.07490543615970313
+  },
+  "scope": "selected actual heldout simulation replay; not hardware or victim detection; no promotion",
+  "first_feedback_learned_controls": 0,
+  "frozen_v32_scalar_controls": 94
+}

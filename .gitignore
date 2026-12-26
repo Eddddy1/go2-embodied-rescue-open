@@ -162,3 +162,6 @@ artifacts/
 !evidence/slip_selector_v35/labels.npz
 !evidence/slip_selector_v35/reference/*.npz
 !evidence/slip_selector_v35/active_low_friction_goal_demo.mp4
+
+# v0.36 exact selected native sim replay only.
+!evidence/low_friction_reserve_v36/active_inward_slip_demo.mp4
