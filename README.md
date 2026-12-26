@@ -291,3 +291,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.39 — independent first/second-stage integration (experimental)
 252 native courses, 1,430,309 physics steps. Test full goals baseline3/28, v32 and inward-slip2/28 each, terminal/v32-recovery/slip-recovery3/28 each. Low-friction second-goal counts 1/2/2/2/2/1 of12. One genuine active reverse/retry case completes combined perturbation test, but baseline also succeeded; risk and domain gates fail. v38 not used online. [Results](docs/V39_RESULTS.md) · [Actual active recovery simulation](evidence/second_integration_v39/active_recovery_demo.mp4).
+
+### v0.40 — native contact-supported second-strip foot release (experimental)
+144 native courses / 745,866 physics steps. Both analytic profiles achieved one strict actual lift/reach/recontact/dwell on the same genuine training snag; conservative profile cleared the strip rear but timed out. Locked validation 2→3/12 goals vs old reverse; test 2→2/24, exits 15→16, zero strict local steps on locked cohorts. No promotion. [Results](docs/V40_RESULTS.md) · [Actual training local-step / course-timeout replay](evidence/contact_release_v40/train_step_course_timeout_demo.mp4).

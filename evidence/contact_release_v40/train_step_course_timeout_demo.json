@@ -1,0 +1,27 @@
+{
+  "seed": 40000,
+  "split": "train",
+  "domain": "nominal",
+  "arm": "contact0",
+  "profile": 0,
+  "status": "SECOND_TIMEOUT",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 9080,
+  "duration_s": 19.139999999999997,
+  "goal_distance_m": 0.6463366335975069,
+  "final_xy": [
+    3.1887089276225766,
+    -0.49858870596192506
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7865324099160322,
+  "foot_step_status": "STRICT_STEP_SUCCESS",
+  "actual_direct_controls": 114,
+  "unloaded": true,
+  "reached": true,
+  "dwell": 10,
+  "max_lift_m": 0.1289719432109652,
+  "max_reach_m": 0.06105957819995615,
+  "scope": "selected actual simulation replay, local step status distinct from course result; no promotion"
+}
