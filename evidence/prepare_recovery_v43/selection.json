@@ -1,0 +1,206 @@
+{
+  "selected": "center",
+  "promoted": false,
+  "dev_best": "v40",
+  "rule": "numeric, risk, full goals, local success, measured lift; choose best new for independent falsification",
+  "metrics": {
+    "v40": {
+      "n": 18,
+      "first_pass": 9,
+      "second_pass": 3,
+      "raw_goal_success": 3,
+      "goal_success": 3,
+      "contacts": 1,
+      "exits": 8,
+      "falls": 2,
+      "numeric_valid": 17,
+      "mean_goal_distance": 1.4774054297897155,
+      "new_controls": 0,
+      "new_started": 0,
+      "new_done": 0,
+      "statuses": {
+        "FIRST_BODY_CLEARANCE_EXIT": 4,
+        "FIRST_CONTACT": 1,
+        "FIRST_FALL": 1,
+        "FIRST_GAP_TIMEOUT": 3,
+        "SECOND_BODY_CLEARANCE_EXIT": 4,
+        "SECOND_FALL": 1,
+        "SECOND_TIMEOUT": 1,
+        "SUCCESS": 3
+      },
+      "first_contacts": 1,
+      "first_exits": 4,
+      "first_falls": 1,
+      "first_entry_miss": 0,
+      "first_realign_guard": 0,
+      "cross_margin_exits": 0,
+      "first_timeouts": 3,
+      "reacquire_entries": 0,
+      "reacquire_releases": 0,
+      "second_fail_phases": {
+        "0": 4,
+        "1": 2,
+        "2": 0
+      },
+      "controls": {
+        "terminal_controls": 68,
+        "terminal_before_rear": 0,
+        "margin_controls": 30,
+        "slowed_controls": 0,
+        "stall_starts": 0,
+        "stall_controls": 0,
+        "stall_aborts": 0,
+        "stall_completed": 0,
+        "recover_starts": 3,
+        "recover_reverse_controls": 28,
+        "recover_retry_controls": 30,
+        "recover_aborts": 2,
+        "recover_completed": 1
+      },
+      "contact_skill": {
+        "attempts": 4,
+        "controls": 113,
+        "unloaded": 0,
+        "reached": 0,
+        "strict_step_success": 0,
+        "statuses": {
+          "ABORT_ENVELOPE_OR_POSTURE": 3,
+          "IDLE": 14,
+          "NO_STABLE_THREE_SUPPORT": 1
+        }
+      }
+    },
+    "center": {
+      "n": 18,
+      "first_pass": 9,
+      "second_pass": 2,
+      "raw_goal_success": 2,
+      "goal_success": 2,
+      "contacts": 1,
+      "exits": 8,
+      "falls": 3,
+      "numeric_valid": 17,
+      "mean_goal_distance": 1.553526399420964,
+      "new_controls": 0,
+      "new_started": 0,
+      "new_done": 0,
+      "statuses": {
+        "FIRST_BODY_CLEARANCE_EXIT": 4,
+        "FIRST_CONTACT": 1,
+        "FIRST_FALL": 1,
+        "FIRST_GAP_TIMEOUT": 3,
+        "SECOND_BODY_CLEARANCE_EXIT": 4,
+        "SECOND_FALL": 2,
+        "SECOND_TIMEOUT": 1,
+        "SUCCESS": 2
+      },
+      "first_contacts": 1,
+      "first_exits": 4,
+      "first_falls": 1,
+      "first_entry_miss": 0,
+      "first_realign_guard": 0,
+      "cross_margin_exits": 0,
+      "first_timeouts": 3,
+      "reacquire_entries": 0,
+      "reacquire_releases": 0,
+      "second_fail_phases": {
+        "0": 5,
+        "1": 2,
+        "2": 0
+      },
+      "controls": {
+        "terminal_controls": 45,
+        "terminal_before_rear": 0,
+        "margin_controls": 37,
+        "slowed_controls": 0,
+        "stall_starts": 0,
+        "stall_controls": 0,
+        "stall_aborts": 0,
+        "stall_completed": 0,
+        "recover_starts": 4,
+        "recover_reverse_controls": 48,
+        "recover_retry_controls": 60,
+        "recover_aborts": 2,
+        "recover_completed": 2
+      },
+      "contact_skill": {
+        "attempts": 4,
+        "controls": 124,
+        "unloaded": 0,
+        "reached": 0,
+        "strict_step_success": 0,
+        "statuses": {
+          "ABORT_ENVELOPE_OR_POSTURE": 3,
+          "IDLE": 14,
+          "NO_STABLE_THREE_SUPPORT": 1
+        }
+      }
+    },
+    "seek": {
+      "n": 18,
+      "first_pass": 9,
+      "second_pass": 2,
+      "raw_goal_success": 2,
+      "goal_success": 2,
+      "contacts": 1,
+      "exits": 8,
+      "falls": 3,
+      "numeric_valid": 17,
+      "mean_goal_distance": 1.5567482441595644,
+      "new_controls": 0,
+      "new_started": 0,
+      "new_done": 0,
+      "statuses": {
+        "FIRST_BODY_CLEARANCE_EXIT": 4,
+        "FIRST_CONTACT": 1,
+        "FIRST_FALL": 1,
+        "FIRST_GAP_TIMEOUT": 3,
+        "SECOND_BODY_CLEARANCE_EXIT": 4,
+        "SECOND_FALL": 2,
+        "SECOND_TIMEOUT": 1,
+        "SUCCESS": 2
+      },
+      "first_contacts": 1,
+      "first_exits": 4,
+      "first_falls": 1,
+      "first_entry_miss": 0,
+      "first_realign_guard": 0,
+      "cross_margin_exits": 0,
+      "first_timeouts": 3,
+      "reacquire_entries": 0,
+      "reacquire_releases": 0,
+      "second_fail_phases": {
+        "0": 5,
+        "1": 2,
+        "2": 0
+      },
+      "controls": {
+        "terminal_controls": 45,
+        "terminal_before_rear": 0,
+        "margin_controls": 37,
+        "slowed_controls": 0,
+        "stall_starts": 0,
+        "stall_controls": 0,
+        "stall_aborts": 0,
+        "stall_completed": 0,
+        "recover_starts": 4,
+        "recover_reverse_controls": 48,
+        "recover_retry_controls": 60,
+        "recover_aborts": 2,
+        "recover_completed": 2
+      },
+      "contact_skill": {
+        "attempts": 4,
+        "controls": 123,
+        "unloaded": 0,
+        "reached": 0,
+        "strict_step_success": 0,
+        "statuses": {
+          "ABORT_ENVELOPE_OR_POSTURE": 3,
+          "IDLE": 14,
+          "NO_STABLE_THREE_SUPPORT": 1
+        }
+      }
+    }
+  }
+}

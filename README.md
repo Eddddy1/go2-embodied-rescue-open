@@ -300,3 +300,12 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.42 — second-stage bounded joint tracking lead (experimental)
 99 native routes, 571,598 physics steps; same v32 prefix and v37 second/goal recovery. Test full goal control5/20, stall-lead4/20, near-lead2/20; low-friction2/8,2/8,0/8. Modest nominal tracking RMS decrease does not translate to route robustness. One numeric-valid mass-high paired case reaches goal with 77 real lead controls; both alternatives regress overall. No promotion. [Report](docs/V42_RESULTS.md) · [Actual selected common-valid paired success](evidence/tracking_lead_v42/active_tracking_valid_pair.mp4).
+
+### Experimental v43–45: native PREPARE diagnosis and falsification
+
+[Failure audit](docs/V43_RESULTS.md) · [Fresh calibration](docs/V44_RESULTS.md) ·
+[Independent full-course results](docs/V45_RESULTS.md).
+187 native courses / 1,098,616 physics substeps, exact replay of seven
+previous intervention paths. Neither new preparation controller produced a
+strict local step in fresh runs; locked goal success was 3/24 vs 5/24 with
+the reverse-recovery comparator. Experimental only; default unchanged.
