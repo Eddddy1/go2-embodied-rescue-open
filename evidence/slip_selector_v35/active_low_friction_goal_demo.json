@@ -1,0 +1,26 @@
+{
+  "seed": 352042,
+  "domain": "low_friction",
+  "arm": "learned",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 7930,
+  "duration_s": 17.34,
+  "goal_distance_m": 0.05854227658540012,
+  "final_xy": [
+    3.554160189748921,
+    -0.03641304634257552
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7150028418619205,
+  "goal_stable_controls": 15,
+  "profile": 1,
+  "active_changed_commands": 320,
+  "numeric_valid": true,
+  "baseline_status": "SUCCESS",
+  "v32_status": "SECOND_BODY_CLEARANCE_EXIT",
+  "checkpoint_sha256": "75e9aebc6078f626f804fe1046cc4be553bc3cfa57321016c558e3c756756074",
+  "test_archive_sha256": "e0acb39d38bb17f3d9fc7736650c94c5e6b65dbec6b86a4d4d042e550394b7c1",
+  "scope": "selected actual heldout simulation replay; no general improvement or hardware claim; not promoted"
+}

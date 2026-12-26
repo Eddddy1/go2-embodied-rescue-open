@@ -1,0 +1,22 @@
+{
+  "original_file": "train.json.xz",
+  "sha256": "8af7c5b0281423e6e819658ac95a4055a0220aa7843553e613f9e2316fb79f70",
+  "bytes": 1625556,
+  "parts": [
+    {
+      "file": "train.json.xz.part00",
+      "sha256": "c78327819d37f5027087f70952d87143862f878ce79afa56139077f04603d8f5",
+      "bytes": 800000
+    },
+    {
+      "file": "train.json.xz.part01",
+      "sha256": "64aab01a36beb1da27ae75286b10ca0ac3fff764afec50842331d2b1024babcc",
+      "bytes": 800000
+    },
+    {
+      "file": "train.json.xz.part02",
+      "sha256": "4de38922a6fc8b56144d7cbd16446fec405d389ad867d6ceffd557a9c936916f",
+      "bytes": 25556
+    }
+  ]
+}

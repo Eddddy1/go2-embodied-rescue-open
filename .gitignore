@@ -157,3 +157,8 @@ artifacts/
 # v0.33 exact successful native selector replays only.
 !assets/terrain_success_selector_mass_v33.mp4
 !assets/terrain_success_selector_combined_v33.mp4
+
+# v0.35 generated native reference and exact selected sim replay.
+!evidence/slip_selector_v35/labels.npz
+!evidence/slip_selector_v35/reference/*.npz
+!evidence/slip_selector_v35/active_low_friction_goal_demo.mp4

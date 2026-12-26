@@ -276,3 +276,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.34 — offline known-action candidate plan screening (experimental)
 32 fresh normal-origin native courses, 909 actual branches, 228,697 physical substeps. Frozen v31 reduces locked primary progress regret vs v25 (.000900 vs .001311m), but primary has no mixed-risk groups and targeted supplemental only one mixed group; all comparators pick unsafe there. Weak offline non-regression gate is not risk discrimination or online control admission. No new weights or promotion. [Results](docs/V34_RESULTS.md).
+
+### v0.35 — measured slip-context profile selection (experimental)
+108 native training attempts; 24 strict first-pass references and 10 distinct preference labels. Frozen selector test first/goal 8/14 and 4/14 ties v32, low-friction goal 3/6 each; one actual active learned full goal, but contacts and numerical eligibility regress. No promotion. [Results](docs/V35_RESULTS.md) · [Model Card](docs/MODEL_CARD_TERRAIN_SLIP_SELECTOR_V35.md) · [Selected actual simulation replay](evidence/slip_selector_v35/active_low_friction_goal_demo.mp4).
