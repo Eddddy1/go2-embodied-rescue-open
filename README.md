@@ -325,3 +325,10 @@ times out; no strict replant or route promotion.
 Early strict step succeeds locally on two development and one independent
 test case, but the independent test case later contacts a tall obstacle;
 no full-course gain, no promotion.
+
+### Experimental v52–54: post-step continuous handoff
+
+[Transient audit](docs/V52_RESULTS.md) · [Calibration](docs/V53_RESULTS.md) ·
+[Locked test](docs/V54_RESULTS.md). 288 routes / 1,460,424 substeps.
+One active held-out handoff lowers joint-target and speed transients but
+still contacts a tall obstacle; stop this family, no default promotion.
