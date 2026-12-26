@@ -168,3 +168,6 @@ artifacts/
 
 # v0.37 actual selected failure replay, simulation only.
 !evidence/second_handoff_v37/recovery_timeout_demo.mp4
+
+# v0.39 exact heldout simulation replay only.
+!evidence/second_integration_v39/active_recovery_demo.mp4

@@ -288,3 +288,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.38 — learned second-stage counterfactual risk ranking (experimental)
 72 parent courses, 1,782 native action branches, 582,923 physical steps; 7/4/5 mixed-risk train/validation/test groups. Action-conditioned and state-only MLPs each 1,200 matched updates, no simulator condition inputs to learned models. Test action model safe choices3/5 ties v31 but useful0 vs1 and worse risk recall/regret; no screening qualification or online promotion. [Results](docs/V38_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_BRANCH_RANKER_V38.md).
+
+### v0.39 — independent first/second-stage integration (experimental)
+252 native courses, 1,430,309 physics steps. Test full goals baseline3/28, v32 and inward-slip2/28 each, terminal/v32-recovery/slip-recovery3/28 each. Low-friction second-goal counts 1/2/2/2/2/1 of12. One genuine active reverse/retry case completes combined perturbation test, but baseline also succeeded; risk and domain gates fail. v38 not used online. [Results](docs/V39_RESULTS.md) · [Actual active recovery simulation](evidence/second_integration_v39/active_recovery_demo.mp4).
