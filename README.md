@@ -4,6 +4,13 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.10 — experimental body envelope and recovery diagnostics
+
+- New native 0.4 s collision-AABB envelope MLP: 836 windows, 120 simulated episodes, 1,200 fit updates; nominal safe query admission 1,982→2,477 at 0/86 unsafe admissions. Shifted command gate fails.
+- Unchanged obstacle geometry: 64 native disturbed runs +12 separate undisturbed runs. Known-map obstacle contacts 5→0/6 but exits 1→4 and success 0/6; no-push also 0/6.
+- Two early-phase recovery searches: 242,212 actual control steps; strict gates fail. Faster upright does not arrest lateral translation. No replacement of defaults.
+- [Full results](docs/V10_RESULTS.md) · [Envelope figure](evidence/terrain_envelope_v10.svg). **Experimental branch only.**
+
 ## v0.9 — peak and physical-obstacle experiments (no promotion)
 
 - Actual GitHub-hosted native CEM search: 192 candidate rollouts, 25,381 control updates, 44 fresh dynamic-fall attempts. Peak-constrained test 9/19 unchanged; v08 terminal-only 15/19. Negative-direction peak gate fails.

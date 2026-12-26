@@ -103,3 +103,7 @@ The qualified isolated terminal recenter controller is a **deterministic composi
 
 ## v0.9 peak recovery search
 [Six numeric CEM parameters](terrain_peak_recovery_v09_candidate.npz) selected the exact no-change vector. This is not a new trained neural actor. Both validation and test peak gates fail; [full result](../docs/V09_RESULTS.md).
+
+## v0.10 — research candidates
+- [terrain_envelope_v10.npz](terrain_envelope_v10.npz): 58D proprioception/ray and native-geometry short-horizon envelope MLP, 1,200 train-only optimizer updates; nominal calibrated admission improves, shifted gates fail. [Model card](../docs/TERRAIN_ENVELOPE_V10_MODEL_CARD.md).
+- [terrain_peak_phase_v10.npz](terrain_peak_phase_v10.npz) and [terrain_peak_priority_v10.npz](terrain_peak_priority_v10.npz): new 14D numeric CEM parameter candidates, not neural weights, neither promoted. [Model card](../docs/terrain_peak_phase_v10_model_card.md).

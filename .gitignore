@@ -68,3 +68,7 @@ artifacts/
 
 # v0.9 new generated compact integration vectors (public simulation).
 !evidence/dynamic_fall_v09_data/*/states.npz
+
+# v0.10 public simulation data only.
+!datasets/envelope_v10/*.npz
+!evidence/dynamic_fall_v10_data/*/states.npz

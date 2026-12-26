@@ -61,3 +61,7 @@ Fresh generated dynamic-fall capture groups under [evidence/dynamic_fall_v08_dat
 
 ## v0.9 fresh dynamic fall states and route receipts
 [Three compact v0.9 state shards](../evidence/dynamic_fall_v09_data): 44 actual attempts, 42 eligible, exact trigger/post-settle state vectors and full original state/history hashes. [Peak report](../evidence/terrain_peak_recovery_v09.json.gz) and [42 paired route report](../evidence/terrain_obstacle_route_v09.json.gz) retain all actual simulator receipts. No private or real-world data.
+
+## v0.10 — physical body envelope labels
+[Five native data shards](envelope_v10) contain 836 completed 0.4-second windows, 120 separate simulator episodes, and 197,200 actual 2 ms substeps including warmups. Labels are the maximum sampled world-Y collision-geom AABB extent relative to each window's start root. Train/validation/test/first shifted test/second shifted abstention test have disjoint seed ranges. Numeric arrays and full reports verified; no empirical real-world safety claim. [Model card](../docs/TERRAIN_ENVELOPE_V10_MODEL_CARD.md).
+[Four v0.10 dynamic-fall compact state groups](../evidence/dynamic_fall_v10_data) retain 80 attempted simulator integration states (78 eligible) and hash receipts, separate primary and peak-priority verification cohorts. Historical train-only v08/v09 states reused for CEM; no old heldout data used for optimization. [Recovery model card](../docs/terrain_peak_phase_v10_model_card.md).
