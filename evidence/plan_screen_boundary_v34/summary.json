@@ -1,0 +1,529 @@
+{
+  "scope": "Separate dev-motivated near-boundary diagnostic, no change to primary.\nDev had one all-risk group and no mixed-risk groups. Increase sampling\ndensity and pre-fix wider but bounded multi-joint plans before collecting\nfresh seeds; no primary heldout labels used for design or selection.\n",
+  "seeds": {
+    "nominal": [
+      34700,
+      34701
+    ],
+    "low_friction": [
+      34720,
+      34721,
+      34722,
+      34723
+    ],
+    "mass_high": [
+      34740,
+      34741
+    ]
+  },
+  "offset_rad": 0.12,
+  "horizon": 8,
+  "top_k": 3,
+  "plans": 9,
+  "native": {
+    "courses": 8,
+    "numeric_courses": 7,
+    "course_substeps": 39828,
+    "groups": 24,
+    "plans": 216,
+    "branch_substeps": 14961,
+    "statuses": {
+      "RUNNING": 163,
+      "BODY_CLEARANCE_EXIT": 53
+    },
+    "torque_saturation": 823,
+    "target_clip_count": 1134,
+    "peak_normal_N": 672.0319907908989,
+    "groups_per_domain": {
+      "nominal": 2,
+      "low_friction": 15,
+      "mass_high": 7
+    }
+  },
+  "ranking": {
+    "geometry": {
+      "all": {
+        "groups": 24,
+        "plans": 216,
+        "actual_risks": 53,
+        "risk_tp_topk": 18,
+        "risk_topk_recall": 0.33962264150943394,
+        "risk_topk_precision": 0.25,
+        "oracle_useful_groups": 17,
+        "chosen_safe": 18,
+        "chosen_useful": 15,
+        "useful_capture": 0.8823529411764706,
+        "oracle_safe_groups": 19,
+        "mean_progress_regret_m": 0.009214288310000771,
+        "safe_choice_mean_regret_m": 0.005072904957665337,
+        "completed_control_predictions": 1476,
+        "errors": {
+          "xy": 0.022780735351064504,
+          "edge": 0.01880084385755939,
+          "upright": 0.012961466455968415,
+          "log_nonfoot": 0.2997108315064655,
+          "load_accuracy": 0.7979336043360433
+        }
+      },
+      "mixed_risk": {
+        "groups": 1,
+        "plans": 9,
+        "actual_risks": 8,
+        "risk_tp_topk": 3,
+        "risk_topk_recall": 0.375,
+        "risk_topk_precision": 1.0,
+        "oracle_useful_groups": 0,
+        "chosen_safe": 0,
+        "chosen_useful": 0,
+        "useful_capture": null,
+        "oracle_safe_groups": 1,
+        "mean_progress_regret_m": 0.08375918865203857,
+        "safe_choice_mean_regret_m": null,
+        "completed_control_predictions": 64,
+        "errors": {
+          "xy": 0.033185297914315015,
+          "edge": 0.03289401618530974,
+          "upright": 0.013857421290595084,
+          "log_nonfoot": 0.0,
+          "load_accuracy": 0.75
+        }
+      },
+      "domains": {
+        "nominal": {
+          "groups": 2,
+          "plans": 18,
+          "actual_risks": 0,
+          "risk_tp_topk": 0,
+          "risk_topk_recall": null,
+          "risk_topk_precision": 0.0,
+          "oracle_useful_groups": 2,
+          "chosen_safe": 2,
+          "chosen_useful": 2,
+          "useful_capture": 1.0,
+          "oracle_safe_groups": 2,
+          "mean_progress_regret_m": 0.006357371807098389,
+          "safe_choice_mean_regret_m": 0.006357371807098389,
+          "completed_control_predictions": 144,
+          "errors": {
+            "xy": 0.016919549140665267,
+            "edge": 0.006930050750573476,
+            "upright": 0.004344074676434199,
+            "log_nonfoot": 0.488566141989496,
+            "load_accuracy": 0.7951388888888888
+          }
+        },
+        "low_friction": {
+          "groups": 15,
+          "plans": 135,
+          "actual_risks": 27,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.3333333333333333,
+          "risk_topk_precision": 0.2,
+          "oracle_useful_groups": 12,
+          "chosen_safe": 12,
+          "chosen_useful": 11,
+          "useful_capture": 0.9166666666666666,
+          "oracle_safe_groups": 12,
+          "mean_progress_regret_m": 0.0050379931926727295,
+          "safe_choice_mean_regret_m": 0.0050379931926727295,
+          "completed_control_predictions": 944,
+          "errors": {
+            "xy": 0.022490144344204564,
+            "edge": 0.015674897863715096,
+            "upright": 0.01183462945223486,
+            "log_nonfoot": 0.39408862590789795,
+            "load_accuracy": 0.800582627118644
+          }
+        },
+        "mass_high": {
+          "groups": 7,
+          "plans": 63,
+          "actual_risks": 26,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.34615384615384615,
+          "risk_topk_precision": 0.42857142857142855,
+          "oracle_useful_groups": 3,
+          "chosen_safe": 4,
+          "chosen_useful": 2,
+          "useful_capture": 0.6666666666666666,
+          "oracle_safe_groups": 5,
+          "mean_progress_regret_m": 0.020380163192749025,
+          "safe_choice_mean_regret_m": 0.004535406827926636,
+          "completed_control_predictions": 388,
+          "errors": {
+            "xy": 0.02566302587883067,
+            "edge": 0.030811893408061918,
+            "upright": 0.018901256527559657,
+            "log_nonfoot": 0.0,
+            "load_accuracy": 0.7925257731958762
+          }
+        }
+      }
+    },
+    "cv": {
+      "all": {
+        "groups": 24,
+        "plans": 216,
+        "actual_risks": 53,
+        "risk_tp_topk": 18,
+        "risk_topk_recall": 0.33962264150943394,
+        "risk_topk_precision": 0.25,
+        "oracle_useful_groups": 17,
+        "chosen_safe": 18,
+        "chosen_useful": 15,
+        "useful_capture": 0.8823529411764706,
+        "oracle_safe_groups": 19,
+        "mean_progress_regret_m": 0.009214288310000771,
+        "safe_choice_mean_regret_m": 0.005072904957665337,
+        "completed_control_predictions": 1476,
+        "errors": {
+          "xy": 0.006682014571083836,
+          "edge": 0.00586890124512059,
+          "upright": 0.007613676269388055,
+          "log_nonfoot": 0.2997108315064655,
+          "load_accuracy": 0.7979336043360433
+        }
+      },
+      "mixed_risk": {
+        "groups": 1,
+        "plans": 9,
+        "actual_risks": 8,
+        "risk_tp_topk": 3,
+        "risk_topk_recall": 0.375,
+        "risk_topk_precision": 1.0,
+        "oracle_useful_groups": 0,
+        "chosen_safe": 0,
+        "chosen_useful": 0,
+        "useful_capture": null,
+        "oracle_safe_groups": 1,
+        "mean_progress_regret_m": 0.08375918865203857,
+        "safe_choice_mean_regret_m": null,
+        "completed_control_predictions": 64,
+        "errors": {
+          "xy": 0.006818439316703007,
+          "edge": 0.0038105724634078797,
+          "upright": 0.008330387070600409,
+          "log_nonfoot": 0.0,
+          "load_accuracy": 0.75
+        }
+      },
+      "domains": {
+        "nominal": {
+          "groups": 2,
+          "plans": 18,
+          "actual_risks": 0,
+          "risk_tp_topk": 0,
+          "risk_topk_recall": null,
+          "risk_topk_precision": 0.0,
+          "oracle_useful_groups": 2,
+          "chosen_safe": 2,
+          "chosen_useful": 2,
+          "useful_capture": 1.0,
+          "oracle_safe_groups": 2,
+          "mean_progress_regret_m": 0.006357371807098389,
+          "safe_choice_mean_regret_m": 0.006357371807098389,
+          "completed_control_predictions": 144,
+          "errors": {
+            "xy": 0.006557494712372621,
+            "edge": 0.0031199732588397134,
+            "upright": 0.002349284374051624,
+            "log_nonfoot": 0.488566141989496,
+            "load_accuracy": 0.7951388888888888
+          }
+        },
+        "low_friction": {
+          "groups": 15,
+          "plans": 135,
+          "actual_risks": 27,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.3333333333333333,
+          "risk_topk_precision": 0.2,
+          "oracle_useful_groups": 12,
+          "chosen_safe": 12,
+          "chosen_useful": 11,
+          "useful_capture": 0.9166666666666666,
+          "oracle_safe_groups": 12,
+          "mean_progress_regret_m": 0.0050379931926727295,
+          "safe_choice_mean_regret_m": 0.0050379931926727295,
+          "completed_control_predictions": 944,
+          "errors": {
+            "xy": 0.005792390965556694,
+            "edge": 0.005020836147704651,
+            "upright": 0.007410503165497715,
+            "log_nonfoot": 0.39408862590789795,
+            "load_accuracy": 0.800582627118644
+          }
+        },
+        "mass_high": {
+          "groups": 7,
+          "plans": 63,
+          "actual_risks": 26,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.34615384615384615,
+          "risk_topk_precision": 0.42857142857142855,
+          "oracle_useful_groups": 3,
+          "chosen_safe": 4,
+          "chosen_useful": 2,
+          "useful_capture": 0.6666666666666666,
+          "oracle_safe_groups": 5,
+          "mean_progress_regret_m": 0.020380163192749025,
+          "safe_choice_mean_regret_m": 0.004535406827926636,
+          "completed_control_predictions": 388,
+          "errors": {
+            "xy": 0.008892673187764343,
+            "edge": 0.008952455580133715,
+            "upright": 0.010061789266813123,
+            "log_nonfoot": 0.0,
+            "load_accuracy": 0.7925257731958762
+          }
+        }
+      }
+    },
+    "v25": {
+      "all": {
+        "groups": 24,
+        "plans": 216,
+        "actual_risks": 53,
+        "risk_tp_topk": 18,
+        "risk_topk_recall": 0.33962264150943394,
+        "risk_topk_precision": 0.25,
+        "oracle_useful_groups": 17,
+        "chosen_safe": 18,
+        "chosen_useful": 15,
+        "useful_capture": 0.8823529411764706,
+        "oracle_safe_groups": 19,
+        "mean_progress_regret_m": 0.007914078863043534,
+        "safe_choice_mean_regret_m": 0.0037004616525438097,
+        "completed_control_predictions": 1476,
+        "errors": {
+          "xy": 0.0046216320833523325,
+          "edge": 0.007822511475066324,
+          "upright": 0.007191722792566017,
+          "log_nonfoot": 0.4045715799459274,
+          "load_accuracy": 0.875
+        }
+      },
+      "mixed_risk": {
+        "groups": 1,
+        "plans": 9,
+        "actual_risks": 8,
+        "risk_tp_topk": 3,
+        "risk_topk_recall": 0.375,
+        "risk_topk_precision": 1.0,
+        "oracle_useful_groups": 0,
+        "chosen_safe": 0,
+        "chosen_useful": 0,
+        "useful_capture": null,
+        "oracle_safe_groups": 1,
+        "mean_progress_regret_m": 0.08375918865203857,
+        "safe_choice_mean_regret_m": null,
+        "completed_control_predictions": 64,
+        "errors": {
+          "xy": 0.0061330804383032955,
+          "edge": 0.01561442471574992,
+          "upright": 0.004272958234651014,
+          "log_nonfoot": 0.0,
+          "load_accuracy": 1.0
+        }
+      },
+      "domains": {
+        "nominal": {
+          "groups": 2,
+          "plans": 18,
+          "actual_risks": 0,
+          "risk_tp_topk": 0,
+          "risk_topk_recall": null,
+          "risk_topk_precision": 0.0,
+          "oracle_useful_groups": 2,
+          "chosen_safe": 2,
+          "chosen_useful": 2,
+          "useful_capture": 1.0,
+          "oracle_safe_groups": 2,
+          "mean_progress_regret_m": 0.005243122577667236,
+          "safe_choice_mean_regret_m": 0.005243122577667236,
+          "completed_control_predictions": 144,
+          "errors": {
+            "xy": 0.003102345702548822,
+            "edge": 0.00577933175696267,
+            "upright": 0.003092805544535319,
+            "log_nonfoot": 0.488566141989496,
+            "load_accuracy": 0.9045138888888888
+          }
+        },
+        "low_friction": {
+          "groups": 15,
+          "plans": 135,
+          "actual_risks": 27,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.3333333333333333,
+          "risk_topk_precision": 0.2,
+          "oracle_useful_groups": 12,
+          "chosen_safe": 12,
+          "chosen_useful": 11,
+          "useful_capture": 0.9166666666666666,
+          "oracle_safe_groups": 12,
+          "mean_progress_regret_m": 0.0038171112537384033,
+          "safe_choice_mean_regret_m": 0.0038171112537384033,
+          "completed_control_predictions": 944,
+          "errors": {
+            "xy": 0.003897256770515168,
+            "edge": 0.007673673773227828,
+            "upright": 0.0075071889089378015,
+            "log_nonfoot": 0.5544915712927863,
+            "load_accuracy": 0.8540783898305084
+          }
+        },
+        "mass_high": {
+          "groups": 7,
+          "plans": 63,
+          "actual_risks": 26,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.34615384615384615,
+          "risk_topk_precision": 0.42857142857142855,
+          "oracle_useful_groups": 3,
+          "chosen_safe": 4,
+          "chosen_useful": 2,
+          "useful_capture": 0.6666666666666666,
+          "oracle_safe_groups": 5,
+          "mean_progress_regret_m": 0.01881518363952637,
+          "safe_choice_mean_regret_m": 0.0025791823863983154,
+          "completed_control_predictions": 388,
+          "errors": {
+            "xy": 0.006947888614677046,
+            "edge": 0.008942925572856185,
+            "upright": 0.007945444622105852,
+            "log_nonfoot": 0.008644547044616384,
+            "load_accuracy": 0.9149484536082474
+          }
+        }
+      }
+    },
+    "v31": {
+      "all": {
+        "groups": 24,
+        "plans": 216,
+        "actual_risks": 53,
+        "risk_tp_topk": 18,
+        "risk_topk_recall": 0.33962264150943394,
+        "risk_topk_precision": 0.25,
+        "oracle_useful_groups": 17,
+        "chosen_safe": 18,
+        "chosen_useful": 16,
+        "useful_capture": 0.9411764705882353,
+        "oracle_safe_groups": 19,
+        "mean_progress_regret_m": 0.006256272918299625,
+        "safe_choice_mean_regret_m": 0.00195055537753635,
+        "completed_control_predictions": 1476,
+        "errors": {
+          "xy": 0.004633067370126425,
+          "edge": 0.007630298501587294,
+          "upright": 0.00753204423678991,
+          "log_nonfoot": 0.4931227814777329,
+          "load_accuracy": 0.8770325203252033
+        }
+      },
+      "mixed_risk": {
+        "groups": 1,
+        "plans": 9,
+        "actual_risks": 8,
+        "risk_tp_topk": 3,
+        "risk_topk_recall": 0.375,
+        "risk_topk_precision": 1.0,
+        "oracle_useful_groups": 0,
+        "chosen_safe": 0,
+        "chosen_useful": 0,
+        "useful_capture": null,
+        "oracle_safe_groups": 1,
+        "mean_progress_regret_m": 0.08375918865203857,
+        "safe_choice_mean_regret_m": null,
+        "completed_control_predictions": 64,
+        "errors": {
+          "xy": 0.0059742219164036214,
+          "edge": 0.018399233114905655,
+          "upright": 0.0037924116586509626,
+          "log_nonfoot": 0.21185110276564956,
+          "load_accuracy": 1.0
+        }
+      },
+      "domains": {
+        "nominal": {
+          "groups": 2,
+          "plans": 18,
+          "actual_risks": 0,
+          "risk_tp_topk": 0,
+          "risk_topk_recall": null,
+          "risk_topk_precision": 0.0,
+          "oracle_useful_groups": 2,
+          "chosen_safe": 2,
+          "chosen_useful": 2,
+          "useful_capture": 1.0,
+          "oracle_safe_groups": 2,
+          "mean_progress_regret_m": 0.0,
+          "safe_choice_mean_regret_m": 0.0,
+          "completed_control_predictions": 144,
+          "errors": {
+            "xy": 0.002801128663122654,
+            "edge": 0.005593373543686337,
+            "upright": 0.0033136035005251565,
+            "log_nonfoot": 0.5404364305237929,
+            "load_accuracy": 0.9010416666666666
+          }
+        },
+        "low_friction": {
+          "groups": 15,
+          "plans": 135,
+          "actual_risks": 27,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.3333333333333333,
+          "risk_topk_precision": 0.2,
+          "oracle_useful_groups": 12,
+          "chosen_safe": 12,
+          "chosen_useful": 12,
+          "useful_capture": 1.0,
+          "oracle_safe_groups": 12,
+          "mean_progress_regret_m": 0.002066105604171753,
+          "safe_choice_mean_regret_m": 0.002066105604171753,
+          "completed_control_predictions": 944,
+          "errors": {
+            "xy": 0.0040944661882580695,
+            "edge": 0.0073039007671098465,
+            "upright": 0.007680205913518074,
+            "log_nonfoot": 0.6401352120393944,
+            "load_accuracy": 0.8511652542372882
+          }
+        },
+        "mass_high": {
+          "groups": 7,
+          "plans": 63,
+          "actual_risks": 26,
+          "risk_tp_topk": 9,
+          "risk_topk_recall": 0.34615384615384615,
+          "risk_topk_precision": 0.42857142857142855,
+          "oracle_useful_groups": 3,
+          "chosen_safe": 4,
+          "chosen_useful": 2,
+          "useful_capture": 0.6666666666666666,
+          "oracle_safe_groups": 5,
+          "mean_progress_regret_m": 0.01881518363952637,
+          "safe_choice_mean_regret_m": 0.0025791823863983154,
+          "completed_control_predictions": 388,
+          "errors": {
+            "xy": 0.006623373270879702,
+            "edge": 0.009180392973969892,
+            "upright": 0.008737175275941292,
+            "log_nonfoot": 0.11788334871267843,
+            "load_accuracy": 0.9310567010309279
+          }
+        }
+      }
+    }
+  },
+  "serial_inference_plus_ranking_seconds": {
+    "geometry": 0.004008557999668483,
+    "cv": 0.05003384100018593,
+    "v25": 0.10444455700007893,
+    "v31": 0.22370877699995617
+  },
+  "native_branch_seconds_sum": 5.763583315999767,
+  "route_promotion": false
+}

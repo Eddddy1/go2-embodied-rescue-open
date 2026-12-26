@@ -273,3 +273,6 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 
 ### v0.33 — terminal capture and independent native selector integration (experimental)
 40 first-only development and150 full-route native attempts, 995,650 physical substeps, all numerically valid. Fresh matched test first/goal baseline7/0, v30 7/1, anticipatory9/2, frozen v32 + v27 lower continuation 10/3 (20 attempts each). Three actual full goal successes all with nonzero learned scalar controls; validation and domain nonregression gates fail, no promotion. [Results](docs/V33_RESULTS.md) · [Actual learned mass-high success](assets/terrain_success_selector_mass_v33.mp4) · [Actual learned combined-domain success](assets/terrain_success_selector_combined_v33.mp4).
+
+### v0.34 — offline known-action candidate plan screening (experimental)
+32 fresh normal-origin native courses, 909 actual branches, 228,697 physical substeps. Frozen v31 reduces locked primary progress regret vs v25 (.000900 vs .001311m), but primary has no mixed-risk groups and targeted supplemental only one mixed group; all comparators pick unsafe there. Weak offline non-regression gate is not risk discrimination or online control admission. No new weights or promotion. [Results](docs/V34_RESULTS.md).
