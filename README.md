@@ -246,3 +246,6 @@ Two actual closed-loop corrective learning rounds, 160 exact native-state branch
 
 ### v0.24 — contact-aware world screening and independent course (experimental)
 100 native recorded courses and 30 matched sequence-adapter trials. The offline combined world+geometry rank catches 40/42 unsafe held-out windows vs 38/42 for current geometry, but world-only recall is 20/42 and xy prediction loses to persistence. No online intervention or default promotion. [Results](docs/V24_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_WORLD_SCREEN_V24.md) · [Actual held-out contact failure replay](assets/terrain_world_screen_failure_v24.mp4).
+
+### v0.25 — physics-structured residual world model (experimental)
+Train on v24 training archive only; fresh 20 native courses and 172 matched action-response pairs. Fresh 8-step xy MAE .00377m vs .00578m constant-velocity and .05313m v24. One loaded-foot response bin remains worse than v24; strict response gate fails, no policy optimization or promotion. [Results](docs/V25_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_RESIDUAL_WORLD_V25.md).

@@ -1,0 +1,6726 @@
+{
+  "parts": [
+    {
+      "file": "pairs_00.bin.xz",
+      "sha256": "708cabcebc42e009803cd35f999246ea030d1be722f251b0b5f8ba642c97a2b6",
+      "raw_sha256": "2fc862f038dcd8c80f232d6c0c0d2731bbd4805d364158483094cc785333ad79",
+      "bytes": 315132
+    },
+    {
+      "file": "pairs_01.bin.xz",
+      "sha256": "6f3241e8fe1e5c7bacbb263dec0bd971746d923e959eaf251772ea20e9833cee",
+      "raw_sha256": "ed171061e7f97ed5255f1c24bf532b741fc44e947b108fea2b8209580ae74ffd",
+      "bytes": 186048
+    }
+  ],
+  "entries": [
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.1745447962172,
+        "peak_edge_m": 0.18970452454590417
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.09255846392847,
+        "peak_edge_m": 0.18968922445125755
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 0,
+      "length": 7798,
+      "sha256": "83d381be45b4f23dddee004fb5f6f6d9b4b34b6208f4b9426ed1e4fed7b26c09"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 310.5863817437166,
+        "peak_edge_m": 0.48326119348761803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 315.3487041742851,
+        "peak_edge_m": 0.4829710991402357
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 7798,
+      "length": 7727,
+      "sha256": "7f9454b05e67412ddeb0302eb55c274d98f0b07623fb5508e82eb47119364e19"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.3707447762724,
+        "peak_edge_m": 0.4831083922464523
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 303.7023343862828,
+        "peak_edge_m": 0.4828935216784666
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 15525,
+      "length": 7717,
+      "sha256": "968d828ccab867814f2286f4d84821b875243433c70f3658b1c0137218fb00c3"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 236.44375118266336,
+        "peak_edge_m": 0.6732600241026544
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 233.07546822161024,
+        "peak_edge_m": 0.6735679655961894
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 23242,
+      "length": 7710,
+      "sha256": "b24ca1ce6423e30fe2b74739a6fbb3423153b25ce57297d0a976d89aa03f01ab"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 170,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.7431457802261,
+        "peak_edge_m": 0.6732357826947418
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.77754427218807,
+        "peak_edge_m": 0.6735939364117095
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 30952,
+      "length": 7706,
+      "sha256": "c74a5bd57c333178ba4191e50d6da4f956172fc9273b28ed2eece3dec9de2679"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 237.00277478921222,
+        "peak_edge_m": 0.6622013507251572
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 241.99302025722207,
+        "peak_edge_m": 0.6617253298786882
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 38658,
+      "length": 7682,
+      "sha256": "21985b61f0c85e75ca69768ab8c5248c66ad041c4867985e52a7cf32c6148c99"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 239.94859193544423,
+        "peak_edge_m": 0.6619038340195739
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 239.67295994272843,
+        "peak_edge_m": 0.6620124090172671
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 46340,
+      "length": 7679,
+      "sha256": "1e9eeac9ea5c16679a518e350abed19bbab66713e8973d751a749aaa093932ca"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 253.41042497035494,
+        "peak_edge_m": 0.6512474699754133
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 255.94674383044304,
+        "peak_edge_m": 0.6508615336822136
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 54019,
+      "length": 7747,
+      "sha256": "254a8af6e04f02e2ce6041c175ed69167ea0aec6e7fafa4ceb14458f2d8ae31c"
+    },
+    {
+      "episode": "fresh_25000_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 258.1655288529265,
+        "peak_edge_m": 0.6510801610965504
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 251.27628705077782,
+        "peak_edge_m": 0.6510319238157073
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 61766,
+      "length": 7735,
+      "sha256": "c9b3f36df40a7ebbff758631564a2f863fba9747d198c2fc8f0b46ed2c84e7de"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.1745447962172,
+        "peak_edge_m": 0.18970452454590417
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.09255846392847,
+        "peak_edge_m": 0.18968922445125755
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 69501,
+      "length": 7798,
+      "sha256": "83d381be45b4f23dddee004fb5f6f6d9b4b34b6208f4b9426ed1e4fed7b26c09"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 310.5863817437166,
+        "peak_edge_m": 0.48326119348761803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 315.3487041742851,
+        "peak_edge_m": 0.4829710991402357
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 77299,
+      "length": 7727,
+      "sha256": "7f9454b05e67412ddeb0302eb55c274d98f0b07623fb5508e82eb47119364e19"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.3707447762724,
+        "peak_edge_m": 0.4831083922464523
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 303.7023343862828,
+        "peak_edge_m": 0.4828935216784666
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 85026,
+      "length": 7717,
+      "sha256": "968d828ccab867814f2286f4d84821b875243433c70f3658b1c0137218fb00c3"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 236.44375118266336,
+        "peak_edge_m": 0.6732600241026544
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 233.07546822161024,
+        "peak_edge_m": 0.6735679655961894
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 92743,
+      "length": 7710,
+      "sha256": "b24ca1ce6423e30fe2b74739a6fbb3423153b25ce57297d0a976d89aa03f01ab"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 170,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.7431457802261,
+        "peak_edge_m": 0.6732357826947418
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.77754427218807,
+        "peak_edge_m": 0.6735939364117095
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 100453,
+      "length": 7706,
+      "sha256": "c74a5bd57c333178ba4191e50d6da4f956172fc9273b28ed2eece3dec9de2679"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 237.00277478921222,
+        "peak_edge_m": 0.6622013507251572
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 241.99302025722207,
+        "peak_edge_m": 0.6617253298786882
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 108159,
+      "length": 7682,
+      "sha256": "21985b61f0c85e75ca69768ab8c5248c66ad041c4867985e52a7cf32c6148c99"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 239.94859193544423,
+        "peak_edge_m": 0.6619038340195739
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 239.67295994272843,
+        "peak_edge_m": 0.6620124090172671
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 115841,
+      "length": 7679,
+      "sha256": "1e9eeac9ea5c16679a518e350abed19bbab66713e8973d751a749aaa093932ca"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 253.41042497035494,
+        "peak_edge_m": 0.6512474699754133
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 255.94674383044304,
+        "peak_edge_m": 0.6508615336822136
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 123520,
+      "length": 7747,
+      "sha256": "254a8af6e04f02e2ce6041c175ed69167ea0aec6e7fafa4ceb14458f2d8ae31c"
+    },
+    {
+      "episode": "fresh_25000_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 258.1655288529265,
+        "peak_edge_m": 0.6510801610965504
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 251.27628705077782,
+        "peak_edge_m": 0.6510319238157073
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 131267,
+      "length": 7735,
+      "sha256": "c9b3f36df40a7ebbff758631564a2f863fba9747d198c2fc8f0b46ed2c84e7de"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.24855406347297,
+        "peak_edge_m": 0.2466676154973238
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.0096255431341,
+        "peak_edge_m": 0.24516551705574757
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 139002,
+      "length": 7787,
+      "sha256": "e8e178b506d3e0848bda0b2afcaf2c88584c6b2c8c098cb3924a4bcc6ae8eec2"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.0101278763353,
+        "peak_edge_m": 0.5694784428508538
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 270.3109960498496,
+        "peak_edge_m": 0.5691542807968509
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 146789,
+      "length": 7727,
+      "sha256": "36802b65fca2be539c696f72a67444ca4e65af94e0311a9d6bd2a540a0820af6"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 273.5817574676736,
+        "peak_edge_m": 0.5693862158016327
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 265.4978825613266,
+        "peak_edge_m": 0.5693045737296357
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 154516,
+      "length": 7709,
+      "sha256": "5b7bf306e0fb16d226963b2bc48915225875210afed5936c5410f44b289d5785"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 243.335317245853,
+        "peak_edge_m": 0.7202659947555955
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 245.03606195125928,
+        "peak_edge_m": 0.7202658371380557
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 162225,
+      "length": 7787,
+      "sha256": "137e9939edd51af4a04e4701e80b95d24d75500b97ec2250f35bbe9cbc68d91a"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 247.73321448269513,
+        "peak_edge_m": 0.7202656257985709
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 240.39243417260204,
+        "peak_edge_m": 0.720266197755689
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 170012,
+      "length": 7767,
+      "sha256": "ab3bdbe156e06ddf2dafa1ba7eebed995fcd79002016bb42627eaf41b9b825cd"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 144.11867231627497,
+        "peak_edge_m": 0.680570363358338
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 142.2242752833455,
+        "peak_edge_m": 0.6815485676459906
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 177779,
+      "length": 7605,
+      "sha256": "5c2b7229aa76be832e891ef56e5d23a4e5593255bc31af3cf6567e7788cf5982"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 143.13984919856568,
+        "peak_edge_m": 0.6810202095833648
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 143.16887481631807,
+        "peak_edge_m": 0.6809747819720142
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 185384,
+      "length": 7605,
+      "sha256": "3420abbd71264f69cf7d29e6d049b1f708dcf3ac38f77106d9895521a6f486c7"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 158.75469916753613,
+        "peak_edge_m": 0.6066511454509569
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.72445398666758,
+        "peak_edge_m": 0.6073635324385169
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 192989,
+      "length": 7662,
+      "sha256": "048b49cfd3195c8f1b99a4f97d580cb073dc985ef171ee5250fb0093e496ca7b"
+    },
+    {
+      "episode": "fresh_25001_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 155.5325057534203,
+        "peak_edge_m": 0.6070483727975399
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 155.97936420020557,
+        "peak_edge_m": 0.6069859668896066
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 200651,
+      "length": 7658,
+      "sha256": "3d34995c7fb289f6a00e56cd2ac0fc4b1bcaacebf9efaa86a843dd00be5bf70d"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.24855406347297,
+        "peak_edge_m": 0.2466676154973238
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.0096255431341,
+        "peak_edge_m": 0.24516551705574757
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 208309,
+      "length": 7787,
+      "sha256": "e8e178b506d3e0848bda0b2afcaf2c88584c6b2c8c098cb3924a4bcc6ae8eec2"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.0101278763353,
+        "peak_edge_m": 0.5694784428508538
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 270.3109960498496,
+        "peak_edge_m": 0.5691542807968509
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 216096,
+      "length": 7727,
+      "sha256": "36802b65fca2be539c696f72a67444ca4e65af94e0311a9d6bd2a540a0820af6"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 273.5817574676736,
+        "peak_edge_m": 0.5693862158016327
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 265.4978825613266,
+        "peak_edge_m": 0.5693045737296357
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 223823,
+      "length": 7709,
+      "sha256": "5b7bf306e0fb16d226963b2bc48915225875210afed5936c5410f44b289d5785"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 243.335317245853,
+        "peak_edge_m": 0.7202659947555955
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 245.03606195125928,
+        "peak_edge_m": 0.7202658371380557
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 231532,
+      "length": 7787,
+      "sha256": "137e9939edd51af4a04e4701e80b95d24d75500b97ec2250f35bbe9cbc68d91a"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 247.73321448269513,
+        "peak_edge_m": 0.7202656257985709
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 240.39243417260204,
+        "peak_edge_m": 0.720266197755689
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 239319,
+      "length": 7767,
+      "sha256": "ab3bdbe156e06ddf2dafa1ba7eebed995fcd79002016bb42627eaf41b9b825cd"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 144.11867231627497,
+        "peak_edge_m": 0.680570363358338
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 142.2242752833455,
+        "peak_edge_m": 0.6815485676459906
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 247086,
+      "length": 7605,
+      "sha256": "5c2b7229aa76be832e891ef56e5d23a4e5593255bc31af3cf6567e7788cf5982"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 143.13984919856568,
+        "peak_edge_m": 0.6810202095833648
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 143.16887481631807,
+        "peak_edge_m": 0.6809747819720142
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 254691,
+      "length": 7605,
+      "sha256": "3420abbd71264f69cf7d29e6d049b1f708dcf3ac38f77106d9895521a6f486c7"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 158.75469916753613,
+        "peak_edge_m": 0.6066511454509569
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.72445398666758,
+        "peak_edge_m": 0.6073635324385169
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 262296,
+      "length": 7662,
+      "sha256": "048b49cfd3195c8f1b99a4f97d580cb073dc985ef171ee5250fb0093e496ca7b"
+    },
+    {
+      "episode": "fresh_25001_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 155.5325057534203,
+        "peak_edge_m": 0.6070483727975399
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 155.97936420020557,
+        "peak_edge_m": 0.6069859668896066
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 269958,
+      "length": 7658,
+      "sha256": "3d34995c7fb289f6a00e56cd2ac0fc4b1bcaacebf9efaa86a843dd00be5bf70d"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.44815829084368,
+        "peak_edge_m": 0.18605359252721693
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.00090156029853,
+        "peak_edge_m": 0.18601139130738836
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 277616,
+      "length": 7780,
+      "sha256": "9c2e42d3497b477d5fb774a1d7fcfdd1d6210d13d66fbb5ec1f28cc70563b9df"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.12823073993275,
+        "peak_edge_m": 0.562664267805555
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 321.344407559105,
+        "peak_edge_m": 0.562712295515127
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 285396,
+      "length": 7672,
+      "sha256": "fcc28470eec4edaedbd51d02a3c7279a2734a0b326a3ecd0c1e66de7b83acb75"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.6433988857942,
+        "peak_edge_m": 0.5624160558790505
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.6955636503277,
+        "peak_edge_m": 0.5629728022609188
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 293068,
+      "length": 7686,
+      "sha256": "6e1315203e41b0489bbd1ead1d55093b1242ddf743fd1375fba52111db8bb30d"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 142.29125768738442,
+        "peak_edge_m": 0.6863851303203631
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 136.44639613687607,
+        "peak_edge_m": 0.6862464442993869
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 300754,
+      "length": 7566,
+      "sha256": "b859d9d4814b8ec88760cbb03499174b648759428eb1ea82a6a70b3c421f4d95"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 139.2335046155506,
+        "peak_edge_m": 0.6862672806788751
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 139.50068733957178,
+        "peak_edge_m": 0.6863707635769557
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 308320,
+      "length": 7565,
+      "sha256": "87b6c99a1263dfcd174d5bfd889781b91f5947db27a03824f50a99cc9380a7f6"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 262.8832862592907,
+        "peak_edge_m": 0.6309144729365002
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.10906105221966,
+        "peak_edge_m": 0.6304737667927782
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 315885,
+      "length": 7709,
+      "sha256": "119366f7e58bb054434f28e6581b2c242b0af927d3da2d5d381c4b23c40455e2"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 270.0950114668896,
+        "peak_edge_m": 0.630627345787604
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.39288324242176,
+        "peak_edge_m": 0.6307633639694477
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 323594,
+      "length": 7705,
+      "sha256": "a0da6a9b6ea52a8a41f23ecdd25118057d904708c86665a965ecc248c75a5c85"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 157.59570199128714,
+        "peak_edge_m": 0.6462631860831061
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.3715629797556,
+        "peak_edge_m": 0.6456481368798058
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 331299,
+      "length": 7611,
+      "sha256": "2a445f19d594e5af4306ca424438f3fe77691ebc83c6ca92ee7e80b27af94cb2"
+    },
+    {
+      "episode": "fresh_25020_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 154.5160875024589,
+        "peak_edge_m": 0.6459256119699753
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 154.78332720147063,
+        "peak_edge_m": 0.6459813911583564
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 338910,
+      "length": 7608,
+      "sha256": "570fb7318d3c2d70a7227731cc6235d7f42f1c706a042d8883dad36f5e7ba798"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.44815829084368,
+        "peak_edge_m": 0.18605359252721693
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.00090156029853,
+        "peak_edge_m": 0.18601139130738836
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 346518,
+      "length": 7780,
+      "sha256": "9c2e42d3497b477d5fb774a1d7fcfdd1d6210d13d66fbb5ec1f28cc70563b9df"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.12823073993275,
+        "peak_edge_m": 0.562664267805555
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 321.344407559105,
+        "peak_edge_m": 0.562712295515127
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 354298,
+      "length": 7672,
+      "sha256": "fcc28470eec4edaedbd51d02a3c7279a2734a0b326a3ecd0c1e66de7b83acb75"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.6433988857942,
+        "peak_edge_m": 0.5624160558790505
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.6955636503277,
+        "peak_edge_m": 0.5629728022609188
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 361970,
+      "length": 7686,
+      "sha256": "6e1315203e41b0489bbd1ead1d55093b1242ddf743fd1375fba52111db8bb30d"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 142.29125768738442,
+        "peak_edge_m": 0.6863851303203631
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 136.44639613687607,
+        "peak_edge_m": 0.6862464442993869
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 369656,
+      "length": 7566,
+      "sha256": "b859d9d4814b8ec88760cbb03499174b648759428eb1ea82a6a70b3c421f4d95"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 139.2335046155506,
+        "peak_edge_m": 0.6862672806788751
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 139.50068733957178,
+        "peak_edge_m": 0.6863707635769557
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 377222,
+      "length": 7565,
+      "sha256": "87b6c99a1263dfcd174d5bfd889781b91f5947db27a03824f50a99cc9380a7f6"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 262.8832862592907,
+        "peak_edge_m": 0.6309144729365002
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.10906105221966,
+        "peak_edge_m": 0.6304737667927782
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 384787,
+      "length": 7709,
+      "sha256": "119366f7e58bb054434f28e6581b2c242b0af927d3da2d5d381c4b23c40455e2"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 270.0950114668896,
+        "peak_edge_m": 0.630627345787604
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.39288324242176,
+        "peak_edge_m": 0.6307633639694477
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 392496,
+      "length": 7705,
+      "sha256": "a0da6a9b6ea52a8a41f23ecdd25118057d904708c86665a965ecc248c75a5c85"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 157.59570199128714,
+        "peak_edge_m": 0.6462631860831061
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.3715629797556,
+        "peak_edge_m": 0.6456481368798058
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 400201,
+      "length": 7611,
+      "sha256": "2a445f19d594e5af4306ca424438f3fe77691ebc83c6ca92ee7e80b27af94cb2"
+    },
+    {
+      "episode": "fresh_25020_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 154.5160875024589,
+        "peak_edge_m": 0.6459256119699753
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 154.78332720147063,
+        "peak_edge_m": 0.6459813911583564
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 407812,
+      "length": 7608,
+      "sha256": "570fb7318d3c2d70a7227731cc6235d7f42f1c706a042d8883dad36f5e7ba798"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.22950534901042,
+        "peak_edge_m": 0.26253505767045615
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.33498582380332,
+        "peak_edge_m": 0.2601905539619611
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 415420,
+      "length": 7785,
+      "sha256": "b5c342125d08de55187d09b3a2b67ea3c5c3e16fee90af5c1bb61915ae666fc5"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.69331205227172,
+        "peak_edge_m": 0.34685644695115847
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.25928364299125,
+        "peak_edge_m": 0.3461572676792303
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 423205,
+      "length": 7732,
+      "sha256": "ce4f8cc1be507b41a498442f7d655b5eaf1791ea1e988eab8b589b6c426a85fc"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 224.61267089714926,
+        "peak_edge_m": 0.6711956440119545
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 222.0364997577976,
+        "peak_edge_m": 0.6711955442482177
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 430937,
+      "length": 7779,
+      "sha256": "4cf17d5a4b620fca561b7617f366bcda28f6d24051494c5e5ed8cef79c043ab7"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 227.15264601194272,
+        "peak_edge_m": 0.6711953231045988
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 219.37899844356022,
+        "peak_edge_m": 0.6711958654609297
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 438716,
+      "length": 7766,
+      "sha256": "27e79a83574ee1570f16f636897b521f5da79f40b1856b574cb1603751ac1b17"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 225.19498858326136,
+        "peak_edge_m": 0.617680503242251
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 221.15855311082728,
+        "peak_edge_m": 0.6181593224179991
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 446482,
+      "length": 7690,
+      "sha256": "cd43806af54dbb001f9a1d766d11b81eae0aa082eb54063d34334cc38a30a243"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 222.69170480232506,
+        "peak_edge_m": 0.6179248796782204
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 223.62719946328997,
+        "peak_edge_m": 0.6178853630494745
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 454172,
+      "length": 7690,
+      "sha256": "97d4f7909880b23537c963332ff9f6caa1e1c00f8d1af050a1e0ecda7b571afd"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.1124197792951,
+        "peak_edge_m": 0.5842580040928684
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.2028622324852,
+        "peak_edge_m": 0.5843820108908818
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 461862,
+      "length": 7638,
+      "sha256": "3eb242f378e3919dfd980e449a6bfb73f87a459b2a8fc7214e6bb2e57f7c4a3d"
+    },
+    {
+      "episode": "fresh_25021_baseline",
+      "control": 320,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 207.90233328139863,
+        "peak_edge_m": 0.5843568028917562
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.34441093807987,
+        "peak_edge_m": 0.5842815702583001
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 469500,
+      "length": 7651,
+      "sha256": "72fc4cb804e536b5f89dd3df2252b1d06f5f1c3939427f0ddef5af6f8ce0ba68"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.22950534901042,
+        "peak_edge_m": 0.26253505767045615
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.33498582380332,
+        "peak_edge_m": 0.2601905539619611
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 477151,
+      "length": 7785,
+      "sha256": "b5c342125d08de55187d09b3a2b67ea3c5c3e16fee90af5c1bb61915ae666fc5"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.69331205227172,
+        "peak_edge_m": 0.34685644695115847
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.25928364299125,
+        "peak_edge_m": 0.3461572676792303
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 484936,
+      "length": 7732,
+      "sha256": "ce4f8cc1be507b41a498442f7d655b5eaf1791ea1e988eab8b589b6c426a85fc"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 224.61267089714926,
+        "peak_edge_m": 0.6711956440119545
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 222.0364997577976,
+        "peak_edge_m": 0.6711955442482177
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 492668,
+      "length": 7779,
+      "sha256": "4cf17d5a4b620fca561b7617f366bcda28f6d24051494c5e5ed8cef79c043ab7"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 227.15264601194272,
+        "peak_edge_m": 0.6711953231045988
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 219.37899844356022,
+        "peak_edge_m": 0.6711958654609297
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 500447,
+      "length": 7766,
+      "sha256": "27e79a83574ee1570f16f636897b521f5da79f40b1856b574cb1603751ac1b17"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 225.19498858326136,
+        "peak_edge_m": 0.617680503242251
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 221.15855311082728,
+        "peak_edge_m": 0.6181593224179991
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 508213,
+      "length": 7690,
+      "sha256": "cd43806af54dbb001f9a1d766d11b81eae0aa082eb54063d34334cc38a30a243"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 222.69170480232506,
+        "peak_edge_m": 0.6179248796782204
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 223.62719946328997,
+        "peak_edge_m": 0.6178853630494745
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 515903,
+      "length": 7690,
+      "sha256": "97d4f7909880b23537c963332ff9f6caa1e1c00f8d1af050a1e0ecda7b571afd"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.1124197792951,
+        "peak_edge_m": 0.5842580040928684
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.2028622324852,
+        "peak_edge_m": 0.5843820108908818
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 523593,
+      "length": 7638,
+      "sha256": "3eb242f378e3919dfd980e449a6bfb73f87a459b2a8fc7214e6bb2e57f7c4a3d"
+    },
+    {
+      "episode": "fresh_25021_v18",
+      "control": 320,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 207.90233328139863,
+        "peak_edge_m": 0.5843568028917562
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 208.34441093807987,
+        "peak_edge_m": 0.5842815702583001
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 531231,
+      "length": 7651,
+      "sha256": "72fc4cb804e536b5f89dd3df2252b1d06f5f1c3939427f0ddef5af6f8ce0ba68"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 174.77987187370766,
+        "peak_edge_m": 0.23269430955775786
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 174.9744695283696,
+        "peak_edge_m": 0.23265447588890834
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 538882,
+      "length": 7796,
+      "sha256": "240188800d5e1a01483323d56322037bbf58b9fdb65534c1f899fec48704d95f"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 324.72406575643123,
+        "peak_edge_m": 0.3615543541339509
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 327.61250013746496,
+        "peak_edge_m": 0.3594242681369465
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 546678,
+      "length": 7741,
+      "sha256": "1323939eb438c49471f40c4262f4e9d6558780daa407e19210744f1695866682"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 326.34180492603724,
+        "peak_edge_m": 0.3596529831222384
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 325.83884162090357,
+        "peak_edge_m": 0.3613273921048481
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 554419,
+      "length": 7750,
+      "sha256": "46f35c61c99469792642a6bf2e420f511dfb90144d884932cd20c8f7cb180755"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.9723586356637,
+        "peak_edge_m": 0.7075018078400357
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 266.435467577289,
+        "peak_edge_m": 0.7078458824559314
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 562169,
+      "length": 7680,
+      "sha256": "9d330fabbe7119c51dfa9e0b31ef9c2a35d806816c589a9bd0171457ff9aa74a"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 170,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.12298599885764,
+        "peak_edge_m": 0.7076310387015705
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.285364261817,
+        "peak_edge_m": 0.7077217607593174
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 569849,
+      "length": 7690,
+      "sha256": "bb1cdb0ecfe255228ba4a419563ff68ab540bca3170dc859f35380e2cb3c6e1f"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 263.00660708792407,
+        "peak_edge_m": 0.6218073102863851
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 257.6364929801542,
+        "peak_edge_m": 0.6221390496957927
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 577539,
+      "length": 7761,
+      "sha256": "7e7cd9bef03ad26774496ee3d5a4ad112b6dbb71508e5788a939314b607c3aad"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 245,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.0947986592118,
+        "peak_edge_m": 0.6219367052363803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.51243183466505,
+        "peak_edge_m": 0.6219652928966667
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 585300,
+      "length": 7771,
+      "sha256": "62bdfdefb97526cdf47dea66fac48f2db91cbae78cf1bf6ba6852049a63362e0"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.86247509132562,
+        "peak_edge_m": 0.6835405501562134
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 171.87723514611218,
+        "peak_edge_m": 0.6850106610625178
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 593071,
+      "length": 7594,
+      "sha256": "c098bd0836acf199da9500cb48ead0143907b563dc0f78fdef0a3f3f1dd8871b"
+    },
+    {
+      "episode": "fresh_25040_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.43608593530746,
+        "peak_edge_m": 0.6843008654611016
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.34139563053787,
+        "peak_edge_m": 0.6842359859762686
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 600665,
+      "length": 7595,
+      "sha256": "fa48f57aed9b71f7c9309a60f34b7f5b6ec3115af6e54543c3d7cbe7208af0ca"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 174.77987187370766,
+        "peak_edge_m": 0.23269430955775786
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 174.9744695283696,
+        "peak_edge_m": 0.23265447588890834
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 608260,
+      "length": 7796,
+      "sha256": "240188800d5e1a01483323d56322037bbf58b9fdb65534c1f899fec48704d95f"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 324.72406575643123,
+        "peak_edge_m": 0.3615543541339509
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 327.61250013746496,
+        "peak_edge_m": 0.3594242681369465
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 616056,
+      "length": 7741,
+      "sha256": "1323939eb438c49471f40c4262f4e9d6558780daa407e19210744f1695866682"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 326.34180492603724,
+        "peak_edge_m": 0.3596529831222384
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 325.83884162090357,
+        "peak_edge_m": 0.3613273921048481
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 623797,
+      "length": 7750,
+      "sha256": "46f35c61c99469792642a6bf2e420f511dfb90144d884932cd20c8f7cb180755"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.9723586356637,
+        "peak_edge_m": 0.7075018078400357
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 266.435467577289,
+        "peak_edge_m": 0.7078458824559314
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 631547,
+      "length": 7680,
+      "sha256": "9d330fabbe7119c51dfa9e0b31ef9c2a35d806816c589a9bd0171457ff9aa74a"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 170,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.12298599885764,
+        "peak_edge_m": 0.7076310387015705
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.285364261817,
+        "peak_edge_m": 0.7077217607593174
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 639227,
+      "length": 7690,
+      "sha256": "bb1cdb0ecfe255228ba4a419563ff68ab540bca3170dc859f35380e2cb3c6e1f"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 263.00660708792407,
+        "peak_edge_m": 0.6218073102863851
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 257.6364929801542,
+        "peak_edge_m": 0.6221390496957927
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 646917,
+      "length": 7761,
+      "sha256": "7e7cd9bef03ad26774496ee3d5a4ad112b6dbb71508e5788a939314b607c3aad"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 245,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.0947986592118,
+        "peak_edge_m": 0.6219367052363803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.51243183466505,
+        "peak_edge_m": 0.6219652928966667
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 654678,
+      "length": 7771,
+      "sha256": "62bdfdefb97526cdf47dea66fac48f2db91cbae78cf1bf6ba6852049a63362e0"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.86247509132562,
+        "peak_edge_m": 0.6835405501562134
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 171.87723514611218,
+        "peak_edge_m": 0.6850106610625178
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 662449,
+      "length": 7594,
+      "sha256": "c098bd0836acf199da9500cb48ead0143907b563dc0f78fdef0a3f3f1dd8871b"
+    },
+    {
+      "episode": "fresh_25040_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.43608593530746,
+        "peak_edge_m": 0.6843008654611016
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.34139563053787,
+        "peak_edge_m": 0.6842359859762686
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 670043,
+      "length": 7595,
+      "sha256": "fa48f57aed9b71f7c9309a60f34b7f5b6ec3115af6e54543c3d7cbe7208af0ca"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 177.97053184130496,
+        "peak_edge_m": 0.22991264383511542
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 177.23896759656517,
+        "peak_edge_m": 0.22790706846374015
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 677638,
+      "length": 7794,
+      "sha256": "2f9822a403b51159cab5817794eb88d1e1f0a6325e126fdabd2b473a80cb333b"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 189.81256688639462,
+        "peak_edge_m": 0.37748359361273665
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 184.87801096860204,
+        "peak_edge_m": 0.37524817693255547
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 685432,
+      "length": 7636,
+      "sha256": "bc248091376f48326bff7a705598cebe642aa1fa586c1404c3645078be002160"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 95,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 186.8408265876277,
+        "peak_edge_m": 0.3765606399685206
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 187.22840955337807,
+        "peak_edge_m": 0.3761844212975679
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 693068,
+      "length": 7622,
+      "sha256": "0b7adfb66d1c165111b51778671e4a89be747d2965e84ccd19b93eda7108ac5a"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 220.5018365667726,
+        "peak_edge_m": 0.6414494672392135
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 235.67332417287065,
+        "peak_edge_m": 0.6414489987362473
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 700690,
+      "length": 7633,
+      "sha256": "155d24c331d4e0722b0b5a35914a9fc782a88b1ca42233449588fbad5012b59f"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 233.7392577935077,
+        "peak_edge_m": 0.641449036716975
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 221.52877890095243,
+        "peak_edge_m": 0.6414494419765877
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 708323,
+      "length": 7636,
+      "sha256": "d1b4ac6d8759834e1abc64b92d48648e4317678276c2b2190e1e2b445011045f"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 173.33739614874258,
+        "peak_edge_m": 0.6847215115394623
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.4803494171355,
+        "peak_edge_m": 0.686012469810567
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 715959,
+      "length": 7585,
+      "sha256": "fbb691d157b23407a247b273ab686a8ddcab96e76a7f30a083003281e732ed39"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.98146324757855,
+        "peak_edge_m": 0.6853864024245582
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.87421888685748,
+        "peak_edge_m": 0.6853335257147329
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 723544,
+      "length": 7577,
+      "sha256": "4ec568084f412056bebb9c9bf21e8899a38918287e6c2ba93651d7fcf40f9074"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 284.3591482966847,
+        "peak_edge_m": 0.5829554735825253
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 285.90332126961243,
+        "peak_edge_m": 0.5839191119132695
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 731121,
+      "length": 7653,
+      "sha256": "aea1718661f2b2e47439fd82bd0d5a0fb531b5c5f03cf3d456732822a6406979"
+    },
+    {
+      "episode": "fresh_25041_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 284.676017751661,
+        "peak_edge_m": 0.5834603165029015
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 285.4398566039855,
+        "peak_edge_m": 0.5834123101860709
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 738774,
+      "length": 7653,
+      "sha256": "8b0cb9b068e0d91fba0dff42fab8f8c077329a975b3b76c15bc35dde462686a5"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 177.97053184130496,
+        "peak_edge_m": 0.22991264383511542
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 177.23896759656517,
+        "peak_edge_m": 0.22790706846374015
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 746427,
+      "length": 7794,
+      "sha256": "2f9822a403b51159cab5817794eb88d1e1f0a6325e126fdabd2b473a80cb333b"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 189.81256688639462,
+        "peak_edge_m": 0.37748359361273665
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 184.87801096860204,
+        "peak_edge_m": 0.37524817693255547
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 754221,
+      "length": 7636,
+      "sha256": "bc248091376f48326bff7a705598cebe642aa1fa586c1404c3645078be002160"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 95,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 186.8408265876277,
+        "peak_edge_m": 0.3765606399685206
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 187.22840955337807,
+        "peak_edge_m": 0.3761844212975679
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 761857,
+      "length": 7622,
+      "sha256": "0b7adfb66d1c165111b51778671e4a89be747d2965e84ccd19b93eda7108ac5a"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 220.5018365667726,
+        "peak_edge_m": 0.6414494672392135
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 235.67332417287065,
+        "peak_edge_m": 0.6414489987362473
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 769479,
+      "length": 7633,
+      "sha256": "155d24c331d4e0722b0b5a35914a9fc782a88b1ca42233449588fbad5012b59f"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 233.7392577935077,
+        "peak_edge_m": 0.641449036716975
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 221.52877890095243,
+        "peak_edge_m": 0.6414494419765877
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 777112,
+      "length": 7636,
+      "sha256": "d1b4ac6d8759834e1abc64b92d48648e4317678276c2b2190e1e2b445011045f"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 173.33739614874258,
+        "peak_edge_m": 0.6847215115394623
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.4803494171355,
+        "peak_edge_m": 0.686012469810567
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 784748,
+      "length": 7585,
+      "sha256": "fbb691d157b23407a247b273ab686a8ddcab96e76a7f30a083003281e732ed39"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.98146324757855,
+        "peak_edge_m": 0.6853864024245582
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 172.87421888685748,
+        "peak_edge_m": 0.6853335257147329
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 792333,
+      "length": 7577,
+      "sha256": "4ec568084f412056bebb9c9bf21e8899a38918287e6c2ba93651d7fcf40f9074"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 284.3591482966847,
+        "peak_edge_m": 0.5829554735825253
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 285.90332126961243,
+        "peak_edge_m": 0.5839191119132695
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 799910,
+      "length": 7653,
+      "sha256": "aea1718661f2b2e47439fd82bd0d5a0fb531b5c5f03cf3d456732822a6406979"
+    },
+    {
+      "episode": "fresh_25041_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 284.676017751661,
+        "peak_edge_m": 0.5834603165029015
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 285.4398566039855,
+        "peak_edge_m": 0.5834123101860709
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 807563,
+      "length": 7653,
+      "sha256": "8b0cb9b068e0d91fba0dff42fab8f8c077329a975b3b76c15bc35dde462686a5"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.32928344841025,
+        "peak_edge_m": 0.20839349153376818
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.42780326545702,
+        "peak_edge_m": 0.20833759931633447
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 815216,
+      "length": 7798,
+      "sha256": "60bfc930080659d1ba7c4d29f78860d8ffa3c29bea38d664bb3d862458c4ad42"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.71182844917246,
+        "peak_edge_m": 0.24622122431510443
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.1114390531692,
+        "peak_edge_m": 0.24334202121043264
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 823014,
+      "length": 7803,
+      "sha256": "c490fbfec948e2279b1a971d9cee19d0ed71e102552f34059e35247476088731"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 176.1377012390341,
+        "peak_edge_m": 0.6514292854616863
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 179.05278535428062,
+        "peak_edge_m": 0.6513884119538773
+      },
+      "part": "pairs_00.bin.xz",
+      "offset": 830817,
+      "length": 7757,
+      "sha256": "13807daf071280364e7063f24743a256920ea30a272ae1c6c47455e9be35ad3e"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 180.65660838353315,
+        "peak_edge_m": 0.651427142725091
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 175.85237091770819,
+        "peak_edge_m": 0.6513985047730365
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 0,
+      "length": 7759,
+      "sha256": "c316b9992c64901bccb4277ea93a51fe04ced0df84d5d3d08c86fbe974075477"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 140.93267483844213,
+        "peak_edge_m": 0.6578229673272519
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 134.86654934117092,
+        "peak_edge_m": 0.6568733116145045
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 7759,
+      "length": 7586,
+      "sha256": "4236390e1f55e25bb94965fd770989d2f8d3784b2f3a880a6244bbd16e981de9"
+    },
+    {
+      "episode": "fresh_25060_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 137.76657452929598,
+        "peak_edge_m": 0.6572961833584432
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 138.03125509601335,
+        "peak_edge_m": 0.657408620880415
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 15345,
+      "length": 7573,
+      "sha256": "3d38e43b08efc8ad66b90d95da2a6d4f250c025c89ca3650875a6414bb9c6df4"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.32928344841025,
+        "peak_edge_m": 0.20839349153376818
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.42780326545702,
+        "peak_edge_m": 0.20833759931633447
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 22918,
+      "length": 7798,
+      "sha256": "60bfc930080659d1ba7c4d29f78860d8ffa3c29bea38d664bb3d862458c4ad42"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 152.71182844917246,
+        "peak_edge_m": 0.24622122431510443
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.1114390531692,
+        "peak_edge_m": 0.24334202121043264
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 30716,
+      "length": 7803,
+      "sha256": "c490fbfec948e2279b1a971d9cee19d0ed71e102552f34059e35247476088731"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 176.1377012390341,
+        "peak_edge_m": 0.6514292854616863
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 179.05278535428062,
+        "peak_edge_m": 0.6513884119538773
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 38519,
+      "length": 7757,
+      "sha256": "13807daf071280364e7063f24743a256920ea30a272ae1c6c47455e9be35ad3e"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 180.65660838353315,
+        "peak_edge_m": 0.651427142725091
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 175.85237091770819,
+        "peak_edge_m": 0.6513985047730365
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 46276,
+      "length": 7759,
+      "sha256": "c316b9992c64901bccb4277ea93a51fe04ced0df84d5d3d08c86fbe974075477"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 140.93267483844213,
+        "peak_edge_m": 0.6578229673272519
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 134.86654934117092,
+        "peak_edge_m": 0.6568733116145045
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 54035,
+      "length": 7586,
+      "sha256": "4236390e1f55e25bb94965fd770989d2f8d3784b2f3a880a6244bbd16e981de9"
+    },
+    {
+      "episode": "fresh_25060_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 137.76657452929598,
+        "peak_edge_m": 0.6572961833584432
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 138.03125509601335,
+        "peak_edge_m": 0.657408620880415
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 61621,
+      "length": 7573,
+      "sha256": "3d38e43b08efc8ad66b90d95da2a6d4f250c025c89ca3650875a6414bb9c6df4"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.0406363612817,
+        "peak_edge_m": 0.2188422697771428
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.33958021829332,
+        "peak_edge_m": 0.21655678903975933
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 69194,
+      "length": 7799,
+      "sha256": "5c35e33c0a7fa818bf5338f3b57f2c63253af23e8a997a1f615e37f18ab27d3f"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 156.07317712362106,
+        "peak_edge_m": 0.35783872332414346
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.88320060751687,
+        "peak_edge_m": 0.3599486885957017
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 76993,
+      "length": 7641,
+      "sha256": "94ee8ef1a999c5817d8d97f72290eddb21daf53213d9b270e3914ef499c9335b"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.18755246046146,
+        "peak_edge_m": 0.35895380805141225
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.77524592062525,
+        "peak_edge_m": 0.35880611232163373
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 84634,
+      "length": 7620,
+      "sha256": "b5eb82ee110340b5bdda3c1bbc504898838c37ad366de8c2e3c4b39e1a1e4a2d"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 198.27496421412474,
+        "peak_edge_m": 0.6690462302054814
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 196.56736574469144,
+        "peak_edge_m": 0.6690466427294829
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 92254,
+      "length": 7679,
+      "sha256": "f28f850b2c4863775f65d1b0b0a78138904102ddcd5cb75867359d2132282520"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 170,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 199.39872892681632,
+        "peak_edge_m": 0.6690466035079008
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 195.47313918018904,
+        "peak_edge_m": 0.6690462683213143
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 99933,
+      "length": 7696,
+      "sha256": "9d6f6f1c077ca3774e20fd81f679681511a7c5f9572a2f2e3157c437e8b559d0"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 276.4525934049368,
+        "peak_edge_m": 0.6906712100496729
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 279.2737855687378,
+        "peak_edge_m": 0.6911964924352986
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 107629,
+      "length": 7688,
+      "sha256": "c327ae17c35583919fe87929d571eb340addd26d772096d25142797284feb0a6"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 280.3190575877673,
+        "peak_edge_m": 0.6909363862751754
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 275.2584126248178,
+        "peak_edge_m": 0.6909344315501381
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 115317,
+      "length": 7699,
+      "sha256": "1eda5318483b613355cbce0da698682d60c632a819f12b5aa375c9fa26f1a48f"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 283.8715211571174,
+        "peak_edge_m": 0.6468335408506003
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 286.011319524409,
+        "peak_edge_m": 0.6473484332499294
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 123016,
+      "length": 7733,
+      "sha256": "43bd1ea496413f55925a5bfd1c3bd7e43e8e71bda84a7a5a65ce389dbbc3ccad"
+    },
+    {
+      "episode": "fresh_25061_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 286.0741752696859,
+        "peak_edge_m": 0.6470666462479809
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 283.6040627832835,
+        "peak_edge_m": 0.6471211643516508
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 130749,
+      "length": 7748,
+      "sha256": "34c39a6a3acf2d188f80aba64f0bf0f6e5d5fa0da38546d8cfe9dd51e8802680"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 151.0406363612817,
+        "peak_edge_m": 0.2188422697771428
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.33958021829332,
+        "peak_edge_m": 0.21655678903975933
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 138497,
+      "length": 7799,
+      "sha256": "5c35e33c0a7fa818bf5338f3b57f2c63253af23e8a997a1f615e37f18ab27d3f"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 156.07317712362106,
+        "peak_edge_m": 0.35783872332414346
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 150.88320060751687,
+        "peak_edge_m": 0.3599486885957017
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 146296,
+      "length": 7641,
+      "sha256": "94ee8ef1a999c5817d8d97f72290eddb21daf53213d9b270e3914ef499c9335b"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.18755246046146,
+        "peak_edge_m": 0.35895380805141225
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 153.77524592062525,
+        "peak_edge_m": 0.35880611232163373
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 153937,
+      "length": 7620,
+      "sha256": "b5eb82ee110340b5bdda3c1bbc504898838c37ad366de8c2e3c4b39e1a1e4a2d"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 198.27496421412474,
+        "peak_edge_m": 0.6690462302054814
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 196.56736574469144,
+        "peak_edge_m": 0.6690466427294829
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 161557,
+      "length": 7679,
+      "sha256": "f28f850b2c4863775f65d1b0b0a78138904102ddcd5cb75867359d2132282520"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 170,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 199.39872892681632,
+        "peak_edge_m": 0.6690466035079008
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 195.47313918018904,
+        "peak_edge_m": 0.6690462683213143
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 169236,
+      "length": 7696,
+      "sha256": "9d6f6f1c077ca3774e20fd81f679681511a7c5f9572a2f2e3157c437e8b559d0"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 276.4525934049368,
+        "peak_edge_m": 0.6906712100496729
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 279.2737855687378,
+        "peak_edge_m": 0.6911964924352986
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 176932,
+      "length": 7688,
+      "sha256": "c327ae17c35583919fe87929d571eb340addd26d772096d25142797284feb0a6"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 280.3190575877673,
+        "peak_edge_m": 0.6909363862751754
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 275.2584126248178,
+        "peak_edge_m": 0.6909344315501381
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 184620,
+      "length": 7699,
+      "sha256": "1eda5318483b613355cbce0da698682d60c632a819f12b5aa375c9fa26f1a48f"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 283.8715211571174,
+        "peak_edge_m": 0.6468335408506003
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 286.011319524409,
+        "peak_edge_m": 0.6473484332499294
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 192319,
+      "length": 7733,
+      "sha256": "43bd1ea496413f55925a5bfd1c3bd7e43e8e71bda84a7a5a65ce389dbbc3ccad"
+    },
+    {
+      "episode": "fresh_25061_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 286.0741752696859,
+        "peak_edge_m": 0.6470666462479809
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 283.6040627832835,
+        "peak_edge_m": 0.6471211643516508
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 200052,
+      "length": 7748,
+      "sha256": "34c39a6a3acf2d188f80aba64f0bf0f6e5d5fa0da38546d8cfe9dd51e8802680"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 180.45010555688415,
+        "peak_edge_m": 0.2588700016915875
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 179.88553320331542,
+        "peak_edge_m": 0.2568935279846757
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 207800,
+      "length": 7769,
+      "sha256": "8e33121b345fe84789226d7f16e49f3f0d7a3f92eb59a410d7d387def8b9ed03"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 319.88837216647283,
+        "peak_edge_m": 0.4879547772797313
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.48548236331237,
+        "peak_edge_m": 0.4862588906813583
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 215569,
+      "length": 7786,
+      "sha256": "58d1b48c327504cc7c0063d0e197adcd556262f87ec2b021ee3c566c8d2b2765"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 323.4596443248432,
+        "peak_edge_m": 0.48613912909705803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 316.7303100365977,
+        "peak_edge_m": 0.48805031639080815
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 223355,
+      "length": 7785,
+      "sha256": "7b2f018439472ddc33c06345b2f91c04c4a7915dbedb54c804ac14f703f9b22d"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 261.97369855170393,
+        "peak_edge_m": 0.6367239655509166
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 259.86441403939864,
+        "peak_edge_m": 0.6367243941682834
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 231140,
+      "length": 7675,
+      "sha256": "1eac4d632418e8d858ac9d58d3b67b3087997175af773c8219b849be70e900ac"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.3466396220928,
+        "peak_edge_m": 0.6367238664109272
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 261.394422773257,
+        "peak_edge_m": 0.6367244909251796
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 238815,
+      "length": 7684,
+      "sha256": "d1be41c4f7978007315c878f5d9cc6cef011c101142137587a34796549462970"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 308.22319934818825,
+        "peak_edge_m": 0.6060176737934343
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 304.4599301251782,
+        "peak_edge_m": 0.6060180354571059
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 246499,
+      "length": 7701,
+      "sha256": "c512837896f0b047d2a39d5bacf095cbfbb4c0c74cdbd806f662ad12ea3d2b93"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 305.78006822432013,
+        "peak_edge_m": 0.6060176070315343
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 306.87779043977423,
+        "peak_edge_m": 0.6060180994648146
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 254200,
+      "length": 7707,
+      "sha256": "84be4cbb896e7ac1364e3d8bef56cb8a9d1c2f6cb7a07766130097cdaf2a4447"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 379.77687557564843,
+        "peak_edge_m": 0.6094200608680435
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 383.8744782121217,
+        "peak_edge_m": 0.6094204292136909
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 261907,
+      "length": 7726,
+      "sha256": "31c511aaa6dc0b8018c993ab870e588b542c87fe2782251bb3b0200a64224110"
+    },
+    {
+      "episode": "fresh_25080_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 381.95490156839236,
+        "peak_edge_m": 0.6094198818979772
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 381.5567750582289,
+        "peak_edge_m": 0.6094206065935442
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 269633,
+      "length": 7710,
+      "sha256": "292cee3f6fe71c2e31f7b96ad76c405c1abf59273639a1c033efc27052cea081"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 180.45010555688415,
+        "peak_edge_m": 0.2588700016915875
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 179.88553320331542,
+        "peak_edge_m": 0.2568935279846757
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 277343,
+      "length": 7769,
+      "sha256": "8e33121b345fe84789226d7f16e49f3f0d7a3f92eb59a410d7d387def8b9ed03"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 319.88837216647283,
+        "peak_edge_m": 0.4879547772797313
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 320.48548236331237,
+        "peak_edge_m": 0.4862588906813583
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 285112,
+      "length": 7786,
+      "sha256": "58d1b48c327504cc7c0063d0e197adcd556262f87ec2b021ee3c566c8d2b2765"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 95,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 323.4596443248432,
+        "peak_edge_m": 0.48613912909705803
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 316.7303100365977,
+        "peak_edge_m": 0.48805031639080815
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 292898,
+      "length": 7785,
+      "sha256": "7b2f018439472ddc33c06345b2f91c04c4a7915dbedb54c804ac14f703f9b22d"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 261.97369855170393,
+        "peak_edge_m": 0.6367239655509166
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 259.86441403939864,
+        "peak_edge_m": 0.6367243941682834
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 300683,
+      "length": 7675,
+      "sha256": "1eac4d632418e8d858ac9d58d3b67b3087997175af773c8219b849be70e900ac"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 170,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 260.3466396220928,
+        "peak_edge_m": 0.6367238664109272
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 261.394422773257,
+        "peak_edge_m": 0.6367244909251796
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 308358,
+      "length": 7684,
+      "sha256": "d1be41c4f7978007315c878f5d9cc6cef011c101142137587a34796549462970"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 308.22319934818825,
+        "peak_edge_m": 0.6060176737934343
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 304.4599301251782,
+        "peak_edge_m": 0.6060180354571059
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 316042,
+      "length": 7701,
+      "sha256": "c512837896f0b047d2a39d5bacf095cbfbb4c0c74cdbd806f662ad12ea3d2b93"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 305.78006822432013,
+        "peak_edge_m": 0.6060176070315343
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 306.87779043977423,
+        "peak_edge_m": 0.6060180994648146
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 323743,
+      "length": 7707,
+      "sha256": "84be4cbb896e7ac1364e3d8bef56cb8a9d1c2f6cb7a07766130097cdaf2a4447"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 379.77687557564843,
+        "peak_edge_m": 0.6094200608680435
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 383.8744782121217,
+        "peak_edge_m": 0.6094204292136909
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 331450,
+      "length": 7726,
+      "sha256": "31c511aaa6dc0b8018c993ab870e588b542c87fe2782251bb3b0200a64224110"
+    },
+    {
+      "episode": "fresh_25080_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 381.95490156839236,
+        "peak_edge_m": 0.6094198818979772
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 381.5567750582289,
+        "peak_edge_m": 0.6094206065935442
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 339176,
+      "length": 7710,
+      "sha256": "292cee3f6fe71c2e31f7b96ad76c405c1abf59273639a1c033efc27052cea081"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 166.84321684780915,
+        "peak_edge_m": 0.2577595849536904
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 166.05418158773006,
+        "peak_edge_m": 0.2577595284223374
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 346886,
+      "length": 7809,
+      "sha256": "143d6a4aa25aa18810d058dc422e9b162211f9b0e63a7a8dd9912d1bf1522888"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 418.84762594966327,
+        "peak_edge_m": 0.4449797798857083
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 412.9556005624203,
+        "peak_edge_m": 0.44361804318987963
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 354695,
+      "length": 7674,
+      "sha256": "162987413d900787011d5f3848b96de48872cbcfefae7b7487212477f7df7347"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 95,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 415.6902984697683,
+        "peak_edge_m": 0.4444176715004918
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 416.1862804363924,
+        "peak_edge_m": 0.4441119622394665
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 362369,
+      "length": 7667,
+      "sha256": "754d3a400d745402efb46139f1d46377c4e18f86bef4253164e9d7eae5a79755"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.66588044350848,
+        "peak_edge_m": 0.6239730788798239
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 235.65707888067763,
+        "peak_edge_m": 0.6239735579254723
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 370036,
+      "length": 7732,
+      "sha256": "41f870cc91e48fd45b4d2555bbdd28b4411c6687220af7ee87e43038534639bd"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 170,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 238.1047962168144,
+        "peak_edge_m": 0.623973485692027
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 231.9566639980402,
+        "peak_edge_m": 0.6239731830571669
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 377768,
+      "length": 7736,
+      "sha256": "a8236a8c0ca7327cbe49266471f298cc13405b231d27ade7cc614218347535f2"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.5972008655216,
+        "peak_edge_m": 0.6364289904446534
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.55831778322687,
+        "peak_edge_m": 0.6364294763016999
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 385504,
+      "length": 7689,
+      "sha256": "a0d613ac137fdf41264da933065df0d7dc961df53e40bc960aa59330279803b1"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.1586561848984,
+        "peak_edge_m": 0.6364288531695037
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.9744573843225,
+        "peak_edge_m": 0.6364296105180479
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 393193,
+      "length": 7694,
+      "sha256": "8b62acc9e92e2eda9e922738f2065790c21bd1d42814b7f6493b92aec2966e03"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 326.6195496906021,
+        "peak_edge_m": 0.6413761635203444
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 324.3460017953031,
+        "peak_edge_m": 0.6413761579564417
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 400887,
+      "length": 7748,
+      "sha256": "74ed569b6e297f6e25f828e85d31d63498f1b8a82322cfcf8769f1478b3c75c1"
+    },
+    {
+      "episode": "fresh_25081_baseline",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 328.3860859340192,
+        "peak_edge_m": 0.6413759914640004
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 322.51171096084425,
+        "peak_edge_m": 0.6413763857283781
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 408635,
+      "length": 7755,
+      "sha256": "b7de58b033ceb468be2384e216e5472ffa160321fb4991286a39ca3ccea88fb2"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 20,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 166.84321684780915,
+        "peak_edge_m": 0.2577595849536904
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 166.05418158773006,
+        "peak_edge_m": 0.2577595284223374
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 416390,
+      "length": 7809,
+      "sha256": "143d6a4aa25aa18810d058dc422e9b162211f9b0e63a7a8dd9912d1bf1522888"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 95,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 418.84762594966327,
+        "peak_edge_m": 0.4449797798857083
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 412.9556005624203,
+        "peak_edge_m": 0.44361804318987963
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 424199,
+      "length": 7674,
+      "sha256": "162987413d900787011d5f3848b96de48872cbcfefae7b7487212477f7df7347"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 95,
+      "leg": 2,
+      "joint": 7,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 415.6902984697683,
+        "peak_edge_m": 0.4444176715004918
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 416.1862804363924,
+        "peak_edge_m": 0.4441119622394665
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 431873,
+      "length": 7667,
+      "sha256": "754d3a400d745402efb46139f1d46377c4e18f86bef4253164e9d7eae5a79755"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 170,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 234.66588044350848,
+        "peak_edge_m": 0.6239730788798239
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 235.65707888067763,
+        "peak_edge_m": 0.6239735579254723
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 439540,
+      "length": 7732,
+      "sha256": "41f870cc91e48fd45b4d2555bbdd28b4411c6687220af7ee87e43038534639bd"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 170,
+      "leg": 3,
+      "joint": 10,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 238.1047962168144,
+        "peak_edge_m": 0.623973485692027
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 231.9566639980402,
+        "peak_edge_m": 0.6239731830571669
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 447272,
+      "length": 7736,
+      "sha256": "a8236a8c0ca7327cbe49266471f298cc13405b231d27ade7cc614218347535f2"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 245,
+      "leg": 0,
+      "joint": 1,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.5972008655216,
+        "peak_edge_m": 0.6364289904446534
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.55831778322687,
+        "peak_edge_m": 0.6364294763016999
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 455008,
+      "length": 7689,
+      "sha256": "a0d613ac137fdf41264da933065df0d7dc961df53e40bc960aa59330279803b1"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 245,
+      "leg": 1,
+      "joint": 4,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 269.1586561848984,
+        "peak_edge_m": 0.6364288531695037
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 268.9744573843225,
+        "peak_edge_m": 0.6364296105180479
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 462697,
+      "length": 7694,
+      "sha256": "8b62acc9e92e2eda9e922738f2065790c21bd1d42814b7f6493b92aec2966e03"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 320,
+      "leg": 1,
+      "joint": 4,
+      "loaded": true,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 326.6195496906021,
+        "peak_edge_m": 0.6413761635203444
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 324.3460017953031,
+        "peak_edge_m": 0.6413761579564417
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 470391,
+      "length": 7748,
+      "sha256": "74ed569b6e297f6e25f828e85d31d63498f1b8a82322cfcf8769f1478b3c75c1"
+    },
+    {
+      "episode": "fresh_25081_v18",
+      "control": 320,
+      "leg": 0,
+      "joint": 1,
+      "loaded": false,
+      "minus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 328.3860859340192,
+        "peak_edge_m": 0.6413759914640004
+      },
+      "plus": {
+        "statuses": [
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING",
+          "RUNNING"
+        ],
+        "peak_normal_N": 322.51171096084425,
+        "peak_edge_m": 0.6413763857283781
+      },
+      "part": "pairs_01.bin.xz",
+      "offset": 478139,
+      "length": 7755,
+      "sha256": "b7de58b033ceb468be2384e216e5472ffa160321fb4991286a39ca3ccea88fb2"
+    }
+  ]
+}
