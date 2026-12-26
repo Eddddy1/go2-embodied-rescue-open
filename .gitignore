@@ -129,3 +129,6 @@ artifacts/
 
 # v0.23 simulated numerical domain table.
 !evidence/terrain_failure_cache_data_v23/domains.npz
+
+# v0.24 native simulated failure replay (offline screening, not intervention).
+!assets/terrain_world_screen_failure_v24.mp4

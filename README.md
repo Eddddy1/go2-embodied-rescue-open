@@ -243,3 +243,6 @@ MimicNow-inspired geometry projection and six consecutive physical steps, no res
 
 ### v0.23 — carried failure-state correction (experimental)
 Two actual closed-loop corrective learning rounds, 160 exact native-state branches; Thompson sampling yields 76/80 safe corrections versus uniform 61/80. Locked test risks 9/16 vs 16/16, strict success 0/16 in both, no promotion. [Results](docs/V23_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_FAILURE_CACHE_V23.md).
+
+### v0.24 — contact-aware world screening and independent course (experimental)
+100 native recorded courses and 30 matched sequence-adapter trials. The offline combined world+geometry rank catches 40/42 unsafe held-out windows vs 38/42 for current geometry, but world-only recall is 20/42 and xy prediction loses to persistence. No online intervention or default promotion. [Results](docs/V24_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_WORLD_SCREEN_V24.md) · [Actual held-out contact failure replay](assets/terrain_world_screen_failure_v24.mp4).

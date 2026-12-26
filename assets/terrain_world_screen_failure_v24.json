@@ -1,0 +1,19 @@
+{
+  "native_receipt_exact": true,
+  "seed": 24443,
+  "status": "SECOND_CONTACT",
+  "native_substeps": 5667,
+  "flag": {
+    "episode": "test_24443_v18",
+    "start_control": 560,
+    "horizon": 7,
+    "unsafe": 1,
+    "geom_start": 0.0,
+    "world_score": 0.00010168712469749153,
+    "world_geometry_score": 1.8769482374191284
+  },
+  "score_rank": 134,
+  "screened_top_fraction": 0.3,
+  "duration_s": 3.52,
+  "scope": "selected actual failure replay, offline screening only; no intervention"
+}

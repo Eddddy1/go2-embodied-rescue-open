@@ -1,0 +1,1007 @@
+{
+  "scope": "known native absolute joint-action sequence screening; no BPTT policy optimization, no simulator replacement; high-risk windows are overlapping and correlated; all native course outcomes preserved",
+  "source": "https://arxiv.org/abs/2612.39768",
+  "seed_splits": {
+    "train": {
+      "nominal": [
+        24000,
+        24001,
+        24002,
+        24003
+      ],
+      "low_friction": [
+        24020,
+        24021,
+        24022,
+        24023
+      ],
+      "mass_high": [
+        24040,
+        24041,
+        24042,
+        24043
+      ],
+      "strip_high": [
+        24060,
+        24061,
+        24062,
+        24063
+      ],
+      "combined": [
+        24080,
+        24081,
+        24082,
+        24083
+      ]
+    },
+    "validation": {
+      "nominal": [
+        24200,
+        24201
+      ],
+      "low_friction": [
+        24220,
+        24221
+      ],
+      "mass_high": [
+        24240,
+        24241
+      ],
+      "strip_high": [
+        24260,
+        24261
+      ],
+      "combined": [
+        24280,
+        24281
+      ]
+    },
+    "test": {
+      "nominal": [
+        24400,
+        24401,
+        24402,
+        24403
+      ],
+      "low_friction": [
+        24420,
+        24421,
+        24422,
+        24423
+      ],
+      "mass_high": [
+        24440,
+        24441,
+        24442,
+        24443
+      ],
+      "strip_high": [
+        24460,
+        24461,
+        24462,
+        24463
+      ],
+      "combined": [
+        24480,
+        24481,
+        24482,
+        24483
+      ]
+    }
+  },
+  "train": {
+    "updates": 1200,
+    "windows_4": 19438,
+    "unsafe_training_windows": 123,
+    "native_full_controls": 19552,
+    "loss": [
+      [
+        1,
+        0.39171919226646423
+      ],
+      [
+        101,
+        0.11478935927152634
+      ],
+      [
+        201,
+        0.09799513965845108
+      ],
+      [
+        301,
+        0.07699918746948242
+      ],
+      [
+        401,
+        0.06158532574772835
+      ],
+      [
+        501,
+        0.07046014070510864
+      ],
+      [
+        601,
+        0.07278846204280853
+      ],
+      [
+        701,
+        0.04964876547455788
+      ],
+      [
+        801,
+        0.05982359126210213
+      ],
+      [
+        901,
+        0.05761377140879631
+      ],
+      [
+        1001,
+        0.047984275966882706
+      ],
+      [
+        1101,
+        0.04227418825030327
+      ],
+      [
+        1200,
+        0.043461475521326065
+      ]
+    ],
+    "checkpoint_sha256": "a369915b9aafc57fd34dd5b2e81d1689f354b6705e4a1a790bcde518f5edee11"
+  },
+  "screens": {
+    "validation": {
+      "native_courses": 20,
+      "native_substeps": 118410,
+      "native_capture_wall_seconds_sum": 78.32361460999891,
+      "batched_model_inference_seconds": 0.026131299999633484,
+      "model_inference_scope": "known action windows, not native full course or policy time",
+      "ranking_current_geometry": {
+        "windows": 2955,
+        "unsafe": 17,
+        "selected": 887,
+        "caught": 13,
+        "recall": 0.7647058823529411,
+        "precision": 0.014656144306651634,
+        "auc": 0.8728626917070436
+      },
+      "ranking_world_only": {
+        "windows": 2955,
+        "unsafe": 17,
+        "selected": 887,
+        "caught": 15,
+        "recall": 0.8823529411764706,
+        "precision": 0.016910935738444193,
+        "auc": 0.8980498938853962
+      },
+      "ranking_world_geometry": {
+        "windows": 2955,
+        "unsafe": 17,
+        "selected": 887,
+        "caught": 17,
+        "recall": 1.0,
+        "precision": 0.019165727170236752,
+        "auc": 0.9780563008048693
+      },
+      "prediction": [
+        {
+          "horizon_controls": 1,
+          "n": 2955,
+          "world_xy_mae_m": 0.01047220267355442,
+          "persistence_xy_mae_m": 0.002951856004074216,
+          "z_mae_m": 0.0010082707740366459,
+          "upright_mae": 0.0010841393377631903,
+          "joint_mae_rad": 0.007544467691332102,
+          "log_foot_force_mae": 0.3325935900211334
+        },
+        {
+          "horizon_controls": 4,
+          "n": 2951,
+          "world_xy_mae_m": 0.02792358212172985,
+          "persistence_xy_mae_m": 0.011804030276834965,
+          "z_mae_m": 0.0031636490020900965,
+          "upright_mae": 0.0033818522933870554,
+          "joint_mae_rad": 0.0248038899153471,
+          "log_foot_force_mae": 0.5534541010856628
+        },
+        {
+          "horizon_controls": 8,
+          "n": 2931,
+          "world_xy_mae_m": 0.04398152977228165,
+          "persistence_xy_mae_m": 0.023498939350247383,
+          "z_mae_m": 0.0054985834285616875,
+          "upright_mae": 0.005547668784856796,
+          "joint_mae_rad": 0.041759051382541656,
+          "log_foot_force_mae": 0.6226816177368164
+        }
+      ],
+      "course": {
+        "baseline": {
+          "all": {
+            "n": 10,
+            "first_pass": 6,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 7,
+            "falls": 0,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.4790620581190568,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 4,
+              "SECOND_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_TIMEOUT": 2,
+              "SUCCESS": 1
+            }
+          },
+          "nominal": {
+            "n": 2,
+            "first_pass": 2,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 0.6228149332975838,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SUCCESS": 1
+            }
+          },
+          "low_friction": {
+            "n": 2,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.3415169652927026,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "mass_high": {
+            "n": 2,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 2,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.6187330625575087,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 1
+            }
+          },
+          "strip_high": {
+            "n": 2,
+            "first_pass": 0,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 2,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.93559611285802,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2
+            }
+          },
+          "combined": {
+            "n": 2,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.8766492165894688,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "fixed": {
+            "n": 5,
+            "first_pass": 3,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 3,
+            "falls": 0,
+            "numeric_valid": 5,
+            "mean_goal_distance": 1.359120604065211,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_TIMEOUT": 1,
+              "SUCCESS": 1
+            }
+          },
+          "irregular": {
+            "n": 5,
+            "first_pass": 3,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 5,
+            "mean_goal_distance": 1.5990035121729025,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "conditional_second_pass": {
+            "n": 1,
+            "first_pass": 1,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 0,
+            "falls": 0,
+            "numeric_valid": 1,
+            "mean_goal_distance": 0.058487892899045754,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SUCCESS": 1
+            }
+          }
+        },
+        "v18": {
+          "all": {
+            "n": 10,
+            "first_pass": 6,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 6,
+            "falls": 0,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.5152949140753929,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 4,
+              "SECOND_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_TIMEOUT": 3,
+              "SUCCESS": 1
+            }
+          },
+          "nominal": {
+            "n": 2,
+            "first_pass": 2,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 0.6228149332975838,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SUCCESS": 1
+            }
+          },
+          "low_friction": {
+            "n": 2,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 0,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.521458519454066,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SECOND_TIMEOUT": 2
+            }
+          },
+          "mass_high": {
+            "n": 2,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 2,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.6187330625575087,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 1
+            }
+          },
+          "strip_high": {
+            "n": 2,
+            "first_pass": 0,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 2,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.93559611285802,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2
+            }
+          },
+          "combined": {
+            "n": 2,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 2,
+            "mean_goal_distance": 1.877871942209786,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "fixed": {
+            "n": 5,
+            "first_pass": 3,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 2,
+            "falls": 0,
+            "numeric_valid": 5,
+            "mean_goal_distance": 1.4576426542657233,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_TIMEOUT": 2,
+              "SUCCESS": 1
+            }
+          },
+          "irregular": {
+            "n": 5,
+            "first_pass": 3,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 5,
+            "mean_goal_distance": 1.5729471738850627,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_BODY_CLEARANCE_EXIT": 2,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "conditional_second_pass": {
+            "n": 1,
+            "first_pass": 1,
+            "second_pass": 1,
+            "raw_goal_success": 1,
+            "goal_success": 1,
+            "contacts": 0,
+            "exits": 0,
+            "falls": 0,
+            "numeric_valid": 1,
+            "mean_goal_distance": 0.058487892899045754,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "SUCCESS": 1
+            }
+          }
+        }
+      }
+    },
+    "test": {
+      "native_courses": 40,
+      "native_substeps": 197955,
+      "native_capture_wall_seconds_sum": 134.97352858299973,
+      "batched_model_inference_seconds": 0.04028510200032542,
+      "model_inference_scope": "known action windows, not native full course or policy time",
+      "ranking_current_geometry": {
+        "windows": 4940,
+        "unsafe": 42,
+        "selected": 1482,
+        "caught": 38,
+        "recall": 0.9047619047619048,
+        "precision": 0.02564102564102564,
+        "auc": 0.8844158937564409
+      },
+      "ranking_world_only": {
+        "windows": 4940,
+        "unsafe": 42,
+        "selected": 1482,
+        "caught": 20,
+        "recall": 0.47619047619047616,
+        "precision": 0.01349527665317139,
+        "auc": 0.6228489762585312
+      },
+      "ranking_world_geometry": {
+        "windows": 4940,
+        "unsafe": 42,
+        "selected": 1482,
+        "caught": 40,
+        "recall": 0.9523809523809523,
+        "precision": 0.02699055330634278,
+        "auc": 0.9235742479923779
+      },
+      "prediction": [
+        {
+          "horizon_controls": 1,
+          "n": 4940,
+          "world_xy_mae_m": 0.011235308833420277,
+          "persistence_xy_mae_m": 0.003077233210206032,
+          "z_mae_m": 0.001056020613759756,
+          "upright_mae": 0.001150815631262958,
+          "joint_mae_rad": 0.007974633947014809,
+          "log_foot_force_mae": 0.40915706753730774
+        },
+        {
+          "horizon_controls": 4,
+          "n": 4930,
+          "world_xy_mae_m": 0.030469903722405434,
+          "persistence_xy_mae_m": 0.012306409887969494,
+          "z_mae_m": 0.003275234019383788,
+          "upright_mae": 0.0036867749877274036,
+          "joint_mae_rad": 0.0263795405626297,
+          "log_foot_force_mae": 0.6571577191352844
+        },
+        {
+          "horizon_controls": 8,
+          "n": 4890,
+          "world_xy_mae_m": 0.04915843904018402,
+          "persistence_xy_mae_m": 0.02446804754436016,
+          "z_mae_m": 0.005547534208744764,
+          "upright_mae": 0.005974931176751852,
+          "joint_mae_rad": 0.04360628500580788,
+          "log_foot_force_mae": 0.7395274043083191
+        }
+      ],
+      "course": {
+        "baseline": {
+          "all": {
+            "n": 20,
+            "first_pass": 8,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 13,
+            "falls": 1,
+            "numeric_valid": 20,
+            "mean_goal_distance": 1.854245362666444,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 9,
+              "FIRST_CONTACT": 1,
+              "FIRST_FALL": 1,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 4,
+              "SECOND_CONTACT": 1,
+              "SECOND_TIMEOUT": 3
+            }
+          },
+          "nominal": {
+            "n": 4,
+            "first_pass": 3,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.5665157246179264,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 3
+            }
+          },
+          "low_friction": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.7823859293568327,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_BODY_CLEARANCE_EXIT": 1
+            }
+          },
+          "mass_high": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.7349558640164362,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "FIRST_CONTACT": 1,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_CONTACT": 1
+            }
+          },
+          "strip_high": {
+            "n": 4,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 1,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.8298361964684509,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "FIRST_FALL": 1,
+              "SECOND_TIMEOUT": 2
+            }
+          },
+          "combined": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 3,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 2.3575330988725742,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "fixed": {
+            "n": 10,
+            "first_pass": 6,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 6,
+            "falls": 0,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.725549666780116,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_TIMEOUT": 3
+            }
+          },
+          "irregular": {
+            "n": 10,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 7,
+            "falls": 1,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.9829410585527723,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 6,
+              "FIRST_CONTACT": 1,
+              "FIRST_FALL": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_CONTACT": 1
+            }
+          },
+          "conditional_second_pass": {
+            "n": 0,
+            "first_pass": 0,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 0,
+            "falls": 0,
+            "numeric_valid": 0,
+            "mean_goal_distance": null,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {}
+          }
+        },
+        "v18": {
+          "all": {
+            "n": 20,
+            "first_pass": 8,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 13,
+            "falls": 1,
+            "numeric_valid": 20,
+            "mean_goal_distance": 1.8510046661759194,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 9,
+              "FIRST_CONTACT": 1,
+              "FIRST_FALL": 1,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 4,
+              "SECOND_CONTACT": 1,
+              "SECOND_TIMEOUT": 3
+            }
+          },
+          "nominal": {
+            "n": 4,
+            "first_pass": 3,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.5686599735251767,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 3
+            }
+          },
+          "low_friction": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 4,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.7823859293568327,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_BODY_CLEARANCE_EXIT": 1
+            }
+          },
+          "mass_high": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 1,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.7349558640164362,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "FIRST_CONTACT": 1,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_CONTACT": 1
+            }
+          },
+          "strip_high": {
+            "n": 4,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 1,
+            "falls": 1,
+            "numeric_valid": 4,
+            "mean_goal_distance": 1.8285149075812528,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 1,
+              "FIRST_FALL": 1,
+              "SECOND_TIMEOUT": 2
+            }
+          },
+          "combined": {
+            "n": 4,
+            "first_pass": 1,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 3,
+            "falls": 0,
+            "numeric_valid": 4,
+            "mean_goal_distance": 2.3405066563998993,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_TIMEOUT": 1
+            }
+          },
+          "fixed": {
+            "n": 10,
+            "first_pass": 6,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 6,
+            "falls": 0,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.719068273799067,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 3,
+              "FIRST_GAP_TIMEOUT": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 3,
+              "SECOND_TIMEOUT": 3
+            }
+          },
+          "irregular": {
+            "n": 10,
+            "first_pass": 2,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 2,
+            "exits": 7,
+            "falls": 1,
+            "numeric_valid": 10,
+            "mean_goal_distance": 1.9829410585527723,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {
+              "FIRST_BODY_CLEARANCE_EXIT": 6,
+              "FIRST_CONTACT": 1,
+              "FIRST_FALL": 1,
+              "SECOND_BODY_CLEARANCE_EXIT": 1,
+              "SECOND_CONTACT": 1
+            }
+          },
+          "conditional_second_pass": {
+            "n": 0,
+            "first_pass": 0,
+            "second_pass": 0,
+            "raw_goal_success": 0,
+            "goal_success": 0,
+            "contacts": 0,
+            "exits": 0,
+            "falls": 0,
+            "numeric_valid": 0,
+            "mean_goal_distance": null,
+            "new_controls": 0,
+            "new_started": 0,
+            "new_done": 0,
+            "statuses": {}
+          }
+        }
+      }
+    }
+  }
+}

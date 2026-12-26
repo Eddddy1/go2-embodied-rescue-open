@@ -196,3 +196,6 @@ python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 
 ### v0.23 — 失败状态缓存与纠错学习（独立实验）
 两轮真实闭环纠错学习、160 次原生状态分支；Thompson 安全纠错接受 76/80，均匀采样 61/80；独立测试风险 9/16 对 16/16，均 0/16 严格成功，不升级。[实验报告](docs/V23_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_FAILURE_CACHE_V23.md)。
+
+### v0.24 — 接触感知世界模型筛查与完整路线复核（独立实验）
+100 次真实物理路线记录、30 次匹配序列适配器试验。联合几何筛查测试召回 40/42，相比当前几何 38/42；单世界模型仅 20/42，位置预测甚至不如持久性基线。离线筛查不是在线避险，未升级。[实验报告](docs/V24_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_WORLD_SCREEN_V24.md) · [实际碰撞回放](assets/terrain_world_screen_failure_v24.mp4)。
