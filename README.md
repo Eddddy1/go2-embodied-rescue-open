@@ -249,3 +249,6 @@ Two actual closed-loop corrective learning rounds, 160 exact native-state branch
 
 ### v0.25 — physics-structured residual world model (experimental)
 Train on v24 training archive only; fresh 20 native courses and 172 matched action-response pairs. Fresh 8-step xy MAE .00377m vs .00578m constant-velocity and .05313m v24. One loaded-foot response bin remains worse than v24; strict response gate fails, no policy optimization or promotion. [Results](docs/V25_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_RESIDUAL_WORLD_V25.md).
+
+### v0.26 — controllability-aware difficult-state correction (experimental)
+Matched native corrective branches: v26a 26/80 useful vs uniform18 and Thompson19. Supplementary v26b historical initialization reduces fresh test risks10/16→2/16 with 63→86 physical step pairs, but all strict0/16 and 14 candidate timeouts. No promotion. [v26a report](docs/V26_RESULTS.md) · [v26b report](docs/V26B_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_CONTROLLABILITY_V26.md).

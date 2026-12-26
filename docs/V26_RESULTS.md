@@ -1,0 +1,43 @@
+# v0.26 — controllability-aware difficult-state correction curriculum
+
+## Protocol
+Native MuJoCo normal-origin direct gait using the v23 exact cache/DAgger machinery; no ideal pose assignment or post-start reset in live on-policy and heldout episodes. Training uses fresh 260700–260711 and 260720–260731, two rounds of 12 matched episodes per arm (six flat/six original first-gap). Same project-owned v20 distilled initial model (256D→12 action), same replay base labels, same 40 attempted cache queries/round and 800 AdamW updates/round. Three schedules: uniform random, fresh v23-style Thompson sampling, controllability-aware. Historical v23 Thompson checkpoint is evaluated separately on the same fresh heldout seeds, not retrained or treated as identical scheduler run.
+
+Primary category priority: measured tilt, edge, snag, stall, support transition, tracking. Actual tags are multi-label; category counts and unavailable groups are reported rather than inventing states. Tilt upright<.90 or angular x+y>2; edge actual body envelope>.68m; snag per-leg nonfoot>5N and vx<.12m/s; stall controller k>20 and vx<.08m/s; support transition 2–3 loaded feet or measured load change. Other states tracking. A cached state must be nonterminal, physically attained by on-policy learner. Cache spacing 8 controls, every4 for hard strata. All arms use the same failed-episode eligibility (fallback full actual pool only if no failed episode).
+
+A queried exact snapshot includes full integration state, reference/policy buffers, phase and direct controller counters, seeded physical domain, measured state and actual episode outcome. **Pre-guard abstention** if upright<.76, edge≥.78m, loaded feet<2, nonfoot≥100N or prior warning. No teacher forced into those states. Otherwise branch twice from identical saved state: current learner and frozen native reference teacher, up to 16 real 20ms controls each, same 2ms native obstacle/edge/fall/numerical safety. Each branch is its own matched initial condition; live trajectories never overwrite pose. Teacher must complete safe horizon or actual strict success, min upright>.75, final upright>.85 and no drop >.10, edge<.78, nonfoot<70N. A label is accepted only if safe and demonstrably more useful than the matched learner future: strict success not learner, prevents learner risk, progress advantage>.012m with no upright regression>.03, upright advantage>.025 with ≤.010m progress regression, or increases physical step pairs without progress loss. This is short-horizon measured usefulness, not proof of global controllability. No hardware claim.
+
+Controllability scheduler reserves 8/40 random uniform queries =20% each round; then tries a minimum two primary attempts per available category (where enough states), thereafter combines independent Beta sampled usefulness and safety posterior with category uncertainty and hard-stratum bonus. Posterior records abstentions as not useful/not safe for sampling; no unobserved risk hidden. Thompson uses same paired labels/guard, samples usefulness posterior only; uniform samples same eligible pool. All arms retain actual outcomes and train same 800 update schedule, although safe useful label counts and native branch steps vary due real guard and termination. A teacher's accepted local correction is not assumed to solve task.
+
+## Actual training
+Initial round0 identical normal-origin rollouts: 12/12 readiness, 0 strict, all 12 falls. Round1 all arms still 0 strict; candidate 12 falls, fresh Thompson 11 falls/1 timeout, uniform10 falls/2 timeouts. Complete native on-policy preparation+rollout substeps: uniform24,380; Thompson22,330; controllable20,780. These include real risk failures.
+
+| Schedule | attempted queries | pre-guard abstain | teacher safe | accepted useful branches | final useful control labels | teacher native substeps | learner native substeps |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Uniform | 80 | 16 | 55 | 18 | 288 | 10,050 | 9,960 |
+| Thompson | 80 | 10 | 59 | 19 | 304 | 11,200 | 11,170 |
+| Controllability | 80 | 7 | 61 | 26 | 416 | 11,680 | 11,530 |
+
+All arms 1,600 AdamW updates from same initialization. 240 query attempts; 33 pre-guard abstentions; 207 actual paired future queries =414 native branch executions; 6,559 actual recorded 20ms controls /65,590 native 2ms substeps across branches. Uniform correction count in round0 zero (safe22 but useful0); training proceeded with replay base labels, not invented useful labels. Candidate useful count2 round0 then24 round1. Candidate accepted strata stall22/support transition4; no accepted tilt/snag/edge. Candidate primary counts round0 support22/tracking10/tilt6/stall2; round1 stall33/support3/tracking2/tilt2. Each had exactly 8 reserved uniform and all available primary categories ≥2 queries. Candidate lacks primary edge/snag in both rounds (snag multi-tags present8 and9; selected1 then0). Hard tilt coverage achieved but no accepted tilt correction; **snag/edge coverage remains incomplete**, cannot equate primary quota with full multi-label coverage. Uniform round1 had three primary snag states and selected one; actual accepted snag one. Fresh Thompson round1 concentrated all40 on stalls. The candidate yields more *local* useful labels, but selecting mostly stall and support transitions does not establish global risk reduction.
+
+## Independent heldout strict completion and safety
+Same fresh validation 12 (260940–260951; 6 flat/6 original) and test16 (260960–260975; 8 flat/8 original), all arms actual normal start, no test-time teacher, correction branch or cache reset. All onset ready; all-attempt/conditional denominators equal. Strict v23 goal capture requires actual x goal, slow body, upright, yaw, ≥4 physical step pairs, 15-control stable dwell. Timeouts distinct from risk and never success.
+
+| Arm | Val strict /12 | Val risk /12 | Test strict /16 | Test risk /16 | Test progress mean (m) |
+|---|---:|---:|---:|---:|---:|
+| Initial v20 | 0 | 12 | 0 | 16 | .524 |
+| Historical v23 Thompson | 0 | 6 | 0 | 6 | .367 |
+| Fresh Uniform | 0 | 12 | 0 | 15 | .372 |
+| Fresh Thompson | 0 | 10 | 0 | 16 | .461 |
+| Controllability | 0 | 11 | 0 | 15 | .336 |
+
+Final candidate 15 falls/1 timeout, equal risk count to uniform, one fewer than fresh Thompson but much worse than historical v23 (6 falls/10 timeouts). Candidate test flat mean .573m, 7/8 risk; original .099m, 8/8 risk. Uniform flat .586m risk7/8, original .157 risk8/8; fresh Thompson flat .449m risk8/8, original .473m risk8/8 including one clearance exit. Historical v23 flat .443m risk3/8, original .292m risk3/8; no strict success but materially fewer risk stops. Validation candidate original mean .115m and all6 fall; flat .532m and 5/6 fall, one timeout. **Validation and test gates both fail; no promotion.** More short-horizon useful corrections did not translate into strict global completion; current FK/direct gait controller fails in many states. The local utility metric and teacher support are inadequate for global route safety. Historical actor remains separate diagnostic comparator, not a successful first-gap policy.
+
+## Reproduction / artifacts
+```bash
+python -m training_public.terrain_controllability_v26 --mode train --output /tmp/v26_curriculum
+python -m training_public.terrain_controllability_v26 --mode test --output /tmp/v26_curriculum
+python -m training_public.terrain_controllability_pack_v26 --source /tmp/v26_curriculum --output /tmp/v26_packed
+python -m unittest discover -s tests -p test_terrain_controllability_v26.py -v
+```
+Actual numeric checkpoints both round0 and final for all three arms in models, safe numeric loader v20/v23 `load_actor` with original 256D Controller contract. This is a research comparison, not a default or route promotion. Exact selected snapshots with integration SHA, actual branch receipts, optimizer curves and category counts in `evidence/controllability_v26/{uniform,thompson,controllable}_training.json.xz`; complete heldout outcomes in validation/test XZ. Paired future rows (all safe, unsafe, unhelpful branches, empty preguard attempts) stored as 240 original numeric NPZ members in 15 byte-preserving ZIP shards each below900KB, SHA256 index and per-member hash, loader in pack module. Reconstruct exact domains and carried snapshots via v23 seed/domain and `from_json`; on-policy traces/counts available, full on-policy state cache deterministically regenerable from per-round checkpoints, no assertion of bit-identical cross-machine dynamics. Native paired replay tests preserve archived hashes; require exact repeat on same runner and fixed cross-runner physical/discrete tolerances. No project-external raw tensors redistributed.

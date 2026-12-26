@@ -202,3 +202,6 @@ python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 
 ### v0.25 — 物理结构化残差世界模型（独立实验）
 仅用 v24 训练数据，独立 20 次原生路线和172组动作响应配对。8步xy MAE .00377m，对比匀速基线 .00578m 及 v24 .05313m。承重足4步响应误差仍未优于 v24，严格响应门槛失败，不升级。[实验报告](docs/V25_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_RESIDUAL_WORLD_V25.md)。
+
+### v0.26 — 可控性困难状态纠错（独立实验）
+v26a 在匹配原生分支预算下获得26/80有效纠错，均匀18、Thompson19。补充 v26b 历史模型初始化后独立风险事件10/16→2/16，实际步态配对63→86，但严格完成均0/16，候选14次超时，不升级。[主实验](docs/V26_RESULTS.md) · [补充实验](docs/V26B_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_CONTROLLABILITY_V26.md)。

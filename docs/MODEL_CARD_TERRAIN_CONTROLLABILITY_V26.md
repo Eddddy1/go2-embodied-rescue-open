@@ -1,0 +1,11 @@
+# Model card: v0.26 controllability-aware corrective gait
+
+**Research-only, unqualified.** Numeric checkpoints implement the existing 256D direct-gait actor contract (12 bounded absolute joint-target outputs). Input and action scaling are the v20/v23 direct distilled controller definitions. v26a starts from the project-owned v20 weights; v26b starts from the older v23 Thompson weights. Each comparison holds starting weights, attempted native branch/gradient budget and base replay fixed within its cohort. Three schedulers: uniform, usefulness-only Thompson, controllability-aware safety/usefulness and available-category quotas. The learned actor does not invoke the reference policy at heldout inference. Teacher only supplies bounded native simulated branch targets on train-only on-policy cached states; unsafe/unhelpful branches are retained as evidence but not imitation labels.
+
+Training and test seed sets are disjoint. v26a stores both first-round and final weights; v26b stores one-round final weights. Numeric NPZ loader `terrain_direct_distill_v20.load_actor`, no arbitrary deserialization. The 18.6MB native evidence folders contain original paired future numeric arrays and seed/domain, cached integration/controller state, hashes, actual learner/teacher outcome and eligibility receipts. Source and full reproduction are in `V26_RESULTS.md` and `V26B_RESULTS.md`. Only internally generated model weights and simulated numeric data are published.
+
+## Independent limitations
+- v26a controllability useful accepted 26/80 vs uniform18 and fresh Thompson19, but test strict0/16 all; candidate risk15/16.
+- v26b test historical init10/16 risks vs candidate2/16, paired steps63→86 but strict0/16 and 14 candidate timeouts. Fresh Thompson risk0/16 yet 16 timeouts, original average forward progress .087m and zero step pairs. Distinct seed cohorts cannot imply causal comparison across v26a/v26b.
+- Available primary-category quotas do not cover every hard phenomenon: no primary snag/edge in the candidate-selected on-policy pool; observed cross-label gaps and abstentions retained. Local branch usefulness is not global controllability or proof of stable gait.
+- Existing authoritative native contact/edge/fall/numerical checks remain in validation. No hardware deployment, no verified locomotion completion, no safety guarantee, no default promotion.

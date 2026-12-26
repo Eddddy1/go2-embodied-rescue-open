@@ -132,3 +132,7 @@ artifacts/
 
 # v0.24 native simulated failure replay (offline screening, not intervention).
 !assets/terrain_world_screen_failure_v24.mp4
+
+# v0.26 native simulation paired-future archives only.
+!evidence/controllability_v26/pairs/*.zip
+!evidence/controllability_v26b/pairs/*.zip
