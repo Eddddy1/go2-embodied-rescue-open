@@ -252,3 +252,6 @@ Train on v24 training archive only; fresh 20 native courses and 172 matched acti
 
 ### v0.26 — controllability-aware difficult-state correction (experimental)
 Matched native corrective branches: v26a 26/80 useful vs uniform18 and Thompson19. Supplementary v26b historical initialization reduces fresh test risks10/16→2/16 with 63→86 physical step pairs, but all strict0/16 and 14 candidate timeouts. No promotion. [v26a report](docs/V26_RESULTS.md) · [v26b report](docs/V26B_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_CONTROLLABILITY_V26.md).
+
+### v0.27 — native corridor-envelope and lane-change ablation (experimental)
+120 matched normal-start courses, 644,416 physics substeps. Lower guard test2/20 vs baseline/v18 1/20, but introduces two falls; wider upper crossover test4/7 first-gap handoffs transfer, full success1/20. No promotion. [Results](docs/V27_RESULTS.md) · [Lower selected actual success](assets/terrain_corridor_lower_v27.mp4) · [Upper actual lane-change replay](assets/terrain_corridor_upper_v27.mp4).

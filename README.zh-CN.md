@@ -205,3 +205,6 @@ python -m benchmark.physics_benchmark --output benchmark_runs/results.json
 
 ### v0.26 — 可控性困难状态纠错（独立实验）
 v26a 在匹配原生分支预算下获得26/80有效纠错，均匀18、Thompson19。补充 v26b 历史模型初始化后独立风险事件10/16→2/16，实际步态配对63→86，但严格完成均0/16，候选14次超时，不升级。[主实验](docs/V26_RESULTS.md) · [补充实验](docs/V26B_RESULTS.md) · [模型卡](docs/MODEL_CARD_TERRAIN_CONTROLLABILITY_V26.md)。
+
+### v0.27 — 狭窄通道包络约束及跨侧路线消融（独立实验）
+120次匹配原生全路线，644,416物理子步。下侧控制独立测试2/20对比 baseline/v18均1/20，但新增2次跌倒；上侧真实横移4/7完成，最终1/20。不升级。[实验报告](docs/V27_RESULTS.md) · [下侧真实成功回放](assets/terrain_corridor_lower_v27.mp4) · [上侧真实跨侧回放](assets/terrain_corridor_upper_v27.mp4)。

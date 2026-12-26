@@ -1,0 +1,18 @@
+{
+  "seed": 27422,
+  "domain": "low_friction",
+  "arm": "upper_crossover",
+  "status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 9410,
+  "duration_s": 19.799999999999997,
+  "goal_distance_m": 0.06715029088778404,
+  "final_xy": [
+    3.5569483880065706,
+    0.05153368093859796
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7829845037878783,
+  "cross_success": true,
+  "scope": "selected actual heldout simulation replay; not hardware or victim detection"
+}

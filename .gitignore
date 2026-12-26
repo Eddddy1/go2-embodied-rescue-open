@@ -136,3 +136,7 @@ artifacts/
 # v0.26 native simulation paired-future archives only.
 !evidence/controllability_v26/pairs/*.zip
 !evidence/controllability_v26b/pairs/*.zip
+
+# v0.27 measured native course replays (simulation only).
+!assets/terrain_corridor_lower_v27.mp4
+!assets/terrain_corridor_upper_v27.mp4
