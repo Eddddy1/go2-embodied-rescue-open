@@ -44,3 +44,17 @@ Join validation and aggregation similarly. For full training also generate the a
 ## v0.7 dynamic walking-fall states
 
 [Five public compact state groups](../evidence/dynamic_fall_v07_data) include 176 actual simulated attempts, all eligible and noneligible trigger/post-settle integration vectors and hash-verified manifests. Train, aggregation, validation, first test and independent symmetry test are disjoint. Per-frame walking/gait/wrench/settle histories may be regenerated using the [model card commands](../docs/terrain_dynamic_recovery_v07_model_card.md); original history and numerical label hashes are retained. No private or real-world data or original external policy tensors.
+
+
+## v0.8 native terrain-gait navigation trajectories
+
+- [Native teacher training](nav_terrain_v08_train): 24 trajectories, 2,531 aligned 10 Hz state/action labels in six NPZ shards.
+- [Independent teacher validation](nav_terrain_v08_validation): 16 trajectories, 1,852 labels in four shards; not used for optimizer updates.
+- [Mixed DAgger aggregation](nav_terrain_v08_aggregation): 16 trajectories, 1,802 teacher-labeled visited states in four shards.
+
+All observations/corrected command labels are newly generated in native public MuJoCo simulation with 235D terrain gait and v0.7 feedback; the geometry/seed registry and shard hashes are in [evidence/nav_terrain_train_v08.json](../evidence/nav_terrain_train_v08.json). Synthetic upright restart-offset conditions are **not** actual recovered fall states. The legacy native v0.3 training-only shards are used for rehearsal. These data contain no private or real-robot observations.
+
+
+## v0.8 constrained recovery state cohorts
+
+Fresh generated dynamic-fall capture groups under [evidence/dynamic_fall_v08_data](../evidence/dynamic_fall_v08_data) are compact native integration-state vectors with all attempted rows, provenance, earlier full-history hashes and explicit state restore verification. PPO train uses newly generated and only previously authorized v0.7 training/aggregation states. Validation and tests are separate. See [model card](../docs/terrain_dynamic_residual_v08_model_card.md). No imported private or third-party raw checkpoints or physical robot data.

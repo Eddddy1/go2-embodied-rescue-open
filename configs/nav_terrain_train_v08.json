@@ -1,0 +1,19 @@
+{
+ "seed":86001,
+ "train_layouts":[8600,8601,8602,8603,8604,8605,8606,8607,8608,8609,8610,8611],
+ "validation_layouts":[8620,8621,8622,8623,8624,8625,8626,8627],
+ "aggregation_layouts":[8640,8641,8642,8643,8644,8645,8646,8647],
+ "test_layouts":[8660,8661,8662,8663,8664,8665,8666,8667,8668,8669,8670,8671],
+ "robot_seeds":{"train":[86010,86011],"validation":[86020,86021],"aggregation":[86030,86031],"test":[86040,86041]},
+ "launches":["nominal","off_center_yaw"],
+ "adaptation_params":[0.35,0.8,0.5,0.25,0.45],
+ "range_noise_m":0.03,
+ "range_dropout":0.04,
+ "timeout_s":35,
+ "bc_updates":1000,
+ "dagger_updates":600,
+ "learning_rate":0.00025,
+ "teacher_probability":0.55,
+ "batch_size":32,
+ "selection":"Strict total validation improvement vs unchanged v03 GRU and no per-family fall, contact or bounds regression; then test same gate untouched; fallback old model if unqualified. Compare teacher as contextual arm, not candidate."
+}

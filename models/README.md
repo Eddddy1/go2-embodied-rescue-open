@@ -88,3 +88,15 @@ External reference weights are separately fetched, never bundled. Teacher-superv
 | [terrain_dynamic_recovery_v07.npz](terrain_dynamic_recovery_v07.npz) | Selected fallback, **identical bytes to v0.6 BC**; not a newly promoted trained policy |
 
 All dynamic states are generated from public native simulation. No original teacher tensor bytes distributed.
+
+
+## v0.8 checkpoints — research candidates, prior global default retained
+
+| Download | Model card / status |
+|---|---|
+| [terrain_dynamic_residual_v08.npz](terrain_dynamic_residual_v08.npz) | [Bounded residual diagnostic](../docs/terrain_dynamic_residual_v08_model_card.md), 16,384 step snapshot, strict validation failed |
+| [step 16,384](terrain_dynamic_residual_v08_step_16384.npz), [32,768](terrain_dynamic_residual_v08_step_32768.npz), [49,152](terrain_dynamic_residual_v08_step_49152.npz), [65,536](terrain_dynamic_residual_v08_step_65536.npz) | Complete native PPO research snapshots, no promotion |
+| [nav_terrain_bc_v08.npz](nav_terrain_bc_v08.npz) | [Terrain-gait high-level BC adaptation](../docs/NAV_TERRAIN_TRAIN_V08_MODEL_CARD.md), 21/24 fresh test, validation failed |
+| [nav_terrain_dagger_v08.npz](nav_terrain_dagger_v08.npz) | [Terrain-gait DAgger adaptation](../docs/NAV_TERRAIN_TRAIN_V08_MODEL_CARD.md), validation failed |
+
+The qualified isolated terminal recenter controller is a **deterministic composition** around the unchanged v06 prior plus frozen gait and direct stance, not a new trained checkpoint. See [controller config](../configs/terrain_dynamic_recenter_stand_v08.json). Actual live route combination does not pass overall route criteria. No original external tensors are included.

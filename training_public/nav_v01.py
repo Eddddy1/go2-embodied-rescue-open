@@ -310,9 +310,10 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None):
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
-    p0=np.array([0.,0.])+rng.uniform(-start_offset_m,start_offset_m,2);yaw0=float(rng.uniform(-initial_yaw_range,initial_yaw_range))
+    p0=np.array([0.,0.] if start_xy is None else start_xy,dtype=float)+rng.uniform(-start_offset_m,start_offset_m,2)
+    yaw0=float((0. if start_yaw is None else start_yaw)+rng.uniform(-initial_yaw_range,initial_yaw_range))
     d.qpos[:3]=[*p0,.34];d.qpos[3:7]=[math.cos(yaw0/2),0,0,math.sin(yaw0/2)]
     ids=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_JOINT,n) for n in NAMES];qa=m.jnt_qposadr[ids];va=m.jnt_dofadr[ids]
     aids=np.array([mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_ACTUATOR,n.removesuffix("_joint")) for n in NAMES]);d.qpos[qa]=DEFAULT;mujoco.mj_forward(m,d)
@@ -387,6 +388,9 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                     cmd=command(angle,distance)
                     if not allowed:cmd[:2]=0.;n_masks+=1
                     if distance<.24:cmd[:]=0.
+                if range_command_guard is not None:
+                    cmd,intervened=range_command_guard(scan,cmd,goal_angle,distance,vel)
+                    n_masks+=int(intervened)
             applied=cmd*min(1.,t/25)
             if terrain_command_adapter is not None:
                 if terrain_policy is None:raise ValueError('adapter requires terrain policy')

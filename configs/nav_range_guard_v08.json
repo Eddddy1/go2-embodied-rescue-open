@@ -1,0 +1,11 @@
+{
+ "layout_seeds":[8680,8681,8682,8683,8684,8685,8686,8687,8688,8689,8690,8691],
+ "robot_seeds":[86060,86061],
+ "launches":["nominal","off_center_yaw"],
+ "arms":["old_terrain","old_terrain_guard"],
+ "footprint_half_length_m":0.36,
+ "footprint_half_width_m":0.26,
+ "horizon_s":0.55,
+ "steps":5,
+ "scope":"predeclared matched new cohort; no tuning, approximate local range guard, no safety certification"
+}

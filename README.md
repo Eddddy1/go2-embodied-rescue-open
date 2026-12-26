@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.8 — terminal-bounded recovery and actual-state replanning
+
+- Refined native recovery composition (upright → recenter → ramped stable stance): fresh strict terminal recovery **19/39→28/39** and validation11/23→21/23, both direction/family gates pass. Negative-force 9/20 vs0/20; **all20 still exceed .65m at peak**, later recenter. Not pathwise safety or real robot.
+- Separate actual continuous route replan test4/12→6/12, exits1→0; validation fixed falls regress, research only. Live combination with terminal recenter on new paired cohort4/8→3/8; no global promotion.
+- Native terrain-gait GRU adaptation: 4,333 training labels, 1,600 supervised updates, test18/24→21/24 (BC), validation gate fails. Actual bounded residual PPO 65,536 steps fails validation. All failures retained.
+- [v0.8 results](docs/V08_RESULTS.md) · [Recovery composition](docs/terrain_dynamic_recenter_v08_model_card.md) · [Selected continuous route replay](assets/terrain_route_replan_v08_demo.mp4) · [Data](datasets/README.md) · [Models](models/README.md).
+
+![Selected actual state replanning route replay](assets/terrain_route_replan_v08_poster.png)
+
 ## v0.7 — actual dynamic fall recovery and continuous route
 
 - **Continuous multi-waypoint recovery: 9/24 complete routes vs 0/24 without recovery** on two independently fixed perturbation cohorts; 18/27 detected falls regain stable stance. One native 4-goal successful replay takes 9.34 s. No physics reset between fall and navigation; route uses ideal pose and known waypoints.

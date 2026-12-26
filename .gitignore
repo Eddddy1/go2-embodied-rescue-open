@@ -56,3 +56,12 @@ artifacts/
 # v0.7 public generated compact integration states and simulation-only replay
 !evidence/dynamic_fall_v07_data/*/states.npz
 !assets/terrain_route_recovery_v07_demo.mp4
+
+# v0.8 newly generated native learning trajectories
+!datasets/nav_terrain_v08_train/*.npz
+!datasets/nav_terrain_v08_validation/*.npz
+!datasets/nav_terrain_v08_aggregation/*.npz
+
+# v0.8 native compact state archives and measured paired replay
+!evidence/dynamic_fall_v08_data/*/states.npz
+!assets/terrain_route_replan_v08_demo.mp4
