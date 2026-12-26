@@ -119,3 +119,6 @@ artifacts/
 
 # v0.20 generated numerical teacher labels, raw source hash indexed.
 !evidence/terrain_direct_distill_labels_v20_*.npz
+
+# v0.21 actual native goal-course replay.
+!assets/terrain_goal_course_v21_demo.mp4

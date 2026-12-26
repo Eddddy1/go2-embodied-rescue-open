@@ -1,0 +1,29 @@
+{
+  "seed": 21282,
+  "domain": "combined",
+  "arm": "v18",
+  "exact_receipt": true,
+  "duration_s": 17.16,
+  "native_substeps": 8090,
+  "peak_body_edge_m": 0.7742191382959928,
+  "peak_obstacle_force_N": 0.0,
+  "initial_xy": [
+    -0.003022295802007996,
+    0.014281971965122056
+  ],
+  "final_xy": [
+    3.550309676767829,
+    -0.01866002144634618
+  ],
+  "goal_distance": 0.053078476083020305,
+  "goal_stable_controls": 15,
+  "v18_interventions": {
+    "step": 0,
+    "snag": 24,
+    "heuristic": 0
+  },
+  "baseline_status": "SECOND_BODY_CLEARANCE_EXIT",
+  "second_trace_sha256": "58b5335ca2455f1c85c37e631dde1d3d3938d56c47814962c5429331c597e360",
+  "goal_trace_sha256": "fc657fec1a59ffcefbabe061bb8daf8e5cee19402283a6d859afa33e1173d842",
+  "scope": "actual selected heldout complete navigation course; strict overall gate failed, not rescue mission"
+}

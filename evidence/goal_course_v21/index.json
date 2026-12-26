@@ -1,0 +1,52 @@
+{
+  "validation_baseline": {
+    "file": "validation_baseline.json.xz",
+    "sha256": "bcdcde85a895de6d0bcace57c1435d6c10ddd6ed16133c65799a8d8ff6d65b36",
+    "source_sha256": "dcc8f16fdacb836dafc1d4d51198372b09e145924a1a4573f69b1ddd2e7f8510"
+  },
+  "validation_v18": {
+    "file": "validation_v18.json.xz",
+    "sha256": "430cd7421efb15496041ed892dbf2c2c5adbbf7a9a9e21b750388354154763b7",
+    "source_sha256": "04baa06d4ba41d3ffe3bbb82c1e353650f27f64e9bb922507ae6ca13489af1bb"
+  },
+  "validation_v19": {
+    "file": "validation_v19.json.xz",
+    "sha256": "c047f3b5b243ad7b2b35197720cf95dfba88dcca3ae090c09a5da3c8b861ade0",
+    "source_sha256": "7690790e778542c344081009291f2fbc04413cb8dbf952099ebc0135b00c934a"
+  },
+  "validation_v20": {
+    "file": "validation_v20.json.xz",
+    "sha256": "39a59459332879838dcafeee4845bf52aad9f695dc0ae36bd9dc6dee721ff400",
+    "source_sha256": "f12836e3adf875c6d81c982b8d84cb621a11f13b98cea43874a3538268d5b80b"
+  },
+  "validation_v20_distilled": {
+    "file": "validation_v20_distilled.json.xz",
+    "sha256": "fc6181dad31ca39814eddc3499e21a86aee528d86b430f100e50df2e6f3a59ee",
+    "source_sha256": "b8133c37afe5259c74c02af2ffbde53a8f4ee38a75bac38ed6a22742e1499f59"
+  },
+  "test_baseline": {
+    "file": "test_baseline.json.xz",
+    "sha256": "6fd71b86f1e213845a070a0c208d9b7dacab7129203f190bf7a8822c35a250b0",
+    "source_sha256": "b7c1f9b30783f9b32c47d31f61001f2fb2e73556c7e23026b2a1c01a907dba23"
+  },
+  "test_v18": {
+    "file": "test_v18.json.xz",
+    "sha256": "d8cc0adae26fcbf7c987e4f8a7fa7bdb3d4c51df36ee67f62c0d210911975733",
+    "source_sha256": "99678826350e97f1f693e0f4cf14dc52003c78932cc13c203727ae81e404b0a0"
+  },
+  "test_v19": {
+    "file": "test_v19.json.xz",
+    "sha256": "bfa788ae6ac8d5298c38166a12f32c255ca1577b10d2bc9f412808d44993bc69",
+    "source_sha256": "cd30a95b644a0a9cd61343db878a5903ae1b897cf2d2946aec2c1dbe1a5d4367"
+  },
+  "test_v20": {
+    "file": "test_v20.json.xz",
+    "sha256": "aa2205c2a80ee046027951a0ef79d76e2e326330f8bc5c93ad3306092ebef38d",
+    "source_sha256": "9c59c80328ff24983d89d82c8937ba6517757604621c32c464d6f45095f72fbf"
+  },
+  "test_v20_distilled": {
+    "file": "test_v20_distilled.json.xz",
+    "sha256": "f2d92ebcc5d525a55ee31efc80a13b464c7b00c087b488b918305399912316a3",
+    "source_sha256": "b5c32a27b0cb9cfad20e8bd952ee445750c5aeec6f958156281a606db939390d"
+  }
+}

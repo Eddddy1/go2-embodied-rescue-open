@@ -4,6 +4,12 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.21 — independent complete navigation course to original goal (experimental)
+
+- 250 actual normal-start native matched runs/1,274,347 physics substeps, five controller arms and five physical domains. Require stable capture at actual goal [3.6,0] after original two boxes; not a rescue mission.
+- Test frozen1/30, v18 integrated3/30 (contact4→5); v19 direct step1/30, oscillator3/30 (contact4→9), distilled0/30. All strict gates fail.
+- [Full results](docs/V21_RESULTS.md) · [Actual combined-stress heldout goal success](assets/terrain_goal_course_v21_demo.mp4).
+
 ## v0.20 — direct low-layer curriculum (experimental)
 
 - Two independent direct joint-target PPO attempts, 18,432 actual native transitions; teacher-initialized branch additionally 2,803 actual labels and 1,800 BC updates.
