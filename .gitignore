@@ -148,3 +148,8 @@ artifacts/
 # v0.30 actual native selected course replays only.
 !assets/terrain_first_gap_feedback_v30.mp4
 !assets/terrain_first_gap_reacquire_v30.mp4
+
+# v0.32 project-generated successful reference data and real native replay.
+!evidence/success_selector_v32/labels_*.npz
+!evidence/success_selector_v32/reference/*.npz
+!evidence/success_selector_v32/active_first_pass_demo.mp4

@@ -267,3 +267,6 @@ Warm-start historical v26b. 96 real queries, 11,028 recorded native controls / 1
 
 ### v0.31 — jointly retained physics state and action response (experimental)
 Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 matched action pairs. Both heads pass unchanged state, strict action-response and native pair risk gates. Joint 8-step xy .003484m vs v25 .003785m; loaded/swing response improves v25/v24. Qualified for offline known-action dynamics prediction only, no actor BPTT/default/risk-screen promotion. [Results](docs/V31_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_JOINT_WORLD_V31.md).
+
+### v0.32 — successful native trajectory learning (experimental)
+45 actual fresh train courses, 22 first-passage references (8 layouts), 7 full-goal reference episodes (3 layouts), 5,857 measured moving first-command labels; 1,000 updates of bounded high-level scalar selector. Independent test first5/10 vs baseline4, reacquire5; every arm goal1/10, sole learned-arm goal used no learned intervention, test falls1. No promotion. [Results](docs/V32_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_SUCCESS_SELECTOR_V32.md) · [Actual learned first-pass / second-timeout replay](evidence/success_selector_v32/active_first_pass_demo.mp4).

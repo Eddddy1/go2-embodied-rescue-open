@@ -1,0 +1,32 @@
+{
+  "seed": 321100,
+  "domain": "nominal",
+  "arm": "learned",
+  "exact_native_receipt": true,
+  "status": "SECOND_TIMEOUT",
+  "first_status": "SUCCESS",
+  "native_substeps": 10290,
+  "goal_distance_m": 1.6101502046299863,
+  "peak_edge_m": 0.7358594266513692,
+  "peak_obstacle_N": 0.0,
+  "first_feedback": {
+    "approach_controls": 190,
+    "traverse_controls": 359,
+    "reacquire_entries": 1,
+    "reacquire_controls": 39,
+    "reacquire_releases": 1,
+    "entry_accepted": true,
+    "entry_margin_m": 0.14414368438884062,
+    "min_actual_lane_margin_m": 0.09900800899126838,
+    "first_rear_clear": true,
+    "approach_aligned": true,
+    "guard_stop": false,
+    "guard_controls": 36,
+    "learned_controls": 36,
+    "ood_fallback": 0,
+    "tight_margin_floor": 0,
+    "outside_guard": 265
+  },
+  "duration_s": 21.54,
+  "scope": "selected actual heldout active learned selector first-pass then second-timeout replay; no goal completion, hardware or promotion claim"
+}
