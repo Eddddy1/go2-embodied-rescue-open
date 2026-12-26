@@ -1,0 +1,488 @@
+{
+  "domain": "stress",
+  "range_noise_m": 0.05,
+  "range_dropout": 0.1,
+  "seeds": [
+    81000,
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007,
+    81008,
+    81009,
+    81010,
+    81011,
+    81012,
+    81013,
+    81014,
+    81015,
+    81102,
+    81106,
+    81110,
+    81114,
+    81101,
+    81105,
+    81109,
+    81113
+  ],
+  "results": {
+    "heuristic": {
+      "n": 24,
+      "success": 12,
+      "unsafe": 4,
+      "status": {
+        "REACHED": 12,
+        "TIMEOUT": 8,
+        "OUT_OF_BOUNDS": 4
+      },
+      "native_steps": 304290,
+      "numeric_valid": 24,
+      "mean_travel_m": 3.955625,
+      "family": {
+        "compact": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 31270,
+          "numeric_valid": 4,
+          "mean_travel_m": 4.7315000000000005
+        },
+        "U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 1.0785
+        },
+        "stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 4,
+          "status": {
+            "OUT_OF_BOUNDS": 4
+          },
+          "native_steps": 37450,
+          "numeric_valid": 4,
+          "mean_travel_m": 4.022
+        },
+        "L": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 40080,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.10825
+        },
+        "wide_stagger": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 43490,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.525
+        },
+        "wide_U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 1.2685
+        }
+      },
+      "offline_clearance_feasible": 16,
+      "executed": {},
+      "interventions": {},
+      "speed_upgrades": 0
+    },
+    "gru": {
+      "n": 24,
+      "success": 12,
+      "unsafe": 12,
+      "status": {
+        "REACHED": 12,
+        "OBSTACLE_CONTACT": 12
+      },
+      "native_steps": 150440,
+      "numeric_valid": 24,
+      "mean_travel_m": 3.639041666666667,
+      "family": {
+        "compact": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 32470,
+          "numeric_valid": 4,
+          "mean_travel_m": 4.79225
+        },
+        "U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 4,
+          "status": {
+            "OBSTACLE_CONTACT": 4
+          },
+          "native_steps": 8330,
+          "numeric_valid": 4,
+          "mean_travel_m": 1.1545
+        },
+        "stagger": {
+          "n": 4,
+          "success": 1,
+          "unsafe": 3,
+          "status": {
+            "OBSTACLE_CONTACT": 3,
+            "REACHED": 1
+          },
+          "native_steps": 26010,
+          "numeric_valid": 4,
+          "mean_travel_m": 3.7005
+        },
+        "L": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 40540,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.188
+        },
+        "wide_stagger": {
+          "n": 4,
+          "success": 3,
+          "unsafe": 1,
+          "status": {
+            "REACHED": 3,
+            "OBSTACLE_CONTACT": 1
+          },
+          "native_steps": 33940,
+          "numeric_valid": 4,
+          "mean_travel_m": 4.71175
+        },
+        "wide_U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 4,
+          "status": {
+            "OBSTACLE_CONTACT": 4
+          },
+          "native_steps": 9150,
+          "numeric_valid": 4,
+          "mean_travel_m": 1.2872500000000002
+        }
+      },
+      "offline_clearance_feasible": 16,
+      "executed": {},
+      "interventions": {},
+      "speed_upgrades": 0
+    },
+    "memory_cost": {
+      "n": 24,
+      "success": 8,
+      "unsafe": 0,
+      "status": {
+        "REACHED": 8,
+        "TIMEOUT": 16
+      },
+      "native_steps": 405450,
+      "numeric_valid": 24,
+      "mean_travel_m": 2.8863333333333334,
+      "family": {
+        "compact": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 43430,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.148
+        },
+        "U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 2.17625
+        },
+        "stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.47074999999999995
+        },
+        "L": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 58020,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.721
+        },
+        "wide_stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.26
+        },
+        "wide_U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 2.5420000000000003
+        }
+      },
+      "offline_clearance_feasible": 16,
+      "executed": {
+        "turn": 1436,
+        "translate": 2147,
+        "blocked": 1618,
+        "no_path": 2909,
+        "no_target": 2
+      },
+      "interventions": {
+        "target_ray_clear": 1615,
+        "target_ray_clear_turn_safe": 1463
+      },
+      "speed_upgrades": 0
+    },
+    "align": {
+      "n": 24,
+      "success": 8,
+      "unsafe": 0,
+      "status": {
+        "REACHED": 8,
+        "TIMEOUT": 16
+      },
+      "native_steps": 405450,
+      "numeric_valid": 24,
+      "mean_travel_m": 4.1115,
+      "family": {
+        "compact": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 43430,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.148
+        },
+        "U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.1770000000000005
+        },
+        "stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.47074999999999995
+        },
+        "L": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 58020,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.721
+        },
+        "wide_stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.26
+        },
+        "wide_U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.89225
+        }
+      },
+      "offline_clearance_feasible": 16,
+      "executed": {
+        "turn": 1714,
+        "translate": 3125,
+        "align_turn": 74,
+        "no_path": 2944,
+        "blocked": 242,
+        "no_target": 13
+      },
+      "interventions": {
+        "target_ray_clear": 307,
+        "target_ray_clear_turn_safe": 79,
+        "align_turn": 74
+      },
+      "speed_upgrades": 0
+    },
+    "align_speed": {
+      "n": 24,
+      "success": 8,
+      "unsafe": 0,
+      "status": {
+        "REACHED": 8,
+        "TIMEOUT": 16
+      },
+      "native_steps": 404430,
+      "numeric_valid": 24,
+      "mean_travel_m": 3.8472916666666666,
+      "family": {
+        "compact": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 43030,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.17075
+        },
+        "U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.3245000000000005
+        },
+        "stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.47074999999999995
+        },
+        "L": {
+          "n": 4,
+          "success": 4,
+          "unsafe": 0,
+          "status": {
+            "REACHED": 4
+          },
+          "native_steps": 57400,
+          "numeric_valid": 4,
+          "mean_travel_m": 6.72875
+        },
+        "wide_stagger": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 0.26
+        },
+        "wide_U": {
+          "n": 4,
+          "success": 0,
+          "unsafe": 0,
+          "status": {
+            "TIMEOUT": 4
+          },
+          "native_steps": 76000,
+          "numeric_valid": 4,
+          "mean_travel_m": 5.129
+        }
+      },
+      "offline_clearance_feasible": 16,
+      "executed": {
+        "turn": 1762,
+        "translate": 2850,
+        "align_turn": 55,
+        "no_path": 3175,
+        "blocked": 235,
+        "no_target": 15
+      },
+      "interventions": {
+        "target_ray_clear": 287,
+        "target_ray_clear_turn_safe": 64,
+        "align_turn": 55
+      },
+      "speed_upgrades": 286
+    }
+  },
+  "promoted": false
+}
