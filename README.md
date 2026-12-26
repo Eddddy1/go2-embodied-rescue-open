@@ -255,3 +255,6 @@ Matched native corrective branches: v26a 26/80 useful vs uniform18 and Thompson1
 
 ### v0.27 — native corridor-envelope and lane-change ablation (experimental)
 120 matched normal-start courses, 644,416 physics substeps. Lower guard test2/20 vs baseline/v18 1/20, but introduces two falls; wider upper crossover test4/7 first-gap handoffs transfer, full success1/20. No promotion. [Results](docs/V27_RESULTS.md) · [Lower selected actual success](assets/terrain_corridor_lower_v27.mp4) · [Upper actual lane-change replay](assets/terrain_corridor_upper_v27.mp4).
+
+### v0.28 — actual contact-transition response identification (experimental)
+Train balanced 240 native +/- action pairs; fresh 240 matched pairs with 100% response directions, all four 4/8-step response MAE bins improve v24/v25, including loaded-foot response. State retention 8-step xy .004320m vs .004100m v25 (+5.36%, >5% predefined); overall gate fails. No actor BPTT or promotion. [Results](docs/V28_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_RESPONSE_WORLD_V28.md).

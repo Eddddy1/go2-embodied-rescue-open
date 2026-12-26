@@ -1,0 +1,109 @@
+{
+  "episodes": 20,
+  "unique": 15,
+  "index_sha256": "3eb28d175fbe227527a1cc5ef1110696bfc1d7298628ed7e13cdad8104543b1d",
+  "raw_index_sha256": "419253e3f5e9fd64c79074383a7e88dbbe453319f36fa9f1dc8c038adfdb1005",
+  "parts": [
+    {
+      "file": "courses_00.bin.xz",
+      "sha256": "70f9a6db7f72c81e588378e2d00851d23aeb42a23f5c1e92bda140ed69464f42",
+      "raw_sha256": "c14e6c7e591cbca41b876a4f53567935c9d840a91c7d34d1c9700d9f7783d160",
+      "bytes": 757244
+    },
+    {
+      "file": "courses_01.bin.xz",
+      "sha256": "71e95a492a4581c1237ac5d7ed86fc99c6e3f6dc9ec5cc07a075a15a680a951d",
+      "raw_sha256": "e2ab8bd211a1329c892591b37d3acc6f1d793b334b8e3387f1a638bf893831e3",
+      "bytes": 813588
+    },
+    {
+      "file": "courses_02.bin.xz",
+      "sha256": "e0f87d207150e6aad6452bb6d98bcb98beec12375ff4f98a8368cb2b487bbc78",
+      "raw_sha256": "b7608ece846abc14d2060cffeade03d0549d7b0b44ee6f2cbc8540c5a17bddf7",
+      "bytes": 724928
+    },
+    {
+      "file": "courses_03.bin.xz",
+      "sha256": "9aadc88c440c31e2b9ec304b303748645afa1c21c4c64389db8028d41e4d275c",
+      "raw_sha256": "2629f2388d79e4ad9b59392220dadd22bf62ba8d6b1cdf924c990c53dd2a8db5",
+      "bytes": 100908
+    }
+  ],
+  "lookup": {
+    "a313dd6695fbd0480082265b166491a7aa4077b522449f8288ba4f2fb7ecacad": {
+      "part": "courses_00.bin.xz",
+      "offset": 0,
+      "length": 264637
+    },
+    "ddd574e689f4a76c22423002bc9177920a86ce565065d2a1c944abb05247db3a": {
+      "part": "courses_00.bin.xz",
+      "offset": 264637,
+      "length": 243867
+    },
+    "ccf5daa3ef947f803269cc6cea838a3881e344a32d4f7f73ea9467dda47c703a": {
+      "part": "courses_00.bin.xz",
+      "offset": 508504,
+      "length": 249365
+    },
+    "5370423c12fdd1bda668255a27dee351e2cb03835d82cfcd99417fd957e27816": {
+      "part": "courses_01.bin.xz",
+      "offset": 0,
+      "length": 141713
+    },
+    "20d224bda682584004544eeab78a1a64239236f48b88a13bebc7be99c6349596": {
+      "part": "courses_01.bin.xz",
+      "offset": 141713,
+      "length": 236837
+    },
+    "c0823226f14fc78987a11d528a492359621b7a135702c13c4c0cbd0c9e347e71": {
+      "part": "courses_01.bin.xz",
+      "offset": 378550,
+      "length": 125894
+    },
+    "bf48e0ca0212017e231ffad5cb557fb16edb6ef59b91ad523617591eed9d641c": {
+      "part": "courses_01.bin.xz",
+      "offset": 504444,
+      "length": 88290
+    },
+    "473d88888e74b36040ab9568e12976ce8e4441a096a07f1742c8b8b9df96434a": {
+      "part": "courses_01.bin.xz",
+      "offset": 592734,
+      "length": 141107
+    },
+    "c32a562c78687fe255e8ecbaf297f1bfd4cb9e883f995f054acdec6fc3e4f6bf": {
+      "part": "courses_01.bin.xz",
+      "offset": 733841,
+      "length": 95330
+    },
+    "a66e913dcb05641987aa360b226645c40374b4580addec166355de336976df2d": {
+      "part": "courses_02.bin.xz",
+      "offset": 0,
+      "length": 101782
+    },
+    "8f9beaa92920576666c44666cdfde21a32b154f07c0a08f257efd5907a6cbe0b": {
+      "part": "courses_02.bin.xz",
+      "offset": 101782,
+      "length": 231429
+    },
+    "3e8b9f5624b93a082a6b893dc16ef44a45c031abedb8d755ff05ce81f79d35a6": {
+      "part": "courses_02.bin.xz",
+      "offset": 333211,
+      "length": 233883
+    },
+    "2af6c741b238b112707a67af8b7bec74dc03eb106c06b0b65604f6e138aa8dab": {
+      "part": "courses_02.bin.xz",
+      "offset": 567094,
+      "length": 128227
+    },
+    "14cdc33330a09022411993f4d99162234d7ed53df5496335c71e55ff53852f35": {
+      "part": "courses_02.bin.xz",
+      "offset": 695321,
+      "length": 131144
+    },
+    "2629f2388d79e4ad9b59392220dadd22bf62ba8d6b1cdf924c990c53dd2a8db5": {
+      "part": "courses_03.bin.xz",
+      "offset": 0,
+      "length": 100863
+    }
+  }
+}
