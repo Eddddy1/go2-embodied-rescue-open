@@ -4,6 +4,13 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.11 — learned turn primitives and contact-aware braking (experimental)
+
+- Native response MLP (1,064 windows, 1,800 updates): fresh endpoint prediction error 4.12→0.81cm. Turn-only adapter passes fresh isolated gates, 19/24→23/24, turning 4/8→8/8. Continuous turn-straight-brake 6/12→12/12.
+- Original unchanged obstacle route 0/8 both arms; mean final X .633→.951m, neither falls/exits, candidate one contact. No route promotion.
+- Native contact braking 34 controller candidates, 142,120 controls; early actuator torque mean negative peak1.043→.990m but strict success11/24 unchanged, negative0/12.
+- [Full experimental results](docs/V11_RESULTS.md) · [Actual heldout turn replay](assets/terrain_turn_v11_demo.mp4).
+
 ## v0.10 — experimental body envelope and recovery diagnostics
 
 - New native 0.4 s collision-AABB envelope MLP: 836 windows, 120 simulated episodes, 1,200 fit updates; nominal safe query admission 1,982→2,477 at 0/86 unsafe admissions. Shifted command gate fails.

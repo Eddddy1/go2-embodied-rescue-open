@@ -1,0 +1,1001 @@
+{
+  "scope": "native simulation motion primitives, physical continuity, original obstacle layout if route attempted; no hardware/default claim",
+  "config": {
+    "development": {
+      "fixed": [
+        11101,
+        11102
+      ],
+      "irregular": [
+        11111,
+        11112
+      ]
+    },
+    "validation": {
+      "fixed": [
+        11201,
+        11202,
+        11203
+      ],
+      "irregular": [
+        11211,
+        11212,
+        11213
+      ]
+    },
+    "test": {
+      "fixed": [
+        11301,
+        11302,
+        11303
+      ],
+      "irregular": [
+        11311,
+        11312,
+        11313
+      ]
+    },
+    "route_test": {
+      "fixed": [
+        11401,
+        11402,
+        11403
+      ],
+      "irregular": [
+        11411,
+        11412,
+        11413
+      ]
+    },
+    "candidates": [
+      {
+        "turn_vx": 0,
+        "yaw_max": 0.55,
+        "speed": 0.55,
+        "brake_ramp": 20
+      },
+      {
+        "turn_vx": 0.08,
+        "yaw_max": 0.8,
+        "speed": 0.65,
+        "brake_ramp": 20
+      },
+      {
+        "turn_vx": 0,
+        "yaw_max": 0.8,
+        "speed": 0.65,
+        "brake_ramp": 30
+      },
+      {
+        "turn_vx": 0.12,
+        "yaw_max": 0.65,
+        "speed": 0.7,
+        "brake_ramp": 30
+      }
+    ],
+    "sequence_gate": "at least half of independent stand-brake sequences complete, no fall/exit in validation and test, before route trial"
+  },
+  "development": [
+    {
+      "params": {
+        "turn_vx": 0,
+        "yaw_max": 0.55,
+        "speed": 0.55,
+        "brake_ramp": 20
+      },
+      "summary": {
+        "n": 4,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 1,
+        "fall_exit": 1
+      },
+      "trials": [
+        {
+          "seed": 11101,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15349183152774637,
+            "drift_m": 0.029742754295429448
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11102,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 105,
+            "yaw_error_rad": 0.11718782491102103,
+            "drift_m": 0.03140736824201213
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5548102366616569,
+            "cross_m": -0.06210644482447125,
+            "yaw_error_rad": 0.048112250843654725
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 80,
+            "drift_m": 0.07563712913582706,
+            "stable_updates": 25
+          },
+          "elapsed_s": 5.139999999999656
+        },
+        {
+          "seed": 11111,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15309592906611313,
+            "drift_m": 0.029396419174238356
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11112,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 104,
+            "yaw_error_rad": 0.11671869863001194,
+            "drift_m": 0.0305728462888816
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5525069926419023,
+            "cross_m": -0.05753677231247205,
+            "yaw_error_rad": 0.04476881693747226
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 34,
+            "drift_m": 0.25749826841575907,
+            "stable_updates": 0
+          },
+          "elapsed_s": 4.1999999999997595
+        }
+      ]
+    },
+    {
+      "params": {
+        "turn_vx": 0.08,
+        "yaw_max": 0.8,
+        "speed": 0.65,
+        "brake_ramp": 20
+      },
+      "summary": {
+        "n": 4,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 1,
+        "fall_exit": 1
+      },
+      "trials": [
+        {
+          "seed": 11101,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.13876258757006232,
+            "drift_m": 0.0375697230972834
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11102,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 87,
+            "yaw_error_rad": 0.11725298550402768,
+            "drift_m": 0.04796623238694964
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 60,
+            "forward_m": 0.553560576693435,
+            "cross_m": -0.07357391750597693,
+            "yaw_error_rad": 0.0037810552228422774
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 50,
+            "drift_m": 0.28870925427440736,
+            "stable_updates": 0
+          },
+          "elapsed_s": 3.9399999999997877
+        },
+        {
+          "seed": 11111,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.13837296237035385,
+            "drift_m": 0.03752410421217525
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11112,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 86,
+            "yaw_error_rad": 0.11704845368532191,
+            "drift_m": 0.04846335001581923
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 60,
+            "forward_m": 0.5508099489939423,
+            "cross_m": -0.0730223909944734,
+            "yaw_error_rad": 0.005792907028658645
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 50,
+            "drift_m": 0.16172659295430653,
+            "stable_updates": 25
+          },
+          "elapsed_s": 3.91999999999979
+        }
+      ]
+    },
+    {
+      "params": {
+        "turn_vx": 0,
+        "yaw_max": 0.8,
+        "speed": 0.65,
+        "brake_ramp": 30
+      },
+      "summary": {
+        "n": 4,
+        "turn": 4,
+        "straight": 4,
+        "sequence": 0,
+        "fall_exit": 4
+      },
+      "trials": [
+        {
+          "seed": 11101,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 174,
+            "yaw_error_rad": 0.12649719383086255,
+            "drift_m": 0.024422017584365834
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5567329364042395,
+            "cross_m": 0.029767099456317836,
+            "yaw_error_rad": 0.011623971247945009
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 23,
+            "drift_m": 0.3258660246145851,
+            "stable_updates": 0
+          },
+          "elapsed_s": 5.3799999999996295
+        },
+        {
+          "seed": 11102,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 86,
+            "yaw_error_rad": 0.11702472183983166,
+            "drift_m": 0.03228343396165149
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 60,
+            "forward_m": 0.5551547939683474,
+            "cross_m": -0.053092860702260214,
+            "yaw_error_rad": 0.0004693486531687219
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 69,
+            "drift_m": 0.49237550760072,
+            "stable_updates": 0
+          },
+          "elapsed_s": 4.2999999999997485
+        },
+        {
+          "seed": 11111,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 174,
+            "yaw_error_rad": 0.12610655009050362,
+            "drift_m": 0.02393209906145021
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.557422463940845,
+            "cross_m": 0.023417902353214712,
+            "yaw_error_rad": 0.010810207868821364
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 25,
+            "drift_m": 0.3713700170166096,
+            "stable_updates": 0
+          },
+          "elapsed_s": 5.419999999999625
+        },
+        {
+          "seed": 11112,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 85,
+            "yaw_error_rad": 0.11656406038109529,
+            "drift_m": 0.03147580713454096
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 60,
+            "forward_m": 0.5520246985502765,
+            "cross_m": -0.05340808345559767,
+            "yaw_error_rad": 0.0009303205074247533
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 56,
+            "drift_m": 0.45663856638533956,
+            "stable_updates": 0
+          },
+          "elapsed_s": 4.019999999999779
+        }
+      ]
+    },
+    {
+      "params": {
+        "turn_vx": 0.12,
+        "yaw_max": 0.65,
+        "speed": 0.7,
+        "brake_ramp": 30
+      },
+      "summary": {
+        "n": 4,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 0,
+        "fall_exit": 2
+      },
+      "trials": [
+        {
+          "seed": 11101,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.1618123096488318,
+            "drift_m": 0.047272038900970856
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11102,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 94,
+            "yaw_error_rad": 0.11954890212444025,
+            "drift_m": 0.07842469194866208
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 57,
+            "forward_m": 0.5606954509313283,
+            "cross_m": -0.101599396183241,
+            "yaw_error_rad": 0.04018552832796218
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 25,
+            "drift_m": 0.2527234307271697,
+            "stable_updates": 0
+          },
+          "elapsed_s": 3.519999999999834
+        },
+        {
+          "seed": 11111,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.16168561112605323,
+            "drift_m": 0.04739216372839387
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11112,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 94,
+            "yaw_error_rad": 0.11986023069891755,
+            "drift_m": 0.08047976598926254
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 57,
+            "forward_m": 0.5593799636218749,
+            "cross_m": -0.09789423217423716,
+            "yaw_error_rad": 0.0373167437217819
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 25,
+            "drift_m": 0.24567120897489764,
+            "stable_updates": 0
+          },
+          "elapsed_s": 3.519999999999834
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "turn_vx": 0,
+    "yaw_max": 0.55,
+    "speed": 0.55,
+    "brake_ramp": 20
+  },
+  "validation": {
+    "zero_gait": {
+      "summary": {
+        "n": 6,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 2,
+        "fall_exit": 0
+      },
+      "trials": [
+        {
+          "seed": 11201,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15358054764436851,
+            "drift_m": 0.028948786479241952
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11202,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 105,
+            "yaw_error_rad": 0.11678395162656324,
+            "drift_m": 0.031019643329491788
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5527364174198014,
+            "cross_m": -0.06480395351575223,
+            "yaw_error_rad": 0.04977640068082223
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 32,
+            "drift_m": 0.046047485834842694,
+            "stable_updates": 25
+          },
+          "elapsed_s": 4.179999999999762
+        },
+        {
+          "seed": 11203,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.1544382457067518,
+            "drift_m": 0.029476751434543445
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11211,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15498208476173098,
+            "drift_m": 0.02950394663579412
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11212,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 104,
+            "yaw_error_rad": 0.1175054559761256,
+            "drift_m": 0.030239205187118482
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 75,
+            "forward_m": 0.5568306105401255,
+            "cross_m": -0.10237631536513708,
+            "yaw_error_rad": 0.06744502329521207
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 31,
+            "drift_m": 0.044451795416083455,
+            "stable_updates": 25
+          },
+          "elapsed_s": 4.1999999999997595
+        },
+        {
+          "seed": 11213,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15470812988573143,
+            "drift_m": 0.029489053784424932
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        }
+      ]
+    },
+    "stand": {
+      "summary": {
+        "n": 6,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 0,
+        "fall_exit": 1
+      },
+      "trials": [
+        {
+          "seed": 11201,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15358054764436851,
+            "drift_m": 0.028948786479241952
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11202,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 105,
+            "yaw_error_rad": 0.11678395162656324,
+            "drift_m": 0.031019643329491788
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5527364174198014,
+            "cross_m": -0.06480395351575223,
+            "yaw_error_rad": 0.04977640068082223
+          },
+          "stop": {
+            "status": "BRAKE_TIMEOUT",
+            "steps": 100,
+            "drift_m": 0.04950046404628234,
+            "stable_updates": 23
+          },
+          "elapsed_s": 5.539999999999612
+        },
+        {
+          "seed": 11203,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.1544382457067518,
+            "drift_m": 0.029476751434543445
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11211,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15498208476173098,
+            "drift_m": 0.02950394663579412
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11212,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 104,
+            "yaw_error_rad": 0.1175054559761256,
+            "drift_m": 0.030239205187118482
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 75,
+            "forward_m": 0.5568306105401255,
+            "cross_m": -0.10237631536513708,
+            "yaw_error_rad": 0.06744502329521207
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 42,
+            "drift_m": 0.27210376957993054,
+            "stable_updates": 0
+          },
+          "elapsed_s": 4.419999999999735
+        },
+        {
+          "seed": 11213,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15470812988573143,
+            "drift_m": 0.029489053784424932
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        }
+      ]
+    }
+  },
+  "test": {
+    "zero_gait": {
+      "summary": {
+        "n": 6,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 2,
+        "fall_exit": 0
+      },
+      "trials": [
+        {
+          "seed": 11301,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15469586449693418,
+            "drift_m": 0.029634033392655672
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11302,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 105,
+            "yaw_error_rad": 0.11684843922154788,
+            "drift_m": 0.031056283138830885
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5520004157296557,
+            "cross_m": -0.0668540006295108,
+            "yaw_error_rad": 0.05096641120146017
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 33,
+            "drift_m": 0.045413659027893453,
+            "stable_updates": 25
+          },
+          "elapsed_s": 4.1999999999997595
+        },
+        {
+          "seed": 11303,
+          "terrain": "fixed",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15471622459178885,
+            "drift_m": 0.029644926254429632
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11311,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15482678004195638,
+            "drift_m": 0.029585867716826267
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11312,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 104,
+            "yaw_error_rad": 0.11806589319853865,
+            "drift_m": 0.031096848164372422
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.558708179126667,
+            "cross_m": -0.05066819267231783,
+            "yaw_error_rad": 0.03889885782588842
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 32,
+            "drift_m": 0.0490825204434807,
+            "stable_updates": 25
+          },
+          "elapsed_s": 4.159999999999764
+        },
+        {
+          "seed": 11313,
+          "terrain": "irregular",
+          "brake": "zero_gait",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.1533843963330149,
+            "drift_m": 0.029341028915469313
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        }
+      ]
+    },
+    "stand": {
+      "summary": {
+        "n": 6,
+        "turn": 2,
+        "straight": 2,
+        "sequence": 1,
+        "fall_exit": 1
+      },
+      "trials": [
+        {
+          "seed": 11301,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15469586449693418,
+            "drift_m": 0.029634033392655672
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11302,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": true,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 105,
+            "yaw_error_rad": 0.11684843922154788,
+            "drift_m": 0.031056283138830885
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.5520004157296557,
+            "cross_m": -0.0668540006295108,
+            "yaw_error_rad": 0.05096641120146017
+          },
+          "stop": {
+            "status": "SUCCESS",
+            "steps": 78,
+            "drift_m": 0.0396171641754499,
+            "stable_updates": 25
+          },
+          "elapsed_s": 5.09999999999966
+        },
+        {
+          "seed": 11303,
+          "terrain": "fixed",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15471622459178885,
+            "drift_m": 0.029644926254429632
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11311,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.15482678004195638,
+            "drift_m": 0.029585867716826267
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        },
+        {
+          "seed": 11312,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "SUCCESS",
+            "steps": 104,
+            "yaw_error_rad": 0.11806589319853865,
+            "drift_m": 0.031096848164372422
+          },
+          "straight": {
+            "status": "SUCCESS",
+            "steps": 72,
+            "forward_m": 0.558708179126667,
+            "cross_m": -0.05066819267231783,
+            "yaw_error_rad": 0.03889885782588842
+          },
+          "stop": {
+            "status": "FALL",
+            "steps": 31,
+            "drift_m": 0.29230561832502033,
+            "stable_updates": 0
+          },
+          "elapsed_s": 4.139999999999766
+        },
+        {
+          "seed": 11313,
+          "terrain": "irregular",
+          "brake": "stand",
+          "success": false,
+          "turn": {
+            "status": "TURN_TIMEOUT",
+            "steps": 180,
+            "yaw_error_rad": 0.1533843963330149,
+            "drift_m": 0.029341028915469313
+          },
+          "straight": null,
+          "stop": null,
+          "elapsed_s": 3.599999999999825
+        }
+      ]
+    }
+  },
+  "primitive_gate": false
+}

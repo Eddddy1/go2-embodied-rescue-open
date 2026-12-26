@@ -107,3 +107,6 @@ The qualified isolated terminal recenter controller is a **deterministic composi
 ## v0.10 — research candidates
 - [terrain_envelope_v10.npz](terrain_envelope_v10.npz): 58D proprioception/ray and native-geometry short-horizon envelope MLP, 1,200 train-only optimizer updates; nominal calibrated admission improves, shifted gates fail. [Model card](../docs/TERRAIN_ENVELOPE_V10_MODEL_CARD.md).
 - [terrain_peak_phase_v10.npz](terrain_peak_phase_v10.npz) and [terrain_peak_priority_v10.npz](terrain_peak_priority_v10.npz): new 14D numeric CEM parameter candidates, not neural weights, neither promoted. [Model card](../docs/terrain_peak_phase_v10_model_card.md).
+
+## v0.11 native command response MLP
+[terrain_motion_model_v11.npz](terrain_motion_model_v11.npz) — native short-horizon dynamics predictor, 1,800 train-only updates; learned turn-only isolated gates pass, obstacle route fails. [Model card](../docs/TERRAIN_MOTION_MODEL_V11.md). Separately searched actuator-only braking parameters are [capture-point config](../configs/terrain_contact_brake_v11.json) and [early torque config](../configs/terrain_contact_torque_brake_v11.json), engineering controller candidates, no neural weights or promotion.

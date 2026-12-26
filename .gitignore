@@ -72,3 +72,8 @@ artifacts/
 # v0.10 public simulation data only.
 !datasets/envelope_v10/*.npz
 !evidence/dynamic_fall_v10_data/*/states.npz
+
+# v0.11 new native simulated response and fall-state archive only.
+!datasets/motion_model_v11/*.npz
+!evidence/dynamic_fall_v11_data/*/states.npz
+!assets/terrain_turn_v11_demo.mp4

@@ -1,0 +1,255 @@
+{
+  "scope": "fresh independent direct straight/brake diagnostic without turn; fixed selected previous params",
+  "seeds": {
+    "fixed": [
+      11501,
+      11502,
+      11503
+    ],
+    "irregular": [
+      11511,
+      11512,
+      11513
+    ]
+  },
+  "params": {
+    "turn_vx": 0,
+    "yaw_max": 0.55,
+    "speed": 0.55,
+    "brake_ramp": 20
+  },
+  "arms": {
+    "zero_gait": [
+      {
+        "terrain": "fixed",
+        "seed": 11501,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.553218793677269,
+          "cross_m": -0.02368349538395144,
+          "yaw_error_rad": 0.020560743141435647
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 37,
+          "drift_m": 0.040758452643253076,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.1599999999999837
+      },
+      {
+        "terrain": "fixed",
+        "seed": 11502,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5513751032531181,
+          "cross_m": -0.025766523736754803,
+          "yaw_error_rad": 0.020904765848274998
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 38,
+          "drift_m": 0.03882248584224413,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.1799999999999815
+      },
+      {
+        "terrain": "fixed",
+        "seed": 11503,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5516318174235849,
+          "cross_m": -0.024201774131634986,
+          "yaw_error_rad": 0.020469667115502743
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 38,
+          "drift_m": 0.03863228664468328,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.1799999999999815
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11511,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 72,
+          "forward_m": 0.5538624054833468,
+          "cross_m": -0.023267665057709913,
+          "yaw_error_rad": 0.029842331757345714
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 33,
+          "drift_m": 0.051479790399772796,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.0999999999999903
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11512,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5504399477294203,
+          "cross_m": -0.026259148583937176,
+          "yaw_error_rad": 0.0207775368479119
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 37,
+          "drift_m": 0.03456182293449474,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.1599999999999837
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11513,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 72,
+          "forward_m": 0.5563272605312303,
+          "cross_m": -0.025996351314872723,
+          "yaw_error_rad": 0.03107919821860025
+        },
+        "brake": {
+          "status": "SUCCESS",
+          "steps": 34,
+          "drift_m": 0.052977966100042254,
+          "stable_updates": 25
+        },
+        "success": true,
+        "elapsed_s": 2.119999999999988
+      }
+    ],
+    "stand": [
+      {
+        "terrain": "fixed",
+        "seed": 11501,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.553218793677269,
+          "cross_m": -0.02368349538395144,
+          "yaw_error_rad": 0.020560743141435647
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 33,
+          "drift_m": 0.2501861447017839,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.0799999999999925
+      },
+      {
+        "terrain": "fixed",
+        "seed": 11502,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5513751032531181,
+          "cross_m": -0.025766523736754803,
+          "yaw_error_rad": 0.020904765848274998
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 32,
+          "drift_m": 0.27946717477401645,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.0599999999999947
+      },
+      {
+        "terrain": "fixed",
+        "seed": 11503,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5516318174235849,
+          "cross_m": -0.024201774131634986,
+          "yaw_error_rad": 0.020469667115502743
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 33,
+          "drift_m": 0.2816114484840808,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.0799999999999925
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11511,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 72,
+          "forward_m": 0.5538624054833468,
+          "cross_m": -0.023267665057709913,
+          "yaw_error_rad": 0.029842331757345714
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 38,
+          "drift_m": 0.2807403690626358,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.1999999999999793
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11512,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 71,
+          "forward_m": 0.5504399477294203,
+          "cross_m": -0.026259148583937176,
+          "yaw_error_rad": 0.0207775368479119
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 33,
+          "drift_m": 0.2768348436572268,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.0799999999999925
+      },
+      {
+        "terrain": "irregular",
+        "seed": 11513,
+        "straight": {
+          "status": "SUCCESS",
+          "steps": 72,
+          "forward_m": 0.5563272605312303,
+          "cross_m": -0.025996351314872723,
+          "yaw_error_rad": 0.03107919821860025
+        },
+        "brake": {
+          "status": "FALL",
+          "steps": 36,
+          "drift_m": 0.27647673037912107,
+          "stable_updates": 0
+        },
+        "success": false,
+        "elapsed_s": 2.1599999999999837
+      }
+    ]
+  }
+}

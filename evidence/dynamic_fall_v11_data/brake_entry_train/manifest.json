@@ -1,0 +1,225 @@
+{
+  "scope": "captured actual native brake-entry integration states from deterministic selected train-only controller replay; no pose reset before entry; full trajectory receipts exactly match original train run",
+  "state_sha256": "911f7b6bd755a03b34793c5cdf05511605f430f6352061a0186a85b1f4877c87",
+  "records": [
+    {
+      "key": "entry_0",
+      "controller": "capture_point",
+      "seed": 110701,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 26,
+      "state_sha256": "4bad35be7ab78df07d1e202b64b750d6f8970475db4d3a5b4410c77b8f253343",
+      "origin_sha256": "a4510e96fc9edb6c44c3d49a39300c664fe51805242e90668352ade22f31cbda",
+      "prev_action_sha256": "52d7a45e8eb2cadb1a9a90605a22a48ae2780a9e18098bd25af709bbfd7042c4"
+    },
+    {
+      "key": "entry_1",
+      "controller": "capture_point",
+      "seed": 110701,
+      "direction": 1,
+      "terrain": "rubble",
+      "control_step": 14,
+      "state_sha256": "0e8b7e6b6a561ef7e0de84d5ab41cedb20f9309003a7fbd39851bbbc8ff93995",
+      "origin_sha256": "8e33e515f90f15e7e868a9904a11461c24ebdb0078ba1eb7b2ee7b90736c9d53",
+      "prev_action_sha256": "4d37407d7dac8d33ed3de00ad814b495e87a8342d56091702e8b02c403d7268f"
+    },
+    {
+      "key": "entry_2",
+      "controller": "capture_point",
+      "seed": 110702,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 22,
+      "state_sha256": "5f9eaccea484ffe4e18f7bfaebdbb1dd15455267a7880e379b8ef4c39c2ef740",
+      "origin_sha256": "f014d8ed1482c180b6a83a46844fe5a3ff77d81427f58a97de586d190488736c",
+      "prev_action_sha256": "e1b5f488ee0f837e7f03d358a01d0a7827c939786b8b9da9bd8ffb9edcced4ee"
+    },
+    {
+      "key": "entry_3",
+      "controller": "capture_point",
+      "seed": 110702,
+      "direction": 1,
+      "terrain": "open",
+      "control_step": 14,
+      "state_sha256": "1ec699b9fa759bcdbe01d86283fde331ef1e622f8c7798227a14641ef81e858c",
+      "origin_sha256": "6d2c00cb7b8a09f18cd0d5968e9723043bfd185007cdadb667dc1fcb9a8c4f4a",
+      "prev_action_sha256": "25c5a2be9aeedbf1e9984c235937c44b65cc3bd3d619a768deaa49a2301aa8cf"
+    },
+    {
+      "key": "entry_4",
+      "controller": "capture_point",
+      "seed": 110703,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 30,
+      "state_sha256": "dc94791caaaef390b53adcded9c54ce5d80849d20b016facb64251440670bf3f",
+      "origin_sha256": "e6d4b0e0c1e29826996e10acdfdb43669ba21233754527af5e037c6f19aeae57",
+      "prev_action_sha256": "799896fec403bf1797f5867b6771ef4f66f7ff39686631c16d6f0eb645e3cd3b"
+    },
+    {
+      "key": "entry_5",
+      "controller": "capture_point",
+      "seed": 110704,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 24,
+      "state_sha256": "90d4f391845c9db0b3588a1bbe5110d5c2e69b0107341b0e836896c88398d094",
+      "origin_sha256": "be6a73b5f4a3421291e20e3b54ba994da113ce9a4c8b20297102c295a49c8ab8",
+      "prev_action_sha256": "9f56fee2a00a6a82ae91ff730e7702547c2544b3cbbeabab2b3fd45f5b8adbb6"
+    },
+    {
+      "key": "entry_6",
+      "controller": "capture_point",
+      "seed": 110705,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 23,
+      "state_sha256": "e48d5073a5656f6b17fc0eb03f77054af4e6b9c778dcf09a3259b34ebe5b11e7",
+      "origin_sha256": "7cce8585697a20957cc3e81c26ae5dde8960ff7a61b767e2ac451e36bc06243a",
+      "prev_action_sha256": "52e6f7158aae713e74808523b5b586dab32deee44131238a748cd21a93b2c621"
+    },
+    {
+      "key": "entry_7",
+      "controller": "contact_torque",
+      "seed": 110700,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 4,
+      "state_sha256": "4a72d5f226f8e0dce2c2784104731ee9f0c7adc184643b4e4b54719cc0e3ec34",
+      "origin_sha256": "f10cb1c55c0ac935ba67b6a04685e8a995b23c45076a54ff7386b3e10d124dd4",
+      "prev_action_sha256": "83ca72916dee774f7fa4473ed3e1e85cecb15e70cf002fb544e12ee1e0035999"
+    },
+    {
+      "key": "entry_8",
+      "controller": "contact_torque",
+      "seed": 110701,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 12,
+      "state_sha256": "471b5b00f8b9ea4874928d59080087ae615a954747ba63a01bf329b283b44a5b",
+      "origin_sha256": "a4510e96fc9edb6c44c3d49a39300c664fe51805242e90668352ade22f31cbda",
+      "prev_action_sha256": "51d9a5bd325446dc1e70a37522ec969984613ed9afe5035536db9708804db7ec"
+    },
+    {
+      "key": "entry_9",
+      "controller": "contact_torque",
+      "seed": 110701,
+      "direction": 1,
+      "terrain": "rubble",
+      "control_step": 13,
+      "state_sha256": "3cab036edcf986f11c355d112a0e0822ba7dff1fb9672cd27f11c88604858802",
+      "origin_sha256": "8e33e515f90f15e7e868a9904a11461c24ebdb0078ba1eb7b2ee7b90736c9d53",
+      "prev_action_sha256": "4c18d0be96f8824a0094c65f7a71676e2abd904459e2137135fa07f179e59574"
+    },
+    {
+      "key": "entry_10",
+      "controller": "contact_torque",
+      "seed": 110702,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 10,
+      "state_sha256": "2718abf8dc493eb0247cd33f6d319e48d249607e3f4d9a56c1836c2b644a0a64",
+      "origin_sha256": "f014d8ed1482c180b6a83a46844fe5a3ff77d81427f58a97de586d190488736c",
+      "prev_action_sha256": "5875bf5cf53d0b9a99f5423b592cd30ea7dece4cd5d8fd05fd1699941beb9ed0"
+    },
+    {
+      "key": "entry_11",
+      "controller": "contact_torque",
+      "seed": 110702,
+      "direction": 1,
+      "terrain": "open",
+      "control_step": 2,
+      "state_sha256": "9cb658389fdc36678e174a4dceca174d34d82230deeaf3b516830ac01a273ea2",
+      "origin_sha256": "6d2c00cb7b8a09f18cd0d5968e9723043bfd185007cdadb667dc1fcb9a8c4f4a",
+      "prev_action_sha256": "3fd1cc5c8b8697f13ca3c0a15c30e47960d1e46444a0874f664d752f441f3f36"
+    },
+    {
+      "key": "entry_12",
+      "controller": "contact_torque",
+      "seed": 110703,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 15,
+      "state_sha256": "2b33af0c9467261e524b3e3f46778f054bffb51ab99f6880852e298e4574b49f",
+      "origin_sha256": "e6d4b0e0c1e29826996e10acdfdb43669ba21233754527af5e037c6f19aeae57",
+      "prev_action_sha256": "e4d08e1400d567f9cdda88d6fd32762062a5f7191e2f5e18139d9faa0f217102"
+    },
+    {
+      "key": "entry_13",
+      "controller": "contact_torque",
+      "seed": 110704,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 10,
+      "state_sha256": "54c812e2a9675d7f22b1efa09b2032155d83a62b2be2584cceddf5c3737e9296",
+      "origin_sha256": "be6a73b5f4a3421291e20e3b54ba994da113ce9a4c8b20297102c295a49c8ab8",
+      "prev_action_sha256": "f1027f005765b619dca527c6a18330c98b2e5f9a8e96b162aee285c7fa543f02"
+    },
+    {
+      "key": "entry_14",
+      "controller": "contact_torque",
+      "seed": 110705,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 8,
+      "state_sha256": "7703558f2c70a67b4d5201334eacb05c9bf5e97a5116c706133fe147a1d4ce17",
+      "origin_sha256": "7cce8585697a20957cc3e81c26ae5dde8960ff7a61b767e2ac451e36bc06243a",
+      "prev_action_sha256": "5e344f9e0d8bf028575ef8412cca3cf47ee558475c0cfbd766d95145969ca6d2"
+    },
+    {
+      "key": "entry_15",
+      "controller": "contact_torque",
+      "seed": 110706,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 5,
+      "state_sha256": "dc563a7c602edda8d04e5d871882e39c369b8a846753303b9d887731f3e9a548",
+      "origin_sha256": "c6c01c9144a209ab61513d0ae40ff2c3c260d92ed6e7ad2f96b8e3d698f39b9d",
+      "prev_action_sha256": "34124f81da25bcd98a3402ae1be6d712d03778d6187f2b820ee8d97b55077d2d"
+    },
+    {
+      "key": "entry_16",
+      "controller": "contact_torque",
+      "seed": 110707,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 2,
+      "state_sha256": "5985ec0312122fa95726a56febfeb137e5fb9b26504d556147b236df0b165d53",
+      "origin_sha256": "4cfad0d30dacb92d138759920eab2e30c9710a40e539a9f29a982385e775adf3",
+      "prev_action_sha256": "4d791f65cdd957413a06a003987e288d0bcace2dc775cdf37f098139bfedd384"
+    },
+    {
+      "key": "entry_17",
+      "controller": "contact_torque",
+      "seed": 110708,
+      "direction": -1,
+      "terrain": "open",
+      "control_step": 3,
+      "state_sha256": "a804291e569bb48f1debcb915cfea02d733be982ea8e5a23e746a2e02e521866",
+      "origin_sha256": "c7ede14b78e5291891d4a322d537acfa8a4560ef1e522542f31264b7adb48e82",
+      "prev_action_sha256": "79a18b1aee327a151a7f6c1b608e43113113be272e161d472cd29ce373560ea7"
+    },
+    {
+      "key": "entry_18",
+      "controller": "contact_torque",
+      "seed": 110709,
+      "direction": -1,
+      "terrain": "rubble",
+      "control_step": 6,
+      "state_sha256": "b523ae527e080a5eca0ff6b5910db77a394bc74f6a5fc0a40234f27c851bd9d1",
+      "origin_sha256": "4d0566a46f16ad2b57e7c0a791ca9788e6000a479807a8ad9052b327bd072390",
+      "prev_action_sha256": "c4f8e3e0295fb27cfb356845bf7d278654a4cf3be2154f570fe98e77de32929f"
+    }
+  ],
+  "replay": {
+    "capture_point": {
+      "exact_train_receipt_match": true,
+      "entry_count": 7
+    },
+    "contact_torque": {
+      "exact_train_receipt_match": true,
+      "entry_count": 12
+    }
+  }
+}

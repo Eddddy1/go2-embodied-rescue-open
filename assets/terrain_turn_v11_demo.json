@@ -1,0 +1,22 @@
+{
+  "scope": "actual matched native replay, no physics reset, silent, held-out isolated turn not obstacle traversal",
+  "seed": 12505,
+  "fps": 25,
+  "frame_count": 110,
+  "duration_s": 4.4,
+  "arms": {
+    "baseline": {
+      "status": "TIMEOUT",
+      "heading_error_rad": 0.19952342212673724,
+      "trace_sha256": "e884f096319d808538267bab10c7d4d7046125e7935f58cd072cc13735149ad0",
+      "frames": 85
+    },
+    "turn_only": {
+      "status": "SUCCESS",
+      "heading_error_rad": 0.10770582824953225,
+      "trace_sha256": "9818c9f95deb9fa1679a175d1c24541d6b1bd079a4669eff9fee56e5ef2fd165",
+      "frames": 75
+    }
+  },
+  "exact_receipts": true
+}
