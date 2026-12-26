@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.7 — actual dynamic fall recovery and continuous route
+
+- **Continuous multi-waypoint recovery: 9/24 complete routes vs 0/24 without recovery** on two independently fixed perturbation cohorts; 18/27 detected falls regain stable stance. One native 4-goal successful replay takes 9.34 s. No physics reset between fall and navigation; route uses ideal pose and known waypoints.
+- 176 native walking/falling attempts, 168 eligible; actual integration states released in compact shards. Dynamic BC/DAgger continuation uses 14,351 teacher labels and 2,695 updates. Independent strict recovery 18/39 (38/39 upright, negative-force cases exceed displacement); unchanged v0.6 selected. Teacher mirroring 23/40 but directional regression.
+- Broader 200-run terrain stress: combination26/40, decoupled23/40, original frozen7/40; all strict risk gates fail. Separate GRU/terrain gait bridge and feedback 96 paired routes + calibration/test; no automatic default replacement.
+- [Complete v0.7 results](docs/V07_RESULTS.md) · [Dynamic fall data](evidence/dynamic_fall_v07_data) · [Native continuous route replay](assets/terrain_route_recovery_v07_demo.mp4) · [Checkpoints](models/README.md).
+
+![Selected native continuous route recovery example](assets/terrain_route_recovery_v07_poster.png)
+
 ## v0.6 — native recovery student and matched terrain ablations
 
 - **Native random-init recovery student: 24/24 fresh complete side-roll recoveries** (left/right and flat/strip 12/12 each), vs same-PD direct 0/24. 14,080 native teacher action labels, 3,300 BC updates. Frozen external plain PPO comparator also 24/24; further native staged independent PPO 0/24, not blended with the student result.

@@ -1,0 +1,108 @@
+{
+  "families": {
+    "legacy_irregular": [
+      7501,
+      7502,
+      7503,
+      7504,
+      7505,
+      7506,
+      7507,
+      7508
+    ],
+    "offset_blocks": [
+      7511,
+      7512,
+      7513,
+      7514,
+      7515,
+      7516,
+      7517,
+      7518
+    ],
+    "inclined_strips": [
+      7521,
+      7522,
+      7523,
+      7524,
+      7525,
+      7526,
+      7527,
+      7528
+    ],
+    "low_traction": [
+      7531,
+      7532,
+      7533,
+      7534,
+      7535,
+      7536,
+      7537,
+      7538
+    ],
+    "noisy_rays": [
+      7541,
+      7542,
+      7543,
+      7544,
+      7545,
+      7546,
+      7547,
+      7548
+    ]
+  },
+  "arms": [
+    "frozen",
+    "reference",
+    "decoupled",
+    "combined_v05",
+    "contact_risk_v06"
+  ],
+  "scope": "predeclared independent broad transfer cohort, no training or tuning on these cases",
+  "geometry": {
+    "offset_blocks": {
+      "half_width_y": [
+        0.23,
+        0.6
+      ],
+      "lateral_offset_abs": [
+        0.05,
+        0.35
+      ],
+      "half_length_x": [
+        0.13,
+        0.26
+      ],
+      "height_scale": [
+        0.85,
+        1.35
+      ]
+    },
+    "inclined_strips": {
+      "pitch_abs_rad": [
+        0.06,
+        0.2
+      ],
+      "roll_abs_rad": [
+        0.025,
+        0.075
+      ],
+      "center_height_scale": [
+        0.75,
+        1.1
+      ]
+    },
+    "low_traction": {
+      "native_ground_and_robot_contact_sliding_friction": [
+        0.22,
+        0.45
+      ]
+    },
+    "noisy_rays": {
+      "gaussian_std_m": 0.035,
+      "dropout_rate": 0.08,
+      "dropout_replacement": "base-height minus nominal plane offset"
+    }
+  },
+  "gate": "candidate must strictly improve aggregate completion and have no family-specific falls or exits increased relative to both frozen and reference; broad independent test only, no default promotion from small study"
+}

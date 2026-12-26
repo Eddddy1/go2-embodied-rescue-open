@@ -39,3 +39,8 @@ Join validation and aggregation similarly. For full training also generate the a
 - [Aggregation](terrain_distill_v04_aggregation): 12 independent mixed-rollout episodes / 3,549 pairs, three shards.
   All arrays use native simulated observations and actions of the attributed teacher, not physical robot or competition data. Failed episodes remain included. Exact per-array parity with the original collection verified. Restore each using `python -m training_public.terrain_distill_dataset_v04 join --input datasets/terrain_distill_v04_train --output training_runs/terrain_distill_v04/train.npz` and analogous paths for validation and aggregation.
 - [Contact diagnostic CSV.gz](../evidence/terrain_v04_contact_traces.csv.gz): 50 Hz native diagnostic traces on 24 previously recorded baseline cases (not fresh holdout); [contact diagnostics](../evidence/terrain_v04_contact_diagnostics.json).
+
+
+## v0.7 dynamic walking-fall states
+
+[Five public compact state groups](../evidence/dynamic_fall_v07_data) include 176 actual simulated attempts, all eligible and noneligible trigger/post-settle integration vectors and hash-verified manifests. Train, aggregation, validation, first test and independent symmetry test are disjoint. Per-frame walking/gait/wrench/settle histories may be regenerated using the [model card commands](../docs/terrain_dynamic_recovery_v07_model_card.md); original history and numerical label hashes are retained. No private or real-world data or original external policy tensors.

@@ -77,3 +77,14 @@ The first two require the separately fetched attributed terrain-scan reference; 
 | [terrain_getup_student_dagger_v06.npz](terrain_getup_student_dagger_v06.npz) | [Unselected experimental DAgger student](../docs/terrain_getup_student_v06_model_card.md), 16/16 validation tie |
 
 External reference weights are separately fetched, never bundled. Teacher-supervised student is independently initialized and trained on generated labels, with upstream BSD attribution and license caveat.
+
+
+## v0.7 checkpoints
+
+| Download | Model card / status |
+|---|---|
+| [terrain_dynamic_bc_v07.npz](terrain_dynamic_bc_v07.npz) | [Native dynamic-fall BC continuation](../docs/terrain_dynamic_recovery_v07_model_card.md), strict 18/39, not promoted |
+| [terrain_dynamic_dagger_v07.npz](terrain_dynamic_dagger_v07.npz) | [Native on-policy relabel continuation](../docs/terrain_dynamic_recovery_v07_model_card.md), strict 18/39, not promoted |
+| [terrain_dynamic_recovery_v07.npz](terrain_dynamic_recovery_v07.npz) | Selected fallback, **identical bytes to v0.6 BC**; not a newly promoted trained policy |
+
+All dynamic states are generated from public native simulation. No original teacher tensor bytes distributed.

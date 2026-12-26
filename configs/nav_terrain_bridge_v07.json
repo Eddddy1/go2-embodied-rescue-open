@@ -1,0 +1,11 @@
+{
+ "layout_seeds":[7600,7601,7602,7603,7604,7605,7606,7607,7608,7609,7610,7611],
+ "robot_seeds":[7650,7651],
+ "arms":["gru_frozen","gru_terrain","heuristic_frozen","heuristic_terrain"],
+ "range_noise_m":0.03,
+ "range_dropout":0.04,
+ "timeout_s":35,
+ "initial_offset_m":0.11,
+ "initial_yaw_range_rad":0.18,
+ "scope":"fresh physical terrain+obstacle mixed routes; no training or goal map fed to high-level model; no recovery in this specific ablation"
+}

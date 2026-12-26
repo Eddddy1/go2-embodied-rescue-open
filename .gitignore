@@ -52,3 +52,7 @@ artifacts/
 # v0.6 selected measured simulation-only paired recovery videos
 !assets/terrain_getup_frnet_v06_demo.mp4
 !assets/terrain_getup_student_v06_demo.mp4
+
+# v0.7 public generated compact integration states and simulation-only replay
+!evidence/dynamic_fall_v07_data/*/states.npz
+!assets/terrain_route_recovery_v07_demo.mp4

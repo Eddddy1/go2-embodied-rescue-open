@@ -310,7 +310,7 @@ def raycast(m,d,base):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None):
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
     p0=np.array([0.,0.])+rng.uniform(-start_offset_m,start_offset_m,2);yaw0=float(rng.uniform(-initial_yaw_range,initial_yaw_range))
     d.qpos[:3]=[*p0,.34];d.qpos[3:7]=[math.cos(yaw0/2),0,0,math.sin(yaw0/2)]
@@ -320,6 +320,10 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
     obs_ids={i for i in range(m.ngeom) if (mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,i) or "").startswith("obstacle_")}
     odom_pos=p0.copy();odom_yaw=yaw0;last=np.zeros(12);hidden=None;cmd=np.zeros(3);status="TIMEOUT";contact=False;travel=0.;old=d.qpos[:2].copy();n_masks=0
     guidance=ReactiveGuidance();teacher=ReactiveGuidance();prev_command=np.zeros(3,dtype=np.float32)
+    if terrain_policy is not None:
+        from types import SimpleNamespace
+        from training_public.rough_reference_v04 import permutation,height_scan,C as rough_cfg
+        perm=permutation("type_FLFRRLRR");ray_env=SimpleNamespace(model=m,data=d,base=base)
     renderer=writer=None
     if video:
         import subprocess
@@ -384,11 +388,27 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                     if not allowed:cmd[:2]=0.;n_masks+=1
                     if distance<.24:cmd[:]=0.
             applied=cmd*min(1.,t/25)
-            obs=np.r_[vel[:3]*.2,R.T@np.array([0.,0.,-1.]),applied,d.qpos[qa]-DEFAULT,d.qvel[va]*.05,last].astype(np.float32)
-            last=ppo.run(None,{ppo.get_inputs()[0].name:obs[None]})[0].reshape(-1).astype(float)
-            target=DEFAULT+.25*np.clip(last,-100,100)
+            if terrain_command_adapter is not None:
+                if terrain_policy is None:raise ValueError('adapter requires terrain policy')
+                applied=terrain_command_adapter(applied,vel)
+            if terrain_policy is None:
+                obs=np.r_[vel[:3]*.2,R.T@np.array([0.,0.,-1.]),applied,d.qpos[qa]-DEFAULT,d.qvel[va]*.05,last].astype(np.float32)
+                last=ppo.run(None,{ppo.get_inputs()[0].name:obs[None]})[0].reshape(-1).astype(float)
+                target=DEFAULT+.25*np.clip(last,-100,100)
+            else:
+                # 235D source contract: the same high-level body-frame command,
+                # measured downward height scan, source joint order and history.
+                obs=np.r_[vel[3:6],vel[:3],R.T@np.array([0.,0.,-1.]),applied,
+                          (d.qpos[qa]-DEFAULT)[perm],d.qvel[va][perm],last,height_scan(ray_env)].astype(np.float32)
+                last=terrain_policy.run(None,{terrain_policy.get_inputs()[0].name:obs[None]})[0].reshape(-1).astype(float)
+                mapped=np.zeros(12);mapped[perm]=last
+                target=DEFAULT+rough_cfg["action_scale_rad"]*mapped
             for k in range(DECIMATION):
-                u=25*(target-d.qpos[qa])-.5*d.qvel[va];d.ctrl[aids]=np.clip(u,m.actuator_ctrlrange[aids,0],m.actuator_ctrlrange[aids,1]);mujoco.mj_step(m,d)
+                v=d.qvel[va];u=25*(target-d.qpos[qa])-.5*v
+                if terrain_policy is not None:
+                    effort=rough_cfg["actuator_effort_limit_Nm"];limit=rough_cfg["actuator_velocity_limit_rad_s"]
+                    u=np.clip(u,np.clip(-effort*(1+v/limit),-effort,0.),np.clip(effort*(1-v/limit),0.,effort))
+                d.ctrl[aids]=np.clip(u,m.actuator_ctrlrange[aids,0],m.actuator_ctrlrange[aids,1]);mujoco.mj_step(m,d)
                 if any(c.geom1 in obs_ids or c.geom2 in obs_ids for c in d.contact[:d.ncon]):contact=True
             # integrate simulated body velocity and yaw gyroscope, not qpos XY
             c,s=math.cos(odom_yaw),math.sin(odom_yaw)

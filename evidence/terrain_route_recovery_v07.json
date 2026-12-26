@@ -1,0 +1,5799 @@
+{
+  "scope": "continuous simulated waypoint navigation and physical wrench perturbation; ideal simulator odometry and measured range rays; no physical reset at recovery handoff",
+  "config": {
+    "waypoints": [
+      [
+        0.8,
+        0.0
+      ],
+      [
+        1.65,
+        0.06
+      ],
+      [
+        2.55,
+        -0.06
+      ],
+      [
+        3.65,
+        0.0
+      ]
+    ],
+    "waypoint_tolerance_m": 0.12,
+    "waypoint_cross_tolerance_m": 0.3,
+    "corridor_half_width_m": 0.8,
+    "push_trigger_x_m": 0.6,
+    "development_seeds": {
+      "fixed": [
+        7001,
+        7002
+      ],
+      "irregular": [
+        7011,
+        7012
+      ]
+    },
+    "development_push_candidates": [
+      [
+        20,
+        35,
+        10
+      ],
+      [
+        20,
+        50,
+        12
+      ],
+      [
+        35,
+        60,
+        14
+      ],
+      [
+        45,
+        75,
+        16
+      ]
+    ],
+    "test_seeds": {
+      "fixed": [
+        7101,
+        7102,
+        7103,
+        7104,
+        7105,
+        7106
+      ],
+      "irregular": [
+        7111,
+        7112,
+        7113,
+        7114,
+        7115,
+        7116
+      ]
+    },
+    "settle_steps": 20,
+    "recover_steps": 220,
+    "stable_steps": 50,
+    "handoff_blend_steps": 15,
+    "max_recovery_attempts": 2,
+    "max_steps": 1600
+  },
+  "development": [
+    {
+      "candidate": 0,
+      "push": [
+        20,
+        35,
+        10
+      ],
+      "rows": [
+        {
+          "seed": 7001,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.7000000000000013,
+          "final_xy": [
+            0.7176443723714988,
+            0.06515897198990427
+          ],
+          "min_upright": 0.15972667056368495,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6095461196994515,
+              "y": -0.015542890353977913,
+              "upright": 0.9872911920224348,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6869513776979725,
+              "y": 0.03535770746857465,
+              "upright": 0.716042692042473,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7176443723714988,
+              "y": 0.06515897198990427,
+              "upright": -0.206940667353425,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7176443723714988,
+              "y": 0.06515897198990427,
+              "upright": -0.206940667353425,
+              "nav_age": 85
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7002,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.7800000000000014,
+          "final_xy": [
+            0.7015105136095434,
+            -0.17095830605695633
+          ],
+          "min_upright": 0.16561468745086969,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 77,
+              "sim_time_s": 1.5400000000000011,
+              "x": 0.6057748181935446,
+              "y": -0.03456980516176773,
+              "upright": 0.9919915196189844,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6844242340592575,
+              "y": -0.11956113795033214,
+              "upright": 0.5536475929289415,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.6906394970585116,
+              "y": -0.1370454936856306,
+              "upright": 0.3629513950951942,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7015105136095434,
+              "y": -0.17095830605695633,
+              "upright": -0.01614236135143359,
+              "nav_age": 89
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7011,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8200000000000014,
+          "final_xy": [
+            0.7401539671339868,
+            0.012361503620330899
+          ],
+          "min_upright": -0.33004210447082344,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6052106625666921,
+              "y": -0.027953784937465493,
+              "upright": 0.9945324945110531,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.6862540779790538,
+              "y": 0.0028732277522994444,
+              "upright": 0.7340542532981923,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7401539671339868,
+              "y": 0.012361503620330899,
+              "upright": -0.7645134800240341,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7401539671339868,
+              "y": 0.012361503620330899,
+              "upright": -0.7645134800240341,
+              "nav_age": 91
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7012,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8800000000000014,
+          "final_xy": [
+            0.7179172491254496,
+            -0.1362743953315122
+          ],
+          "min_upright": 0.25469806672323086,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 84,
+              "sim_time_s": 1.6800000000000013,
+              "x": 0.6104584796987085,
+              "y": -0.0317262957480679,
+              "upright": 0.9964356361930096,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.6876528286161862,
+              "y": -0.09147685207897653,
+              "upright": 0.686484043805322,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 94,
+              "sim_time_s": 1.8800000000000014,
+              "x": 0.7179172491254496,
+              "y": -0.1362743953315122,
+              "upright": -0.09898666207420748,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 94,
+              "sim_time_s": 1.8800000000000014,
+              "x": 0.7179172491254496,
+              "y": -0.1362743953315122,
+              "upright": -0.09898666207420748,
+              "nav_age": 94
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        }
+      ],
+      "summary": {
+        "trials": 4,
+        "success": 0,
+        "falls": 4,
+        "recovered_falls": 0,
+        "waypoints": 4,
+        "statuses": {
+          "FALL": 4
+        }
+      }
+    },
+    {
+      "candidate": 1,
+      "push": [
+        20,
+        50,
+        12
+      ],
+      "rows": [
+        {
+          "seed": 7001,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 0,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 12,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -50.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.24,
+          "elapsed_s": 1.7400000000000013,
+          "final_xy": [
+            0.698154208854045,
+            0.11167161966832832
+          ],
+          "min_upright": -0.993597206905954,
+          "nonfoot_contact_updates": 1,
+          "peak_nonfoot_force_N": 449.350969515473,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6095461196994515,
+              "y": -0.015542890353977913,
+              "upright": 0.9872911920224348,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 12
+            },
+            {
+              "event": "PUSH_END",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.698154208854045,
+              "y": 0.11167161966832832,
+              "upright": -0.27675414870718695,
+              "applied_updates": 12
+            },
+            {
+              "event": "FALL",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.698154208854045,
+              "y": 0.11167161966832832,
+              "upright": -0.27675414870718695,
+              "nav_age": 87
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7002,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 0,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 12,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            50.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.24,
+          "elapsed_s": 1.7800000000000014,
+          "final_xy": [
+            0.72303109654176,
+            -0.12424850715532745
+          ],
+          "min_upright": -0.9594657451638854,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 77,
+              "sim_time_s": 1.5400000000000011,
+              "x": 0.6057748181935446,
+              "y": -0.03456980516176773,
+              "upright": 0.9919915196189844,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                50.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 12
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.72303109654176,
+              "y": -0.12424850715532745,
+              "upright": -0.2734296390446663,
+              "applied_updates": 12
+            },
+            {
+              "event": "FALL",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.72303109654176,
+              "y": -0.12424850715532745,
+              "upright": -0.2734296390446663,
+              "nav_age": 89
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7011,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 12,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -50.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.24,
+          "elapsed_s": 7.2599999999994225,
+          "final_xy": [
+            0.8663949515927606,
+            -0.015760031128244787
+          ],
+          "min_upright": -0.9978453740098803,
+          "nonfoot_contact_updates": 271,
+          "peak_nonfoot_force_N": 1277.2980078999042,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6052106625666921,
+              "y": -0.027953784937465493,
+              "upright": 0.9945324945110531,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -50.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 12
+            },
+            {
+              "event": "PUSH_END",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7476056503389086,
+              "y": 0.011444034725352041,
+              "upright": 0.6900736846100547,
+              "applied_updates": 12
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7476056503389086,
+              "y": 0.011444034725352041,
+              "upright": 0.6900736846100547,
+              "index": 1
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7012,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 12,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            50.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.24,
+          "elapsed_s": 7.479999999999398,
+          "final_xy": [
+            0.7777572770916478,
+            -0.08049372580742084
+          ],
+          "min_upright": -0.9527526189621691,
+          "nonfoot_contact_updates": 278,
+          "peak_nonfoot_force_N": 5951.706888502865,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 84,
+              "sim_time_s": 1.6800000000000013,
+              "x": 0.6104584796987085,
+              "y": -0.0317262957480679,
+              "upright": 0.9964356361930096,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                50.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 12
+            },
+            {
+              "event": "PUSH_END",
+              "step": 96,
+              "sim_time_s": 1.9200000000000015,
+              "x": 0.7524748740615281,
+              "y": -0.10319436992018119,
+              "upright": 0.5561764043060622,
+              "applied_updates": 12
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 96,
+              "sim_time_s": 1.9200000000000015,
+              "x": 0.7524748740615281,
+              "y": -0.10319436992018119,
+              "upright": 0.5561764043060622,
+              "index": 1
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        }
+      ],
+      "summary": {
+        "trials": 4,
+        "success": 0,
+        "falls": 2,
+        "recovered_falls": 0,
+        "waypoints": 2,
+        "statuses": {
+          "FALL": 2,
+          "STALL": 2
+        }
+      }
+    },
+    {
+      "candidate": 2,
+      "push": [
+        35,
+        60,
+        14
+      ],
+      "rows": [
+        {
+          "seed": 7001,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 14,
+          "push_wrench": [
+            0.0,
+            -35.0,
+            0.0,
+            -60.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.28,
+          "elapsed_s": 2.9599999999998956,
+          "final_xy": [
+            0.795487358519408,
+            -0.004862328714044831
+          ],
+          "min_upright": -0.9841755073394503,
+          "nonfoot_contact_updates": 62,
+          "peak_nonfoot_force_N": 4734.272415061652,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6095461196994515,
+              "y": -0.015542890353977913,
+              "upright": 0.9872911920224348,
+              "wrench_world": [
+                0.0,
+                -35.0,
+                0.0,
+                -60.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 14
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.704038036220691,
+              "y": 0.043996201540235584,
+              "upright": 0.6440390295950976,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7218156256683307,
+              "y": 0.04738166642812612,
+              "upright": 0.992118425583316,
+              "applied_updates": 14
+            },
+            {
+              "event": "FALL",
+              "step": 148,
+              "sim_time_s": 2.9599999999998956,
+              "x": 0.795487358519408,
+              "y": -0.004862328714044831,
+              "upright": 0.51909316026805,
+              "nav_age": 148
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7002,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 14,
+          "push_wrench": [
+            0.0,
+            35.0,
+            0.0,
+            60.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.28,
+          "elapsed_s": 6.839999999999469,
+          "final_xy": [
+            0.7452324321900166,
+            -0.17139387051930405
+          ],
+          "min_upright": -0.9792986768070295,
+          "nonfoot_contact_updates": 253,
+          "peak_nonfoot_force_N": 2591.6528805096186,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 77,
+              "sim_time_s": 1.5400000000000011,
+              "x": 0.6057748181935446,
+              "y": -0.03456980516176773,
+              "upright": 0.9919915196189844,
+              "wrench_world": [
+                0.0,
+                35.0,
+                0.0,
+                60.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 14
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7214745341615619,
+              "y": -0.10489351739195633,
+              "upright": 0.8438178285424488,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7330648212226722,
+              "y": -0.15578783692944062,
+              "upright": 0.9300446578134955,
+              "applied_updates": 14
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7011,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 14,
+          "push_wrench": [
+            0.0,
+            -35.0,
+            0.0,
+            -60.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.28,
+          "elapsed_s": 7.339999999999414,
+          "final_xy": [
+            0.8466374193903043,
+            -0.008233462222151594
+          ],
+          "min_upright": -0.9935689603724324,
+          "nonfoot_contact_updates": 274,
+          "peak_nonfoot_force_N": 1779.183043194325,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6052106625666921,
+              "y": -0.027953784937465493,
+              "upright": 0.9945324945110531,
+              "wrench_world": [
+                0.0,
+                -35.0,
+                0.0,
+                -60.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 14
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7351263361823632,
+              "y": -0.009167792717847375,
+              "upright": 0.8132677882088266,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 95,
+              "sim_time_s": 1.9000000000000015,
+              "x": 0.7472516490823201,
+              "y": 0.026532254657140552,
+              "upright": 0.9554429228095509,
+              "applied_updates": 14
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7012,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 14,
+          "push_wrench": [
+            0.0,
+            35.0,
+            0.0,
+            60.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.28,
+          "elapsed_s": 6.939999999999458,
+          "final_xy": [
+            0.7447476468708762,
+            -0.12117173859815969
+          ],
+          "min_upright": -0.9655974517912084,
+          "nonfoot_contact_updates": 252,
+          "peak_nonfoot_force_N": 5128.162424644405,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 84,
+              "sim_time_s": 1.6800000000000013,
+              "x": 0.6104584796987085,
+              "y": -0.0317262957480679,
+              "upright": 0.9964356361930096,
+              "wrench_world": [
+                0.0,
+                35.0,
+                0.0,
+                60.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 14
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 95,
+              "sim_time_s": 1.9000000000000015,
+              "x": 0.7410847658124523,
+              "y": -0.07566651591840505,
+              "upright": 0.7527344588639122,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 98,
+              "sim_time_s": 1.9600000000000015,
+              "x": 0.7640176234544873,
+              "y": -0.12174473995666799,
+              "upright": 0.9707818343232201,
+              "applied_updates": 14
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        }
+      ],
+      "summary": {
+        "trials": 4,
+        "success": 0,
+        "falls": 1,
+        "recovered_falls": 0,
+        "waypoints": 4,
+        "statuses": {
+          "FALL": 1,
+          "STALL": 3
+        }
+      }
+    },
+    {
+      "candidate": 3,
+      "push": [
+        45,
+        75,
+        16
+      ],
+      "rows": [
+        {
+          "seed": 7001,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 16,
+          "push_wrench": [
+            0.0,
+            -45.0,
+            0.0,
+            -75.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.32,
+          "elapsed_s": 3.8599999999997965,
+          "final_xy": [
+            0.7456756047825644,
+            0.0042623618885815765
+          ],
+          "min_upright": -0.9973169850409643,
+          "nonfoot_contact_updates": 109,
+          "peak_nonfoot_force_N": 5094.984688387444,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6095461196994515,
+              "y": -0.015542890353977913,
+              "upright": 0.9872911920224348,
+              "wrench_world": [
+                0.0,
+                -45.0,
+                0.0,
+                -75.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 16
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.6981696584220385,
+              "y": 0.017238000862057096,
+              "upright": 0.9214364153180714,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7077482493375342,
+              "y": 0.013854770316014476,
+              "upright": 0.9740357681632752,
+              "applied_updates": 16
+            },
+            {
+              "event": "FALL",
+              "step": 193,
+              "sim_time_s": 3.8599999999997965,
+              "x": 0.7456756047825644,
+              "y": 0.0042623618885815765,
+              "upright": 0.47182153568580265,
+              "nav_age": 193
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7002,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 16,
+          "push_wrench": [
+            0.0,
+            45.0,
+            0.0,
+            75.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.32,
+          "elapsed_s": 1.8600000000000014,
+          "final_xy": [
+            0.7136619723168042,
+            -0.18978947100655308
+          ],
+          "min_upright": -0.9104374083513376,
+          "nonfoot_contact_updates": 5,
+          "peak_nonfoot_force_N": 3067.467657543706,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 77,
+              "sim_time_s": 1.5400000000000011,
+              "x": 0.6057748181935446,
+              "y": -0.03456980516176773,
+              "upright": 0.9919915196189844,
+              "wrench_world": [
+                0.0,
+                45.0,
+                0.0,
+                75.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 16
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.7029831854682933,
+              "y": -0.07645064063394119,
+              "upright": 0.7374495020467593,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7136619723168042,
+              "y": -0.18978947100655308,
+              "upright": 0.40100328583495215,
+              "applied_updates": 16
+            },
+            {
+              "event": "FALL",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7136619723168042,
+              "y": -0.18978947100655308,
+              "upright": 0.40100328583495215,
+              "nav_age": 93
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7011,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 16,
+          "push_wrench": [
+            0.0,
+            -45.0,
+            0.0,
+            -75.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.32,
+          "elapsed_s": 1.9600000000000015,
+          "final_xy": [
+            0.7286520776717054,
+            0.07348878173297563
+          ],
+          "min_upright": -0.9932718560219126,
+          "nonfoot_contact_updates": 7,
+          "peak_nonfoot_force_N": 1264.4721802261927,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6052106625666921,
+              "y": -0.027953784937465493,
+              "upright": 0.9945324945110531,
+              "wrench_world": [
+                0.0,
+                -45.0,
+                0.0,
+                -75.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 16
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7205259928145912,
+              "y": -0.011337639833935717,
+              "upright": 0.9166862002741687,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 97,
+              "sim_time_s": 1.9400000000000015,
+              "x": 0.7339826877947593,
+              "y": 0.07301885486924072,
+              "upright": 0.3626433217084279,
+              "applied_updates": 16
+            },
+            {
+              "event": "FALL",
+              "step": 98,
+              "sim_time_s": 1.9600000000000015,
+              "x": 0.7286520776717054,
+              "y": 0.07348878173297563,
+              "upright": 0.3916457742350193,
+              "nav_age": 98
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        },
+        {
+          "seed": 7012,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 16,
+          "push_wrench": [
+            0.0,
+            45.0,
+            0.0,
+            75.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.32,
+          "elapsed_s": 2.0000000000000013,
+          "final_xy": [
+            0.7772867575752315,
+            -0.186272076054407
+          ],
+          "min_upright": -0.9828401299339315,
+          "nonfoot_contact_updates": 6,
+          "peak_nonfoot_force_N": 3526.476747165443,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 84,
+              "sim_time_s": 1.6800000000000013,
+              "x": 0.6104584796987085,
+              "y": -0.0317262957480679,
+              "upright": 0.9964356361930096,
+              "wrench_world": [
+                0.0,
+                45.0,
+                0.0,
+                75.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 16
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 94,
+              "sim_time_s": 1.8800000000000014,
+              "x": 0.7268239325803028,
+              "y": -0.06811094074853587,
+              "upright": 0.9704719165134853,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 100,
+              "sim_time_s": 2.0000000000000013,
+              "x": 0.7772867575752315,
+              "y": -0.186272076054407,
+              "upright": 0.3726417511925417,
+              "applied_updates": 16
+            },
+            {
+              "event": "FALL",
+              "step": 100,
+              "sim_time_s": 2.0000000000000013,
+              "x": 0.7772867575752315,
+              "y": -0.186272076054407,
+              "upright": 0.3726417511925417,
+              "nav_age": 100
+            }
+          ],
+          "recovery_receipts": [],
+          "trace": []
+        }
+      ],
+      "summary": {
+        "trials": 4,
+        "success": 0,
+        "falls": 4,
+        "recovered_falls": 0,
+        "waypoints": 4,
+        "statuses": {
+          "FALL": 4
+        }
+      }
+    }
+  ],
+  "selected_push": [
+    20,
+    35,
+    10
+  ],
+  "arms": {
+    "natural": {
+      "summary": {
+        "trials": 12,
+        "success": 5,
+        "falls": 3,
+        "recovered_falls": 0,
+        "waypoints": 34,
+        "statuses": {
+          "FALL": 3,
+          "OUT_OF_CORRIDOR": 1,
+          "STALL": 3,
+          "SUCCESS": 5
+        }
+      },
+      "trials": [
+        {
+          "seed": 7101,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 7.4599999999994,
+          "final_xy": [
+            3.530405595800221,
+            0.0350548429739765
+          ],
+          "min_upright": 0.9546091700979743,
+          "nonfoot_contact_updates": 51,
+          "peak_nonfoot_force_N": 214.406651878741,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.6929335102946459,
+              "y": -0.03777551712325861,
+              "upright": 0.9962475140866618,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 164,
+              "sim_time_s": 3.2799999999998604,
+              "x": 1.5463253964585761,
+              "y": 0.028976901176768283,
+              "upright": 0.9963489136924354,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 274,
+              "sim_time_s": 5.4799999999996185,
+              "x": 2.447298126790024,
+              "y": 0.03041309823637531,
+              "upright": 0.989638009321593,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 373,
+              "sim_time_s": 7.4599999999994,
+              "x": 3.530405595800221,
+              "y": 0.0350548429739765,
+              "upright": 0.9991448533998188,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7102,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 7.839999999999359,
+          "final_xy": [
+            3.545386190786829,
+            -0.12183529449234963
+          ],
+          "min_upright": 0.8876180139512663,
+          "nonfoot_contact_updates": 12,
+          "peak_nonfoot_force_N": 988.6731685621659,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6894667409886407,
+              "y": -0.03995521417632369,
+              "upright": 0.9966251254715174,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 160,
+              "sim_time_s": 3.199999999999869,
+              "x": 1.5349655458914087,
+              "y": 0.08660841248688013,
+              "upright": 0.9969260277816165,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 247,
+              "sim_time_s": 4.939999999999678,
+              "x": 2.4207147793429242,
+              "y": -0.17148058394387714,
+              "upright": 0.9027770850236797,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 392,
+              "sim_time_s": 7.839999999999359,
+              "x": 3.545386190786829,
+              "y": -0.12183529449234963,
+              "upright": 0.9968144493549752,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7103,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 6.27999999999953,
+          "final_xy": [
+            2.41834553738371,
+            0.5596245805899254
+          ],
+          "min_upright": 0.48919429626013733,
+          "nonfoot_contact_updates": 98,
+          "peak_nonfoot_force_N": 1487.976038250187,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.6863892675418557,
+              "y": -0.03766867554339161,
+              "upright": 0.9964555432441601,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 165,
+              "sim_time_s": 3.299999999999858,
+              "x": 1.5441916477590047,
+              "y": 0.029482164866169128,
+              "upright": 0.9966507458453732,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 314,
+              "sim_time_s": 6.27999999999953,
+              "x": 2.41834553738371,
+              "y": 0.5596245805899254,
+              "upright": 0.4462573230277065,
+              "nav_age": 314
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7104,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 7.019999999999449,
+          "final_xy": [
+            3.5410831538060132,
+            -0.12689928632869352
+          ],
+          "min_upright": 0.948294846056488,
+          "nonfoot_contact_updates": 20,
+          "peak_nonfoot_force_N": 240.01588521709573,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 84,
+              "sim_time_s": 1.6800000000000013,
+              "x": 0.6859485234640074,
+              "y": -0.04457131141619883,
+              "upright": 0.9969997070942924,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 159,
+              "sim_time_s": 3.1799999999998714,
+              "x": 1.5331676781864874,
+              "y": 0.028008622261231606,
+              "upright": 0.9975803653178592,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 256,
+              "sim_time_s": 5.119999999999658,
+              "x": 2.4366261302750423,
+              "y": -0.04452724007560218,
+              "upright": 0.9743796356712825,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 351,
+              "sim_time_s": 7.019999999999449,
+              "x": 3.5410831538060132,
+              "y": -0.12689928632869352,
+              "upright": 0.9710619840125956,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7105,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 7.27999999999942,
+          "final_xy": [
+            3.5239237580378453,
+            0.16404018313088586
+          ],
+          "min_upright": 0.9556379421355377,
+          "nonfoot_contact_updates": 56,
+          "peak_nonfoot_force_N": 267.1623960350523,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 79,
+              "sim_time_s": 1.5800000000000012,
+              "x": 0.6889178065483577,
+              "y": -0.04915683671097047,
+              "upright": 0.996311910136981,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 157,
+              "sim_time_s": 3.139999999999876,
+              "x": 1.5340011970844085,
+              "y": 0.07093709230829104,
+              "upright": 0.9956122529451815,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 247,
+              "sim_time_s": 4.939999999999678,
+              "x": 2.4464471355553683,
+              "y": 0.028188097467364497,
+              "upright": 0.996171758171052,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 364,
+              "sim_time_s": 7.27999999999942,
+              "x": 3.5239237580378453,
+              "y": 0.16404018313088586,
+              "upright": 0.9969182321340957,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7106,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 7.199999999999429,
+          "final_xy": [
+            3.540784557019368,
+            -0.022135895201409524
+          ],
+          "min_upright": 0.9068338365539054,
+          "nonfoot_contact_updates": 37,
+          "peak_nonfoot_force_N": 205.5715405143825,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6921421058445774,
+              "y": -0.0355802808425934,
+              "upright": 0.996658575717554,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 160,
+              "sim_time_s": 3.199999999999869,
+              "x": 1.5357346110982126,
+              "y": 0.06201892749759616,
+              "upright": 0.998682470735583,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 257,
+              "sim_time_s": 5.139999999999656,
+              "x": 2.429544837913811,
+              "y": -0.11238756524703379,
+              "upright": 0.9315744645854948,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 360,
+              "sim_time_s": 7.199999999999429,
+              "x": 3.540784557019368,
+              "y": -0.022135895201409524,
+              "upright": 0.9575668532021583,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7111,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 14.140000000001391,
+          "final_xy": [
+            2.147041061036269,
+            0.08133595450264826
+          ],
+          "min_upright": 0.9853764568420434,
+          "nonfoot_contact_updates": 486,
+          "peak_nonfoot_force_N": 157.07288517588108,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6877698237063319,
+              "y": -0.04414616876206398,
+              "upright": 0.9959819670669287,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 164,
+              "sim_time_s": 3.2799999999998604,
+              "x": 1.5329714046348206,
+              "y": 0.1095963386419647,
+              "upright": 0.9919682165034667,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7112,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 9.779999999999935,
+          "final_xy": [
+            2.2266676507415877,
+            0.07484367541069373
+          ],
+          "min_upright": 0.5444633914724814,
+          "nonfoot_contact_updates": 170,
+          "peak_nonfoot_force_N": 4409.896002341603,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.6843234499354721,
+              "y": -0.03326181784639083,
+              "upright": 0.9963055037656124,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 170,
+              "sim_time_s": 3.399999999999847,
+              "x": 1.536074078621396,
+              "y": 0.07929126912896929,
+              "upright": 0.9955428516418463,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 489,
+              "sim_time_s": 9.779999999999935,
+              "x": 2.2266676507415877,
+              "y": 0.07484367541069373,
+              "upright": 0.5410506384866511,
+              "nav_age": 489
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7113,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 4.55999999999972,
+          "final_xy": [
+            2.1068915583483676,
+            -0.24097073281099116
+          ],
+          "min_upright": 0.43763553325964377,
+          "nonfoot_contact_updates": 16,
+          "peak_nonfoot_force_N": 703.3839212903424,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 78,
+              "sim_time_s": 1.5600000000000012,
+              "x": 0.687660289434402,
+              "y": -0.05003489996356448,
+              "upright": 0.9960201097671746,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 156,
+              "sim_time_s": 3.119999999999878,
+              "x": 1.5359315130860924,
+              "y": -0.021736864493062915,
+              "upright": 0.982909339054906,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 228,
+              "sim_time_s": 4.55999999999972,
+              "x": 2.1068915583483676,
+              "y": -0.24097073281099116,
+              "upright": 0.37212821382356615,
+              "nav_age": 228
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7114,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 9.059999999999695,
+          "final_xy": [
+            1.562164908497597,
+            0.08288684639540565
+          ],
+          "min_upright": 0.9584773622667698,
+          "nonfoot_contact_updates": 283,
+          "peak_nonfoot_force_N": 2976.5505964171293,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.6843669767938608,
+              "y": -0.03047050755234515,
+              "upright": 0.9960946739255495,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 169,
+              "sim_time_s": 3.3799999999998493,
+              "x": 1.5375765155031715,
+              "y": 0.07773046320133647,
+              "upright": 0.9957192953377711,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7115,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 10.560000000000196,
+          "final_xy": [
+            2.0698879969934647,
+            0.11865962997852691
+          ],
+          "min_upright": 0.9219997087165835,
+          "nonfoot_contact_updates": 274,
+          "peak_nonfoot_force_N": 416.7412390324922,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.685472983829946,
+              "y": -0.04711895090022053,
+              "upright": 0.9971909305517992,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 159,
+              "sim_time_s": 3.1799999999998714,
+              "x": 1.545282036771029,
+              "y": 0.00557229300206615,
+              "upright": 0.9905947327870892,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7116,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "OUT_OF_CORRIDOR",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 0,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 0,
+          "push_wrench": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.0,
+          "elapsed_s": 6.799999999999473,
+          "final_xy": [
+            1.7508560609547665,
+            0.8022600847963666
+          ],
+          "min_upright": 0.6476424471965774,
+          "nonfoot_contact_updates": 73,
+          "peak_nonfoot_force_N": 774.31719097051,
+          "events": [
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.6881701956954084,
+              "y": -0.02737275192341065,
+              "upright": 0.9950119086389402,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 205,
+              "sim_time_s": 4.0999999999997705,
+              "x": 1.5251656729474468,
+              "y": 0.15682963031557934,
+              "upright": 0.9627697852353244,
+              "index": 2
+            },
+            {
+              "event": "OUT_OF_CORRIDOR",
+              "step": 340,
+              "sim_time_s": 6.799999999999473,
+              "x": 1.7508560609547665,
+              "y": 0.8022600847963666,
+              "upright": 0.6476424471965774
+            }
+          ],
+          "recovery_receipts": []
+        }
+      ]
+    },
+    "no_recovery": {
+      "summary": {
+        "trials": 12,
+        "success": 0,
+        "falls": 12,
+        "recovered_falls": 0,
+        "waypoints": 9,
+        "statuses": {
+          "FALL": 12
+        }
+      },
+      "trials": [
+        {
+          "seed": 7101,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8400000000000014,
+          "final_xy": [
+            0.7437560122621029,
+            0.009027295455114749
+          ],
+          "min_upright": -0.2607088129461236,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6078517204726528,
+              "y": -0.032717581865273834,
+              "upright": 0.9950043989517066,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.68879106612349,
+              "y": -0.0033228871744468537,
+              "upright": 0.7550620677631289,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7437560122621029,
+              "y": 0.009027295455114749,
+              "upright": -0.7058288084172709,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7437560122621029,
+              "y": 0.009027295455114749,
+              "upright": -0.7058288084172709,
+              "nav_age": 92
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7102,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8200000000000014,
+          "final_xy": [
+            0.7498318975558032,
+            -0.13924204623421468
+          ],
+          "min_upright": 0.3668334286986494,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.6067821212023624,
+              "y": -0.04797307191813409,
+              "upright": 0.9960250909631949,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6835221470780356,
+              "y": -0.07425159765524003,
+              "upright": 0.8200516002338704,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.7369239542487194,
+              "y": -0.12450228729283473,
+              "upright": 0.3668334286986494,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7498318975558032,
+              "y": -0.13924204623421468,
+              "upright": 0.16372084616613441,
+              "nav_age": 91
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7103,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8600000000000014,
+          "final_xy": [
+            0.738312246226363,
+            0.011197606106604398
+          ],
+          "min_upright": -0.2090961834271951,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 83,
+              "sim_time_s": 1.6600000000000013,
+              "x": 0.6031227434365853,
+              "y": -0.02938315076290349,
+              "upright": 0.9958447352153927,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.6830748375433696,
+              "y": -0.0021420815694348167,
+              "upright": 0.7655169513311256,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.738312246226363,
+              "y": 0.011197606106604398,
+              "upright": -0.6570758556161633,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.738312246226363,
+              "y": 0.011197606106604398,
+              "upright": -0.6570758556161633,
+              "nav_age": 93
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7104,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8000000000000014,
+          "final_xy": [
+            0.7364370886195891,
+            -0.16696356334288573
+          ],
+          "min_upright": 0.16384805632352123,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 78,
+              "sim_time_s": 1.5600000000000012,
+              "x": 0.6107172636704102,
+              "y": -0.04733106480151454,
+              "upright": 0.9956006577338632,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.6877572724805543,
+              "y": -0.09169859642847975,
+              "upright": 0.7607759169887721,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.7177005328386126,
+              "y": -0.13635128733741753,
+              "upright": 0.37242759454498303,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.7364370886195891,
+              "y": -0.16696356334288573,
+              "upright": -0.03102694281952175,
+              "nav_age": 90
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7105,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.6200000000000012,
+          "final_xy": [
+            0.7165966806327116,
+            0.033080886459168846
+          ],
+          "min_upright": 0.15655839045825504,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 71,
+              "sim_time_s": 1.420000000000001,
+              "x": 0.6050592596945499,
+              "y": -0.04859268420491849,
+              "upright": 0.9867268593643308,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 78,
+              "sim_time_s": 1.5600000000000012,
+              "x": 0.6822228602393237,
+              "y": 0.005036652240867438,
+              "upright": 0.7160776413151042,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.7165966806327116,
+              "y": 0.033080886459168846,
+              "upright": -0.22994394932928064,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.7165966806327116,
+              "y": 0.033080886459168846,
+              "upright": -0.22994394932928064,
+              "nav_age": 81
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7106,
+          "terrain": "fixed",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8200000000000014,
+          "final_xy": [
+            0.7256428467044627,
+            -0.16092805998150414
+          ],
+          "min_upright": 0.19169937946148546,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 79,
+              "sim_time_s": 1.5800000000000012,
+              "x": 0.6036292073456938,
+              "y": -0.03561925908765351,
+              "upright": 0.9938169169462803,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.6888469433123046,
+              "y": -0.09692452473532089,
+              "upright": 0.6733869074106019,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7078252965049503,
+              "y": -0.1289889833974468,
+              "upright": 0.38701560481677455,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7256428467044627,
+              "y": -0.16092805998150414,
+              "upright": 0.008294374581674898,
+              "nav_age": 91
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7111,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.7800000000000014,
+          "final_xy": [
+            0.7379802605590658,
+            0.0035487335298829037
+          ],
+          "min_upright": -0.2696836697396279,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 79,
+              "sim_time_s": 1.5800000000000012,
+              "x": 0.6008325500909529,
+              "y": -0.04154115229803643,
+              "upright": 0.9946683238928143,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.6823681215868095,
+              "y": -0.010084575863461832,
+              "upright": 0.7542773554360386,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7379802605590658,
+              "y": 0.0035487335298829037,
+              "upright": -0.7158786687541684,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7379802605590658,
+              "y": 0.0035487335298829037,
+              "upright": -0.7158786687541684,
+              "nav_age": 89
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7112,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 0,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8400000000000014,
+          "final_xy": [
+            0.688319347709018,
+            -0.13661348990668046
+          ],
+          "min_upright": 0.29871203883957953,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6064052196187517,
+              "y": -0.017771278110417583,
+              "upright": 0.9926218861103346,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.688319347709018,
+              "y": -0.13661348990668046,
+              "upright": -0.022192834844294948,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.688319347709018,
+              "y": -0.13661348990668046,
+              "upright": -0.022192834844294948,
+              "nav_age": 92
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7113,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 0,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.6000000000000012,
+          "final_xy": [
+            0.7047042824926529,
+            0.031098851301129157
+          ],
+          "min_upright": 0.004996648297513543,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 70,
+              "sim_time_s": 1.400000000000001,
+              "x": 0.6028272268295473,
+              "y": -0.044837698948616694,
+              "upright": 0.9880443759339165,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.7047042824926529,
+              "y": 0.031098851301129157,
+              "upright": -0.3345933536769592,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.7047042824926529,
+              "y": 0.031098851301129157,
+              "upright": -0.3345933536769592,
+              "nav_age": 80
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7114,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 0,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8400000000000014,
+          "final_xy": [
+            0.6887146282145381,
+            -0.14880192857209712
+          ],
+          "min_upright": 0.10831367051056451,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6078840465127703,
+              "y": -0.0168455968437408,
+              "upright": 0.992627510863535,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.6842781306593405,
+              "y": -0.13366532947431908,
+              "upright": 0.10831367051056451,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.6887146282145381,
+              "y": -0.14880192857209712,
+              "upright": -0.17618975762599437,
+              "nav_age": 92
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7115,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.7000000000000013,
+          "final_xy": [
+            0.7269589471353007,
+            0.010909086743320428
+          ],
+          "min_upright": -0.2104298789117885,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6048792794783097,
+              "y": -0.05034653279688346,
+              "upright": 0.9937693825678905,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.690441886928869,
+              "y": -0.0010885134815142924,
+              "upright": 0.5644419985331667,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7269589471353007,
+              "y": 0.010909086743320428,
+              "upright": -0.6719907641098504,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7269589471353007,
+              "y": 0.010909086743320428,
+              "upright": -0.6719907641098504,
+              "nav_age": 85
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7116,
+          "terrain": "irregular",
+          "recovery_enabled": false,
+          "status": "FALL",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 0,
+          "mode_switches": 0,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 1.8600000000000014,
+          "final_xy": [
+            0.7685244585825041,
+            -0.12042387248501643
+          ],
+          "min_upright": 0.30463753308425795,
+          "nonfoot_contact_updates": 0,
+          "peak_nonfoot_force_N": 0.0,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6050532821449863,
+              "y": -0.03745602998260205,
+              "upright": 0.996392867267111,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.6894469414444648,
+              "y": -0.06038592648355391,
+              "upright": 0.8201707383997933,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7528037096386813,
+              "y": -0.10741449355267846,
+              "upright": 0.30463753308425795,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7685244585825041,
+              "y": -0.12042387248501643,
+              "upright": 0.06751894723780473,
+              "nav_age": 93
+            }
+          ],
+          "recovery_receipts": []
+        }
+      ]
+    },
+    "recovery": {
+      "summary": {
+        "trials": 12,
+        "success": 1,
+        "falls": 15,
+        "recovered_falls": 9,
+        "waypoints": 22,
+        "statuses": {
+          "OUT_OF_CORRIDOR": 2,
+          "RECOVERY_FAILED": 4,
+          "STALL": 5,
+          "SUCCESS": 1
+        }
+      },
+      "trials": [
+        {
+          "seed": 7101,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 1,
+          "attempts": 1,
+          "mode_switches": 3,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 14.660000000001565,
+          "final_xy": [
+            2.093413994411713,
+            0.02177194121424166
+          ],
+          "min_upright": -0.9745618317742977,
+          "nonfoot_contact_updates": 416,
+          "peak_nonfoot_force_N": 1214.9934676117628,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6078517204726528,
+              "y": -0.032717581865273834,
+              "upright": 0.9950043989517066,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.68879106612349,
+              "y": -0.0033228871744468537,
+              "upright": 0.7550620677631289,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7437560122621029,
+              "y": 0.009027295455114749,
+              "upright": -0.7058288084172709,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7437560122621029,
+              "y": 0.009027295455114749,
+              "upright": -0.7058288084172709,
+              "nav_age": 92
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7437560122621029,
+              "y": 0.009027295455114749,
+              "upright": -0.7058288084172709,
+              "attempt": 1,
+              "qpos": [
+                0.7437560122621029,
+                0.009027295455114749,
+                0.24461229794678618,
+                0.3517850574148534,
+                -0.9005934401540332,
+                0.24704463418099196,
+                -0.06440246620692294,
+                -0.3905646747849235,
+                0.2750383573897678,
+                -1.3951375567991036,
+                0.1682770781169973,
+                1.6460180869481873,
+                -1.8736647845447485,
+                0.3163753380340212,
+                1.256176872468981,
+                -1.918893666870211,
+                0.28279042923901443,
+                0.9228800281880374,
+                -1.5791556487711715
+              ],
+              "qvel": [
+                0.4948311382736282,
+                -0.36959920159331083,
+                -1.380058688628598,
+                -27.620571310325467,
+                4.066370987594498,
+                0.24040130941805182,
+                -0.681775342394229,
+                -2.2161312958863904,
+                7.469755759844552,
+                2.0221537435094863,
+                6.926248361244105,
+                -7.559807280477845,
+                1.442429641588402,
+                6.046934937484137,
+                -7.594046846165813,
+                -7.243549215236763,
+                -2.219203190041022,
+                9.959375315747609
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 112,
+              "sim_time_s": 2.239999999999975,
+              "x": 0.9750519926249976,
+              "y": 0.25728977604110154,
+              "upright": 0.9577988214975265
+            },
+            {
+              "event": "RECOVERED",
+              "step": 323,
+              "sim_time_s": 6.459999999999511,
+              "x": 0.9798078059126385,
+              "y": 0.3562573474103529,
+              "upright": 0.9865269334020441,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9865269334020441,
+              "height": 0.2863106731553832,
+              "speed": 0.003198489922373957,
+              "omega": 0.007856793069684075,
+              "loaded_feet": 4,
+              "shift": 0.4198680248202671
+            },
+            {
+              "event": "HANDOFF",
+              "step": 323,
+              "sim_time_s": 6.459999999999511,
+              "x": 0.9798078059126385,
+              "y": 0.3562573474103529,
+              "upright": 0.9865269334020441,
+              "qpos": [
+                0.9798078059126385,
+                0.3562573474103529,
+                0.33631067315538304,
+                -0.9263966043523258,
+                -0.013655757890095077,
+                0.08092979906686501,
+                0.3674958766352679,
+                0.040887417843136376,
+                0.6642978230729201,
+                -1.6301544475255243,
+                -0.11439027230413074,
+                0.9265038803692437,
+                -1.563524511012714,
+                0.254536451593221,
+                1.0667917043242694,
+                -1.5474308918133188,
+                -0.25430840353106016,
+                1.0147519161147611,
+                -1.4551855364716448
+              ],
+              "qvel": [
+                0.0028956189367201693,
+                -0.0010813984286431478,
+                0.0008223783772470239,
+                -0.0006602750081854465,
+                0.0026103440722351967,
+                0.007381011995515791,
+                -0.008679555069958328,
+                0.009864817632329147,
+                -0.010005172055211117,
+                -0.007841169717659495,
+                0.002894314392588013,
+                0.010249491781705262,
+                0.0012358677383977256,
+                -0.003449151058236147,
+                0.008270422462489707,
+                0.007113165272651089,
+                0.007567812068270799,
+                0.00822196699146978
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 421,
+              "sim_time_s": 8.419999999999481,
+              "x": 1.5339909395187212,
+              "y": 0.1208686971084947,
+              "upright": 0.9913822059277942,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 211,
+              "up": 0.9865269334020441,
+              "height": 0.2863106731553832,
+              "speed": 0.003198489922373957,
+              "omega": 0.007856793069684075,
+              "loaded_feet": 4,
+              "shift": 0.4198680248202671
+            }
+          ]
+        },
+        {
+          "seed": 7102,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 2,
+          "recovered_falls": 2,
+          "attempts": 2,
+          "mode_switches": 6,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 18.60000000000057,
+          "final_xy": [
+            2.09018232388639,
+            0.03311861775246275
+          ],
+          "min_upright": -0.9996477346544574,
+          "nonfoot_contact_updates": 536,
+          "peak_nonfoot_force_N": 1196.9220437721476,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.6067821212023624,
+              "y": -0.04797307191813409,
+              "upright": 0.9960250909631949,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 86,
+              "sim_time_s": 1.7200000000000013,
+              "x": 0.6835221470780356,
+              "y": -0.07425159765524003,
+              "upright": 0.8200516002338704,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.7369239542487194,
+              "y": -0.12450228729283473,
+              "upright": 0.3668334286986494,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7498318975558032,
+              "y": -0.13924204623421468,
+              "upright": 0.16372084616613441,
+              "nav_age": 91
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7498318975558032,
+              "y": -0.13924204623421468,
+              "upright": 0.16372084616613441,
+              "attempt": 1,
+              "qpos": [
+                0.7498318975558032,
+                -0.13924204623421468,
+                0.3133847777019639,
+                0.7552429999653923,
+                0.6537883730971019,
+                -0.015728179600390167,
+                0.043833760650646356,
+                -0.7299934611344457,
+                0.4324418378098707,
+                -2.5801264013125245,
+                -0.2762994539810347,
+                1.0411419168760854,
+                -0.8494244922748655,
+                -0.275164901123255,
+                0.8394459183305736,
+                -1.2699669504001103,
+                -0.294924529488549,
+                0.23781948440035264,
+                -2.4734686796141037
+              ],
+              "qvel": [
+                0.643389011934486,
+                -0.7156489232684885,
+                -0.8051392664353539,
+                9.707382546844961,
+                0.1531017038189772,
+                0.7010471342333917,
+                3.160143163532047,
+                -0.9942682613393585,
+                3.0839883729951554,
+                2.50581420986955,
+                -6.83954064931068,
+                0.19060651430631814,
+                4.785303534762741,
+                -1.51081240721626,
+                -3.325799544944112,
+                -2.35678996755298,
+                -0.443098030477592,
+                7.845310173529929
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 111,
+              "sim_time_s": 2.219999999999977,
+              "x": 0.8535001832473907,
+              "y": -0.2299472489273328,
+              "upright": -0.9741118735265605
+            },
+            {
+              "event": "RECOVERED",
+              "step": 237,
+              "sim_time_s": 4.7399999999997,
+              "x": 0.9132335399942328,
+              "y": -0.7328072211259518,
+              "upright": 0.9955261768884448,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9955261768884448,
+              "height": 0.2615587974259403,
+              "speed": 0.0013438951208756783,
+              "omega": 0.0013855860515430054,
+              "loaded_feet": 4,
+              "shift": 0.6156457695751956
+            },
+            {
+              "event": "HANDOFF",
+              "step": 237,
+              "sim_time_s": 4.7399999999997,
+              "x": 0.9132335399942328,
+              "y": -0.7328072211259518,
+              "upright": 0.9955261768884448,
+              "qpos": [
+                0.9132335399942328,
+                -0.7328072211259518,
+                0.3115587974259401,
+                -0.9860801621815175,
+                0.03587677311791817,
+                0.030820084961250917,
+                -0.15940167271926037,
+                0.24198174267820183,
+                0.6898687218675673,
+                -1.6938732110554533,
+                -0.2504829394760521,
+                0.8487757259970878,
+                -1.4983526407806402,
+                0.03759177175549895,
+                1.2742133911727873,
+                -1.309570462537462,
+                -0.15048600990502628,
+                0.9237132330983072,
+                -1.742099908331233
+              ],
+              "qvel": [
+                0.00014020027277217133,
+                -0.0009292066464468098,
+                0.0009607148315848653,
+                -0.001244549922936367,
+                -0.00017521697985444198,
+                0.0005833036992170602,
+                0.003130461273459929,
+                -0.004008194552684139,
+                0.007746247122137818,
+                0.006446897219098177,
+                -0.0012401560419729376,
+                0.0003481613367313932,
+                0.005307121168680009,
+                -0.006003382683798638,
+                0.004506553364327452,
+                0.004390011795421789,
+                0.0007835311363372431,
+                0.003300807911827403
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 332,
+              "sim_time_s": 6.639999999999491,
+              "x": 1.5483094078565616,
+              "y": -0.19864465976215637,
+              "upright": 0.9981093702573762,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 393,
+              "sim_time_s": 7.859999999999356,
+              "x": 1.7268235635449927,
+              "y": 0.5429829714150235,
+              "upright": 0.523647070866394,
+              "nav_age": 156
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 393,
+              "sim_time_s": 7.859999999999356,
+              "x": 1.7268235635449927,
+              "y": 0.5429829714150235,
+              "upright": 0.523647070866394,
+              "attempt": 2,
+              "qpos": [
+                1.7268235635449927,
+                0.5429829714150235,
+                0.2677484358306891,
+                -0.8694300464592827,
+                0.488165195403879,
+                -0.005546842412925799,
+                0.07586414732499568,
+                -1.0312382578927652,
+                0.6527560978840778,
+                -1.2827132420316303,
+                0.6565640477352047,
+                1.2876750845770268,
+                -2.2677775534614493,
+                -0.412670986915594,
+                1.5432005539792386,
+                -2.525484683814533,
+                -0.6240399936191028,
+                1.0507857399453828,
+                -1.5525697871199564
+              ],
+              "qvel": [
+                0.06456658276431339,
+                0.18590193473824174,
+                0.07358131172909649,
+                -0.24923354371062964,
+                0.8052035292309285,
+                -0.04962268335144188,
+                -0.23661750093703443,
+                6.60101923730241,
+                -8.857030170681075,
+                -1.2334220590928628,
+                0.08182923623037935,
+                8.593260338361103,
+                -0.6005934759273978,
+                -4.8151621993953135,
+                4.342080703118731,
+                -4.195830298646652,
+                7.697585468007059,
+                -8.247349454222611
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 413,
+              "sim_time_s": 8.259999999999428,
+              "x": 1.7423226201408777,
+              "y": 0.6068488997164896,
+              "upright": -0.5077924998814265
+            },
+            {
+              "event": "RECOVERED",
+              "step": 545,
+              "sim_time_s": 10.90000000000031,
+              "x": 1.5372670522237157,
+              "y": 0.3536886114893433,
+              "upright": 0.9964792588664599,
+              "attempt": 2,
+              "stable_steps": 50,
+              "up": 0.9964792588664599,
+              "height": 0.28770701697733,
+              "speed": 0.0009188070973035645,
+              "omega": 0.0024804079362566,
+              "loaded_feet": 4,
+              "shift": 0.26788808425155153
+            },
+            {
+              "event": "HANDOFF",
+              "step": 545,
+              "sim_time_s": 10.90000000000031,
+              "x": 1.5372670522237157,
+              "y": 0.3536886114893433,
+              "upright": 0.9964792588664599,
+              "qpos": [
+                1.5372670522237157,
+                0.3536886114893433,
+                0.37770701697732983,
+                -0.9907472136229938,
+                0.0072904100328379995,
+                0.041318648500953355,
+                0.1290719873011993,
+                0.233823569659698,
+                0.7107173646710646,
+                -1.6535737167000253,
+                -0.23801379293169742,
+                0.7930901914585218,
+                -1.4103028713315027,
+                0.0017418052894011295,
+                1.143205699949259,
+                -1.360882556829446,
+                -0.1369304387390934,
+                0.8908834020366408,
+                -1.7183627450810974
+              ],
+              "qvel": [
+                7.0494238495754405e-06,
+                -0.00058120205125739,
+                0.000711590446319365,
+                -0.0022403270436402714,
+                -2.1049043527002987e-05,
+                0.0010643848953951604,
+                0.0027320719628578295,
+                -0.0030249375238512815,
+                0.004720444223232617,
+                0.006846100668191847,
+                0.0006161732548133648,
+                0.0006249151024688212,
+                0.005709735799758018,
+                -0.004188354913306601,
+                0.006960003491103391,
+                0.0033158482927468196,
+                0.0008946721977443575,
+                0.004074422254153632
+              ],
+              "continuity": true
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 126,
+              "up": 0.9955261768884448,
+              "height": 0.2615587974259403,
+              "speed": 0.0013438951208756783,
+              "omega": 0.0013855860515430054,
+              "loaded_feet": 4,
+              "shift": 0.6156457695751956
+            },
+            {
+              "attempt": 2,
+              "success": true,
+              "updates": 132,
+              "up": 0.9964792588664599,
+              "height": 0.28770701697733,
+              "speed": 0.0009188070973035645,
+              "omega": 0.0024804079362566,
+              "loaded_feet": 4,
+              "shift": 0.26788808425155153
+            }
+          ]
+        },
+        {
+          "seed": 7103,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "SUCCESS",
+          "success": true,
+          "waypoints_reached": 4,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 1,
+          "attempts": 1,
+          "mode_switches": 3,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 9.339999999999788,
+          "final_xy": [
+            3.5498054175722262,
+            -0.13685516134522954
+          ],
+          "min_upright": -0.9672564342247582,
+          "nonfoot_contact_updates": 25,
+          "peak_nonfoot_force_N": 837.1650006407875,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 83,
+              "sim_time_s": 1.6600000000000013,
+              "x": 0.6031227434365853,
+              "y": -0.02938315076290349,
+              "upright": 0.9958447352153927,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.6830748375433696,
+              "y": -0.0021420815694348167,
+              "upright": 0.7655169513311256,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.738312246226363,
+              "y": 0.011197606106604398,
+              "upright": -0.6570758556161633,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.738312246226363,
+              "y": 0.011197606106604398,
+              "upright": -0.6570758556161633,
+              "nav_age": 93
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.738312246226363,
+              "y": 0.011197606106604398,
+              "upright": -0.6570758556161633,
+              "attempt": 1,
+              "qpos": [
+                0.738312246226363,
+                0.011197606106604398,
+                0.24803461849249595,
+                0.38390997648404496,
+                -0.8866038968213812,
+                0.25000330839719764,
+                -0.06360036075068015,
+                -0.38736321768303905,
+                0.27526413332275307,
+                -1.40364798069561,
+                0.1652736264499313,
+                1.6126114387042405,
+                -1.8121997102735554,
+                0.32220134166322256,
+                1.2321031065480743,
+                -1.869657160449363,
+                0.30444234856659985,
+                0.9290880310660118,
+                -1.6181121695646172
+              ],
+              "qvel": [
+                0.4990014622229483,
+                -0.34483236457103417,
+                -1.4073084693111038,
+                -26.932771433207154,
+                4.18369628666731,
+                0.21706857002578522,
+                -0.8246327435852927,
+                -2.5659349239955196,
+                7.43795773754635,
+                1.863559272085809,
+                7.295820703192438,
+                -7.570871192393556,
+                1.4323387585244602,
+                6.040077710620457,
+                -7.754886209458076,
+                -7.279071114359417,
+                -1.8284597595893246,
+                9.905712452661843
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 113,
+              "sim_time_s": 2.2599999999999727,
+              "x": 0.9582782095289654,
+              "y": 0.2500479013854961,
+              "upright": 0.9293675733186711
+            },
+            {
+              "event": "RECOVERED",
+              "step": 194,
+              "sim_time_s": 3.8799999999997943,
+              "x": 0.9676044122335407,
+              "y": 0.3420226551819648,
+              "upright": 0.9870352455145549,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9870352455145549,
+              "height": 0.28524740332726556,
+              "speed": 0.0030090279870526116,
+              "omega": 0.007423941483630029,
+              "loaded_feet": 4,
+              "shift": 0.402517217629231
+            },
+            {
+              "event": "HANDOFF",
+              "step": 194,
+              "sim_time_s": 3.8799999999997943,
+              "x": 0.9676044122335407,
+              "y": 0.3420226551819648,
+              "upright": 0.9870352455145549,
+              "qpos": [
+                0.9676044122335407,
+                0.3420226551819648,
+                0.3352474033272654,
+                -0.9333206672622831,
+                -0.014399704406603623,
+                0.07921262710729803,
+                0.3499007577597543,
+                0.049635139299407875,
+                0.6576729052725675,
+                -1.6322167167129082,
+                -0.12257333255225003,
+                0.936746848151611,
+                -1.5646206779930905,
+                0.25845754057179293,
+                1.062140466979431,
+                -1.552306343522024,
+                -0.25813192438472016,
+                1.0244741325414484,
+                -1.4470431691885521
+              ],
+              "qvel": [
+                0.0027485444047414135,
+                -0.0009165702527103863,
+                0.0008121896661968673,
+                -0.00045879251595856534,
+                0.002523451131036592,
+                0.006966822157119657,
+                -0.008530835467598674,
+                0.009521558596962553,
+                -0.009675274569174922,
+                -0.007504160389577591,
+                0.0022753398142863206,
+                0.010114499247262296,
+                0.000853430220670166,
+                -0.0034267887663758548,
+                0.008009661019201404,
+                0.007125338066361088,
+                0.006895526187511587,
+                0.007887264449598794
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 292,
+              "sim_time_s": 5.839999999999579,
+              "x": 1.5312111017419967,
+              "y": 0.1310370647065624,
+              "upright": 0.9929507056993172,
+              "index": 2
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 373,
+              "sim_time_s": 7.4599999999994,
+              "x": 2.4295062061465114,
+              "y": -0.09410276319589238,
+              "upright": 0.9569263930776256,
+              "index": 3
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 467,
+              "sim_time_s": 9.339999999999788,
+              "x": 3.5498054175722262,
+              "y": -0.13685516134522954,
+              "upright": 0.970705841001908,
+              "index": 4
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 81,
+              "up": 0.9870352455145549,
+              "height": 0.28524740332726556,
+              "speed": 0.0030090279870526116,
+              "omega": 0.007423941483630029,
+              "loaded_feet": 4,
+              "shift": 0.402517217629231
+            }
+          ]
+        },
+        {
+          "seed": 7104,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "OUT_OF_CORRIDOR",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 1,
+          "mode_switches": 2,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 3.419999999999845,
+          "final_xy": [
+            0.7409071880842365,
+            -0.8004977321270813
+          ],
+          "min_upright": -0.9998861939537556,
+          "nonfoot_contact_updates": 66,
+          "peak_nonfoot_force_N": 2126.718407056081,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 78,
+              "sim_time_s": 1.5600000000000012,
+              "x": 0.6107172636704102,
+              "y": -0.04733106480151454,
+              "upright": 0.9956006577338632,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.6877572724805543,
+              "y": -0.09169859642847975,
+              "upright": 0.7607759169887721,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.7177005328386126,
+              "y": -0.13635128733741753,
+              "upright": 0.37242759454498303,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.7364370886195891,
+              "y": -0.16696356334288573,
+              "upright": -0.03102694281952175,
+              "nav_age": 90
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 90,
+              "sim_time_s": 1.8000000000000014,
+              "x": 0.7364370886195891,
+              "y": -0.16696356334288573,
+              "upright": -0.03102694281952175,
+              "attempt": 1,
+              "qpos": [
+                0.7364370886195891,
+                -0.16696356334288573,
+                0.308291434809028,
+                0.6880772810924115,
+                0.7206137468586611,
+                -0.0786037341786785,
+                0.032968713289489776,
+                -0.6068955677252464,
+                0.42421690887843666,
+                -2.414028539090247,
+                -0.21217245767063972,
+                1.043419928641098,
+                -1.0290592018445768,
+                -0.1776321725206897,
+                0.9039567025702492,
+                -1.4826515467627768,
+                -0.12729292300818998,
+                0.43782587853021365,
+                -2.315762510789352
+              ],
+              "qvel": [
+                0.4963032924084757,
+                -0.6840132133001894,
+                -0.9792216520849854,
+                9.982581646708859,
+                -0.6193445871337971,
+                0.6890285669265116,
+                5.42065879804368,
+                -2.927048605094943,
+                8.485050542666446,
+                -1.2761523034987727,
+                5.435983017102664,
+                -8.850859083296665,
+                3.67507912126683,
+                1.4218143478885534,
+                -8.215571111269126,
+                5.965771912762846,
+                -1.3957523571706545,
+                8.35280195530957
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 110,
+              "sim_time_s": 2.1999999999999793,
+              "x": 0.8252523192425109,
+              "y": -0.2221172192509536,
+              "upright": -0.9972497750698122
+            },
+            {
+              "event": "OUT_OF_CORRIDOR",
+              "step": 171,
+              "sim_time_s": 3.419999999999845,
+              "x": 0.7409071880842365,
+              "y": -0.8004977321270813,
+              "upright": 0.986550246127082
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7105,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "RECOVERY_FAILED",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 1,
+          "mode_switches": 2,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 6.419999999999515,
+          "final_xy": [
+            0.9222689607655197,
+            0.7423060687907689
+          ],
+          "min_upright": -0.9887059207755903,
+          "nonfoot_contact_updates": 83,
+          "peak_nonfoot_force_N": 1232.5651557672563,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 71,
+              "sim_time_s": 1.420000000000001,
+              "x": 0.6050592596945499,
+              "y": -0.04859268420491849,
+              "upright": 0.9867268593643308,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 78,
+              "sim_time_s": 1.5600000000000012,
+              "x": 0.6822228602393237,
+              "y": 0.005036652240867438,
+              "upright": 0.7160776413151042,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.7165966806327116,
+              "y": 0.033080886459168846,
+              "upright": -0.22994394932928064,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.7165966806327116,
+              "y": 0.033080886459168846,
+              "upright": -0.22994394932928064,
+              "nav_age": 81
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.7165966806327116,
+              "y": 0.033080886459168846,
+              "upright": -0.22994394932928064,
+              "attempt": 1,
+              "qpos": [
+                0.7165966806327116,
+                0.033080886459168846,
+                0.25833026856615593,
+                0.605466695687042,
+                -0.7829173162518545,
+                0.13616377865427012,
+                -0.04370333750871377,
+                -0.33445271384678427,
+                2.405436512894541,
+                -2.551897914353907,
+                -0.24662369193572453,
+                0.7316797616761285,
+                -1.038308536078995,
+                -0.12095114596984999,
+                0.8220426754129252,
+                -1.1624410608769467,
+                0.3269616304318772,
+                1.6010164038656851,
+                -2.006742971423647
+              ],
+              "qvel": [
+                0.4454618325491565,
+                0.2766067703474206,
+                -0.8135690380558553,
+                -16.999077632553046,
+                1.4166860583784135,
+                -1.10194014109765,
+                12.146997866246705,
+                -0.07268945772798285,
+                -1.5735871250731917,
+                -8.74855602856555,
+                -0.043441862343819304,
+                2.692296655220609,
+                -2.2762470853185635,
+                0.25690124773784534,
+                4.072038569092293,
+                -6.531099471700471,
+                8.075306677623592,
+                3.182671417007495
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 101,
+              "sim_time_s": 2.019999999999999,
+              "x": 0.7852225098826296,
+              "y": 0.21910837259845695,
+              "upright": -0.1167741032790265
+            },
+            {
+              "event": "RECOVERY_FAILED",
+              "step": 321,
+              "sim_time_s": 6.419999999999515,
+              "x": 0.9222689607655197,
+              "y": 0.7423060687907689,
+              "upright": 0.9923992916322019
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": false,
+              "updates": 220,
+              "up": 0.9923992916322019,
+              "height": 0.28251817759863446,
+              "speed": 0.0010176121650885453,
+              "omega": 0.001912377682094445,
+              "loaded_feet": 4,
+              "shift": 0.7384452898274316
+            }
+          ]
+        },
+        {
+          "seed": 7106,
+          "terrain": "fixed",
+          "recovery_enabled": true,
+          "status": "OUT_OF_CORRIDOR",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 1,
+          "mode_switches": 2,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 3.3799999999998493,
+          "final_xy": [
+            0.7532673165876788,
+            -0.8066346783548934
+          ],
+          "min_upright": -0.9990510666477737,
+          "nonfoot_contact_updates": 67,
+          "peak_nonfoot_force_N": 1549.6860953854414,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 79,
+              "sim_time_s": 1.5800000000000012,
+              "x": 0.6036292073456938,
+              "y": -0.03561925908765351,
+              "upright": 0.9938169169462803,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 87,
+              "sim_time_s": 1.7400000000000013,
+              "x": 0.6888469433123046,
+              "y": -0.09692452473532089,
+              "upright": 0.6733869074106019,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7078252965049503,
+              "y": -0.1289889833974468,
+              "upright": 0.38701560481677455,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7256428467044627,
+              "y": -0.16092805998150414,
+              "upright": 0.008294374581674898,
+              "nav_age": 91
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.7256428467044627,
+              "y": -0.16092805998150414,
+              "upright": 0.008294374581674898,
+              "attempt": 1,
+              "qpos": [
+                0.7256428467044627,
+                -0.16092805998150414,
+                0.310692680980134,
+                0.7031847831988258,
+                0.7060607958736316,
+                -0.0823345219073905,
+                0.01517694666910649,
+                -0.6125885520563944,
+                0.40734798569510233,
+                -2.4372854960889745,
+                -0.22962553841728173,
+                1.04577994416851,
+                -1.044054384983091,
+                -0.17175588718661647,
+                0.9318961021761843,
+                -1.498344556460977,
+                -0.12760308604087403,
+                0.42697043980030297,
+                -2.3245120990880372
+              ],
+              "qvel": [
+                0.4726238537965701,
+                -0.7218409386763498,
+                -0.9222337421215229,
+                9.454504539914765,
+                -0.6030039701982248,
+                0.49763051162075667,
+                5.331539074447363,
+                -3.1503014073158386,
+                8.4193259719369,
+                -0.9920701055276238,
+                5.400129111587704,
+                -8.84305769723563,
+                3.6605948550809067,
+                1.7238460075409023,
+                -8.214863289319881,
+                5.1411243253282475,
+                -1.3327212968558422,
+                8.306101877572313
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 111,
+              "sim_time_s": 2.219999999999977,
+              "x": 0.8069679414574793,
+              "y": -0.23292712658006162,
+              "upright": -0.9978342490015673
+            },
+            {
+              "event": "OUT_OF_CORRIDOR",
+              "step": 169,
+              "sim_time_s": 3.3799999999998493,
+              "x": 0.7532673165876788,
+              "y": -0.8066346783548934,
+              "upright": 0.9827372639559816
+            }
+          ],
+          "recovery_receipts": []
+        },
+        {
+          "seed": 7111,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "RECOVERY_FAILED",
+          "success": false,
+          "waypoints_reached": 1,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 0,
+          "attempts": 1,
+          "mode_switches": 2,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 6.579999999999497,
+          "final_xy": [
+            0.9179133447229016,
+            0.19606976479947244
+          ],
+          "min_upright": -0.9791161734740363,
+          "nonfoot_contact_updates": 95,
+          "peak_nonfoot_force_N": 1381.073751838279,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 79,
+              "sim_time_s": 1.5800000000000012,
+              "x": 0.6008325500909529,
+              "y": -0.04154115229803643,
+              "upright": 0.9946683238928143,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.6823681215868095,
+              "y": -0.010084575863461832,
+              "upright": 0.7542773554360386,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7379802605590658,
+              "y": 0.0035487335298829037,
+              "upright": -0.7158786687541684,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7379802605590658,
+              "y": 0.0035487335298829037,
+              "upright": -0.7158786687541684,
+              "nav_age": 89
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 89,
+              "sim_time_s": 1.7800000000000014,
+              "x": 0.7379802605590658,
+              "y": 0.0035487335298829037,
+              "upright": -0.7158786687541684,
+              "attempt": 1,
+              "qpos": [
+                0.7379802605590658,
+                0.0035487335298829037,
+                0.24586935171767035,
+                0.34489712623011665,
+                -0.9050968714768214,
+                0.2404716326869023,
+                -0.06339573671764924,
+                -0.3859708313505651,
+                0.32638533835945477,
+                -1.533099468744858,
+                0.062216362537997665,
+                1.5709846017497224,
+                -1.7883284697694253,
+                0.29435580382022075,
+                1.2629862125963287,
+                -1.8646115906079195,
+                0.3149574783098803,
+                0.9407376992620116,
+                -1.637372911266513
+              ],
+              "qvel": [
+                0.5064544831069131,
+                -0.353842017162909,
+                -1.346647536426804,
+                -27.9313795672441,
+                4.04814566544721,
+                0.007611234671102446,
+                -0.6713427144852482,
+                -3.487482908501026,
+                8.837349260292907,
+                1.353935956513067,
+                6.9760621882320715,
+                -7.473318910577105,
+                1.617917317565715,
+                6.439107234911984,
+                -7.72982527988902,
+                -7.332139540339086,
+                -2.142029309330276,
+                9.758863132822615
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 109,
+              "sim_time_s": 2.1799999999999815,
+              "x": 0.906192522787517,
+              "y": 0.18848642196559431,
+              "upright": 0.8149967931594125
+            },
+            {
+              "event": "RECOVERY_FAILED",
+              "step": 329,
+              "sim_time_s": 6.579999999999497,
+              "x": 0.9179133447229016,
+              "y": 0.19606976479947244,
+              "upright": 0.9735423337405007
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": false,
+              "updates": 220,
+              "up": 0.9735423337405007,
+              "height": 0.12161349739712632,
+              "speed": 0.03855796290155422,
+              "omega": 0.030972184042629046,
+              "loaded_feet": 1,
+              "shift": 0.26351520308668397
+            }
+          ]
+        },
+        {
+          "seed": 7112,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "RECOVERY_FAILED",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 2,
+          "recovered_falls": 1,
+          "attempts": 2,
+          "mode_switches": 5,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 14.440000000001492,
+          "final_xy": [
+            1.5588314433948263,
+            0.20599109896720078
+          ],
+          "min_upright": -0.9990634076744703,
+          "nonfoot_contact_updates": 258,
+          "peak_nonfoot_force_N": 1760.2969122327167,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6064052196187517,
+              "y": -0.017771278110417583,
+              "upright": 0.9926218861103346,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.688319347709018,
+              "y": -0.13661348990668046,
+              "upright": -0.022192834844294948,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.688319347709018,
+              "y": -0.13661348990668046,
+              "upright": -0.022192834844294948,
+              "nav_age": 92
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.688319347709018,
+              "y": -0.13661348990668046,
+              "upright": -0.022192834844294948,
+              "attempt": 1,
+              "qpos": [
+                0.688319347709018,
+                -0.13661348990668046,
+                0.31638231438338993,
+                0.6857063394753202,
+                0.7239623887887965,
+                -0.07495646024197396,
+                -0.008173413642303045,
+                -0.7262909474319542,
+                0.5861586572755085,
+                -2.4651424798793236,
+                -0.03729259293812049,
+                1.0316292829734068,
+                -1.0276527467787844,
+                -0.17636657951896717,
+                0.8671118687006187,
+                -1.3873890955281438,
+                -0.077884723193073,
+                0.8308388468077973,
+                -2.4018308500703074
+              ],
+              "qvel": [
+                0.28706702006763846,
+                -0.7841843896098263,
+                -0.9288842789852065,
+                18.6207120965366,
+                -1.283874540552462,
+                0.011584788840646901,
+                3.0926544456862595,
+                -5.361155982298618,
+                6.63015978267486,
+                0.5336550446328299,
+                2.1476205681923877,
+                -2.1973688441633428,
+                0.8498039672175507,
+                1.1942877792533948,
+                -7.561430620034346,
+                -0.20713888030096267,
+                -3.7249326289978186,
+                7.784272979320258
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 112,
+              "sim_time_s": 2.239999999999975,
+              "x": 0.6553542085472633,
+              "y": -0.2923249617874766,
+              "upright": 0.2061994295757849
+            },
+            {
+              "event": "RECOVERED",
+              "step": 204,
+              "sim_time_s": 4.079999999999773,
+              "x": 0.35927905058852083,
+              "y": -0.5298591774071882,
+              "upright": 0.9991810194223963,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9991810194223963,
+              "height": 0.2660487307445119,
+              "speed": 0.0008837129871913009,
+              "omega": 0.0036650197817105256,
+              "loaded_feet": 4,
+              "shift": 0.512747196839624
+            },
+            {
+              "event": "HANDOFF",
+              "step": 204,
+              "sim_time_s": 4.079999999999773,
+              "x": 0.35927905058852083,
+              "y": -0.5298591774071882,
+              "upright": 0.9991810194223963,
+              "qpos": [
+                0.35927905058852083,
+                -0.5298591774071882,
+                0.2660487307445119,
+                -0.9669454443293363,
+                0.004219309254175553,
+                -0.019792492030898796,
+                0.2541789967313712,
+                0.23955672317542828,
+                0.6942630048323309,
+                -1.7202367631457829,
+                -0.3291206331508025,
+                0.9341755364374179,
+                -1.5329074374532858,
+                0.08256496220054765,
+                1.2583048711139786,
+                -1.4338192638418967,
+                -0.13165592247323385,
+                0.979370349309965,
+                -1.6789135309548562
+              ],
+              "qvel": [
+                0.0006849920280399775,
+                -0.0005189553023096922,
+                0.00020596106296314105,
+                -0.0018188545741358,
+                0.000605677013226752,
+                0.0031236666586118736,
+                -0.0008819567261322068,
+                0.0019501271221065916,
+                -0.0027880270761898684,
+                0.0018076492608595839,
+                0.0015621809965544978,
+                0.0026301188333890052,
+                0.0057350498811167905,
+                -0.003946578144289027,
+                0.004081574103248774,
+                0.0048945507309068595,
+                0.005336214845395087,
+                0.0022238677792963337
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 267,
+              "sim_time_s": 5.339999999999634,
+              "x": 0.7307464866999195,
+              "y": -0.2936885063921905,
+              "upright": 0.9768207016480591,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 430,
+              "sim_time_s": 8.599999999999541,
+              "x": 1.5513053358705835,
+              "y": -0.24018432600784934,
+              "upright": 0.8849918280420812,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 482,
+              "sim_time_s": 9.639999999999889,
+              "x": 1.667342499377541,
+              "y": 0.33638350368443193,
+              "upright": 0.3779880131236299,
+              "nav_age": 278
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 482,
+              "sim_time_s": 9.639999999999889,
+              "x": 1.667342499377541,
+              "y": 0.33638350368443193,
+              "upright": 0.3779880131236299,
+              "attempt": 2,
+              "qpos": [
+                1.667342499377541,
+                0.33638350368443193,
+                0.23905233727178146,
+                -0.8254981064488469,
+                0.5548861054728983,
+                -0.08200130230273249,
+                0.06269029129891797,
+                -0.8049372791328407,
+                0.5530544452405068,
+                -1.0884530743535836,
+                0.43295954450326296,
+                1.0825601559829465,
+                -2.5842649549042367,
+                -0.6692932284865059,
+                1.6923296730342736,
+                -2.460155562983837,
+                -0.16509928256801248,
+                0.7337132843161772,
+                -1.505959004238587
+              ],
+              "qvel": [
+                0.10321742464468162,
+                0.4982869381019223,
+                0.015863222081867377,
+                -3.8982725554752156,
+                0.16864387088904242,
+                0.4828797435969717,
+                -1.6386804885063793,
+                -6.646844394418549,
+                2.3829651457517134,
+                7.14107710161855,
+                -1.7275989601172241,
+                -1.2874148553230311,
+                0.641581375076364,
+                2.86604720298241,
+                -2.794020509399822,
+                -7.522724303260584,
+                -4.266632758744268,
+                4.6730183811112
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 502,
+              "sim_time_s": 10.040000000000022,
+              "x": 1.6728435178983827,
+              "y": 0.3516296004572994,
+              "upright": 0.047187785525900756
+            },
+            {
+              "event": "RECOVERY_FAILED",
+              "step": 722,
+              "sim_time_s": 14.440000000001492,
+              "x": 1.5588314433948263,
+              "y": 0.20599109896720078,
+              "upright": 0.9955689552611676
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 92,
+              "up": 0.9991810194223963,
+              "height": 0.2660487307445119,
+              "speed": 0.0008837129871913009,
+              "omega": 0.0036650197817105256,
+              "loaded_feet": 4,
+              "shift": 0.512747196839624
+            },
+            {
+              "attempt": 2,
+              "success": false,
+              "updates": 220,
+              "up": 0.9955689552611676,
+              "height": 0.06330272353252955,
+              "speed": 0.06719755137754738,
+              "omega": 0.9316796920495077,
+              "loaded_feet": 0,
+              "shift": 0.16963734399720495
+            }
+          ]
+        },
+        {
+          "seed": 7113,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "RECOVERY_FAILED",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 2,
+          "recovered_falls": 1,
+          "attempts": 2,
+          "mode_switches": 5,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 14.380000000001472,
+          "final_xy": [
+            1.9262498447014764,
+            0.3687871783958114
+          ],
+          "min_upright": -0.9992625939961518,
+          "nonfoot_contact_updates": 367,
+          "peak_nonfoot_force_N": 1019.7067437717519,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 70,
+              "sim_time_s": 1.400000000000001,
+              "x": 0.6028272268295473,
+              "y": -0.044837698948616694,
+              "upright": 0.9880443759339165,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.7047042824926529,
+              "y": 0.031098851301129157,
+              "upright": -0.3345933536769592,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.7047042824926529,
+              "y": 0.031098851301129157,
+              "upright": -0.3345933536769592,
+              "nav_age": 80
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 80,
+              "sim_time_s": 1.6000000000000012,
+              "x": 0.7047042824926529,
+              "y": 0.031098851301129157,
+              "upright": -0.3345933536769592,
+              "attempt": 1,
+              "qpos": [
+                0.7047042824926529,
+                0.031098851301129157,
+                0.2373576826874655,
+                0.5651471379114746,
+                -0.821030424085679,
+                0.08048383246483634,
+                -0.006333083603683891,
+                -0.09331936103294323,
+                2.433985751569249,
+                -2.4616600424253012,
+                -0.24118224571656108,
+                0.6394317499283272,
+                -1.0640095387065913,
+                -0.29574241855976985,
+                0.7262046323445416,
+                -1.136050448268164,
+                0.15257753350735975,
+                1.7316069294228984,
+                -1.8880447735645405
+              ],
+              "qvel": [
+                0.2173866555793177,
+                0.3356716448461183,
+                -0.37948995543708325,
+                -14.242893752456125,
+                -0.3686809984032372,
+                -1.2625755367361502,
+                14.735538066292472,
+                -2.9013907671471824,
+                -2.7889372260937835,
+                -9.107718937940101,
+                -0.680882023171426,
+                3.0003230196961175,
+                -3.259613545640676,
+                -0.9783905070007137,
+                3.904987107601254,
+                -7.16054304530072,
+                9.077071240207967,
+                2.167973395372539
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 100,
+              "sim_time_s": 2.0000000000000013,
+              "x": 0.7211197926172362,
+              "y": 0.2233434138628992,
+              "upright": -0.4267352325761932
+            },
+            {
+              "event": "RECOVERED",
+              "step": 218,
+              "sim_time_s": 4.359999999999742,
+              "x": 0.6768981837350029,
+              "y": -0.4311858261729019,
+              "upright": 0.996355049725587,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.996355049725587,
+              "height": 0.2741816470793772,
+              "speed": 0.0010852606022691454,
+              "omega": 0.0023359168671376646,
+              "loaded_feet": 4,
+              "shift": 0.4631201811143508
+            },
+            {
+              "event": "HANDOFF",
+              "step": 218,
+              "sim_time_s": 4.359999999999742,
+              "x": 0.6768981837350029,
+              "y": -0.4311858261729019,
+              "upright": 0.996355049725587,
+              "qpos": [
+                0.6768981837350029,
+                -0.4311858261729019,
+                0.2741816470793772,
+                0.9666395963170616,
+                -0.04262391467731477,
+                -0.0023756325719677413,
+                0.2525578133803245,
+                0.24102986347986766,
+                0.7303548292036895,
+                -1.7273373849986933,
+                -0.38631578861461957,
+                0.9740229657034185,
+                -1.656903285769239,
+                0.023727787127940235,
+                1.3151106994373534,
+                -1.5310954973848403,
+                -0.03312401524870485,
+                1.0667596853312005,
+                -1.6349986305683284
+              ],
+              "qvel": [
+                0.0008415751831748526,
+                -0.0006787303450385645,
+                9.416424281877216e-05,
+                0.0004893730661302893,
+                0.0004433638282383561,
+                0.002240636098998298,
+                -1.4515235975346789e-05,
+                0.0008345001592698454,
+                7.970168085383391e-05,
+                0.0016545266587697108,
+                0.0031076487986745212,
+                -0.003039380122705054,
+                0.007135429732306533,
+                -0.004310920179103822,
+                0.005412293330446974,
+                0.005284494000306536,
+                0.0031549408363540036,
+                -0.0016240417164131067
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 261,
+              "sim_time_s": 5.219999999999647,
+              "x": 0.813383969987661,
+              "y": -0.29129312802179586,
+              "upright": 0.997259364776569,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 376,
+              "sim_time_s": 7.519999999999394,
+              "x": 1.5504110326459217,
+              "y": -0.10373927391317779,
+              "upright": 0.9852920683452441,
+              "index": 2
+            },
+            {
+              "event": "FALL",
+              "step": 479,
+              "sim_time_s": 9.579999999999869,
+              "x": 1.8432815513871907,
+              "y": 0.3175926602094595,
+              "upright": 0.4531752598203469,
+              "nav_age": 261
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 479,
+              "sim_time_s": 9.579999999999869,
+              "x": 1.8432815513871907,
+              "y": 0.3175926602094595,
+              "upright": 0.4531752598203469,
+              "attempt": 2,
+              "qpos": [
+                1.8432815513871907,
+                0.3175926602094595,
+                0.2999795204419038,
+                0.8147279318223465,
+                -0.48670694298978817,
+                0.19678707653395056,
+                -0.24619016077666184,
+                -0.3922009397717887,
+                1.2039798990775303,
+                -1.7824279982992774,
+                1.0513848997705406,
+                1.5889738492710048,
+                -2.0995790812932578,
+                -0.3304498354098016,
+                0.47140478372413736,
+                -1.106631642231378,
+                0.9224889978255096,
+                1.8679614250736067,
+                -2.256908432925457
+              ],
+              "qvel": [
+                -0.12095399471944984,
+                0.7273924276279582,
+                -0.43277488514993323,
+                -2.5455484427749164,
+                -0.7786574472782369,
+                -3.0302456299020446,
+                -0.006335971546049833,
+                0.010789919884380272,
+                0.010335544923126189,
+                -0.007868469117151423,
+                0.009194210273483269,
+                -0.0039038091060786756,
+                -0.4232988695402096,
+                -0.7680934528389636,
+                1.5916772281795202,
+                1.3499075065719994,
+                2.4978799493659785,
+                -0.7890684032662872
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 499,
+              "sim_time_s": 9.980000000000002,
+              "x": 1.953089627531657,
+              "y": 0.509603772533761,
+              "upright": -0.9895507162419678
+            },
+            {
+              "event": "RECOVERY_FAILED",
+              "step": 719,
+              "sim_time_s": 14.380000000001472,
+              "x": 1.9262498447014764,
+              "y": 0.3687871783958114,
+              "upright": -0.7541432313673025
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 118,
+              "up": 0.996355049725587,
+              "height": 0.2741816470793772,
+              "speed": 0.0010852606022691454,
+              "omega": 0.0023359168671376646,
+              "loaded_feet": 4,
+              "shift": 0.4631201811143508
+            },
+            {
+              "attempt": 2,
+              "success": false,
+              "updates": 220,
+              "up": -0.7541432313673025,
+              "height": 0.09774315045023818,
+              "speed": 0.16358358011272903,
+              "omega": 0.7713512122608793,
+              "loaded_feet": 0,
+              "shift": 0.09749162214169
+            }
+          ]
+        },
+        {
+          "seed": 7114,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 1,
+          "attempts": 1,
+          "mode_switches": 3,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 18.120000000000836,
+          "final_xy": [
+            2.2224197063420927,
+            -0.04327878661270643
+          ],
+          "min_upright": -0.9967134225357067,
+          "nonfoot_contact_updates": 439,
+          "peak_nonfoot_force_N": 996.3616026793843,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 81,
+              "sim_time_s": 1.6200000000000012,
+              "x": 0.6078840465127703,
+              "y": -0.0168455968437408,
+              "upright": 0.992627510863535,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "PUSH_END",
+              "step": 91,
+              "sim_time_s": 1.8200000000000014,
+              "x": 0.6842781306593405,
+              "y": -0.13366532947431908,
+              "upright": 0.10831367051056451,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.6887146282145381,
+              "y": -0.14880192857209712,
+              "upright": -0.17618975762599437,
+              "nav_age": 92
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.6887146282145381,
+              "y": -0.14880192857209712,
+              "upright": -0.17618975762599437,
+              "attempt": 1,
+              "qpos": [
+                0.6887146282145381,
+                -0.14880192857209712,
+                0.3040754141870968,
+                0.6308096693771428,
+                0.7705472236146778,
+                -0.08945562012482197,
+                -0.018270994173704345,
+                -0.5562807879908528,
+                0.4613685148522171,
+                -2.386373775220788,
+                -0.09443895117191473,
+                1.0780163836138377,
+                -1.084501793713711,
+                -0.13482924908651664,
+                0.901971391416568,
+                -1.5222678448012228,
+                0.016194760438239433,
+                0.7865215621670704,
+                -2.299760347174418
+              ],
+              "qvel": [
+                0.2383210101106938,
+                -0.6840062097260173,
+                -1.0664003363502774,
+                13.861511596925698,
+                -1.0894862622797188,
+                -0.13935814286000317,
+                7.604002379197988,
+                -4.642486928345308,
+                8.678399683157721,
+                1.2140193435331077,
+                5.537053184837618,
+                -8.609849895023068,
+                3.098152012103807,
+                1.5583446666939185,
+                -7.922247964609333,
+                6.079594085390963,
+                -3.8433111794389503,
+                8.585955032788936
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 112,
+              "sim_time_s": 2.239999999999975,
+              "x": 0.7298997840832436,
+              "y": -0.1642701856516286,
+              "upright": -0.9759328909554705
+            },
+            {
+              "event": "RECOVERED",
+              "step": 236,
+              "sim_time_s": 4.719999999999702,
+              "x": 0.4914785361484746,
+              "y": -0.6182753861934619,
+              "upright": 0.9963617874662952,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9963617874662952,
+              "height": 0.29514913742670035,
+              "speed": 0.0009411813080895024,
+              "omega": 0.0032212066997156985,
+              "loaded_feet": 4,
+              "shift": 0.5092223516544144
+            },
+            {
+              "event": "HANDOFF",
+              "step": 236,
+              "sim_time_s": 4.719999999999702,
+              "x": 0.4914785361484746,
+              "y": -0.6182753861934619,
+              "upright": 0.9963617874662952,
+              "qpos": [
+                0.4914785361484746,
+                -0.6182753861934619,
+                0.29514913742670035,
+                -0.9869054063207077,
+                -0.026965192784688848,
+                0.033043003850294836,
+                0.15555949745866343,
+                0.22539783190325774,
+                0.6972435327509053,
+                -1.6845448394300169,
+                -0.29395863109252157,
+                0.8645874426560888,
+                -1.4112851427049242,
+                0.0942400299816074,
+                1.2013531594968234,
+                -1.3823419271289092,
+                -0.19332224222487565,
+                0.8720428243870953,
+                -1.6708488352129232
+              ],
+              "qvel": [
+                5.574526259617711e-05,
+                -0.0004292811812729148,
+                0.000835722673977487,
+                -0.002033979984877307,
+                0.0002704528420046365,
+                0.002483133762740829,
+                0.00037528881078976924,
+                -0.003007535551226361,
+                0.003187638643553851,
+                0.004831128587693799,
+                -0.001163785886265678,
+                0.0038241716652960105,
+                0.00431478257205636,
+                -0.005947798154816665,
+                0.004254723230112833,
+                0.00504727650681806,
+                0.002646753764158989,
+                0.003601856715700453
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 309,
+              "sim_time_s": 6.179999999999541,
+              "x": 0.9285590532892811,
+              "y": -0.2987349197042719,
+              "upright": 0.9932177932817895,
+              "index": 1
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 376,
+              "sim_time_s": 7.519999999999394,
+              "x": 1.5396899654679073,
+              "y": 0.08221039947690204,
+              "upright": 0.9998081393243506,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 124,
+              "up": 0.9963617874662952,
+              "height": 0.29514913742670035,
+              "speed": 0.0009411813080895024,
+              "omega": 0.0032212066997156985,
+              "loaded_feet": 4,
+              "shift": 0.5092223516544144
+            }
+          ]
+        },
+        {
+          "seed": 7115,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 1,
+          "attempts": 1,
+          "mode_switches": 3,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            -20.0,
+            0.0,
+            -35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 11.08000000000037,
+          "final_xy": [
+            1.615283225451035,
+            0.06425566844667441
+          ],
+          "min_upright": -0.9675000843246856,
+          "nonfoot_contact_updates": 277,
+          "peak_nonfoot_force_N": 953.861521356919,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 75,
+              "sim_time_s": 1.500000000000001,
+              "x": 0.6048792794783097,
+              "y": -0.05034653279688346,
+              "upright": 0.9937693825678905,
+              "wrench_world": [
+                0.0,
+                -20.0,
+                0.0,
+                -35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.690441886928869,
+              "y": -0.0010885134815142924,
+              "upright": 0.5644419985331667,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7269589471353007,
+              "y": 0.010909086743320428,
+              "upright": -0.6719907641098504,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7269589471353007,
+              "y": 0.010909086743320428,
+              "upright": -0.6719907641098504,
+              "nav_age": 85
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 85,
+              "sim_time_s": 1.7000000000000013,
+              "x": 0.7269589471353007,
+              "y": 0.010909086743320428,
+              "upright": -0.6719907641098504,
+              "attempt": 1,
+              "qpos": [
+                0.7269589471353007,
+                0.010909086743320428,
+                0.24873493318864867,
+                0.37486522432864167,
+                -0.9044324082544006,
+                0.19609062219315262,
+                -0.05501409252258729,
+                -0.32857560634313454,
+                0.5395981819600432,
+                -1.710932954855283,
+                -0.11531188964854971,
+                1.4136012804393252,
+                -1.7621428252097038,
+                0.18384642544335444,
+                1.2234931533411693,
+                -1.869254191354385,
+                0.3618829995590655,
+                1.0101058737046937,
+                -1.6608025210229636
+              ],
+              "qvel": [
+                0.46852376042305255,
+                -0.2359587206804967,
+                -1.2788278443691004,
+                -28.190546746012462,
+                3.4828771995997134,
+                -0.6054033649622604,
+                -1.0293711759201596,
+                -7.608081568520968,
+                9.82031920784908,
+                -0.12442284173205853,
+                6.099735803622278,
+                -7.135958283667567,
+                2.26350905007157,
+                7.403405852155745,
+                -7.730085436725696,
+                -7.420656228157371,
+                -2.9483496571580696,
+                8.58262844341002
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 105,
+              "sim_time_s": 2.0999999999999903,
+              "x": 0.8770562782696846,
+              "y": 0.2834229411320196,
+              "upright": 0.8951331175498521
+            },
+            {
+              "event": "RECOVERED",
+              "step": 190,
+              "sim_time_s": 3.799999999999803,
+              "x": 0.9316995944305555,
+              "y": 0.4106152263481718,
+              "upright": 0.9960529640589465,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9960529640589465,
+              "height": 0.2531398573923281,
+              "speed": 0.003750987006230502,
+              "omega": 0.005621946879056601,
+              "loaded_feet": 4,
+              "shift": 0.44909211827050904
+            },
+            {
+              "event": "HANDOFF",
+              "step": 190,
+              "sim_time_s": 3.799999999999803,
+              "x": 0.9316995944305555,
+              "y": 0.4106152263481718,
+              "upright": 0.9960529640589465,
+              "qpos": [
+                0.9316995944305555,
+                0.4106152263481718,
+                0.2995496460193821,
+                -0.9699194566469393,
+                0.037393325820545435,
+                0.02398138999714907,
+                0.2393384209348571,
+                0.06224546478812474,
+                0.6854171097528194,
+                -1.5668730285422583,
+                -0.17006276317989777,
+                0.9404423898140876,
+                -1.6539969270559596,
+                0.2044249168974389,
+                1.0812492912636689,
+                -1.587803320894917,
+                -0.14129728180756712,
+                1.0418051503678694,
+                -1.5083564136797334
+              ],
+              "qvel": [
+                0.0037502378352058633,
+                -6.959751770126977e-05,
+                2.7854727252792338e-05,
+                -0.0009618066071601899,
+                0.0032412860611004193,
+                0.004491690041785318,
+                -0.007054090130761241,
+                0.013424256087859385,
+                -0.012857977262112909,
+                -0.008939065835874834,
+                0.004110928365121539,
+                0.007870408845282898,
+                -0.0008064154499502443,
+                0.00157079400073226,
+                0.006222418542450413,
+                0.008270907817234895,
+                0.008223584635923447,
+                0.004108019303183787
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 287,
+              "sim_time_s": 5.73999999999959,
+              "x": 1.5286218853705829,
+              "y": 0.0848510444047183,
+              "upright": 0.9778977427392241,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 85,
+              "up": 0.9960529640589465,
+              "height": 0.2531398573923281,
+              "speed": 0.003750987006230502,
+              "omega": 0.005621946879056601,
+              "loaded_feet": 4,
+              "shift": 0.44909211827050904
+            }
+          ]
+        },
+        {
+          "seed": 7116,
+          "terrain": "irregular",
+          "recovery_enabled": true,
+          "status": "STALL",
+          "success": false,
+          "waypoints_reached": 2,
+          "total_waypoints": 4,
+          "falls": 1,
+          "recovered_falls": 1,
+          "attempts": 1,
+          "mode_switches": 3,
+          "push_updates": 10,
+          "push_wrench": [
+            0.0,
+            20.0,
+            0.0,
+            35.0,
+            0.0,
+            0.0
+          ],
+          "push_duration_s": 0.2,
+          "elapsed_s": 13.280000000001104,
+          "final_xy": [
+            2.1156719582092083,
+            0.12825497315399675
+          ],
+          "min_upright": -0.9929781193057348,
+          "nonfoot_contact_updates": 316,
+          "peak_nonfoot_force_N": 1206.9645054007433,
+          "events": [
+            {
+              "event": "PUSH_START",
+              "step": 82,
+              "sim_time_s": 1.6400000000000012,
+              "x": 0.6050532821449863,
+              "y": -0.03745602998260205,
+              "upright": 0.996392867267111,
+              "wrench_world": [
+                0.0,
+                20.0,
+                0.0,
+                35.0,
+                0.0,
+                0.0
+              ],
+              "planned_updates": 10
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 88,
+              "sim_time_s": 1.7600000000000013,
+              "x": 0.6894469414444648,
+              "y": -0.06038592648355391,
+              "upright": 0.8201707383997933,
+              "index": 1
+            },
+            {
+              "event": "PUSH_END",
+              "step": 92,
+              "sim_time_s": 1.8400000000000014,
+              "x": 0.7528037096386813,
+              "y": -0.10741449355267846,
+              "upright": 0.30463753308425795,
+              "applied_updates": 10
+            },
+            {
+              "event": "FALL",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7685244585825041,
+              "y": -0.12042387248501643,
+              "upright": 0.06751894723780473,
+              "nav_age": 93
+            },
+            {
+              "event": "RECOVERY_START",
+              "step": 93,
+              "sim_time_s": 1.8600000000000014,
+              "x": 0.7685244585825041,
+              "y": -0.12042387248501643,
+              "upright": 0.06751894723780473,
+              "attempt": 1,
+              "qpos": [
+                0.7685244585825041,
+                -0.12042387248501643,
+                0.29134221083284295,
+                0.7203581904022394,
+                0.6895979033041456,
+                0.04408575910577565,
+                0.05996044632093175,
+                -0.6843080924091521,
+                0.42568853999320994,
+                -2.5216346839673958,
+                -0.271966309121051,
+                1.0935280788991455,
+                -0.8892980493127879,
+                -0.33330379596729565,
+                0.8160063134150685,
+                -1.2362067643919556,
+                -0.3586990528658432,
+                0.14007844941816586,
+                -2.4049933832736214
+              ],
+              "qvel": [
+                0.7872328190258452,
+                -0.609152916838911,
+                -0.989953795956846,
+                11.292476232402377,
+                1.322583275814753,
+                0.9868019626839727,
+                4.179235583985295,
+                -0.8373522238919294,
+                3.5013531624717116,
+                1.4408690697896411,
+                -2.9754389811825095,
+                -3.332370798727932,
+                5.592906993561231,
+                -2.3833908016428444,
+                -1.5680289526636282,
+                -2.1710384874586577,
+                0.6111198199600002,
+                8.008554066756012
+              ]
+            },
+            {
+              "event": "STUDENT_START",
+              "step": 113,
+              "sim_time_s": 2.2599999999999727,
+              "x": 0.8802402560743952,
+              "y": -0.2638800767809613,
+              "upright": -0.2680286805005624
+            },
+            {
+              "event": "RECOVERED",
+              "step": 223,
+              "sim_time_s": 4.459999999999731,
+              "x": 0.8138155537419023,
+              "y": -0.5921843676907189,
+              "upright": 0.9959136408905996,
+              "attempt": 1,
+              "stable_steps": 50,
+              "up": 0.9959136408905996,
+              "height": 0.3096720316628835,
+              "speed": 0.001330697123282992,
+              "omega": 0.0032080377937014166,
+              "loaded_feet": 4,
+              "shift": 0.47392958141212005
+            },
+            {
+              "event": "HANDOFF",
+              "step": 223,
+              "sim_time_s": 4.459999999999731,
+              "x": 0.8138155537419023,
+              "y": -0.5921843676907189,
+              "upright": 0.9959136408905996,
+              "qpos": [
+                0.8138155537419023,
+                -0.5921843676907189,
+                0.3096720316628835,
+                -0.990865360072437,
+                0.006608747047494138,
+                0.04471641049965096,
+                -0.12705355289408507,
+                0.22541896388995183,
+                0.6672939836582623,
+                -1.6702668245606165,
+                -0.3349079723495691,
+                0.9657243826007663,
+                -1.5120818076810314,
+                0.0896465413677043,
+                1.265202600253685,
+                -1.4082565972922982,
+                -0.11474702259330599,
+                0.9610272209733086,
+                -1.5803983884319304
+              ],
+              "qvel": [
+                0.00017233120016673647,
+                -0.0007874031245728384,
+                0.0010587979555966539,
+                -1.3756788272240095e-05,
+                -0.0006098085366178095,
+                0.003149515960470931,
+                -0.0016901105312015652,
+                -0.002981018303243036,
+                0.0059249787289516855,
+                0.003164252758371657,
+                -0.001643081999546462,
+                0.0045296233132565535,
+                0.006602408577146303,
+                -0.007947756331432437,
+                0.0078070637145258035,
+                0.006019015759306774,
+                0.0035823984897161328,
+                0.002242457976623807
+              ],
+              "continuity": true
+            },
+            {
+              "event": "WAYPOINT",
+              "step": 324,
+              "sim_time_s": 6.479999999999508,
+              "x": 1.5473822220832132,
+              "y": -0.126331953271857,
+              "upright": 0.982961312268793,
+              "index": 2
+            }
+          ],
+          "recovery_receipts": [
+            {
+              "attempt": 1,
+              "success": true,
+              "updates": 110,
+              "up": 0.9959136408905996,
+              "height": 0.3096720316628835,
+              "speed": 0.001330697123282992,
+              "omega": 0.0032080377937014166,
+              "loaded_feet": 4,
+              "shift": 0.47392958141212005
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
