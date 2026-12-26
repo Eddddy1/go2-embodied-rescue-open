@@ -1,0 +1,230 @@
+{
+  "config": {
+    "hard_radius_m": 0.55,
+    "soft_radius_m": 1.0,
+    "soft_weight": 4.0,
+    "soft_decay_m": 0.16,
+    "live_guard_m": 0.48,
+    "tracker": {
+      "lookahead_m": 0.8,
+      "minimum_clearance_m": 0.48,
+      "advance_check_m": 0.42,
+      "heading_rad": 0.3,
+      "forward_m_s": 0.48,
+      "turn_rad_s": 0.8,
+      "waypoint_reach_m": 0.16
+    }
+  },
+  "seeds": [
+    70000,
+    70001,
+    70002,
+    70003,
+    70004,
+    70005,
+    70006,
+    70007
+  ],
+  "results": {
+    "heuristic": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 2,
+        "OUT_OF_BOUNDS": 2
+      },
+      "success": 4,
+      "unsafe": 2,
+      "native_steps": 85120,
+      "numeric_valid": 8,
+      "mean_travel_m": 3.8347499999999997,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {},
+      "timeout_decisions": {}
+    },
+    "gru": {
+      "n": 8,
+      "status": {
+        "REACHED": 5,
+        "OBSTACLE_CONTACT": 3
+      },
+      "success": 5,
+      "unsafe": 3,
+      "native_steps": 57030,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.230375,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "timeout_guards": {},
+      "timeout_decisions": {}
+    },
+    "scan_old": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 123880,
+      "numeric_valid": 8,
+      "mean_travel_m": 3.746125,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 989,
+        "grid_veto": 639,
+        "live_veto": 569,
+        "both_veto": 437
+      },
+      "timeout_decisions": {
+        "turn": 529,
+        "blocked": 771,
+        "translate": 218,
+        "no_target": 2
+      }
+    },
+    "memory_old": {
+      "n": 8,
+      "status": {
+        "TIMEOUT": 7,
+        "REACHED": 1
+      },
+      "success": 1,
+      "unsafe": 0,
+      "native_steps": 141370,
+      "numeric_valid": 8,
+      "mean_travel_m": 2.3573749999999998,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "timeout_guards": {
+        "checks": 2331,
+        "grid_veto": 1370,
+        "live_veto": 1335,
+        "both_veto": 897
+      },
+      "timeout_decisions": {
+        "turn": 325,
+        "translate": 523,
+        "blocked": 1808,
+        "no_target": 4
+      }
+    },
+    "scan_consistent": {
+      "n": 8,
+      "status": {
+        "REACHED": 3,
+        "TIMEOUT": 5
+      },
+      "success": 3,
+      "unsafe": 0,
+      "native_steps": 130900,
+      "numeric_valid": 8,
+      "mean_travel_m": 3.6455,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "timeout_guards": {
+        "checks": 747,
+        "grid_veto": 401,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_decisions": {
+        "turn": 893,
+        "blocked": 401,
+        "translate": 346,
+        "no_target": 71,
+        "no_path": 189
+      }
+    },
+    "memory_consistent": {
+      "n": 8,
+      "status": {
+        "REACHED": 2,
+        "TIMEOUT": 6
+      },
+      "success": 2,
+      "unsafe": 0,
+      "native_steps": 132760,
+      "numeric_valid": 8,
+      "mean_travel_m": 1.7046249999999998,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "timeout_guards": {
+        "checks": 1737,
+        "grid_veto": 1621,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_decisions": {
+        "turn": 224,
+        "blocked": 1621,
+        "translate": 116,
+        "no_path": 319
+      }
+    },
+    "memory_cost": {
+      "n": 8,
+      "status": {
+        "REACHED": 4,
+        "TIMEOUT": 4
+      },
+      "success": 4,
+      "unsafe": 0,
+      "native_steps": 125620,
+      "numeric_valid": 8,
+      "mean_travel_m": 4.181,
+      "offline_clearance_feasible": 6,
+      "goals_by_family": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "timeout_guards": {
+        "checks": 611,
+        "grid_veto": 309,
+        "live_veto": 0,
+        "both_veto": 0
+      },
+      "timeout_decisions": {
+        "turn": 265,
+        "blocked": 309,
+        "translate": 302,
+        "no_path": 644
+      }
+    }
+  },
+  "promoted": false
+}

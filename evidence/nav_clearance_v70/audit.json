@@ -1,0 +1,995 @@
+{
+  "development": {
+    "geometry": [
+      {
+        "seed": 70000,
+        "family": 0,
+        "radii": {
+          "0.43": 4.362741699796953,
+          "0.48": 4.445584412271572,
+          "0.5": 4.445584412271572,
+          "0.55": 4.528427124746191,
+          "0.6": 4.528427124746191
+        }
+      },
+      {
+        "seed": 70001,
+        "family": 1,
+        "radii": {
+          "0.43": 6.769848480983501,
+          "0.48": 7.052691193458119,
+          "0.5": 7.052691193458119,
+          "0.55": 7.1698484809835,
+          "0.6": 7.3355339059327385
+        }
+      },
+      {
+        "seed": 70002,
+        "family": 2,
+        "radii": {
+          "0.43": 5.628427124746191,
+          "0.48": 5.91126983722081,
+          "0.5": 6.028427124746191,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 70003,
+        "family": 3,
+        "radii": {
+          "0.43": 5.987005768508881,
+          "0.48": 6.104163056034262,
+          "0.5": 6.1870057685088815,
+          "0.55": 6.3041630560342625,
+          "0.6": 6.362741699796953
+        }
+      },
+      {
+        "seed": 70004,
+        "family": 0,
+        "radii": {
+          "0.43": 4.404163056034262,
+          "0.48": 4.404163056034262,
+          "0.5": 4.487005768508881,
+          "0.55": 4.487005768508881,
+          "0.6": 4.628427124746191
+        }
+      },
+      {
+        "seed": 70005,
+        "family": 1,
+        "radii": {
+          "0.43": 6.9526911934581195,
+          "0.48": 7.15269119345812,
+          "0.5": 7.235533905932739,
+          "0.55": 7.35269119345812,
+          "0.6": 7.576955262170048
+        }
+      },
+      {
+        "seed": 70006,
+        "family": 2,
+        "radii": {
+          "0.43": 5.769848480983501,
+          "0.48": 5.994112549695429,
+          "0.5": 6.11126983722081,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 70007,
+        "family": 3,
+        "radii": {
+          "0.43": 6.045584412271571,
+          "0.48": 6.162741699796952,
+          "0.5": 6.245584412271572,
+          "0.55": 6.362741699796953,
+          "0.6": 6.562741699796953
+        }
+      }
+    ],
+    "counts": {
+      "0.43": 8,
+      "0.48": 8,
+      "0.5": 8,
+      "0.55": 6,
+      "0.6": 6
+    },
+    "results": {
+      "heuristic": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 2,
+          "OUT_OF_BOUNDS": 2
+        },
+        "success": 4,
+        "unsafe": 2,
+        "native_steps": 85120,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.8347499999999997,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "gru": {
+        "n": 8,
+        "status": {
+          "REACHED": 5,
+          "OBSTACLE_CONTACT": 3
+        },
+        "success": 5,
+        "unsafe": 3,
+        "native_steps": 57030,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.230375,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          1,
+          2
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "scan_old": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "success": 4,
+        "unsafe": 0,
+        "native_steps": 123880,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.746125,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {
+          "checks": 989,
+          "grid_veto": 639,
+          "live_veto": 569,
+          "both_veto": 437
+        },
+        "timeout_decisions": {
+          "turn": 529,
+          "blocked": 771,
+          "translate": 218,
+          "no_target": 2
+        }
+      },
+      "memory_old": {
+        "n": 8,
+        "status": {
+          "TIMEOUT": 7,
+          "REACHED": 1
+        },
+        "success": 1,
+        "unsafe": 0,
+        "native_steps": 141370,
+        "numeric_valid": 8,
+        "mean_travel_m": 2.3573749999999998,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 2331,
+          "grid_veto": 1370,
+          "live_veto": 1335,
+          "both_veto": 897
+        },
+        "timeout_decisions": {
+          "turn": 325,
+          "translate": 523,
+          "blocked": 1808,
+          "no_target": 4
+        }
+      },
+      "scan_consistent": {
+        "n": 8,
+        "status": {
+          "REACHED": 3,
+          "TIMEOUT": 5
+        },
+        "success": 3,
+        "unsafe": 0,
+        "native_steps": 130900,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.6455,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          1
+        ],
+        "timeout_guards": {
+          "checks": 747,
+          "grid_veto": 401,
+          "live_veto": 0,
+          "both_veto": 0
+        },
+        "timeout_decisions": {
+          "turn": 893,
+          "blocked": 401,
+          "translate": 346,
+          "no_target": 71,
+          "no_path": 189
+        }
+      },
+      "memory_consistent": {
+        "n": 8,
+        "status": {
+          "REACHED": 2,
+          "TIMEOUT": 6
+        },
+        "success": 2,
+        "unsafe": 0,
+        "native_steps": 132760,
+        "numeric_valid": 8,
+        "mean_travel_m": 1.7046249999999998,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 1737,
+          "grid_veto": 1621,
+          "live_veto": 0,
+          "both_veto": 0
+        },
+        "timeout_decisions": {
+          "turn": 224,
+          "blocked": 1621,
+          "translate": 116,
+          "no_path": 319
+        }
+      },
+      "memory_cost": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "success": 4,
+        "unsafe": 0,
+        "native_steps": 125620,
+        "numeric_valid": 8,
+        "mean_travel_m": 4.181,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {
+          "checks": 611,
+          "grid_veto": 309,
+          "live_veto": 0,
+          "both_veto": 0
+        },
+        "timeout_decisions": {
+          "turn": 265,
+          "blocked": 309,
+          "translate": 302,
+          "no_path": 644
+        }
+      }
+    }
+  },
+  "validation": {
+    "geometry": [
+      {
+        "seed": 71000,
+        "family": 0,
+        "radii": {
+          "0.43": 4.462741699796952,
+          "0.48": 4.462741699796952,
+          "0.5": 4.462741699796952,
+          "0.55": 4.545584412271571,
+          "0.6": 4.545584412271571
+        }
+      },
+      {
+        "seed": 71001,
+        "family": 1,
+        "radii": {
+          "0.43": 6.828427124746191,
+          "0.48": 7.052691193458119,
+          "0.5": 7.11126983722081,
+          "0.55": 7.252691193458119,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 71002,
+        "family": 2,
+        "radii": {
+          "0.43": 5.587005768508881,
+          "0.48": 5.81126983722081,
+          "0.5": 5.92842712474619,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 71003,
+        "family": 3,
+        "radii": {
+          "0.43": 5.887005768508882,
+          "0.48": 6.004163056034262,
+          "0.5": 6.087005768508881,
+          "0.55": 6.204163056034262,
+          "0.6": 6.262741699796953
+        }
+      },
+      {
+        "seed": 71004,
+        "family": 0,
+        "radii": {
+          "0.43": 4.662741699796952,
+          "0.48": 4.745584412271572,
+          "0.5": 4.745584412271572,
+          "0.55": 4.828427124746191,
+          "0.6": 4.828427124746191
+        }
+      },
+      {
+        "seed": 71005,
+        "family": 1,
+        "radii": {
+          "0.43": 7.128427124746191,
+          "0.48": 7.41126983722081,
+          "0.5": 7.41126983722081,
+          "0.55": 7.528427124746191,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 71006,
+        "family": 2,
+        "radii": {
+          "0.43": 5.728427124746191,
+          "0.48": 5.9526911934581195,
+          "0.5": 6.0698484809835005,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 71007,
+        "family": 3,
+        "radii": {
+          "0.43": 5.887005768508882,
+          "0.48": 6.004163056034262,
+          "0.5": 6.087005768508881,
+          "0.55": 6.204163056034262,
+          "0.6": 6.321320343559643
+        }
+      }
+    ],
+    "counts": {
+      "0.43": 8,
+      "0.48": 8,
+      "0.5": 8,
+      "0.55": 6,
+      "0.6": 4
+    },
+    "results": {
+      "heuristic": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 2,
+          "OUT_OF_BOUNDS": 2
+        },
+        "success": 4,
+        "unsafe": 2,
+        "native_steps": 85010,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.8845,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "gru": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "OBSTACLE_CONTACT": 4
+        },
+        "success": 4,
+        "unsafe": 4,
+        "native_steps": 51240,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.749375,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "scan_old": {
+        "n": 8,
+        "status": {
+          "REACHED": 2,
+          "TIMEOUT": 6
+        },
+        "success": 2,
+        "unsafe": 0,
+        "native_steps": 132100,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.1241250000000003,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 1372,
+          "grid_veto": 520,
+          "live_veto": 685,
+          "both_veto": 289
+        },
+        "timeout_decisions": {
+          "turn": 729,
+          "blocked": 916,
+          "translate": 456,
+          "no_target": 90,
+          "no_path": 89
+        }
+      },
+      "memory_old": {
+        "n": 8,
+        "status": {
+          "REACHED": 2,
+          "TIMEOUT": 6
+        },
+        "success": 2,
+        "unsafe": 0,
+        "native_steps": 130920,
+        "numeric_valid": 8,
+        "mean_travel_m": 1.9885,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 2048,
+          "grid_veto": 1502,
+          "live_veto": 891,
+          "both_veto": 563
+        },
+        "timeout_decisions": {
+          "turn": 228,
+          "blocked": 1830,
+          "translate": 218,
+          "no_target": 4
+        }
+      },
+      "scan_consistent": {
+        "n": 8,
+        "status": {
+          "REACHED": 2,
+          "TIMEOUT": 6
+        },
+        "success": 2,
+        "unsafe": 0,
+        "native_steps": 134600,
+        "numeric_valid": 8,
+        "mean_travel_m": 2.6891249999999998,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 1375,
+          "grid_veto": 1066,
+          "live_veto": 16,
+          "both_veto": 16
+        },
+        "timeout_decisions": {
+          "turn": 712,
+          "translate": 309,
+          "blocked": 1066,
+          "no_path": 121,
+          "no_target": 72
+        }
+      },
+      "memory_consistent": {
+        "n": 8,
+        "status": {
+          "REACHED": 2,
+          "TIMEOUT": 6
+        },
+        "success": 2,
+        "unsafe": 0,
+        "native_steps": 131750,
+        "numeric_valid": 8,
+        "mean_travel_m": 2.51825,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 1338,
+          "grid_veto": 992,
+          "live_veto": 2,
+          "both_veto": 2
+        },
+        "timeout_decisions": {
+          "turn": 265,
+          "blocked": 992,
+          "translate": 346,
+          "no_path": 672,
+          "no_target": 5
+        }
+      },
+      "memory_cost": {
+        "n": 8,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "success": 4,
+        "unsafe": 0,
+        "native_steps": 124280,
+        "numeric_valid": 8,
+        "mean_travel_m": 3.427625,
+        "offline_clearance_feasible": 6,
+        "goals_by_family": [
+          2,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {
+          "checks": 613,
+          "grid_veto": 514,
+          "live_veto": 62,
+          "both_veto": 62
+        },
+        "timeout_decisions": {
+          "turn": 251,
+          "blocked": 514,
+          "translate": 99,
+          "no_path": 653,
+          "no_target": 3
+        }
+      }
+    }
+  },
+  "test": {
+    "geometry": [
+      {
+        "seed": 72000,
+        "family": 0,
+        "radii": {
+          "0.43": 4.6870057685088815,
+          "0.48": 4.769848480983501,
+          "0.5": 4.769848480983501,
+          "0.55": 4.852691193458119,
+          "0.6": 4.91126983722081
+        }
+      },
+      {
+        "seed": 72001,
+        "family": 1,
+        "radii": {
+          "0.43": 6.928427124746191,
+          "0.48": 7.21126983722081,
+          "0.5": 7.21126983722081,
+          "0.55": 7.435533905932738,
+          "0.6": 7.494112549695429
+        }
+      },
+      {
+        "seed": 72002,
+        "family": 2,
+        "radii": {
+          "0.43": 5.745584412271572,
+          "0.48": 5.9698484809835,
+          "0.5": 6.087005768508881,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72003,
+        "family": 3,
+        "radii": {
+          "0.43": 5.904163056034262,
+          "0.48": 6.021320343559643,
+          "0.5": 6.104163056034262,
+          "0.55": 6.221320343559643,
+          "0.6": 6.279898987322333
+        }
+      },
+      {
+        "seed": 72004,
+        "family": 0,
+        "radii": {
+          "0.43": 4.587005768508881,
+          "0.48": 4.6698484809835,
+          "0.5": 4.6698484809835,
+          "0.55": 4.752691193458119,
+          "0.6": 4.752691193458119
+        }
+      },
+      {
+        "seed": 72005,
+        "family": 1,
+        "radii": {
+          "0.43": 7.094112549695429,
+          "0.48": 7.15269119345812,
+          "0.5": 7.15269119345812,
+          "0.55": 7.435533905932738,
+          "0.6": 7.494112549695429
+        }
+      },
+      {
+        "seed": 72006,
+        "family": 2,
+        "radii": {
+          "0.43": 5.587005768508881,
+          "0.48": 5.81126983722081,
+          "0.5": 5.92842712474619,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72007,
+        "family": 3,
+        "radii": {
+          "0.43": 5.8041630560342625,
+          "0.48": 5.862741699796953,
+          "0.5": 6.004163056034262,
+          "0.55": 6.062741699796953,
+          "0.6": 6.179898987322334
+        }
+      },
+      {
+        "seed": 72008,
+        "family": 0,
+        "radii": {
+          "0.43": 4.5698484809835005,
+          "0.48": 4.5698484809835005,
+          "0.5": 4.5698484809835005,
+          "0.55": 4.71126983722081,
+          "0.6": 4.769848480983501
+        }
+      },
+      {
+        "seed": 72009,
+        "family": 1,
+        "radii": {
+          "0.43": 6.85269119345812,
+          "0.48": 6.994112549695429,
+          "0.5": 6.994112549695429,
+          "0.55": 7.194112549695429,
+          "0.6": 7.3355339059327385
+        }
+      },
+      {
+        "seed": 72010,
+        "family": 2,
+        "radii": {
+          "0.43": 5.628427124746191,
+          "0.48": 5.852691193458119,
+          "0.5": 5.9698484809835,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72011,
+        "family": 3,
+        "radii": {
+          "0.43": 6.045584412271571,
+          "0.48": 6.162741699796952,
+          "0.5": 6.245584412271572,
+          "0.55": 6.362741699796953,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72012,
+        "family": 0,
+        "radii": {
+          "0.43": 4.787005768508881,
+          "0.48": 4.8698484809835,
+          "0.5": 4.8698484809835,
+          "0.55": 4.8698484809835,
+          "0.6": 4.9526911934581195
+        }
+      },
+      {
+        "seed": 72013,
+        "family": 1,
+        "radii": {
+          "0.43": 6.91126983722081,
+          "0.48": 7.194112549695429,
+          "0.5": 7.194112549695429,
+          "0.55": 7.31126983722081,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72014,
+        "family": 2,
+        "radii": {
+          "0.43": 5.6698484809835,
+          "0.48": 5.9526911934581195,
+          "0.5": 6.0698484809835005,
+          "0.55": null,
+          "0.6": null
+        }
+      },
+      {
+        "seed": 72015,
+        "family": 3,
+        "radii": {
+          "0.43": 5.962741699796953,
+          "0.48": 6.021320343559643,
+          "0.5": 6.162741699796952,
+          "0.55": 6.221320343559643,
+          "0.6": 6.4213203435596435
+        }
+      }
+    ],
+    "counts": {
+      "0.43": 16,
+      "0.48": 16,
+      "0.5": 16,
+      "0.55": 12,
+      "0.6": 10
+    },
+    "results": {
+      "heuristic": {
+        "n": 16,
+        "status": {
+          "REACHED": 8,
+          "TIMEOUT": 4,
+          "OUT_OF_BOUNDS": 4
+        },
+        "success": 8,
+        "unsafe": 4,
+        "native_steps": 183100,
+        "numeric_valid": 16,
+        "mean_travel_m": 3.9273749999999996,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          0,
+          0,
+          4
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "gru": {
+        "n": 16,
+        "status": {
+          "REACHED": 9,
+          "OBSTACLE_CONTACT": 7
+        },
+        "success": 9,
+        "unsafe": 7,
+        "native_steps": 113050,
+        "numeric_valid": 16,
+        "mean_travel_m": 4.1396875,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          0,
+          1,
+          4
+        ],
+        "timeout_guards": {},
+        "timeout_decisions": {}
+      },
+      "scan_old": {
+        "n": 16,
+        "status": {
+          "REACHED": 5,
+          "TIMEOUT": 11
+        },
+        "success": 5,
+        "unsafe": 0,
+        "native_steps": 269410,
+        "numeric_valid": 16,
+        "mean_travel_m": 3.7295625,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          0,
+          0,
+          1
+        ],
+        "timeout_guards": {
+          "checks": 2680,
+          "grid_veto": 1210,
+          "live_veto": 1323,
+          "both_veto": 928
+        },
+        "timeout_decisions": {
+          "turn": 1348,
+          "translate": 1075,
+          "blocked": 1605,
+          "no_target": 115,
+          "no_path": 37
+        }
+      },
+      "memory_old": {
+        "n": 16,
+        "status": {
+          "REACHED": 5,
+          "TIMEOUT": 11
+        },
+        "success": 5,
+        "unsafe": 0,
+        "native_steps": 266260,
+        "numeric_valid": 16,
+        "mean_travel_m": 3.2111875000000003,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          1,
+          0,
+          0
+        ],
+        "timeout_guards": {
+          "checks": 3613,
+          "grid_veto": 2091,
+          "live_veto": 1948,
+          "both_veto": 1263
+        },
+        "timeout_decisions": {
+          "turn": 565,
+          "translate": 837,
+          "blocked": 2776,
+          "no_target": 2
+        }
+      },
+      "scan_consistent": {
+        "n": 16,
+        "status": {
+          "TIMEOUT": 11,
+          "REACHED": 5
+        },
+        "success": 5,
+        "unsafe": 0,
+        "native_steps": 273740,
+        "numeric_valid": 16,
+        "mean_travel_m": 3.452875,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          3,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {
+          "checks": 2173,
+          "grid_veto": 1385,
+          "live_veto": 4,
+          "both_veto": 4
+        },
+        "timeout_decisions": {
+          "turn": 1548,
+          "translate": 788,
+          "blocked": 1385,
+          "no_target": 56,
+          "no_path": 403
+        }
+      },
+      "memory_consistent": {
+        "n": 16,
+        "status": {
+          "REACHED": 6,
+          "TIMEOUT": 10
+        },
+        "success": 6,
+        "unsafe": 0,
+        "native_steps": 262440,
+        "numeric_valid": 16,
+        "mean_travel_m": 2.5120625,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          0,
+          0,
+          2
+        ],
+        "timeout_guards": {
+          "checks": 2261,
+          "grid_veto": 2039,
+          "live_veto": 43,
+          "both_veto": 43
+        },
+        "timeout_decisions": {
+          "turn": 457,
+          "translate": 222,
+          "no_target": 5,
+          "blocked": 2039,
+          "no_path": 1077
+        }
+      },
+      "memory_cost": {
+        "n": 16,
+        "status": {
+          "REACHED": 9,
+          "TIMEOUT": 7
+        },
+        "success": 9,
+        "unsafe": 0,
+        "native_steps": 254240,
+        "numeric_valid": 16,
+        "mean_travel_m": 3.7574375,
+        "offline_clearance_feasible": 12,
+        "goals_by_family": [
+          4,
+          1,
+          0,
+          4
+        ],
+        "timeout_guards": {
+          "checks": 1004,
+          "grid_veto": 925,
+          "live_veto": 5,
+          "both_veto": 5
+        },
+        "timeout_decisions": {
+          "turn": 347,
+          "translate": 79,
+          "no_path": 1309,
+          "blocked": 925
+        }
+      }
+    }
+  }
+}
