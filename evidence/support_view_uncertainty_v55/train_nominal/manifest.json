@@ -1,0 +1,396 @@
+{
+  "group": "train_nominal",
+  "scene_receipts": [
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        82,
+        86,
+        132
+      ],
+      "sha256": "dd3f24f60051b0d76cdb142705e2604ee99f3658c462becad8a558fdc97c66bf",
+      "scenes": [
+        {
+          "seed": 55000,
+          "frames": 100,
+          "labels": [
+            82,
+            86,
+            132
+          ],
+          "occluder_installed": true,
+          "self_hits_single": 7138,
+          "total_rays_single": 55900,
+          "self_hits_dual": 7820,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.8089917898178101,
+          "fused_valid_fraction": 0.9470781683921814,
+          "single_reference_valid_fraction": 0.9700000286102295,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        72,
+        95,
+        133
+      ],
+      "sha256": "fab613adacbb55f616292c01e0ace900c152c53cae609d9af1b87857790c36ab",
+      "scenes": [
+        {
+          "seed": 55001,
+          "frames": 100,
+          "labels": [
+            72,
+            95,
+            133
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.9166254997253418,
+          "fused_valid_fraction": 0.9544855952262878,
+          "single_reference_valid_fraction": 0.9900000095367432,
+          "dual_reference_valid_fraction": 0.9900000095367432
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        57,
+        98,
+        145
+      ],
+      "sha256": "9b4f691866ede6faf17524016745c47b1a8d523b5cccc62f893904e50a20ebea",
+      "scenes": [
+        {
+          "seed": 55002,
+          "frames": 100,
+          "labels": [
+            57,
+            98,
+            145
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.9045267701148987,
+          "fused_valid_fraction": 0.9450205564498901,
+          "single_reference_valid_fraction": 0.9700000286102295,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        74,
+        93,
+        133
+      ],
+      "sha256": "23ab58ac2366a186baec4b095d118876da20709025aa780580b9492008409761",
+      "scenes": [
+        {
+          "seed": 55003,
+          "frames": 100,
+          "labels": [
+            74,
+            93,
+            133
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.9119547605514526,
+          "fused_valid_fraction": 0.950267493724823,
+          "single_reference_valid_fraction": 0.9700000286102295,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        63,
+        98,
+        139
+      ],
+      "sha256": "6c1d0d42256ea1df24d7b59f94f62d02a49dec8b287ec4a318baf7b53efa4d40",
+      "scenes": [
+        {
+          "seed": 55004,
+          "frames": 100,
+          "labels": [
+            63,
+            98,
+            139
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.9081892967224121,
+          "fused_valid_fraction": 0.9490740895271301,
+          "single_reference_valid_fraction": 0.9900000095367432,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        71,
+        88,
+        141
+      ],
+      "sha256": "a0a1cbab1117415f39e72c5b44662bd107bf8d036050b5f4e9eae1968b07a3e3",
+      "scenes": [
+        {
+          "seed": 55005,
+          "frames": 100,
+          "labels": [
+            71,
+            88,
+            141
+          ],
+          "occluder_installed": true,
+          "self_hits_single": 5849,
+          "total_rays_single": 55900,
+          "self_hits_dual": 13265,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.8247324824333191,
+          "fused_valid_fraction": 0.9386419653892517,
+          "single_reference_valid_fraction": 1.0,
+          "dual_reference_valid_fraction": 0.9900000095367432
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        73,
+        97,
+        130
+      ],
+      "sha256": "2187d9b3721c6e8fae0c75416d889a4fff7f5712d56e0cc46da3ebbf51f12d53",
+      "scenes": [
+        {
+          "seed": 55006,
+          "frames": 100,
+          "labels": [
+            73,
+            97,
+            130
+          ],
+          "occluder_installed": true,
+          "self_hits_single": 8724,
+          "total_rays_single": 55900,
+          "self_hits_dual": 9108,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.7825720310211182,
+          "fused_valid_fraction": 0.9445884823799133,
+          "single_reference_valid_fraction": 0.9800000190734863,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        79,
+        90,
+        131
+      ],
+      "sha256": "387c1739e2d7f668068ead8dcb0f6a80a0f16aff2291d26f66c7fe55ce68dca9",
+      "scenes": [
+        {
+          "seed": 55007,
+          "frames": 100,
+          "labels": [
+            79,
+            90,
+            131
+          ],
+          "occluder_installed": true,
+          "self_hits_single": 12326,
+          "total_rays_single": 55900,
+          "self_hits_dual": 12058,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.7177572250366211,
+          "fused_valid_fraction": 0.9440740942955017,
+          "single_reference_valid_fraction": 0.9800000190734863,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        62,
+        108,
+        130
+      ],
+      "sha256": "114cbd0754d3351ff73c3fade5bc5a53f11f62aa44922d6c6a2b3fe6e24b691d",
+      "scenes": [
+        {
+          "seed": 55008,
+          "frames": 100,
+          "labels": [
+            62,
+            108,
+            130
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.91890949010849,
+          "fused_valid_fraction": 0.9556173086166382,
+          "single_reference_valid_fraction": 0.9700000286102295,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "group": "train_nominal",
+      "scenario": {
+        "range_noise_std_m": 0.004,
+        "depth_dropout_probability": 0.03,
+        "sensor_height_jitter_m": 0.025,
+        "roll_pitch_deg": 5,
+        "occluder_probability": 0.35
+      },
+      "mujoco": "3.3.7",
+      "scope": "native static multi-view with raw paired returns, measured reference disagreement and matched frozen dual",
+      "frames": 100,
+      "labels": [
+        66,
+        99,
+        135
+      ],
+      "sha256": "364f4524482b3ea4a73c568afb154be6938aaf6bb972d3109d3904bac1ec8172",
+      "scenes": [
+        {
+          "seed": 55009,
+          "frames": 100,
+          "labels": [
+            66,
+            99,
+            135
+          ],
+          "occluder_installed": false,
+          "self_hits_single": 0,
+          "total_rays_single": 55900,
+          "self_hits_dual": 0,
+          "total_rays_dual": 97500,
+          "single_valid_fraction": 0.9106584191322327,
+          "fused_valid_fraction": 0.9509670734405518,
+          "single_reference_valid_fraction": 0.9900000095367432,
+          "dual_reference_valid_fraction": 1.0
+        }
+      ]
+    }
+  ],
+  "features_sha256": "7d166ed41b71a204f34e1f2673b210186528a179393bf1a6bae183eca0ad36f4"
+}

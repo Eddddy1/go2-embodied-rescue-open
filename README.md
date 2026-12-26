@@ -332,3 +332,11 @@ no full-course gain, no promotion.
 [Locked test](docs/V54_RESULTS.md). 288 routes / 1,460,424 substeps.
 One active held-out handoff lowers joint-target and speed transients but
 still contacts a tall obstacle; stop this family, no default promotion.
+
+### Experimental v55–57: dual-view uncertainty support perception
+
+[New scene data](docs/V55_RESULTS.md) · [Matched training](docs/V56_RESULTS.md) ·
+[Locked results](docs/V57_RESULTS.md). 6,000 static native frames, 18,000
+corridor labels; two actual 1,295-update models. New measured disagreement
+features improve extreme recall but sacrifice nominal/stress coverage and
+fail the worst-scene risk gate. Neither checkpoint is promoted.
