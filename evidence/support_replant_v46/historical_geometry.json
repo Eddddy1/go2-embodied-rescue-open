@@ -1,0 +1,202 @@
+[
+  {
+    "split": "diagnostic",
+    "seed": 40000,
+    "status": "STRICT_STEP_SUCCESS",
+    "initial_area": 0.051211140649781,
+    "terminal_area": 0.050325971304326554,
+    "initial_other_support": 3,
+    "any_three_stable": 6,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40022,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.008133272086574196,
+    "terminal_area": 0.0037503380357771093,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40200,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.009259517909122147,
+    "terminal_area": 0.006762962004519394,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 20.795267455869812
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40222,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.021061318276294906,
+    "terminal_area": 0.018362254858792247,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 168.5514938652822
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40260,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.045731664698662855,
+    "terminal_area": 0.05242789798986387,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 27.5389676911832
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40424,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.004371242238612551,
+    "terminal_area": 0.00660574850517745,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 52.34040365542437
+  },
+  {
+    "split": "diagnostic",
+    "seed": 40480,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.03408082897737818,
+    "terminal_area": 0.025442954619968844,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "train",
+    "seed": 44000,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.0071109608573419955,
+    "terminal_area": 0.006659061529332287,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "train",
+    "seed": 44002,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.012634482512097155,
+    "terminal_area": 0.012633665658642537,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "train",
+    "seed": 44024,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.006188371223574879,
+    "terminal_area": 0.0028939235335906574,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "train",
+    "seed": 44062,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.004500660769258216,
+    "terminal_area": 0.0026785192758884066,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "validation",
+    "seed": 45060,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.02970288288872127,
+    "terminal_area": 0.02526244193931068,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "validation",
+    "seed": 45080,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.03621620118733999,
+    "terminal_area": 0.035271107903704656,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "test",
+    "seed": 45200,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.004539660642935361,
+    "terminal_area": 0.005164291337078075,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 28.496512919110902
+  },
+  {
+    "split": "test",
+    "seed": 45203,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.03176960719755115,
+    "terminal_area": 0.027162481764171065,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "test",
+    "seed": 45227,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.017731657794303562,
+    "terminal_area": 0.015064361361792115,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "test",
+    "seed": 45242,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.014389815611069525,
+    "terminal_area": 0.012678473868731556,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "test",
+    "seed": 45243,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.0446761879420001,
+    "terminal_area": 0.04660258039549574,
+    "initial_other_support": 3,
+    "any_three_stable": 0,
+    "min_nonfoot": 92.333640451058
+  },
+  {
+    "split": "test",
+    "seed": 45262,
+    "status": "NO_STABLE_THREE_SUPPORT",
+    "initial_area": 0.03990055616994302,
+    "terminal_area": 0.04098427915889515,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 0.0
+  },
+  {
+    "split": "test",
+    "seed": 45282,
+    "status": "ABORT_ENVELOPE_OR_POSTURE",
+    "initial_area": 0.007082903004524181,
+    "terminal_area": 0.007808848738291806,
+    "initial_other_support": 2,
+    "any_three_stable": 0,
+    "min_nonfoot": 10.652352398765258
+  }
+]

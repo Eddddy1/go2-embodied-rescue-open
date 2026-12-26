@@ -309,3 +309,11 @@ Matched 480 updates/head on v24/v28 train only; fresh 20 native courses and 240 
 previous intervention paths. Neither new preparation controller produced a
 strict local step in fresh runs; locked goal success was 3/24 vs 5/24 with
 the reverse-recovery comparator. Experimental only; default unchanged.
+
+### Experimental v46–48: support-foot replant before release
+
+[Geometry audit](docs/V46_RESULTS.md) · [Fresh calibration](docs/V47_RESULTS.md) ·
+[Locked route results](docs/V48_RESULTS.md).
+234 native routes / 1,349,130 steps. Fresh active replant achieves physical
+three-foot load at its final control but retains 81.42 N nonfoot load and
+times out; no strict replant or route promotion.
