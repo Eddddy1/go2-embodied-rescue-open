@@ -11,6 +11,11 @@ import json
 import math
 from pathlib import Path
 import urllib.request
+import urllib.error
+import os
+import subprocess
+import tempfile
+import time
 import numpy as np
 import mujoco
 import onnx
@@ -23,19 +28,64 @@ C=json.loads((ROOT/"configs/rough_reference_v04.json").read_text())
 LOCK=json.loads((ROOT/"assets/rough_reference_v04_lock.json").read_text())
 REFERENCE_SUBPATH=Path("unitree_go2_rough/exported/policy.onnx")
 
+def _matches_reference(b,entry):
+    return len(b)==entry["bytes"] and hashlib.sha256(b).hexdigest()==entry["sha256"]
+
+def _publish_reference(p,b,entry):
+    if not _matches_reference(b,entry):
+        raise ValueError("asset digest mismatch: "+entry["path"])
+    p.parent.mkdir(parents=True,exist_ok=True)
+    tmp=p.with_name(f"{p.name}.{os.getpid()}.partial")
+    tmp.write_bytes(b)
+    os.replace(tmp,p)
+
+def _fetch_reference_git(dest,missing):
+    # Fallback retrieves only raw git objects from the exact pinned public
+    # revision. No checkout, install, hook or execution of repository code.
+    with tempfile.TemporaryDirectory(prefix="rough-reference-") as tmp:
+        def git(*args):
+            return subprocess.check_output(["git","-C",tmp,*args],stderr=None)
+        git("init","-q")
+        git("remote","add","origin",LOCK["source"]+".git")
+        git("config","remote.origin.promisor","true")
+        git("config","remote.origin.partialclonefilter","blob:none")
+        git("fetch","--depth=1","--filter=blob:none","origin",LOCK["revision"])
+        if git("rev-parse","FETCH_HEAD").decode().strip()!=LOCK["revision"]:
+            raise ValueError("reference revision mismatch")
+        for entry in missing:
+            _publish_reference(dest/entry["path"],git("show","FETCH_HEAD:"+entry["path"]),entry)
+
 def fetch_reference(dest):
+    dest=Path(dest)
     dest.mkdir(parents=True,exist_ok=True)
+    missing=[]
     for entry in LOCK["files"]:
         p=dest/entry["path"]
-        if not p.exists():
-            p.parent.mkdir(parents=True,exist_ok=True)
-            with urllib.request.urlopen(entry["url"],timeout=60) as r:
-                b=r.read(entry["bytes"]+1)
-            if len(b)!=entry["bytes"] or hashlib.sha256(b).hexdigest()!=entry["sha256"]:
-                raise ValueError("asset digest mismatch")
-            p.write_bytes(b)
-        if p.stat().st_size!=entry["bytes"] or hashlib.sha256(p.read_bytes()).hexdigest()!=entry["sha256"]:
-            raise ValueError(f"reference digest mismatch: {entry['path']}")
+        if p.exists():
+            if not _matches_reference(p.read_bytes(),entry):
+                raise ValueError("reference digest mismatch: "+entry["path"])
+        else:
+            missing.append(entry)
+    # A transient raw CDN error should not stop a reproducible run.
+    # Integrity failures are never retried or replaced by an alternate source.
+    for i,entry in enumerate(missing):
+        try:
+            for attempt in range(2):
+                try:
+                    with urllib.request.urlopen(entry["url"],timeout=60) as r:
+                        b=r.read(entry["bytes"]+1)
+                    break
+                except (urllib.error.URLError,TimeoutError):
+                    if attempt==1:raise
+                    time.sleep(1)
+            _publish_reference(dest/entry["path"],b,entry)
+        except (urllib.error.URLError,TimeoutError):
+            _fetch_reference_git(dest,missing[i:])
+            break
+    for entry in LOCK["files"]:
+        p=dest/entry["path"]
+        if not p.exists() or not _matches_reference(p.read_bytes(),entry):
+            raise ValueError("reference digest mismatch: "+entry["path"])
     return dest/REFERENCE_SUBPATH
 
 def verify_graph(path):

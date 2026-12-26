@@ -1,0 +1,11 @@
+{
+ "seeds":[60910,60911,60912,60913,60914,60915,60916,60917],
+ "conditions":["side_left","side_right"],
+ "recover_steps":220,
+ "walk_steps":150,
+ "target_speed_mps":0.4,
+ "success_forward_m":0.50,
+ "max_cross_track_m":0.35,
+ "min_upright":0.55,
+ "min_world_height_m":0.19
+}

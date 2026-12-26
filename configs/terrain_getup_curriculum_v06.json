@@ -1,0 +1,1 @@
+{"seed":60600,"train_base_seed":6060000,"training_steps":32768,"workers":2,"validation":[60620,60621,60622,60623,60624,60625],"test":[60630,60631,60632,60633,60634,60635,60636,60637,60638,60639,60640,60641],"conditions":["side_left","side_right"],"curriculum_episodes":35,"n_steps":256,"batch_size":128,"n_epochs":5,"learning_rate":0.0003}

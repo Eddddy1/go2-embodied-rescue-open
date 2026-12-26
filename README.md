@@ -4,6 +4,15 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v0.6 — native recovery student and matched terrain ablations
+
+- **Native random-init recovery student: 24/24 fresh complete side-roll recoveries** (left/right and flat/strip 12/12 each), vs same-PD direct 0/24. 14,080 native teacher action labels, 3,300 BC updates. Frozen external plain PPO comparator also 24/24; further native staged independent PPO 0/24, not blended with the student result.
+- Six same-seed terrain arms on independent 15 cases: frozen 4/15, measured terrain reference 6/15, decoupled guidance **15/15 with zero falls/exits**, residual only 8/15, combination 13/15, new contact-aware PPO 12/15 with a fixed exit. Small-cohort finding; frozen default stays unchanged.
+- Exact old-failure replays: 15 original runs + eight common-state branches, 7,341 contact samples. New independent recovery-to-gait experiment: equal initial recovery 16/16, resume 4/16→9/16 with terrain-scan gait; not full rescue navigation.
+- [v0.6 complete results](docs/V06_RESULTS.md) · [Student model card](docs/terrain_getup_student_v06_model_card.md) · [Paired student simulation replay](assets/terrain_getup_student_v06_demo.mp4) · [Models](models/README.md).
+
+![Native student side-roll recovery versus same-PD direct stand](assets/terrain_getup_student_v06_poster.png)
+
 ## v0.5 — risk-aware terrain tracking and posture recovery
 
 - New bounded neural joint residual: **24,576 PPO transitions**, matched test completion 6/18→15/18 against frozen and 10/18→15/18 against terrain reference; irregular 2/6→5/6 against reference. Mean cross-track error .1720→.1226 m. Strict risk gate fails; no promotion.

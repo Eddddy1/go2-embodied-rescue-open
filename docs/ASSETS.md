@@ -20,3 +20,10 @@ The historical private trained Go2 policy and training data are excluded: redist
 ### v0.4 terrain-scan reference and derived training
 
 [Tatsuya Ogawa's Isaac Lab Go2 rough policy](https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models/tree/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough) is a third-party PhysX/Isaac Sim research export. Repository-owned artifacts are declared Apache-2.0; source notice and license are fetched alongside the exact ONNX+external data and environment configuration using `assets/rough_reference_v04_lock.json`. The lock pins each source byte size and SHA-256. No third-party binary or Isaac Sim model is vendored. See [adapter/interface details](ROUGH_REFERENCE_V04_MODEL_CARD.md). `NOTICE` preserves attribution and distinguishes the new student arrays generated with teacher supervision. No unsafe YAML deserialization or TorchScript loading is needed.
+
+
+## v0.6 recovery companion (download-only)
+
+The pinned FR-Net repository Go2 companion **plain PPO** checkpoint is retrieved on demand by `training_public.terrain_getup_frnet_fetch_v06`. Source revision `85c872d9bef0a74716d8d3fb1e89606c8a42101e`, Git blob `59d35fd9d025f0c529de010c3c16ba61fdaff85a`, 5,867,563 bytes, SHA-256 `e19fb55a201b99c104018763d1354bf1a52d6d4e11752a75118f360b71faf505`. Both Git blob ID and SHA-256 checked before restricted weights-only loading. The upstream root BSD-3-Clause notice is preserved in [licenses/FR-Net-upstream-BSD-3-Clause.txt](../licenses/FR-Net-upstream-BSD-3-Clause.txt); no checkpoint-specific license was located, and no original teacher tensors are redistributed. The student is newly trained from native generated teacher action labels, with provenance and limitations in its [model card](terrain_getup_student_v06_model_card.md). The recovery result is simulator transfer, not source engine parity or full FR-Net model reproduction.
+
+The v0.4 rough terrain reference downloader now retries transient raw CDN errors and falls back to pinned Git objects with the same SHA-256 lock; invalid cached or downloaded bytes always fail closed.

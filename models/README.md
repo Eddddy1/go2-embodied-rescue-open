@@ -64,3 +64,16 @@ The 235D external teacher remains separately fetched under the new asset lock, n
 | [terrain_getup_ppo_v05.npz](terrain_getup_ppo_v05.npz) | [Proprioceptive PPO](../docs/TERRAIN_GETUP_V05_MODEL_CARD.md), full side 0/16 |
 
 The first two require the separately fetched attributed terrain-scan reference; neither contains its tensors. All five numerical checkpoints were generated from the public simulator, not private inputs.
+
+
+## v0.6 checkpoints
+
+| Download | Model card / status |
+|---|---|
+| [terrain_combined_v06.npz](terrain_combined_v06.npz) | [New contact-risk combined PPO](../docs/TERRAIN_COMBINED_V06_MODEL_CARD.md), 12/15 test, strict risk gate fails |
+| [terrain_contact_guard_v06.npz](terrain_contact_guard_v06.npz) | [Deterministic contact attenuation](../docs/TERRAIN_CONTACT_GUARD_V06_MODEL_CARD.md), 16/18 test, validation and test gate fail |
+| [terrain_getup_curriculum_v06.npz](terrain_getup_curriculum_v06.npz) | [Independent staged PPO](../docs/terrain_getup_v06_model_card.md), side recovery 0/24 |
+| [terrain_getup_student_v06.npz](terrain_getup_student_v06.npz) | [Selected native BC recovery student](../docs/terrain_getup_student_v06_model_card.md), 24/24 on new full-side simulated poses |
+| [terrain_getup_student_dagger_v06.npz](terrain_getup_student_dagger_v06.npz) | [Unselected experimental DAgger student](../docs/terrain_getup_student_v06_model_card.md), 16/16 validation tie |
+
+External reference weights are separately fetched, never bundled. Teacher-supervised student is independently initialized and trained on generated labels, with upstream BSD attribution and license caveat.

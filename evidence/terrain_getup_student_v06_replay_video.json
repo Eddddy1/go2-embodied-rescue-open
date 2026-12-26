@@ -1,0 +1,32 @@
+{
+  "selected_replay": true,
+  "seed": 60761,
+  "condition": "side_left",
+  "actor": "Native BC student",
+  "policy": {
+    "condition": "side_left",
+    "seed": 60761,
+    "terrain": "rubble",
+    "success": true,
+    "initial_upright": -0.016130860562028077,
+    "initial_height_m": 0.20531210326743488,
+    "final_upright": 0.9859848622712469,
+    "final_height_m": 0.2846410457328042,
+    "final_stable_s": 3.56,
+    "max_stable_s": 3.56,
+    "displacement_m": 0.3836003014847867
+  },
+  "direct": {
+    "condition": "side_left",
+    "seed": 60761,
+    "terrain": "rubble",
+    "success": false,
+    "initial_upright": -0.016130860562028077,
+    "initial_height_m": 0.20531210326743488,
+    "final_upright": -0.08358724272406619,
+    "final_height_m": 0.15508950085697626,
+    "final_stable_s": 0.0,
+    "max_stable_s": 0.0,
+    "displacement_m": 0.007112853981209133
+  }
+}

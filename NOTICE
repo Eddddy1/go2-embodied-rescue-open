@@ -38,3 +38,16 @@ v0.4 cross-backend reference and student supervision:
    weights are newly optimized from simulated teacher-labelled observations;
    they are derivative training artifacts with this attribution, not from-scratch
    independently invented teacher targets, not the original teacher checkpoint.
+
+v0.6 recovery comparator and recovery student supervision:
+5. lu-yidan/FR-Net companion plain Go2 recovery PPO, revision
+   85c872d9bef0a74716d8d3fb1e89606c8a42101e
+   https://github.com/lu-yidan/FR-Net/tree/85c872d9bef0a74716d8d3fb1e89606c8a42101e
+   Upstream repository root declares BSD-3-Clause; see
+   licenses/FR-Net-upstream-BSD-3-Clause.txt. No separately designated
+   checkpoint-specific model terms were located. The original checkpoint
+   and extracted numerical teacher weights are fetched and verified
+   locally, never redistributed. The project-trained recovery student
+   starts from random parameters and learns native simulated teacher
+   action labels; it is a teacher-supervised derivative research artifact,
+   not the paper's mass-contact model or an independently trained PPO.

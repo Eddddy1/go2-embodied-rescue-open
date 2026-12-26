@@ -1,0 +1,8 @@
+{
+ "train":{"fixed":[6401,6402,6403],"perturbed":[6411,6412,6413],"irregular":[6421,6422,6423]},
+ "validation":{"fixed":[6431,6432,6433,6434],"perturbed":[6441,6442,6443,6444],"irregular":[6451,6452,6453,6454]},
+ "test":{"fixed":[6461,6462,6463,6464,6465,6466],"perturbed":[6471,6472,6473,6474,6475,6476],"irregular":[6481,6482,6483,6484,6485,6486]},
+ "candidates":[[0.35,0.35,1.0,0.12],[0.50,0.15,1.0,0.12],[0.35,0.55,1.0,0.18],[0.50,0.35,0.85,0.12],[0.35,0.35,0.85,0.18],[0.50,0.65,0.75,0.12],[0.60,0.25,0.85,0.08],[0.35,0.65,0.90,0.08]],
+ "shortlist":3,
+ "selection":"Predeclared train ranking with success/fall/exit priority. Validation strict improvement over both frozen and rough references and no per-family fall or exit regressions vs either; independent test must meet same gate. Unguarded combination reported as a separate matched arm. No test tuning."
+}
