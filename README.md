@@ -261,3 +261,6 @@ Train balanced 240 native +/- action pairs; fresh 240 matched pairs with 100% re
 
 ### v0.29 — progress-aware correction and fixed reference blend (experimental)
 Warm-start historical v26b. 96 real queries, 11,028 recorded native controls / 110,280 substeps; progress-aware correction doubles mean accepted local gain (.026→.052m) but test risk8/16 vs prior5/16, strict0. Fixed α=.15 blend selected on development only reduces independent test risk to1/16, 15 timeouts, strict0; no separately trained residual and no promotion. [Learning report](docs/V29_RESULTS.md) · [Blend report](docs/V29B_RESULTS.md) · [Model card](docs/MODEL_CARD_TERRAIN_PROGRESS_CORRECTION_V29.md).
+
+### v0.30 — selective first-gap feedback and actual continuation (experimental)
+60 first-only dev attempts and 180 full native validation/test courses (including validation-motivated continuation ablation), 1,199,793 physics substeps in total. First passage independent 10/20 ties baseline; full test 6/20 vs baseline4/20 and v27 lower5/20, with new fall/numeric regressions. No promotion. [Results](docs/V30_RESULTS.md) · [Selected first-gap rescue and baseline continuation](assets/terrain_first_gap_reacquire_v30.mp4) · [Selected lower feedback success](assets/terrain_first_gap_feedback_v30.mp4).

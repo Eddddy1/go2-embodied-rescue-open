@@ -144,3 +144,7 @@ artifacts/
 # v0.29 simulated on-policy prior anchors and native branch archives.
 !evidence/progress_correction_v29/anchor_*.npz
 !evidence/progress_correction_v29/pairs/*.zip
+
+# v0.30 actual native selected course replays only.
+!assets/terrain_first_gap_feedback_v30.mp4
+!assets/terrain_first_gap_reacquire_v30.mp4

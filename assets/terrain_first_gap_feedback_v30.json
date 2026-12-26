@@ -1,0 +1,32 @@
+{
+  "seed": 30221,
+  "domain": "low_friction",
+  "arm": "first_feedback",
+  "status": "SUCCESS",
+  "first_status": "SUCCESS",
+  "exact_native_receipt": true,
+  "native_substeps": 8270,
+  "duration_s": 17.52,
+  "goal_distance_m": 0.06445738573495813,
+  "final_xy": [
+    3.5471478415793545,
+    -0.03689720756458628
+  ],
+  "peak_obstacle_N": 0.0,
+  "peak_edge_m": 0.7505708124765738,
+  "first_feedback": {
+    "approach_controls": 140,
+    "traverse_controls": 323,
+    "reacquire_entries": 0,
+    "reacquire_controls": 0,
+    "reacquire_releases": 0,
+    "entry_accepted": true,
+    "entry_margin_m": 0.16618949885879786,
+    "min_actual_lane_margin_m": 0.07030708720179413,
+    "first_rear_clear": true,
+    "approach_aligned": true,
+    "guard_stop": false,
+    "guard_controls": 19
+  },
+  "scope": "selected actual heldout simulation replay; not hardware or victim detection"
+}
