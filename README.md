@@ -317,3 +317,11 @@ the reverse-recovery comparator. Experimental only; default unchanged.
 234 native routes / 1,349,130 steps. Fresh active replant achieves physical
 three-foot load at its final control but retains 81.42 N nonfoot load and
 times out; no strict replant or route promotion.
+
+### Experimental v49–51: pre-snag contact-aware stepping
+
+[Approach audit](docs/V49_RESULTS.md) · [Development](docs/V50_RESULTS.md) ·
+[Locked tests](docs/V51_RESULTS.md). 180 routes / 994,327 native substeps.
+Early strict step succeeds locally on two development and one independent
+test case, but the independent test case later contacts a tall obstacle;
+no full-course gain, no promotion.
