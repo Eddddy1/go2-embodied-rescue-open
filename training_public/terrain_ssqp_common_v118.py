@@ -111,7 +111,8 @@ class TerminalPlan:
                 con.set_enabled(True);cost.set_enabled(True);cost.set_desired_translation(landing[n])
 
 def run_one(task):
-    upstream,cache,ref,split,domain,seed,name,arm,pose=task
+    upstream,cache,ref,split,domain,seed,name,arm,pose,*extra=task
+    options=extra[0] if extra else None
     m,d,qa,va,aid,base,feet,contract=plant(cache,domain,seed,pose)
     cmd=schedule(name);target=np.asarray(TARGETS[name])
     g=None;plan=None;session=None;raw_last=np.zeros(12,np.float32);qtarget=None
@@ -130,7 +131,19 @@ def run_one(task):
         upnames=[mj.mj_id2name(upm,mj.mjtObj.mjOBJ_ACTUATOR,i) for i in range(12)]
         reorder=np.array([upnames.index(n.removesuffix("_joint")) for n in NAMES])
         assert set(reorder)==set(range(12))
-        if arm=="terminal_mpc":plan=TerminalPlan(g)
+        if arm=="terminal_mpc":
+            plan=TerminalPlan(g)
+            if options is not None:
+                from training_public.terrain_ssqp_startup_v121 import StartupTerminalPlan
+                if options["startup"]:
+                    plan=StartupTerminalPlan(g,d,feet)
+                    plan.update(0)
+                if options["iters"]!=2:
+                    g["mpc"]=g["ssqpy"].solvers.MPC(g["model"],g["ssqp_params"],sqp_iters=options["iters"],qp_iters=100,keep_convergence_data=True)
+                if options["warm"]:
+                    exact=g["clip_joints_to_limits"](g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel]),m)
+                    g["mpc"].reinitialize(exact)
+
     lo=m.jnt_range[1:,0];hi=m.jnt_range[1:,1]
     rows=[];solves=[];steps=0;status="COMPLETE";error=None;peak_nf=0.;peak_total=0.;clips=0;peak_req=0.;peak_applied=0.;peak_joint=0.;last_yaw=angles(d);total_yaw=0.;force=np.zeros(6)
     common=SimpleNamespace(data=d,model=m,base=base)
@@ -197,7 +210,7 @@ def run_one(task):
     misses=sum(s["max_iter_reached"] and not s["loose_success"] for s in solves if s["max_iter_reached"] is not None)
     known=sum(s["max_iter_reached"] is not None for s in solves)
     ok=bool(status=="COMPLETE" and steady and min(r["upright"] for r in steady)>=GUARD["min_steady_upright"] and settled and (name=="settle" or ratio is not None and ratio>=GUARD["min_tracking_ratio"]) and (arm=="reference" or known==len(solves) and misses/max(1,known)<=GUARD["max_nonconverged_fraction"]))
-    return dict(split=split,domain=domain,seed=seed,name=name,arm=arm,steps=steps,status=status,error=error,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,mean_tracking=actual,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),terminal_peak_angular=max((r["angular_speed"] for r in end),default=None),terminal_four_support_fraction=float(np.mean([r["support"]==4 for r in end])) if end else None,peak_nonfoot_N=peak_nf,peak_force_N=peak_total,clip_count=clips,max_requested_Nm=peak_req,max_applied_Nm=peak_applied,max_joint_speed_rad_s=peak_joint,known_convergence=known,nonconverged=misses,solves=solves,rows=rows,contract=contract|{"command_sha":packhash(cmd),"reference_encoder_parity_at_initial":arm=="reference"},terminal_events=plan.events if plan else [])
+    return dict(split=split,domain=domain,seed=seed,name=name,arm=arm,steps=steps,status=status,error=error,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,mean_tracking=actual,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),terminal_peak_angular=max((r["angular_speed"] for r in end),default=None),terminal_four_support_fraction=float(np.mean([r["support"]==4 for r in end])) if end else None,peak_nonfoot_N=peak_nf,peak_force_N=peak_total,clip_count=clips,max_requested_Nm=peak_req,max_applied_Nm=peak_applied,max_joint_speed_rad_s=peak_joint,known_convergence=known,nonconverged=misses,solves=solves,rows=rows,contract=contract|{"command_sha":packhash(cmd),"reference_encoder_parity_at_initial":arm=="reference"},terminal_events=plan.events if plan else [],**({"options":options,"startup_receipt":getattr(plan,"receipt",None)} if options is not None else {}))
 
 def tasks(args):
     if args.split=="smoke":

@@ -1,0 +1,1056 @@
+{
+  "design": {
+    "by_pose": {
+      "mpc_nominal": {
+        "both": {
+          "clip_count": 346,
+          "complete": 8,
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            6,
+            12,
+            51,
+            2,
+            10
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 13,
+          "n": 8,
+          "nonconverged": 81,
+          "overruns": 411,
+          "p95_solver_s": 0.06239574070001621,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011383699597757696,
+          "tracking_median": 0.9846683365575272,
+          "valid": 8
+        },
+        "old": {
+          "clip_count": 308,
+          "complete": 8,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            10,
+            19,
+            49,
+            2,
+            14
+          ],
+          "max_applied_Nm": 22.580512871592404,
+          "max_flags_per_run": 14,
+          "n": 8,
+          "nonconverged": 94,
+          "overruns": 262,
+          "p95_solver_s": 0.048414486799997276,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011608739037657537,
+          "tracking_median": 0.9806438127879347,
+          "valid": 8
+        },
+        "stance": {
+          "clip_count": 336,
+          "complete": 8,
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            12,
+            11,
+            48,
+            4,
+            11
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 14,
+          "n": 8,
+          "nonconverged": 86,
+          "overruns": 316,
+          "p95_solver_s": 0.05754202020001316,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011273855838293514,
+          "tracking_median": 0.984658057026657,
+          "valid": 8
+        },
+        "warm": {
+          "clip_count": 308,
+          "complete": 8,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            14,
+            24,
+            50,
+            4,
+            9
+          ],
+          "max_applied_Nm": 22.52122879620534,
+          "max_flags_per_run": 15,
+          "n": 8,
+          "nonconverged": 101,
+          "overruns": 436,
+          "p95_solver_s": 0.0670973004000103,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011519796712017447,
+          "tracking_median": 0.978204186276531,
+          "valid": 8
+        }
+      },
+      "reference_default": {
+        "both": {
+          "clip_count": 325,
+          "complete": 8,
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            8,
+            12,
+            45,
+            2,
+            13
+          ],
+          "max_applied_Nm": 23.06747015876155,
+          "max_flags_per_run": 12,
+          "n": 8,
+          "nonconverged": 80,
+          "overruns": 224,
+          "p95_solver_s": 0.04098472690000107,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011325264309858574,
+          "tracking_median": 1.004516633198476,
+          "valid": 8
+        },
+        "old": {
+          "clip_count": 520,
+          "complete": 8,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            44,
+            16,
+            49,
+            3,
+            9
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 18,
+          "n": 8,
+          "nonconverged": 121,
+          "overruns": 389,
+          "p95_solver_s": 0.054471247399985136,
+          "qualified": 5,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 3,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011283343988215075,
+          "tracking_median": 0.9662947823116805,
+          "valid": 8
+        },
+        "stance": {
+          "clip_count": 334,
+          "complete": 8,
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            10,
+            15,
+            52,
+            2,
+            11
+          ],
+          "max_applied_Nm": 23.340076682731613,
+          "max_flags_per_run": 16,
+          "n": 8,
+          "nonconverged": 90,
+          "overruns": 261,
+          "p95_solver_s": 0.04173819989998861,
+          "qualified": 7,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 1,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011348516143274652,
+          "tracking_median": 1.0039446889489718,
+          "valid": 8
+        },
+        "warm": {
+          "clip_count": 528,
+          "complete": 8,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            54,
+            17,
+            44,
+            2,
+            9
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 20,
+          "n": 8,
+          "nonconverged": 126,
+          "overruns": 333,
+          "p95_solver_s": 0.052210647600014676,
+          "qualified": 3,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "steps": 14400,
+          "terminal_flags_failures": 5,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011386912801233386,
+          "tracking_median": 0.9661699472918605,
+          "valid": 8
+        }
+      }
+    },
+    "comparisons": {
+      "both": {
+        "gained": 3,
+        "kept": 13,
+        "lost": 0,
+        "n": 16,
+        "new_flags": 161,
+        "new_pass": 16,
+        "new_physical_risk": 0,
+        "old_flags": 215,
+        "old_pass": 13
+      },
+      "stance": {
+        "gained": 3,
+        "kept": 12,
+        "lost": 1,
+        "n": 16,
+        "new_flags": 176,
+        "new_pass": 15,
+        "new_physical_risk": 0,
+        "old_flags": 215,
+        "old_pass": 13
+      },
+      "warm": {
+        "gained": 0,
+        "kept": 11,
+        "lost": 2,
+        "n": 16,
+        "new_flags": 227,
+        "new_pass": 11,
+        "new_physical_risk": 0,
+        "old_flags": 215,
+        "old_pass": 13
+      }
+    },
+    "groups": 16,
+    "metrics": {
+      "both": {
+        "clip_count": 671,
+        "complete": 16,
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          14,
+          24,
+          96,
+          4,
+          23
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 13,
+        "n": 16,
+        "nonconverged": 161,
+        "overruns": 635,
+        "p95_solver_s": 0.05370925110001675,
+        "qualified": 16,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "steps": 28800,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011325264309858574,
+        "tracking_median": 1.000898040471456,
+        "valid": 16
+      },
+      "old": {
+        "clip_count": 828,
+        "complete": 16,
+        "early_support_four_median": 0.04,
+        "flags_by_phase": [
+          54,
+          35,
+          98,
+          5,
+          23
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 18,
+        "n": 16,
+        "nonconverged": 215,
+        "overruns": 651,
+        "p95_solver_s": 0.052310977450005666,
+        "qualified": 13,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "steps": 28800,
+        "terminal_flags_failures": 3,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011577619523369217,
+        "tracking_median": 0.9737525810574568,
+        "valid": 16
+      },
+      "stance": {
+        "clip_count": 670,
+        "complete": 16,
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          22,
+          26,
+          100,
+          6,
+          22
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 16,
+        "n": 16,
+        "nonconverged": 176,
+        "overruns": 577,
+        "p95_solver_s": 0.04808382980001931,
+        "qualified": 15,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "steps": 28800,
+        "terminal_flags_failures": 1,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011348516143274652,
+        "tracking_median": 0.9994318232729609,
+        "valid": 16
+      },
+      "warm": {
+        "clip_count": 836,
+        "complete": 16,
+        "early_support_four_median": 0.04,
+        "flags_by_phase": [
+          68,
+          41,
+          94,
+          6,
+          18
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 20,
+        "n": 16,
+        "nonconverged": 227,
+        "overruns": 769,
+        "p95_solver_s": 0.0594912779500162,
+        "qualified": 11,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "steps": 28800,
+        "terminal_flags_failures": 5,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011519796712017447,
+        "tracking_median": 0.9713184960490323,
+        "valid": 16
+      }
+    },
+    "n": 64,
+    "steps": 115200,
+    "valid": 64
+  },
+  "flat_qualified": false,
+  "selected": "both",
+  "test": {
+    "by_pose": {
+      "mpc_nominal": {
+        "both": {
+          "clip_count": 789,
+          "complete": 40,
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            35,
+            68,
+            242,
+            8,
+            28
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 13,
+          "n": 40,
+          "nonconverged": 381,
+          "overruns": 820,
+          "p95_solver_s": 0.03966409790000115,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009552911044465734,
+          "tracking_median": 0.9972276512064544,
+          "valid": 40
+        },
+        "old": {
+          "clip_count": 671,
+          "complete": 40,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            50,
+            105,
+            231,
+            6,
+            28
+          ],
+          "max_applied_Nm": 22.58694217360575,
+          "max_flags_per_run": 15,
+          "n": 40,
+          "nonconverged": 420,
+          "overruns": 842,
+          "p95_solver_s": 0.040781835800021336,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.007803928994737874,
+          "tracking_median": 0.9977114709647221,
+          "valid": 40
+        }
+      },
+      "reference_default": {
+        "both": {
+          "clip_count": 746,
+          "complete": 40,
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            40,
+            78,
+            230,
+            6,
+            28
+          ],
+          "max_applied_Nm": 23.079704148593503,
+          "max_flags_per_run": 16,
+          "n": 40,
+          "nonconverged": 382,
+          "overruns": 854,
+          "p95_solver_s": 0.042582701800000684,
+          "qualified": 39,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "steps": 72000,
+          "terminal_flags_failures": 1,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.007833265835817754,
+          "tracking_median": 1.0036401250482732,
+          "valid": 40
+        },
+        "old": {
+          "clip_count": 1777,
+          "complete": 40,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            195,
+            104,
+            244,
+            6,
+            38
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 21,
+          "n": 40,
+          "nonconverged": 587,
+          "overruns": 1129,
+          "p95_solver_s": 0.048343755000007614,
+          "qualified": 26,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "steps": 72000,
+          "terminal_flags_failures": 14,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009035760115579872,
+          "tracking_median": 0.9944055097650037,
+          "valid": 40
+        }
+      }
+    },
+    "comparisons": {
+      "both": {
+        "gained": 13,
+        "kept": 66,
+        "lost": 0,
+        "n": 80,
+        "new_flags": 763,
+        "new_pass": 79,
+        "new_physical_risk": 0,
+        "old_flags": 1007,
+        "old_pass": 66
+      }
+    },
+    "groups": 80,
+    "metrics": {
+      "both": {
+        "clip_count": 1535,
+        "complete": 80,
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          75,
+          146,
+          472,
+          14,
+          56
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 16,
+        "n": 80,
+        "nonconverged": 763,
+        "overruns": 1674,
+        "p95_solver_s": 0.04076220864998276,
+        "qualified": 79,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 80,
+        "solves": 12000,
+        "steps": 144000,
+        "terminal_flags_failures": 1,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.008781252536959524,
+        "tracking_median": 1.000153536948543,
+        "valid": 80
+      },
+      "old": {
+        "clip_count": 2448,
+        "complete": 80,
+        "early_support_four_median": 0.04,
+        "flags_by_phase": [
+          245,
+          209,
+          475,
+          12,
+          66
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 21,
+        "n": 80,
+        "nonconverged": 1007,
+        "overruns": 1971,
+        "p95_solver_s": 0.044704747299988405,
+        "qualified": 66,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 80,
+        "solves": 12000,
+        "steps": 144000,
+        "terminal_flags_failures": 14,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.008231376371543904,
+        "tracking_median": 0.9957288635038319,
+        "valid": 80
+      }
+    },
+    "n": 160,
+    "steps": 288000,
+    "valid": 160
+  },
+  "timing": {
+    "by_pose": {
+      "reference_default": {
+        "both": {
+          "clip_count": 158,
+          "complete": 4,
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            4,
+            9,
+            24,
+            1,
+            5
+          ],
+          "max_applied_Nm": 22.84947780593737,
+          "max_flags_per_run": 14,
+          "n": 4,
+          "nonconverged": 43,
+          "overruns": 46,
+          "p95_solver_s": 0.027154131400033053,
+          "qualified": 4,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 4,
+          "solves": 600,
+          "steps": 7200,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.012985033680407675,
+          "tracking_median": 1.0005740312154696,
+          "valid": 4
+        },
+        "old": {
+          "clip_count": 279,
+          "complete": 4,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            22,
+            9,
+            22,
+            1,
+            4
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 16,
+          "n": 4,
+          "nonconverged": 58,
+          "overruns": 64,
+          "p95_solver_s": 0.029502686650073422,
+          "qualified": 3,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 4,
+          "solves": 600,
+          "steps": 7200,
+          "terminal_flags_failures": 1,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.0119967548557623,
+          "tracking_median": 0.9666618002645193,
+          "valid": 4
+        }
+      }
+    },
+    "comparisons": {
+      "both": {
+        "gained": 1,
+        "kept": 3,
+        "lost": 0,
+        "n": 4,
+        "new_flags": 43,
+        "new_pass": 4,
+        "new_physical_risk": 0,
+        "old_flags": 58,
+        "old_pass": 3
+      }
+    },
+    "groups": 4,
+    "metrics": {
+      "both": {
+        "clip_count": 158,
+        "complete": 4,
+        "early_support_four_median": 0.92,
+        "flags_by_phase": [
+          4,
+          9,
+          24,
+          1,
+          5
+        ],
+        "max_applied_Nm": 22.84947780593737,
+        "max_flags_per_run": 14,
+        "n": 4,
+        "nonconverged": 43,
+        "overruns": 46,
+        "p95_solver_s": 0.027154131400033053,
+        "qualified": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 4,
+        "solves": 600,
+        "steps": 7200,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.012985033680407675,
+        "tracking_median": 1.0005740312154696,
+        "valid": 4
+      },
+      "old": {
+        "clip_count": 279,
+        "complete": 4,
+        "early_support_four_median": 0.04,
+        "flags_by_phase": [
+          22,
+          9,
+          22,
+          1,
+          4
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 16,
+        "n": 4,
+        "nonconverged": 58,
+        "overruns": 64,
+        "p95_solver_s": 0.029502686650073422,
+        "qualified": 3,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 4,
+        "solves": 600,
+        "steps": 7200,
+        "terminal_flags_failures": 1,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.0119967548557623,
+        "tracking_median": 0.9666618002645193,
+        "valid": 4
+      }
+    },
+    "n": 8,
+    "steps": 14400,
+    "valid": 8
+  },
+  "validation": {
+    "by_pose": {
+      "mpc_nominal": {
+        "both": {
+          "clip_count": 396,
+          "complete": 20,
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            20,
+            34,
+            116,
+            5,
+            15
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 15,
+          "n": 20,
+          "nonconverged": 190,
+          "overruns": 516,
+          "p95_solver_s": 0.04250956360001789,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.0091807082957876,
+          "tracking_median": 0.997504147292064,
+          "valid": 20
+        },
+        "old": {
+          "clip_count": 336,
+          "complete": 20,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            25,
+            56,
+            110,
+            5,
+            13
+          ],
+          "max_applied_Nm": 22.580346077456745,
+          "max_flags_per_run": 14,
+          "n": 20,
+          "nonconverged": 209,
+          "overruns": 632,
+          "p95_solver_s": 0.04434888315003887,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.007688129673661261,
+          "tracking_median": 0.998469055647164,
+          "valid": 20
+        }
+      },
+      "reference_default": {
+        "both": {
+          "clip_count": 362,
+          "complete": 20,
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            20,
+            39,
+            114,
+            2,
+            18
+          ],
+          "max_applied_Nm": 22.64304582277551,
+          "max_flags_per_run": 13,
+          "n": 20,
+          "nonconverged": 193,
+          "overruns": 558,
+          "p95_solver_s": 0.043545059950011476,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.007472239973264138,
+          "tracking_median": 1.0023692024259538,
+          "valid": 20
+        },
+        "old": {
+          "clip_count": 904,
+          "complete": 20,
+          "early_support_four_median": 0.04,
+          "flags_by_phase": [
+            75,
+            45,
+            112,
+            4,
+            16
+          ],
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 16,
+          "n": 20,
+          "nonconverged": 252,
+          "overruns": 494,
+          "p95_solver_s": 0.04145665510000354,
+          "qualified": 19,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "steps": 36000,
+          "terminal_flags_failures": 1,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.00878267114989928,
+          "tracking_median": 0.9941886301284962,
+          "valid": 20
+        }
+      }
+    },
+    "comparisons": {
+      "both": {
+        "gained": 1,
+        "kept": 39,
+        "lost": 0,
+        "n": 40,
+        "new_flags": 383,
+        "new_pass": 40,
+        "new_physical_risk": 0,
+        "old_flags": 461,
+        "old_pass": 39
+      }
+    },
+    "groups": 40,
+    "metrics": {
+      "both": {
+        "clip_count": 758,
+        "complete": 40,
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          40,
+          73,
+          230,
+          7,
+          33
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 15,
+        "n": 40,
+        "nonconverged": 383,
+        "overruns": 1074,
+        "p95_solver_s": 0.04311688769999762,
+        "qualified": 40,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 40,
+        "solves": 6000,
+        "steps": 72000,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.008467991171561294,
+        "tracking_median": 0.9990966053649298,
+        "valid": 40
+      },
+      "old": {
+        "clip_count": 1240,
+        "complete": 40,
+        "early_support_four_median": 0.04,
+        "flags_by_phase": [
+          100,
+          101,
+          222,
+          9,
+          29
+        ],
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 16,
+        "n": 40,
+        "nonconverged": 461,
+        "overruns": 1126,
+        "p95_solver_s": 0.04291633769999237,
+        "qualified": 39,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 40,
+        "solves": 6000,
+        "steps": 72000,
+        "terminal_flags_failures": 1,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.008388607552180474,
+        "tracking_median": 0.9969919074386691,
+        "valid": 40
+      }
+    },
+    "n": 80,
+    "steps": 144000,
+    "valid": 80
+  }
+}
