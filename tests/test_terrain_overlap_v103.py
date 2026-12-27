@@ -51,7 +51,7 @@ class OverlapTests(unittest.TestCase):
         report=json.loads((root/'v105_test.json').read_text());self.assertEqual(q,report['candidate_admitted']);self.assertFalse(report['promoted'])
         self.assertEqual(report['decision'],t.t.decision(test,'predictive') if q else None)
         from training_public import terrain_overlap_calibration_v105 as cal
-        lock=json.loads((root/'calibration_lock.json').read_text());self.assertEqual(cal.calibrate(val,models['state']),lock)
+        lock=json.loads((root/'calibration_lock.json').read_text());self.assertTrue(cal.lock_matches(cal.calibrate(val,models['state']),lock));self.assertFalse(cal.lock_matches({**lock,'threshold_m':lock['threshold_m']+1e-6},lock))
         c=json.loads((root/'v105_calibration.json').read_text())
         self.assertEqual(cal.report(val,models['state'],lock['threshold_m']),c['validation'])
         self.assertEqual(cal.report(test,models['state'],lock['threshold_m']),c['test'])

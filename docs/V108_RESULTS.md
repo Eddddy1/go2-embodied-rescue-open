@@ -136,3 +136,14 @@ Raw receipts, admission, decision, and posthoc descriptive audit are in
 `evidence/counterfactual_v106/`. Independent test seeds are not used to
 change the candidate. No additional physical steps are counted for the
 posthoc audit.
+
+### Cross-runner CI follow-up
+
+The first remote training CI (52115946027) had one failure in the **prior
+v105 archive test**: recomputed validation alert threshold differed from
+the saved threshold by about 7e-18 m (one floating-point ULP). All three
+new v106 tests passed. A follow-up makes threshold replay comparison
+absolute-tolerance 1e-12 m and handles equivalent boundary scores
+inclusively; retains the archived threshold, exact validation target
+count, exact confusion matrices and all physical control thresholds.
+No experiment is rerun or relabeled.
