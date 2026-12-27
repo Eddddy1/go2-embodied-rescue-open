@@ -35,7 +35,7 @@ def check_files(root):
             raise RuntimeError(f"Unrecognized external version: {rel}")
 
 
-def load_example(root,before_finalize=None):
+def load_example(root,before_finalize=None,finalize_options=None):
     """Use only reviewed setup from exact source, skip CLI/gamepad/viewer."""
     check_files(root)
     import importlib.metadata as meta
@@ -55,8 +55,10 @@ def load_example(root,before_finalize=None):
             node.value.keywords.append(ast.keyword(arg="keep_convergence_data",value=ast.Constant(True)))
         if before_finalize is not None and isinstance(node,ast.Expr) and isinstance(node.value,ast.Call) and isinstance(node.value.func,ast.Attribute) and isinstance(node.value.func.value,ast.Name) and node.value.func.value.id=="model" and node.value.func.attr=="finalize":
             nodes.extend(ast.parse("_before_finalize(globals())").body)
+        if finalize_options is not None and isinstance(node,ast.Expr) and isinstance(node.value,ast.Call) and isinstance(node.value.func,ast.Attribute) and isinstance(node.value.func.value,ast.Name) and node.value.func.value.id=="model" and node.value.func.attr=="finalize":
+            node.value.keywords.append(ast.keyword(arg=None,value=ast.parse("_finalize_options(globals())",mode="eval").body))
         nodes.append(node)
-    ns={"args":types.SimpleNamespace(qp_solver="hpipm"),"__name__":"_headless_ssqp_setup","_before_finalize":before_finalize}
+    ns={"args":types.SimpleNamespace(qp_solver="hpipm"),"__name__":"_headless_ssqp_setup","_before_finalize":before_finalize,"_finalize_options":finalize_options}
     cwd=Path.cwd()
     sys.path.insert(0,str(source.parent))
     try:
