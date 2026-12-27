@@ -1,0 +1,52 @@
+{
+  "protocol": "v168_locked_motion",
+  "gates_sha256": "87380590b8d3e5718a8cae87e20ac15108dffb411d5989513d29bf17f09ddd34",
+  "test_layout_seeds": [
+    16800,
+    16801,
+    16802,
+    16803,
+    16804,
+    16805,
+    16806,
+    16807,
+    16808,
+    16809,
+    16810,
+    16811,
+    16812,
+    16813,
+    16814,
+    16815,
+    16816,
+    16817,
+    16818,
+    16819
+  ],
+  "robot_seed_offset": 1290,
+  "marker_family_per_four": [
+    "clear",
+    "oblique",
+    "occluded",
+    "other",
+    "lookalike"
+  ],
+  "domain": "extreme for layout_seed modulo four = 3; otherwise nominal",
+  "camera_mount_body_m": [
+    0.36,
+    0,
+    0.08
+  ],
+  "visible_geom_groups": [
+    0,
+    1,
+    2,
+    4,
+    5
+  ],
+  "visible_sites": [],
+  "pose_input": "RGB and estimated odometry only",
+  "physics": "unchanged nav v64 family / v82 censor / 38s / .35m goal / frozen PPO; no marker-informed commands",
+  "independent_scene_labels": "offline projection and segmentation, no target at runtime; preserve all 20 scenes",
+  "source_sha256": "2068226d58a3b2c1c4a3553d27829909308c1c68407c88014d5f3a2d373886c6"
+}

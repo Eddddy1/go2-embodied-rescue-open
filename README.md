@@ -4,6 +4,11 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v168 — native moving-camera rescue-marker observation (experimental)
+
+- 48 normal-origin MuJoCo attempts / 761,220 native physics substeps and 2,549 RGB renders. Matched original/visual/observer navigation and optical prototype/correction retain recorded physics, scan and command traces.
+- Only 1/12 independent positive scenes reported a marker; 2/12 had a sufficiently visible full projection. 11/20 physical goals reached, zero joint goal+marker report among positive scenes. This is a coverage bottleneck, not a completed rescue task or hardware/person detection. [Report](docs/V168_RESULTS.md) · [Actual archived RGB examples](assets/rescue_marker_motion_v168_examples.png).
+
 ## v165 — simulated instrumented rescue marker (experimental)
 
 - 92 independent static scene groups / 276 actual virtual RGB renders. On the locked test, full-resolution RGB reported 24/32 target-present scenes versus 7/32 with the existing 64×64 visual contract; all 8 occluded targets were missed. Camera-relative position p95 error 5.02 cm conditional on full-resolution reports; 0/24 negative scenes reported (including held-out lookalike stress, not proof of zero risk).

@@ -1,0 +1,550 @@
+{
+  "routes": 12,
+  "native_steps": 189390,
+  "numeric_valid": 12,
+  "status": {
+    "REACHED": 2,
+    "TIMEOUT": 2
+  },
+  "observed_routes": 4,
+  "rgb_renders": 254,
+  "segmentation_renders": 508,
+  "arms": {
+    "full_raw": {
+      "scene_present": {
+        "n": 3,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "scene_absent_false": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_any_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "frame_present": {
+        "n": 195,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.019319204573720036
+        ]
+      },
+      "frame_absent_false": {
+        "n": 59,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.06112937052678522
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 10,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.27753279986287815
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "relative_position_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "range_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "bearing_error_deg": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "scenes": [
+        {
+          "seed": 16600,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16601,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16602,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16603,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    },
+    "full_locked": {
+      "scene_present": {
+        "n": 3,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "scene_absent_false": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_any_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "frame_present": {
+        "n": 195,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.019319204573720036
+        ]
+      },
+      "frame_absent_false": {
+        "n": 59,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.06112937052678522
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 10,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.27753279986287815
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "relative_position_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "range_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "bearing_error_deg": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "scenes": [
+        {
+          "seed": 16600,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16601,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16602,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16603,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    },
+    "contract64_locked": {
+      "scene_present": {
+        "n": 3,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "scene_absent_false": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_any_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "frame_present": {
+        "n": 195,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.019319204573720036
+        ]
+      },
+      "frame_absent_false": {
+        "n": 59,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.06112937052678522
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 10,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.27753279986287815
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "relative_position_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "range_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "bearing_error_deg": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "scenes": [
+        {
+          "seed": 16600,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16601,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16602,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16603,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    }
+  },
+  "parity": [
+    {
+      "layout_seed": 16600,
+      "robot_seed": 17890,
+      "domain": "nominal",
+      "checks": {
+        "augmented": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        },
+        "observed": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        }
+      },
+      "all_equal": true
+    },
+    {
+      "layout_seed": 16601,
+      "robot_seed": 17891,
+      "domain": "nominal",
+      "checks": {
+        "augmented": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        },
+        "observed": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        }
+      },
+      "all_equal": true
+    },
+    {
+      "layout_seed": 16602,
+      "robot_seed": 17892,
+      "domain": "nominal",
+      "checks": {
+        "augmented": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        },
+        "observed": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        }
+      },
+      "all_equal": true
+    },
+    {
+      "layout_seed": 16603,
+      "robot_seed": 17893,
+      "domain": "extreme",
+      "checks": {
+        "augmented": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        },
+        "observed": {
+          "status": true,
+          "success": true,
+          "duration_s": true,
+          "goal_error_m": true,
+          "travel_m": true,
+          "odometry_xy_error_m": true,
+          "obstacle_contact": true,
+          "physics": true,
+          "trace": true
+        }
+      },
+      "all_equal": true
+    }
+  ]
+}

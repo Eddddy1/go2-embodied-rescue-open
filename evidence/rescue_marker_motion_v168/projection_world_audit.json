@@ -1,0 +1,1326 @@
+{
+  "parity": {
+    "visibility": {
+      "observed": {
+        "present_scenes": 3,
+        "any_visible_scenes": 1,
+        "mostly_visible_scenes": 1,
+        "qualified_scenes": 1,
+        "qualified_frames": 2,
+        "arms": {
+          "full_raw": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          },
+          "full_locked": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          },
+          "contract64_locked": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          }
+        },
+        "scenes": [
+          {
+            "seed": 16600,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 8,
+            "qualified_frames": 2,
+            "qualified": true,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16601,
+            "marker_kind": "oblique",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16602,
+            "marker_kind": "occluded",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "world_error": {
+      "observed": {
+        "full_raw": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        },
+        "full_locked": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        },
+        "contract64_locked": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        }
+      }
+    }
+  },
+  "development": {
+    "visibility": {
+      "observed": {
+        "present_scenes": 6,
+        "any_visible_scenes": 2,
+        "mostly_visible_scenes": 1,
+        "qualified_scenes": 1,
+        "qualified_frames": 2,
+        "arms": {
+          "full_raw": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 1
+          },
+          "full_locked": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 1
+          },
+          "contract64_locked": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          }
+        },
+        "scenes": [
+          {
+            "seed": 16700,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16701,
+            "marker_kind": "oblique",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16702,
+            "marker_kind": "occluded",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 0,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16704,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 7,
+            "qualified_frames": 2,
+            "qualified": true,
+            "arms": {
+              "full_raw": {
+                "any_report": true,
+                "qualified_frame_reports": 1
+              },
+              "full_locked": {
+                "any_report": true,
+                "qualified_frame_reports": 1
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16705,
+            "marker_kind": "distant",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16707,
+            "marker_kind": "occluded",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          }
+        ]
+      },
+      "prototype": {
+        "present_scenes": 6,
+        "any_visible_scenes": 3,
+        "mostly_visible_scenes": 2,
+        "qualified_scenes": 1,
+        "qualified_frames": 1,
+        "arms": {
+          "full_raw": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 1
+          },
+          "full_locked": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          },
+          "contract64_locked": {
+            "qualified_scene_reports": 0,
+            "qualified_frame_reports": 0
+          }
+        },
+        "scenes": [
+          {
+            "seed": 16700,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16701,
+            "marker_kind": "oblique",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16702,
+            "marker_kind": "occluded",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 0,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16704,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 7,
+            "qualified_frames": 1,
+            "qualified": true,
+            "arms": {
+              "full_raw": {
+                "any_report": true,
+                "qualified_frame_reports": 1
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16705,
+            "marker_kind": "distant",
+            "nav_status": "TIMEOUT",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16707,
+            "marker_kind": "occluded",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "world_error": {
+      "observed": {
+        "full_raw": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.0016419978177994463,
+            "p95": 0.0016419978177994463,
+            "max": 0.0016419978177994463
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 0.057540378770509625,
+            "p95": 0.057540378770509625,
+            "max": 0.057540378770509625
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.007710797679368582,
+            "p95": 0.007710797679368582,
+            "max": 0.007710797679368582
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.008504941414937035,
+            "p95": 0.008504941414937035,
+            "max": 0.008504941414937035
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.0063997216052315495,
+            "p95": 0.0063997216052315495,
+            "max": 0.0063997216052315495
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16704,
+              "tick": 30,
+              "actual_body_xy_m": [
+                0.08452676176722546,
+                -0.19844057676254856
+              ],
+              "actual_body_yaw_rad": -0.7471861304535973,
+              "odom_xy_error_m": 0.0016419978177994463,
+              "odom_yaw_error_deg": 0.057540378770509625,
+              "estimate_minus_true_planar_xy_m": [
+                -0.000838398725410805,
+                0.0028522354214478574
+              ],
+              "true_planar_minus_exact_xy_m": [
+                0.002170860703442745,
+                0.00013384693375029233
+              ],
+              "exact_minus_marker_xy_m": [
+                0.00622818209018039,
+                -0.0014717963432566705
+              ],
+              "estimated_xy_error_m": 0.007710797679368582,
+              "true_planar_xy_error_m": 0.008504941414937035,
+              "exact_camera_pose_xy_error_m": 0.0063997216052315495
+            }
+          ]
+        },
+        "full_locked": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.0016419978177994463,
+            "p95": 0.0016419978177994463,
+            "max": 0.0016419978177994463
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 0.057540378770509625,
+            "p95": 0.057540378770509625,
+            "max": 0.057540378770509625
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.007710797679368582,
+            "p95": 0.007710797679368582,
+            "max": 0.007710797679368582
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.008504941414937035,
+            "p95": 0.008504941414937035,
+            "max": 0.008504941414937035
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.0063997216052315495,
+            "p95": 0.0063997216052315495,
+            "max": 0.0063997216052315495
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16704,
+              "tick": 30,
+              "actual_body_xy_m": [
+                0.08452676176722546,
+                -0.19844057676254856
+              ],
+              "actual_body_yaw_rad": -0.7471861304535973,
+              "odom_xy_error_m": 0.0016419978177994463,
+              "odom_yaw_error_deg": 0.057540378770509625,
+              "estimate_minus_true_planar_xy_m": [
+                -0.000838398725410805,
+                0.0028522354214478574
+              ],
+              "true_planar_minus_exact_xy_m": [
+                0.002170860703442745,
+                0.00013384693375029233
+              ],
+              "exact_minus_marker_xy_m": [
+                0.00622818209018039,
+                -0.0014717963432566705
+              ],
+              "estimated_xy_error_m": 0.007710797679368582,
+              "true_planar_xy_error_m": 0.008504941414937035,
+              "exact_camera_pose_xy_error_m": 0.0063997216052315495
+            }
+          ]
+        },
+        "contract64_locked": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        }
+      },
+      "prototype": {
+        "full_raw": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.001641997817799439,
+            "p95": 0.001641997817799439,
+            "max": 0.001641997817799439
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 0.057540378770509625,
+            "p95": 0.057540378770509625,
+            "max": 0.057540378770509625
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.009936601851201007,
+            "p95": 0.009936601851201007,
+            "max": 0.009936601851201007
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.009409640155121057,
+            "p95": 0.009409640155121057,
+            "max": 0.009409640155121057
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.01150502943174462,
+            "p95": 0.01150502943174462,
+            "max": 0.01150502943174462
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16704,
+              "tick": 30,
+              "actual_body_xy_m": [
+                0.08452676176722548,
+                -0.1984405767625485
+              ],
+              "actual_body_yaw_rad": -0.7471861304535973,
+              "odom_xy_error_m": 0.001641997817799439,
+              "odom_yaw_error_deg": 0.057540378770509625,
+              "estimate_minus_true_planar_xy_m": [
+                -0.0008372951655029048,
+                0.002834671282464951
+              ],
+              "true_planar_minus_exact_xy_m": [
+                0.0021261010818003356,
+                0.0001298401674236782
+              ],
+              "exact_minus_marker_xy_m": [
+                -0.011217083919510262,
+                -0.0025578761830812313
+              ],
+              "estimated_xy_error_m": 0.009936601851201007,
+              "true_planar_xy_error_m": 0.009409640155121057,
+              "exact_camera_pose_xy_error_m": 0.01150502943174462
+            }
+          ]
+        },
+        "full_locked": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        },
+        "contract64_locked": {
+          "odom_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "odom_yaw_error_deg": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "estimated_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "true_planar_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 0,
+            "median": null,
+            "p95": null,
+            "max": null
+          },
+          "first_report_receipts": []
+        }
+      }
+    }
+  },
+  "test": {
+    "visibility": {
+      "observed": {
+        "present_scenes": 12,
+        "any_visible_scenes": 7,
+        "mostly_visible_scenes": 4,
+        "qualified_scenes": 2,
+        "qualified_frames": 11,
+        "arms": {
+          "full_raw": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 6
+          },
+          "full_locked": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 6
+          },
+          "contract64_locked": {
+            "qualified_scene_reports": 1,
+            "qualified_frame_reports": 1
+          }
+        },
+        "scenes": [
+          {
+            "seed": 16800,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 4,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16801,
+            "marker_kind": "clear",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16802,
+            "marker_kind": "clear",
+            "nav_status": "TIMEOUT",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 6,
+            "qualified_frames": 6,
+            "qualified": true,
+            "arms": {
+              "full_raw": {
+                "any_report": true,
+                "qualified_frame_reports": 6
+              },
+              "full_locked": {
+                "any_report": true,
+                "qualified_frame_reports": 6
+              },
+              "contract64_locked": {
+                "any_report": true,
+                "qualified_frame_reports": 1
+              }
+            }
+          },
+          {
+            "seed": 16803,
+            "marker_kind": "clear",
+            "nav_status": "REACHED",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 3,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16804,
+            "marker_kind": "oblique",
+            "nav_status": "REACHED",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 6,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16805,
+            "marker_kind": "oblique",
+            "nav_status": "TIMEOUT",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 14,
+            "qualified_frames": 5,
+            "qualified": true,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16806,
+            "marker_kind": "oblique",
+            "nav_status": "TIMEOUT",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16807,
+            "marker_kind": "oblique",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": false,
+            "full_in_frame": 2,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16808,
+            "marker_kind": "occluded",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": false,
+            "full_in_frame": 5,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16809,
+            "marker_kind": "occluded",
+            "nav_status": "REACHED",
+            "any_visible": true,
+            "mostly_visible": true,
+            "full_in_frame": 5,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16810,
+            "marker_kind": "occluded",
+            "nav_status": "TIMEOUT",
+            "any_visible": true,
+            "mostly_visible": false,
+            "full_in_frame": 5,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          },
+          {
+            "seed": 16811,
+            "marker_kind": "occluded",
+            "nav_status": "REACHED",
+            "any_visible": false,
+            "mostly_visible": false,
+            "full_in_frame": 6,
+            "qualified_frames": 0,
+            "qualified": false,
+            "arms": {
+              "full_raw": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "full_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              },
+              "contract64_locked": {
+                "any_report": false,
+                "qualified_frame_reports": 0
+              }
+            }
+          }
+        ]
+      }
+    },
+    "world_error": {
+      "observed": {
+        "full_raw": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 7.951386703658792e-16,
+            "p95": 7.951386703658792e-16,
+            "max": 7.951386703658792e-16
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.02071786250599755,
+            "p95": 0.02071786250599755,
+            "max": 0.02071786250599755
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.02071786250599755,
+            "p95": 0.02071786250599755,
+            "max": 0.02071786250599755
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.020717862505997796,
+            "p95": 0.020717862505997796,
+            "max": 0.020717862505997796
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16802,
+              "tick": 0,
+              "actual_body_xy_m": [
+                0.04173805891525101,
+                -0.07720766298420706
+              ],
+              "actual_body_yaw_rad": 0.027206825508130875,
+              "odom_xy_error_m": 0.0,
+              "odom_yaw_error_deg": 7.951386703658792e-16,
+              "estimate_minus_true_planar_xy_m": [
+                0.0,
+                0.0
+              ],
+              "true_planar_minus_exact_xy_m": [
+                -2.220446049250313e-16,
+                1.1102230246251565e-16
+              ],
+              "exact_minus_marker_xy_m": [
+                0.018609002797774776,
+                -0.009106856850189304
+              ],
+              "estimated_xy_error_m": 0.02071786250599755,
+              "true_planar_xy_error_m": 0.02071786250599755,
+              "exact_camera_pose_xy_error_m": 0.020717862505997796
+            }
+          ]
+        },
+        "full_locked": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 7.951386703658792e-16,
+            "p95": 7.951386703658792e-16,
+            "max": 7.951386703658792e-16
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.02071786250599755,
+            "p95": 0.02071786250599755,
+            "max": 0.02071786250599755
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.02071786250599755,
+            "p95": 0.02071786250599755,
+            "max": 0.02071786250599755
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.020717862505997796,
+            "p95": 0.020717862505997796,
+            "max": 0.020717862505997796
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16802,
+              "tick": 0,
+              "actual_body_xy_m": [
+                0.04173805891525101,
+                -0.07720766298420706
+              ],
+              "actual_body_yaw_rad": 0.027206825508130875,
+              "odom_xy_error_m": 0.0,
+              "odom_yaw_error_deg": 7.951386703658792e-16,
+              "estimate_minus_true_planar_xy_m": [
+                0.0,
+                0.0
+              ],
+              "true_planar_minus_exact_xy_m": [
+                -2.220446049250313e-16,
+                1.1102230246251565e-16
+              ],
+              "exact_minus_marker_xy_m": [
+                0.018609002797774776,
+                -0.009106856850189304
+              ],
+              "estimated_xy_error_m": 0.02071786250599755,
+              "true_planar_xy_error_m": 0.02071786250599755,
+              "exact_camera_pose_xy_error_m": 0.020717862505997796
+            }
+          ]
+        },
+        "contract64_locked": {
+          "odom_xy_error_m": {
+            "n": 1,
+            "median": 0.0006476526146451184,
+            "p95": 0.0006476526146451184,
+            "max": 0.0006476526146451184
+          },
+          "odom_yaw_error_deg": {
+            "n": 1,
+            "median": 0.2453653396893547,
+            "p95": 0.2453653396893547,
+            "max": 0.2453653396893547
+          },
+          "estimated_xy_error_m": {
+            "n": 1,
+            "median": 0.25556012160099884,
+            "p95": 0.25556012160099884,
+            "max": 0.25556012160099884
+          },
+          "true_planar_xy_error_m": {
+            "n": 1,
+            "median": 0.2566064970357954,
+            "p95": 0.2566064970357954,
+            "max": 0.2566064970357954
+          },
+          "exact_camera_pose_xy_error_m": {
+            "n": 1,
+            "median": 0.25440214838718667,
+            "p95": 0.25440214838718667,
+            "max": 0.25440214838718667
+          },
+          "first_report_receipts": [
+            {
+              "seed": 16802,
+              "tick": 5,
+              "actual_body_xy_m": [
+                0.032514737729395615,
+                -0.084485019345757
+              ],
+              "actual_body_yaw_rad": -0.018443680702905228,
+              "odom_xy_error_m": 0.0006476526146451184,
+              "odom_yaw_error_deg": 0.2453653396893547,
+              "estimate_minus_true_planar_xy_m": [
+                0.003316210235118522,
+                0.008699347718168382
+              ],
+              "true_planar_minus_exact_xy_m": [
+                0.003611736413312361,
+                0.0020010387133776453
+              ],
+              "exact_minus_marker_xy_m": [
+                0.22220944697930856,
+                -0.12386853828622502
+              ],
+              "estimated_xy_error_m": 0.25556012160099884,
+              "true_planar_xy_error_m": 0.2566064970357954,
+              "exact_camera_pose_xy_error_m": 0.25440214838718667
+            }
+          ]
+        }
+      }
+    }
+  }
+}

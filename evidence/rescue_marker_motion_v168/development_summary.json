@@ -1,0 +1,1218 @@
+{
+  "routes": 16,
+  "native_steps": 256860,
+  "numeric_valid": 16,
+  "status": {
+    "REACHED": 4,
+    "TIMEOUT": 4
+  },
+  "observed_routes": 8,
+  "rgb_renders": 515,
+  "segmentation_renders": 1030,
+  "arms": {
+    "full_raw": {
+      "scene_present": {
+        "n": 6,
+        "k": 1,
+        "wilson95": [
+          0.0300533697483078,
+          0.5635028221864602
+        ]
+      },
+      "scene_absent_false": {
+        "n": 2,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.6576197724933345
+        ]
+      },
+      "scene_any_visible": {
+        "n": 2,
+        "k": 1,
+        "wilson95": [
+          0.09453120573423457,
+          0.9054687942657654
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 1,
+        "wilson95": [
+          0.20654931437724644,
+          0.9999999999999999
+        ]
+      },
+      "frame_present": {
+        "n": 375,
+        "k": 1,
+        "wilson95": [
+          0.00047088734527334607,
+          0.014948382865748311
+        ]
+      },
+      "frame_absent_false": {
+        "n": 140,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.02670620036941156
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 3,
+        "k": 1,
+        "wilson95": [
+          0.061491944720398706,
+          0.7923403991979452
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 1,
+        "median": 0.007710797679368582,
+        "p95": 0.007710797679368582,
+        "max": 0.007710797679368582
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 1,
+        "median": 0.0063997216052315495,
+        "p95": 0.0063997216052315495,
+        "max": 0.0063997216052315495
+      },
+      "relative_position_error_m": {
+        "n": 1,
+        "median": 0.006435304856955578,
+        "p95": 0.006435304856955578,
+        "max": 0.006435304856955578
+      },
+      "range_error_m": {
+        "n": 1,
+        "median": 0.006411306986618737,
+        "p95": 0.006411306986618737,
+        "max": 0.006411306986618737
+      },
+      "bearing_error_deg": {
+        "n": 1,
+        "median": 0.01865736593930998,
+        "p95": 0.01865736593930998,
+        "max": 0.01865736593930998
+      },
+      "scenes": [
+        {
+          "seed": 16700,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16701,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16702,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16703,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16704,
+          "kind": "clear",
+          "present": true,
+          "report": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": 30,
+          "first_report_visible": true,
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.006435304856955578,
+              "range_error_m": 0.006411306986618737,
+              "bearing_error_deg": 0.01865736593930998
+            },
+            "world_xy_error_m": 0.007710797679368582,
+            "offline_exact_pose_world_xy_error_m": 0.0063997216052315495
+          },
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16705,
+          "kind": "distant",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16706,
+          "kind": "lookalike",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16707,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    },
+    "full_locked": {
+      "scene_present": {
+        "n": 6,
+        "k": 1,
+        "wilson95": [
+          0.0300533697483078,
+          0.5635028221864602
+        ]
+      },
+      "scene_absent_false": {
+        "n": 2,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.6576197724933345
+        ]
+      },
+      "scene_any_visible": {
+        "n": 2,
+        "k": 1,
+        "wilson95": [
+          0.09453120573423457,
+          0.9054687942657654
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 1,
+        "wilson95": [
+          0.20654931437724644,
+          0.9999999999999999
+        ]
+      },
+      "frame_present": {
+        "n": 375,
+        "k": 1,
+        "wilson95": [
+          0.00047088734527334607,
+          0.014948382865748311
+        ]
+      },
+      "frame_absent_false": {
+        "n": 140,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.02670620036941156
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 3,
+        "k": 1,
+        "wilson95": [
+          0.061491944720398706,
+          0.7923403991979452
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 1,
+        "median": 0.007710797679368582,
+        "p95": 0.007710797679368582,
+        "max": 0.007710797679368582
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 1,
+        "median": 0.0063997216052315495,
+        "p95": 0.0063997216052315495,
+        "max": 0.0063997216052315495
+      },
+      "relative_position_error_m": {
+        "n": 1,
+        "median": 0.006435304856955578,
+        "p95": 0.006435304856955578,
+        "max": 0.006435304856955578
+      },
+      "range_error_m": {
+        "n": 1,
+        "median": 0.006411306986618737,
+        "p95": 0.006411306986618737,
+        "max": 0.006411306986618737
+      },
+      "bearing_error_deg": {
+        "n": 1,
+        "median": 0.01865736593930998,
+        "p95": 0.01865736593930998,
+        "max": 0.01865736593930998
+      },
+      "scenes": [
+        {
+          "seed": 16700,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16701,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16702,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16703,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16704,
+          "kind": "clear",
+          "present": true,
+          "report": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": 30,
+          "first_report_visible": true,
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.006435304856955578,
+              "range_error_m": 0.006411306986618737,
+              "bearing_error_deg": 0.01865736593930998
+            },
+            "world_xy_error_m": 0.007710797679368582,
+            "offline_exact_pose_world_xy_error_m": 0.0063997216052315495
+          },
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16705,
+          "kind": "distant",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16706,
+          "kind": "lookalike",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16707,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    },
+    "contract64_locked": {
+      "scene_present": {
+        "n": 6,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.39033428790215224
+        ]
+      },
+      "scene_absent_false": {
+        "n": 2,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.6576197724933345
+        ]
+      },
+      "scene_any_visible": {
+        "n": 2,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.6576197724933345
+        ]
+      },
+      "scene_mostly_visible": {
+        "n": 1,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.7934506856227534
+        ]
+      },
+      "frame_present": {
+        "n": 375,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.010140016968185313
+        ]
+      },
+      "frame_absent_false": {
+        "n": 140,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.02670620036941156
+        ]
+      },
+      "frame_mostly_visible": {
+        "n": 3,
+        "k": 0,
+        "wilson95": [
+          0.0,
+          0.561497031755032
+        ]
+      },
+      "world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "relative_position_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "range_error_m": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "bearing_error_deg": {
+        "n": 0,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "scenes": [
+        {
+          "seed": 16700,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16701,
+          "kind": "oblique",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16702,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16703,
+          "kind": "other",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16704,
+          "kind": "clear",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": true,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        },
+        {
+          "seed": 16705,
+          "kind": "distant",
+          "present": true,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16706,
+          "kind": "lookalike",
+          "present": false,
+          "report": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "TIMEOUT"
+        },
+        {
+          "seed": 16707,
+          "kind": "occluded",
+          "present": true,
+          "report": false,
+          "any_visible": true,
+          "mostly_visible": false,
+          "first_report_tick": null,
+          "first_report_visible": null,
+          "first_error": null,
+          "nav_status": "REACHED"
+        }
+      ]
+    }
+  },
+  "prototype": {
+    "routes": 8,
+    "native_steps": 128430,
+    "numeric_valid": 8,
+    "status": {
+      "REACHED": 4,
+      "TIMEOUT": 4
+    },
+    "observed_routes": 8,
+    "rgb_renders": 515,
+    "segmentation_renders": 1030,
+    "arms": {
+      "full_raw": {
+        "scene_present": {
+          "n": 6,
+          "k": 1,
+          "wilson95": [
+            0.0300533697483078,
+            0.5635028221864602
+          ]
+        },
+        "scene_absent_false": {
+          "n": 2,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "scene_any_visible": {
+          "n": 3,
+          "k": 1,
+          "wilson95": [
+            0.061491944720398706,
+            0.7923403991979452
+          ]
+        },
+        "scene_mostly_visible": {
+          "n": 2,
+          "k": 1,
+          "wilson95": [
+            0.09453120573423457,
+            0.9054687942657654
+          ]
+        },
+        "frame_present": {
+          "n": 375,
+          "k": 1,
+          "wilson95": [
+            0.00047088734527334607,
+            0.014948382865748311
+          ]
+        },
+        "frame_absent_false": {
+          "n": 140,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.02670620036941156
+          ]
+        },
+        "frame_mostly_visible": {
+          "n": 5,
+          "k": 1,
+          "wilson95": [
+            0.03622410863243164,
+            0.6244653702374652
+          ]
+        },
+        "world_xy_error_m": {
+          "n": 1,
+          "median": 0.009936601851201007,
+          "p95": 0.009936601851201007,
+          "max": 0.009936601851201007
+        },
+        "offline_exact_pose_world_xy_error_m": {
+          "n": 1,
+          "median": 0.01150502943174462,
+          "p95": 0.01150502943174462,
+          "max": 0.01150502943174462
+        },
+        "relative_position_error_m": {
+          "n": 1,
+          "median": 0.011748742495971092,
+          "p95": 0.011748742495971092,
+          "max": 0.011748742495971092
+        },
+        "range_error_m": {
+          "n": 1,
+          "median": 0.01052530976651811,
+          "p95": 0.01052530976651811,
+          "max": 0.01052530976651811
+        },
+        "bearing_error_deg": {
+          "n": 1,
+          "median": 0.1646794783612869,
+          "p95": 0.1646794783612869,
+          "max": 0.1646794783612869
+        },
+        "scenes": [
+          {
+            "seed": 16700,
+            "kind": "clear",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16701,
+            "kind": "oblique",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16702,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16703,
+            "kind": "other",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16704,
+            "kind": "clear",
+            "present": true,
+            "report": true,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": 30,
+            "first_report_visible": true,
+            "first_error": {
+              "relative": {
+                "position_error_m": 0.011748742495971092,
+                "range_error_m": 0.01052530976651811,
+                "bearing_error_deg": 0.1646794783612869
+              },
+              "world_xy_error_m": 0.009936601851201007,
+              "offline_exact_pose_world_xy_error_m": 0.01150502943174462
+            },
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16705,
+            "kind": "distant",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16706,
+            "kind": "lookalike",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16707,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          }
+        ]
+      },
+      "full_locked": {
+        "scene_present": {
+          "n": 6,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.39033428790215224
+          ]
+        },
+        "scene_absent_false": {
+          "n": 2,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "scene_any_visible": {
+          "n": 3,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.561497031755032
+          ]
+        },
+        "scene_mostly_visible": {
+          "n": 2,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "frame_present": {
+          "n": 375,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.010140016968185313
+          ]
+        },
+        "frame_absent_false": {
+          "n": 140,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.02670620036941156
+          ]
+        },
+        "frame_mostly_visible": {
+          "n": 5,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.43448246478316127
+          ]
+        },
+        "world_xy_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "offline_exact_pose_world_xy_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "relative_position_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "range_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "bearing_error_deg": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "scenes": [
+          {
+            "seed": 16700,
+            "kind": "clear",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16701,
+            "kind": "oblique",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16702,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16703,
+            "kind": "other",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16704,
+            "kind": "clear",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16705,
+            "kind": "distant",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16706,
+            "kind": "lookalike",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16707,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          }
+        ]
+      },
+      "contract64_locked": {
+        "scene_present": {
+          "n": 6,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.39033428790215224
+          ]
+        },
+        "scene_absent_false": {
+          "n": 2,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "scene_any_visible": {
+          "n": 3,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.561497031755032
+          ]
+        },
+        "scene_mostly_visible": {
+          "n": 2,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "frame_present": {
+          "n": 375,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.010140016968185313
+          ]
+        },
+        "frame_absent_false": {
+          "n": 140,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.02670620036941156
+          ]
+        },
+        "frame_mostly_visible": {
+          "n": 5,
+          "k": 0,
+          "wilson95": [
+            0.0,
+            0.43448246478316127
+          ]
+        },
+        "world_xy_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "offline_exact_pose_world_xy_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "relative_position_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "range_error_m": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "bearing_error_deg": {
+          "n": 0,
+          "median": null,
+          "p95": null,
+          "max": null
+        },
+        "scenes": [
+          {
+            "seed": 16700,
+            "kind": "clear",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16701,
+            "kind": "oblique",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16702,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16703,
+            "kind": "other",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16704,
+            "kind": "clear",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          },
+          {
+            "seed": 16705,
+            "kind": "distant",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": true,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16706,
+            "kind": "lookalike",
+            "present": false,
+            "report": false,
+            "any_visible": false,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "TIMEOUT"
+          },
+          {
+            "seed": 16707,
+            "kind": "occluded",
+            "present": true,
+            "report": false,
+            "any_visible": true,
+            "mostly_visible": false,
+            "first_report_tick": null,
+            "first_report_visible": null,
+            "first_error": null,
+            "nav_status": "REACHED"
+          }
+        ]
+      }
+    }
+  },
+  "optical_pairs": [
+    {
+      "layout_seed": 16700,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16701,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16702,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16703,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16704,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16705,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16706,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    },
+    {
+      "layout_seed": 16707,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true
+    }
+  ]
+}
