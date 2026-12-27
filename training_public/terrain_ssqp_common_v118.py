@@ -176,6 +176,13 @@ def run_one(task):
                     xk=g["ssqp_to_mujoco_state"](x.stage(1));uk=g["ssqp_to_mujoco_control"](np.r_[np.zeros(6),g["model"].getActuatedTorqueVector(state,u.stage(0),g["model"].getStageForces(0))])
                     cv=g["mpc"].getConvergenceData();v=cv[-1] if len(cv) else None
                     solves.append(dict(step=step,seconds=time.perf_counter()-t,max_iter_reached=bool(v.max_iter_reached) if v else None,loose_success=bool(v.loose_success) if v else None,stage_gap=float(v.trajectory_stage_gap) if v else None))
+                    if options is not None and options.get("residual_audit",False) and v is not None:
+                        rec=solves[-1]
+                        rec.update(iterations=int(v.iterations),constraint_violation=float(v.trajectory_constraint_violation),time_limit_reached=bool(v.time_limit_reached),constraint_success=bool(v.constraint_success))
+                        if len(v.iteration_data):
+                            it=v.iteration_data[-1]
+                            rec.update(norm_dx=float(it.norm_dx),norm_du=float(it.norm_du),qp_iters=int(it.qp_iters))
+
                 except (RuntimeError,ValueError) as exc:
                     status="SOLVER_FAILURE";error=str(exc);break
             req=(g["ssqp_to_mujoco_ctrl_kin"](g["Kp"]*(xk[7:19]-state[7:19]))+g["ssqp_to_mujoco_ctrl_kin"](g["Kd"]*(xk[25:]-state[25:]))+uk[6:18])[reorder]

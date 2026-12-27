@@ -1,0 +1,90 @@
+{
+  "upstream": "87cdbfa1991eeb8651b997b65ec46be87badccba",
+  "terrain_queries": [
+    {
+      "height": 0.0,
+      "query_height": 0.0,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t2": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "height": 0.05,
+      "query_height": 0.05,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t2": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "height": 0.09,
+      "query_height": 0.09,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t2": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "height": 0.13,
+      "query_height": 0.13,
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "t1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "t2": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "contact_setter_and_restore_accepted": true,
+  "unattached_translation_bound_constructed_and_updated": true,
+  "native_steps": 0,
+  "mpc_solves": 0,
+  "source_sha256": {
+    "python/model/terrain/Terrain.cpp": "b710fa89ef0a0847a10c8ba5397ad75a553c2863c97293496d4d359984b1f9c5",
+    "python/model/constraints/Constraints.cpp": "5fdc2d5e194e62ac9d8ebffa96fe09807be602673ea8c2426f12dc49b3120ed9",
+    "python/model/Model.cpp": "a8c99b8b4e3a4d73476fa58370deeea0a87c5136669e8a058a9302fada06e346"
+  }
+}

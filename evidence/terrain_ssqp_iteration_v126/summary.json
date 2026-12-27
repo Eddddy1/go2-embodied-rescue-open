@@ -1,0 +1,1643 @@
+{
+  "design": {
+    "comparison": {
+      "gained": 0,
+      "kept": 16,
+      "lost": 0,
+      "n": 16,
+      "new_flags": 50,
+      "new_pass": 16,
+      "new_physical_risk": 0,
+      "old_flags": 164,
+      "old_pass": 16
+    },
+    "groups": 16,
+    "metrics": {
+      "three": {
+        "clip_count": 654,
+        "complete": 16,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0037257027138934973
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          0,
+          1,
+          48,
+          1,
+          0
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 552,
+          "2": 1690,
+          "3": 158
+        },
+        "max_applied_Nm": 23.21737680867323,
+        "max_flags_per_run": 6,
+        "n": 16,
+        "nonconverged": 50,
+        "norm_du_quantiles": [
+          1.7235883905685297e-06,
+          3.160503402140719e-05,
+          7.246038486096252e-05,
+          9.87657614349021e-05
+        ],
+        "norm_dx_quantiles": [
+          6.657557180201733e-05,
+          0.0009746406359874758,
+          0.001389742553173148,
+          0.002562280746454804
+        ],
+        "overruns": 827,
+        "p95_solver_s": 0.07458628804986338,
+        "qualified": 16,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "stage_gap_quantiles": [
+          0.002796302190852915,
+          0.02786180724734793,
+          0.05085415811781759,
+          0.2910671805185865
+        ],
+        "steps": 28800,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011465734856001136,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.01795229900017148,
+          0.07458628804986338,
+          0.1377723063000519,
+          0.3199361070001032
+        ],
+        "tracking_median": 1.0008512440555821,
+        "valid": 16
+      },
+      "two": {
+        "clip_count": 681,
+        "complete": 16,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.004081852489832727
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          16,
+          24,
+          94,
+          8,
+          22
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 544,
+          "2": 1856,
+          "3": 0
+        },
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 15,
+        "n": 16,
+        "nonconverged": 164,
+        "norm_du_quantiles": [
+          1.8930930479350695e-06,
+          3.03603754316108e-05,
+          7.246950545966707e-05,
+          9.866985775778745e-05
+        ],
+        "norm_dx_quantiles": [
+          7.842499246886307e-05,
+          0.001067760461337483,
+          0.0016603441359288578,
+          0.01598260847746925
+        ],
+        "overruns": 797,
+        "p95_solver_s": 0.07698156785004358,
+        "qualified": 16,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 16,
+        "solves": 2400,
+        "stage_gap_quantiles": [
+          0.0034795638244778317,
+          0.04102789664028251,
+          0.22131651275888684,
+          1.6581162305437374
+        ],
+        "steps": 28800,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.011433199217991106,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.0172838434998539,
+          0.07698156785004358,
+          0.13338982204991212,
+          0.3690718240000024
+        ],
+        "tracking_median": 1.001198524552232,
+        "valid": 16
+      }
+    },
+    "n": 32,
+    "pose": {
+      "mpc_nominal": {
+        "three": {
+          "clip_count": 331,
+          "complete": 8,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            0,
+            0,
+            24,
+            0,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 283,
+            "2": 842,
+            "3": 75
+          },
+          "max_applied_Nm": 23.21737680867323,
+          "max_flags_per_run": 6,
+          "n": 8,
+          "nonconverged": 24,
+          "norm_du_quantiles": [
+            1.911096145097555e-06,
+            3.2911099009355094e-05,
+            6.971679716869188e-05,
+            8.183406045387455e-05
+          ],
+          "norm_dx_quantiles": [
+            6.599916991336471e-05,
+            0.0009017726717378523,
+            0.0014370779796860314,
+            0.002562280746454804
+          ],
+          "overruns": 479,
+          "p95_solver_s": 0.08157414880001845,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "stage_gap_quantiles": [
+            0.002672338276291206,
+            0.029334155326919742,
+            0.054832277220338316,
+            0.2910671805185865
+          ],
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011465734856001136,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.02000468749997708,
+            0.08157414880001845,
+            0.1427634612397468,
+            0.3199361070001032
+          ],
+          "tracking_median": 0.9854971787969853,
+          "valid": 8
+        },
+        "two": {
+          "clip_count": 347,
+          "complete": 8,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            8,
+            11,
+            44,
+            3,
+            9
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 283,
+            "2": 917,
+            "3": 0
+          },
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 13,
+          "n": 8,
+          "nonconverged": 75,
+          "norm_du_quantiles": [
+            2.0604868991810986e-06,
+            3.205592460998017e-05,
+            6.968266695966503e-05,
+            8.438425313423608e-05
+          ],
+          "norm_dx_quantiles": [
+            7.895085528929316e-05,
+            0.001067071645479407,
+            0.0016603441359288595,
+            0.014350095567771127
+          ],
+          "overruns": 376,
+          "p95_solver_s": 0.07326500680019302,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "stage_gap_quantiles": [
+            0.003560194417483316,
+            0.03793194704506373,
+            0.22080819969736268,
+            1.5775598467296386
+          ],
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011823310358816359,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.016868184000259134,
+            0.07326500680019302,
+            0.14247787941979823,
+            0.3690718240000024
+          ],
+          "tracking_median": 0.9857823562696842,
+          "valid": 8
+        }
+      },
+      "reference_default": {
+        "three": {
+          "clip_count": 323,
+          "complete": 8,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0037257027138934973
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            0,
+            1,
+            24,
+            1,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 269,
+            "2": 848,
+            "3": 83
+          },
+          "max_applied_Nm": 22.65668011503731,
+          "max_flags_per_run": 5,
+          "n": 8,
+          "nonconverged": 26,
+          "norm_du_quantiles": [
+            1.5801304565141501e-06,
+            2.9069471780591355e-05,
+            7.649578817176462e-05,
+            9.87657614349021e-05
+          ],
+          "norm_dx_quantiles": [
+            6.696145053637311e-05,
+            0.000982213891837174,
+            0.0012486660268758248,
+            0.0017800819184220582
+          ],
+          "overruns": 348,
+          "p95_solver_s": 0.06432887790026595,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "stage_gap_quantiles": [
+            0.0029265599777274142,
+            0.025940544186784268,
+            0.046368285602464955,
+            0.28852297108097696
+          ],
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.011161621322574915,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.01706208049995439,
+            0.06432887790026595,
+            0.12963743655014234,
+            0.22069307799984017
+          ],
+          "tracking_median": 1.0037308860046463,
+          "valid": 8
+        },
+        "two": {
+          "clip_count": 334,
+          "complete": 8,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.004081852489832727
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            8,
+            13,
+            50,
+            5,
+            13
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 261,
+            "2": 939,
+            "3": 0
+          },
+          "max_applied_Nm": 22.651301670106086,
+          "max_flags_per_run": 15,
+          "n": 8,
+          "nonconverged": 89,
+          "norm_du_quantiles": [
+            1.7327920430646589e-06,
+            2.8918195930442436e-05,
+            7.654766743561112e-05,
+            9.866985775778745e-05
+          ],
+          "norm_dx_quantiles": [
+            7.812580856009536e-05,
+            0.0010696775272246708,
+            0.0015353198476444488,
+            0.01598260847746925
+          ],
+          "overruns": 421,
+          "p95_solver_s": 0.08236833935009141,
+          "qualified": 8,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 8,
+          "solves": 1200,
+          "stage_gap_quantiles": [
+            0.00340953196442161,
+            0.04404701427448839,
+            0.2213165127588873,
+            1.6581162305437374
+          ],
+          "steps": 14400,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.010981055989095097,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.017610042499882184,
+            0.08236833935009141,
+            0.1320840834102455,
+            0.22919729700015523
+          ],
+          "tracking_median": 1.0041128578597873,
+          "valid": 8
+        }
+      }
+    },
+    "steps": 57600,
+    "valid": 32
+  },
+  "design_admitted": true,
+  "hard_realtime_demonstrated": false,
+  "offline_flat_qualified": true,
+  "test": {
+    "comparison": {
+      "gained": 0,
+      "kept": 80,
+      "lost": 0,
+      "n": 80,
+      "new_flags": 186,
+      "new_pass": 80,
+      "new_physical_risk": 0,
+      "old_flags": 745,
+      "old_pass": 80
+    },
+    "groups": 80,
+    "metrics": {
+      "three": {
+        "clip_count": 1515,
+        "complete": 80,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0687534446075714
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          0,
+          32,
+          153,
+          1,
+          0
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 3290,
+          "2": 8014,
+          "3": 696
+        },
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 7,
+        "n": 80,
+        "nonconverged": 186,
+        "norm_du_quantiles": [
+          1.9711166890422406e-06,
+          3.670840425068568e-05,
+          7.301641111276316e-05,
+          0.00010113715948998474
+        ],
+        "norm_dx_quantiles": [
+          6.76732085481123e-05,
+          0.0009051444452240401,
+          0.0014093615908561908,
+          0.004984071303954529
+        ],
+        "overruns": 4447,
+        "p95_solver_s": 0.07299696000020499,
+        "qualified": 80,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 80,
+        "solves": 12000,
+        "stage_gap_quantiles": [
+          0.0027524198935477426,
+          0.0274338530377884,
+          0.042514828634462654,
+          0.7651199519201157
+        ],
+        "steps": 144000,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.00877069553281886,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.018549705499935953,
+          0.07299696000020499,
+          0.12802782114003095,
+          0.394364534000033
+        ],
+        "tracking_median": 1.0001424407090302,
+        "valid": 80
+      },
+      "two": {
+        "clip_count": 1549,
+        "complete": 80,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0036781865235582245
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          70,
+          137,
+          461,
+          11,
+          66
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 3326,
+          "2": 8674,
+          "3": 0
+        },
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 15,
+        "n": 80,
+        "nonconverged": 745,
+        "norm_du_quantiles": [
+          2.1902672060468823e-06,
+          3.642346863974893e-05,
+          7.346965911421255e-05,
+          0.00010239612552470193
+        ],
+        "norm_dx_quantiles": [
+          8.401985397374412e-05,
+          0.0010057194907289852,
+          0.001558111297919162,
+          0.018097733152683995
+        ],
+        "overruns": 4031,
+        "p95_solver_s": 0.0677766884498851,
+        "qualified": 80,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 80,
+        "solves": 12000,
+        "stage_gap_quantiles": [
+          0.003314800699856368,
+          0.03779945764655275,
+          0.19160244866839754,
+          1.8729704097056556
+        ],
+        "steps": 144000,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.008482471510303685,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.017478702500056897,
+          0.0677766884498851,
+          0.1198296624299656,
+          0.48525842199978797
+        ],
+        "tracking_median": 1.000301859779522,
+        "valid": 80
+      }
+    },
+    "n": 160,
+    "pose": {
+      "mpc_nominal": {
+        "three": {
+          "clip_count": 754,
+          "complete": 40,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0687534446075714
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            0,
+            16,
+            81,
+            0,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 1701,
+            "2": 3951,
+            "3": 348
+          },
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 7,
+          "n": 40,
+          "nonconverged": 97,
+          "norm_du_quantiles": [
+            2.187432350797985e-06,
+            4.0078667528123514e-05,
+            7.135995028283765e-05,
+            0.00010007630874650519
+          ],
+          "norm_dx_quantiles": [
+            6.783157894073945e-05,
+            0.0008712191356596685,
+            0.0014477124711000722,
+            0.004984071303954529
+          ],
+          "overruns": 2121,
+          "p95_solver_s": 0.06629336449984749,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "stage_gap_quantiles": [
+            0.002732586541645028,
+            0.027936625867401265,
+            0.04025675499767449,
+            0.7651199519201157
+          ],
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009232548256811425,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.018066502499777926,
+            0.06629336449984749,
+            0.11287720018002348,
+            0.305089118000069
+          ],
+          "tracking_median": 0.9970944602589562,
+          "valid": 40
+        },
+        "two": {
+          "clip_count": 784,
+          "complete": 40,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0036781865235582245
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            40,
+            73,
+            230,
+            5,
+            31
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 1710,
+            "2": 4290,
+            "3": 0
+          },
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 15,
+          "n": 40,
+          "nonconverged": 379,
+          "norm_du_quantiles": [
+            2.3727340267507585e-06,
+            4.0018206560604256e-05,
+            7.156392420542842e-05,
+            9.977673292874896e-05
+          ],
+          "norm_dx_quantiles": [
+            8.425485794455825e-05,
+            0.0009736845218207383,
+            0.0015757170136467052,
+            0.016539510807916
+          ],
+          "overruns": 2026,
+          "p95_solver_s": 0.06475139039982879,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "stage_gap_quantiles": [
+            0.003344983915072412,
+            0.03685032151031021,
+            0.19160244866839754,
+            1.8729704097056556
+          ],
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009508861692660252,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.01754126149990043,
+            0.06475139039982879,
+            0.1082370325303283,
+            0.48525842199978797
+          ],
+          "tracking_median": 0.997229964065841,
+          "valid": 40
+        }
+      },
+      "reference_default": {
+        "three": {
+          "clip_count": 761,
+          "complete": 40,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            0,
+            16,
+            72,
+            1,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 1589,
+            "2": 4063,
+            "3": 348
+          },
+          "max_applied_Nm": 23.08852120358316,
+          "max_flags_per_run": 5,
+          "n": 40,
+          "nonconverged": 89,
+          "norm_du_quantiles": [
+            1.7217970438401355e-06,
+            3.2886293664197814e-05,
+            7.64009120916851e-05,
+            0.00010113715948998474
+          ],
+          "norm_dx_quantiles": [
+            6.729048099956035e-05,
+            0.0009626139461079845,
+            0.0013388795956852382,
+            0.0022048857167865678
+          ],
+          "overruns": 2326,
+          "p95_solver_s": 0.07801534494988122,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "stage_gap_quantiles": [
+            0.002778900210878811,
+            0.026481397486432377,
+            0.043288748363227776,
+            0.2966285509884526
+          ],
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.007881445819539094,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.019009201500239215,
+            0.07801534494988122,
+            0.14367736504995265,
+            0.394364534000033
+          ],
+          "tracking_median": 1.0033812403469857,
+          "valid": 40
+        },
+        "two": {
+          "clip_count": 765,
+          "complete": 40,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.00034045159000584135
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            30,
+            64,
+            231,
+            6,
+            35
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 1616,
+            "2": 4384,
+            "3": 0
+          },
+          "max_applied_Nm": 23.14243695073063,
+          "max_flags_per_run": 13,
+          "n": 40,
+          "nonconverged": 366,
+          "norm_du_quantiles": [
+            1.9688853721898817e-06,
+            3.2519982933723454e-05,
+            7.501442856140374e-05,
+            0.00010239612552470193
+          ],
+          "norm_dx_quantiles": [
+            8.37001601736484e-05,
+            0.0010101779380022517,
+            0.0015066703931432813,
+            0.018097733152683995
+          ],
+          "overruns": 2005,
+          "p95_solver_s": 0.07175655354985794,
+          "qualified": 40,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 40,
+          "solves": 6000,
+          "stage_gap_quantiles": [
+            0.0032669215610903785,
+            0.038635010367391975,
+            0.19032433870713938,
+            1.8106634354309004
+          ],
+          "steps": 72000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.008018584635802206,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.017413688499800628,
+            0.07175655354985794,
+            0.1279351873500856,
+            0.3142194429997289
+          ],
+          "tracking_median": 1.0036716644418122,
+          "valid": 40
+        }
+      }
+    },
+    "steps": 288000,
+    "valid": 160
+  },
+  "timing": {
+    "comparison": {
+      "gained": 0,
+      "kept": 4,
+      "lost": 0,
+      "n": 4,
+      "new_flags": 9,
+      "new_pass": 4,
+      "new_physical_risk": 0,
+      "old_flags": 36,
+      "old_pass": 4
+    },
+    "groups": 4,
+    "metrics": {
+      "three": {
+        "clip_count": 168,
+        "complete": 4,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "early_support_four_median": 0.92,
+        "flags_by_phase": [
+          0,
+          2,
+          7,
+          0,
+          0
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 131,
+          "2": 434,
+          "3": 35
+        },
+        "max_applied_Nm": 22.569532195294883,
+        "max_flags_per_run": 4,
+        "n": 4,
+        "nonconverged": 9,
+        "norm_du_quantiles": [
+          1.597026704966726e-06,
+          2.8317622686270297e-05,
+          8.159746441576103e-05,
+          9.954362144841731e-05
+        ],
+        "norm_dx_quantiles": [
+          6.57547603103454e-05,
+          0.00099798704558604,
+          0.0012033305715655569,
+          0.0017478496402317802
+        ],
+        "overruns": 55,
+        "p95_solver_s": 0.026672168799950664,
+        "qualified": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 4,
+        "solves": 600,
+        "stage_gap_quantiles": [
+          0.0029647864573193188,
+          0.025597118133512436,
+          0.04646307172351251,
+          0.2775276500782671
+        ],
+        "steps": 7200,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.012675009364038904,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.014684782999893287,
+          0.026672168799950664,
+          0.03807223730000714,
+          0.15662185900009717
+        ],
+        "tracking_median": 1.001044801123104,
+        "valid": 4
+      },
+      "two": {
+        "clip_count": 170,
+        "complete": 4,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "early_support_four_median": 0.92,
+        "flags_by_phase": [
+          4,
+          5,
+          21,
+          0,
+          6
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 129,
+          "2": 471,
+          "3": 0
+        },
+        "max_applied_Nm": 22.53014082901482,
+        "max_flags_per_run": 13,
+        "n": 4,
+        "nonconverged": 36,
+        "norm_du_quantiles": [
+          1.798429926650472e-06,
+          2.9639201987102674e-05,
+          8.153102999127532e-05,
+          9.92956821612191e-05
+        ],
+        "norm_dx_quantiles": [
+          7.911255303338472e-05,
+          0.001027764808618157,
+          0.0014836447231976113,
+          0.013499674928927249
+        ],
+        "overruns": 50,
+        "p95_solver_s": 0.02788933155018183,
+        "qualified": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 4,
+        "solves": 600,
+        "stage_gap_quantiles": [
+          0.003195627328173719,
+          0.04057400572615597,
+          0.19016494871176115,
+          1.2553975976724066
+        ],
+        "steps": 7200,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.012683720851766393,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.014340878000211887,
+          0.02788933155018183,
+          0.04322213131998522,
+          0.16192556699979832
+        ],
+        "tracking_median": 1.001450209159025,
+        "valid": 4
+      }
+    },
+    "n": 8,
+    "pose": {
+      "reference_default": {
+        "three": {
+          "clip_count": 168,
+          "complete": 4,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            0,
+            2,
+            7,
+            0,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 131,
+            "2": 434,
+            "3": 35
+          },
+          "max_applied_Nm": 22.569532195294883,
+          "max_flags_per_run": 4,
+          "n": 4,
+          "nonconverged": 9,
+          "norm_du_quantiles": [
+            1.597026704966726e-06,
+            2.8317622686270297e-05,
+            8.159746441576103e-05,
+            9.954362144841731e-05
+          ],
+          "norm_dx_quantiles": [
+            6.57547603103454e-05,
+            0.00099798704558604,
+            0.0012033305715655569,
+            0.0017478496402317802
+          ],
+          "overruns": 55,
+          "p95_solver_s": 0.026672168799950664,
+          "qualified": 4,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 4,
+          "solves": 600,
+          "stage_gap_quantiles": [
+            0.0029647864573193188,
+            0.025597118133512436,
+            0.04646307172351251,
+            0.2775276500782671
+          ],
+          "steps": 7200,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.012675009364038904,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.014684782999893287,
+            0.026672168799950664,
+            0.03807223730000714,
+            0.15662185900009717
+          ],
+          "tracking_median": 1.001044801123104,
+          "valid": 4
+        },
+        "two": {
+          "clip_count": 170,
+          "complete": 4,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            4,
+            5,
+            21,
+            0,
+            6
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 129,
+            "2": 471,
+            "3": 0
+          },
+          "max_applied_Nm": 22.53014082901482,
+          "max_flags_per_run": 13,
+          "n": 4,
+          "nonconverged": 36,
+          "norm_du_quantiles": [
+            1.798429926650472e-06,
+            2.9639201987102674e-05,
+            8.153102999127532e-05,
+            9.92956821612191e-05
+          ],
+          "norm_dx_quantiles": [
+            7.911255303338472e-05,
+            0.001027764808618157,
+            0.0014836447231976113,
+            0.013499674928927249
+          ],
+          "overruns": 50,
+          "p95_solver_s": 0.02788933155018183,
+          "qualified": 4,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 4,
+          "solves": 600,
+          "stage_gap_quantiles": [
+            0.003195627328173719,
+            0.04057400572615597,
+            0.19016494871176115,
+            1.2553975976724066
+          ],
+          "steps": 7200,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.012683720851766393,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.014340878000211887,
+            0.02788933155018183,
+            0.04322213131998522,
+            0.16192556699979832
+          ],
+          "tracking_median": 1.001450209159025,
+          "valid": 4
+        }
+      }
+    },
+    "steps": 14400,
+    "valid": 8
+  },
+  "validation": {
+    "comparison": {
+      "gained": 0,
+      "kept": 40,
+      "lost": 0,
+      "n": 40,
+      "new_flags": 94,
+      "new_pass": 40,
+      "new_physical_risk": 0,
+      "old_flags": 360,
+      "old_pass": 40
+    },
+    "groups": 40,
+    "metrics": {
+      "three": {
+        "clip_count": 781,
+        "complete": 40,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          1.9714028645910386
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          0,
+          14,
+          80,
+          0,
+          0
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 1665,
+          "2": 3991,
+          "3": 344
+        },
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 6,
+        "n": 40,
+        "nonconverged": 94,
+        "norm_du_quantiles": [
+          1.8628048580184268e-06,
+          3.713828791044168e-05,
+          7.310343923066416e-05,
+          0.00010456842028143382
+        ],
+        "norm_dx_quantiles": [
+          6.940342483727408e-05,
+          0.0008929269754672143,
+          0.0013895814198266118,
+          0.00502806813811843
+        ],
+        "overruns": 1340,
+        "p95_solver_s": 0.054130735400235615,
+        "qualified": 40,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 40,
+        "solves": 6000,
+        "stage_gap_quantiles": [
+          0.0028108246850355465,
+          0.026882636029944004,
+          0.04139898551440878,
+          0.7541063083558326
+        ],
+        "steps": 72000,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.00856443374455177,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.016227493499854972,
+          0.054130735400235615,
+          0.09241162697014718,
+          0.18188094399965848
+        ],
+        "tracking_median": 0.999647563691423,
+        "valid": 40
+      },
+      "two": {
+        "clip_count": 802,
+        "complete": 40,
+        "constraint_violation_quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.01139611404335028
+        ],
+        "early_support_four_median": 0.96,
+        "flags_by_phase": [
+          40,
+          60,
+          226,
+          4,
+          30
+        ],
+        "iterations_hist": {
+          "0": 0,
+          "1": 1671,
+          "2": 4329,
+          "3": 0
+        },
+        "max_applied_Nm": 23.5,
+        "max_flags_per_run": 15,
+        "n": 40,
+        "nonconverged": 360,
+        "norm_du_quantiles": [
+          2.1101367042589825e-06,
+          3.6135881727092434e-05,
+          7.567133233606213e-05,
+          0.00010229653325812652
+        ],
+        "norm_dx_quantiles": [
+          8.392252156589025e-05,
+          0.000989666305156968,
+          0.0015534795395097086,
+          0.01778488563676235
+        ],
+        "overruns": 1266,
+        "p95_solver_s": 0.05270896884994728,
+        "qualified": 40,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "settled": 40,
+        "solves": 6000,
+        "stage_gap_quantiles": [
+          0.0034642163172637565,
+          0.03660879283650187,
+          0.18968384505013142,
+          1.8089153749946287
+        ],
+        "steps": 72000,
+        "terminal_flags_failures": 0,
+        "terminal_four_support_median": 1.0,
+        "terminal_peak_speed_median": 0.009033501309537471,
+        "time_limits": 0,
+        "timing_quantiles_s": [
+          0.01644365350011867,
+          0.05270896884994728,
+          0.0900093400398828,
+          0.2835922879999089
+        ],
+        "tracking_median": 0.9982476860121845,
+        "valid": 40
+      }
+    },
+    "n": 80,
+    "pose": {
+      "mpc_nominal": {
+        "three": {
+          "clip_count": 407,
+          "complete": 20,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            1.9714028645910386
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            0,
+            8,
+            43,
+            0,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 868,
+            "2": 1954,
+            "3": 178
+          },
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 6,
+          "n": 20,
+          "nonconverged": 51,
+          "norm_du_quantiles": [
+            2.1455887212904094e-06,
+            3.967156962137421e-05,
+            6.846042407641073e-05,
+            9.37372412810667e-05
+          ],
+          "norm_dx_quantiles": [
+            7.177998509661923e-05,
+            0.0008571971954329964,
+            0.0014412461244895543,
+            0.00502806813811843
+          ],
+          "overruns": 568,
+          "p95_solver_s": 0.05068601955013031,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "stage_gap_quantiles": [
+            0.0028369068919253076,
+            0.02792496363359844,
+            0.04163867622908027,
+            0.7541063083558326
+          ],
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009221601497602181,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.015871529499918324,
+            0.05068601955013031,
+            0.0949486355997391,
+            0.16156641999987187
+          ],
+          "tracking_median": 0.9955789852831063,
+          "valid": 20
+        },
+        "two": {
+          "clip_count": 419,
+          "complete": 20,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.01139611404335028
+          ],
+          "early_support_four_median": 1.0,
+          "flags_by_phase": [
+            20,
+            26,
+            112,
+            2,
+            12
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 861,
+            "2": 2139,
+            "3": 0
+          },
+          "max_applied_Nm": 23.5,
+          "max_flags_per_run": 14,
+          "n": 20,
+          "nonconverged": 172,
+          "norm_du_quantiles": [
+            2.294941606666431e-06,
+            3.850823431506279e-05,
+            6.887768552687493e-05,
+            9.374267359030749e-05
+          ],
+          "norm_dx_quantiles": [
+            8.417542538032469e-05,
+            0.0009436580628078286,
+            0.0016427724532640617,
+            0.01600505631781522
+          ],
+          "overruns": 585,
+          "p95_solver_s": 0.05056800454988187,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "stage_gap_quantiles": [
+            0.00347202287776345,
+            0.036074211909370844,
+            0.19394823456668142,
+            1.7777769427815242
+          ],
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.008893094350867058,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.01631106899981205,
+            0.05056800454988187,
+            0.08670443468000918,
+            0.2835922879999089
+          ],
+          "tracking_median": 0.9962707509771545,
+          "valid": 20
+        }
+      },
+      "reference_default": {
+        "three": {
+          "clip_count": 374,
+          "complete": 20,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            0,
+            6,
+            37,
+            0,
+            0
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 797,
+            "2": 2037,
+            "3": 166
+          },
+          "max_applied_Nm": 22.71003856029389,
+          "max_flags_per_run": 6,
+          "n": 20,
+          "nonconverged": 43,
+          "norm_du_quantiles": [
+            1.5950872560707172e-06,
+            3.347495707935079e-05,
+            7.666960966153371e-05,
+            0.00010456842028143382
+          ],
+          "norm_dx_quantiles": [
+            6.667595902456439e-05,
+            0.0009302575496306954,
+            0.0012154773342630933,
+            0.0020610406563489263
+          ],
+          "overruns": 772,
+          "p95_solver_s": 0.056618873950060315,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "stage_gap_quantiles": [
+            0.002766436684547787,
+            0.025731258999943794,
+            0.03956519874625032,
+            0.29341446368674007
+          ],
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.0076168330212867275,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.01658703499992953,
+            0.056618873950060315,
+            0.09030613020008785,
+            0.18188094399965848
+          ],
+          "tracking_median": 1.003757097765594,
+          "valid": 20
+        },
+        "two": {
+          "clip_count": 383,
+          "complete": 20,
+          "constraint_violation_quantiles": [
+            0.0,
+            0.0,
+            0.0,
+            0.000676039253022509
+          ],
+          "early_support_four_median": 0.92,
+          "flags_by_phase": [
+            20,
+            34,
+            114,
+            2,
+            18
+          ],
+          "iterations_hist": {
+            "0": 0,
+            "1": 810,
+            "2": 2190,
+            "3": 0
+          },
+          "max_applied_Nm": 22.522017495585082,
+          "max_flags_per_run": 15,
+          "n": 20,
+          "nonconverged": 188,
+          "norm_du_quantiles": [
+            1.8118369732995159e-06,
+            3.423216072026722e-05,
+            9.332985381982107e-05,
+            0.00010229653325812652
+          ],
+          "norm_dx_quantiles": [
+            8.382291307028981e-05,
+            0.0010010363541478762,
+            0.0014616887481431007,
+            0.01778488563676235
+          ],
+          "overruns": 681,
+          "p95_solver_s": 0.05418708085007892,
+          "qualified": 20,
+          "risks": {
+            "FALL": 0,
+            "NONFOOT_CONTACT": 0,
+            "NUMERIC_INVALID": 0,
+            "SOLVER_FAILURE": 0
+          },
+          "settled": 20,
+          "solves": 3000,
+          "stage_gap_quantiles": [
+            0.0034425262925011184,
+            0.036909826173309665,
+            0.18352177735896402,
+            1.8089153749946287
+          ],
+          "steps": 36000,
+          "terminal_flags_failures": 0,
+          "terminal_four_support_median": 1.0,
+          "terminal_peak_speed_median": 0.009043609277072224,
+          "time_limits": 0,
+          "timing_quantiles_s": [
+            0.016645914500031722,
+            0.05418708085007892,
+            0.09434022975003697,
+            0.24193643799981146
+          ],
+          "tracking_median": 1.0021019472334574,
+          "valid": 20
+        }
+      }
+    },
+    "steps": 144000,
+    "valid": 80
+  }
+}
