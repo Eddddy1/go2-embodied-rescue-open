@@ -1,0 +1,18 @@
+{
+  "scenes": 92,
+  "rgb_renders": 276,
+  "segmentation_renders": 552,
+  "dynamics_steps": 0,
+  "locked_gate_sha256": "87380590b8d3e5718a8cae87e20ac15108dffb411d5989513d29bf17f09ddd34",
+  "full_vs_contract64_paired_gain": 17,
+  "full_vs_contract64_paired_loss": 0,
+  "two_view_report_losses": 5,
+  "combined_absent_stress": {
+    "n": 24,
+    "false_reports": 0,
+    "wilson95": [
+      0.0,
+      0.13797620467497365
+    ]
+  }
+}

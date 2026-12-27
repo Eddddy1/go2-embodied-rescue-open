@@ -1,0 +1,5 @@
+# Optional research-only visual marker benchmark; not a navigation dependency.
+numpy==2.3.5
+mujoco==3.3.7
+pillow==13.0.0
+opencv-python-headless==4.13.0.90

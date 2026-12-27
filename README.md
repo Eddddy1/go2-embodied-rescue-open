@@ -4,6 +4,11 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v165 — simulated instrumented rescue marker (experimental)
+
+- 92 independent static scene groups / 276 actual virtual RGB renders. On the locked test, full-resolution RGB reported 24/32 target-present scenes versus 7/32 with the existing 64×64 visual contract; all 8 occluded targets were missed. Camera-relative position p95 error 5.02 cm conditional on full-resolution reports; 0/24 negative scenes reported (including held-out lookalike stress, not proof of zero risk).
+- A distinct task-level visual benchmark, **not victim identification**, navigation success, hardware validation or a changed default controller. [Full report](docs/V165_RESULTS.md) · [Actual native examples](assets/rescue_marker_v165_examples.png).
+
 ## v0.21 — independent complete navigation course to original goal (experimental)
 
 - 250 actual normal-start native matched runs/1,274,347 physics substeps, five controller arms and five physical domains. Require stable capture at actual goal [3.6,0] after original two boxes; not a rescue mission.

@@ -1,0 +1,2140 @@
+[
+  {
+    "seed": 16300,
+    "family": "near",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 1936,
+    "clear_pixels": 1936,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      -0.015248088945224584,
+      -0.07159296480909788,
+      1.140042927738915
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 7,
+        "pose": {
+          "tvec_cv_m": [
+            -0.016555627267479833,
+            -0.07154422056468639,
+            1.1428310431077822
+          ],
+          "rotation_vector": [
+            3.1345680499466653,
+            0.0016877648642931484,
+            -0.0708719920058243
+          ],
+          "reprojection_rms_px": 0.0710727845580201,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.3780419818573436,
+          "corners_px": [
+            [
+              134.85415649414062,
+              84.76078796386719
+            ],
+            [
+              178.38751220703125,
+              84.61248779296875
+            ],
+            [
+              178.37391662597656,
+              128.30947875976562
+            ],
+            [
+              134.75411987304688,
+              128.32640075683594
+            ]
+          ],
+          "min_side_px": 43.533607482910156,
+          "border_margin_px": 84.61248779296875
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.003079873337597256,
+        "range_error_m": 0.0027975100021191412,
+        "bearing_error_deg": 0.06453170626856933
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16300,
+    "family": "near",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 1936,
+    "clear_pixels": 1936,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.05255497672046021,
+      -0.08871522408309712,
+      1.1402973999985804
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 4,
+        "pose": {
+          "tvec_cv_m": [
+            0.05337318715294886,
+            -0.08795761567000855,
+            1.142387600113262
+          ],
+          "rotation_vector": [
+            -3.1119228314148333,
+            -0.0018540042802450596,
+            0.09124798184450703
+          ],
+          "reprojection_rms_px": 0.12337374990190823,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.2930058085428967,
+          "corners_px": [
+            [
+              147.52650451660156,
+              81.64420318603516
+            ],
+            [
+              191.23825073242188,
+              81.47453308105469
+            ],
+            [
+              191.1641845703125,
+              125.27901458740234
+            ],
+            [
+              147.45220947265625,
+              125.32829284667969
+            ]
+          ],
+          "min_side_px": 43.68415069580078,
+          "border_margin_px": 81.47453308105469
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 8,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.002369045237818599,
+        "range_error_m": 0.0020611566649664237,
+        "bearing_error_deg": 0.05839210101551341
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16300,
+    "family": "near",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 1931,
+    "clear_pixels": 1931,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.14483739136328896,
+      -0.07530929448409723,
+      1.1347343833701014
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 7,
+        "pose": {
+          "tvec_cv_m": [
+            0.1452214790328706,
+            -0.07650780326046376,
+            1.1374308363319952
+          ],
+          "rotation_vector": [
+            3.076382559266526,
+            0.005465262310330902,
+            -0.16947324405219538
+          ],
+          "reprojection_rms_px": 0.15208975993721474,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.45368847225725245,
+          "corners_px": [
+            [
+              164.16317749023438,
+              84.2208023071289
+            ],
+            [
+              208.38661193847656,
+              83.48697662353516
+            ],
+            [
+              208.41128540039062,
+              127.51371765136719
+            ],
+            [
+              164.21115112304688,
+              127.40332794189453
+            ]
+          ],
+          "min_side_px": 43.182552337646484,
+          "border_margin_px": 83.48697662353516
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 7,
+        "pose": {
+          "tvec_cv_m": [
+            0.15848668024774282,
+            -0.07875513669905825,
+            1.166750457070549
+          ],
+          "rotation_vector": [
+            -2.942261004054128,
+            -0.020333437050189297,
+            -0.5969359638335543
+          ],
+          "reprojection_rms_px": 0.2568622182534266,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.3472645719334712,
+          "corners_px": [
+            [
+              33.56451416015625,
+              21.92600440979004
+            ],
+            [
+              40.93748092651367,
+              22.03775405883789
+            ],
+            [
+              40.50053405761719,
+              33.463600158691406
+            ],
+            [
+              33.00297164916992,
+              33.283531188964844
+            ]
+          ],
+          "min_side_px": 7.373813629150391,
+          "border_margin_px": 21.92600440979004
+        }
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0029757024717968882,
+        "range_error_m": 0.0027966823936687035,
+        "bearing_error_deg": 0.05074339613238342
+      },
+      "contract64": {
+        "position_error_m": 0.03497436047755803,
+        "range_error_m": 0.03367939402711029,
+        "bearing_error_deg": 0.4644674142507242
+      }
+    }
+  },
+  {
+    "seed": 16301,
+    "family": "near",
+    "dim": true,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 1369,
+    "clear_pixels": 1369,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.21172275994158532,
+      0.030639354651150294,
+      1.3387033102915826
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 4,
+        "pose": {
+          "tvec_cv_m": [
+            0.2108647368186025,
+            0.031151693362695333,
+            1.3353264760711319
+          ],
+          "rotation_vector": [
+            -3.093834380060645,
+            0.014120360818887115,
+            -0.05985003461767328
+          ],
+          "reprojection_rms_px": 0.1597019498944454,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.8120941102815309,
+          "corners_px": [
+            [
+              173.66909790039062,
+              105.62351989746094
+            ],
+            [
+              210.81814575195312,
+              105.64444732666016
+            ],
+            [
+              210.79579162597656,
+              142.48948669433594
+            ],
+            [
+              173.7464141845703,
+              143.32379150390625
+            ]
+          ],
+          "min_side_px": 36.84504699707031,
+          "border_margin_px": 95.67620849609375
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 8,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0035216053139623927,
+        "range_error_m": 0.0034567804988450135,
+        "bearing_error_deg": 0.028461985232893765
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16301,
+    "family": "near",
+    "dim": true,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 1444,
+    "clear_pixels": 1444,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.2765667836005431,
+      0.01826322586315067,
+      1.3339415135375818
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 5,
+        "pose": {
+          "tvec_cv_m": [
+            0.2746741465374067,
+            0.018911713371822902,
+            1.327928757684165
+          ],
+          "rotation_vector": [
+            3.135542384365319,
+            0.0010642106332451658,
+            -0.014945741237984315
+          ],
+          "reprojection_rms_px": 0.006171736803135353,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.6477856943152474,
+          "corners_px": [
+            [
+              183.6845703125,
+              103.68456268310547
+            ],
+            [
+              221.31117248535156,
+              103.68882751464844
+            ],
+            [
+              221.34169006347656,
+              141.28123474121094
+            ],
+            [
+              183.69435119628906,
+              141.22640991210938
+            ]
+          ],
+          "min_side_px": 37.541847229003906,
+          "border_margin_px": 97.65830993652344
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 5,
+        "pose": {
+          "tvec_cv_m": [
+            0.30793027748235346,
+            0.016933590236444283,
+            1.4637705248752502
+          ],
+          "rotation_vector": [
+            3.098649773622896,
+            -0.06026710431901609,
+            0.344746727866547
+          ],
+          "reprojection_rms_px": 0.216485335566714,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.42121600175077656,
+          "corners_px": [
+            [
+              37.09764862060547,
+              27.65946388244629
+            ],
+            [
+              42.9976692199707,
+              27.577268600463867
+            ],
+            [
+              43.69464874267578,
+              36.352447509765625
+            ],
+            [
+              36.962242126464844,
+              37.017032623291016
+            ]
+          ],
+          "min_side_px": 5.900592803955078,
+          "border_margin_px": 19.30535125732422
+        }
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0063368638974227965,
+        "range_error_m": 0.006262174709934731,
+        "bearing_error_deg": 0.040888911772618636
+      },
+      "contract64": {
+        "position_error_m": 0.13357023944086713,
+        "range_error_m": 0.13347242320342434,
+        "bearing_error_deg": 0.20512053031955263
+      }
+    }
+  },
+  {
+    "seed": 16301,
+    "family": "near",
+    "dim": true,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 1444,
+    "clear_pixels": 1444,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.37407412387538097,
+      0.020561823504150475,
+      1.3180833677898034
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 3,
+        "pose": {
+          "tvec_cv_m": [
+            0.3745043578261764,
+            0.0195515218731369,
+            1.3203010761576468
+          ],
+          "rotation_vector": [
+            3.139916582742331,
+            -5.162126762587457e-05,
+            -0.040584926043983706
+          ],
+          "reprojection_rms_px": 0.009737961598676258,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.8128110304983813,
+          "corners_px": [
+            [
+              199.4699249267578,
+              103.73666381835938
+            ],
+            [
+              237.51513671875,
+              103.64138793945312
+            ],
+            [
+              237.53176879882812,
+              141.53176879882812
+            ],
+            [
+              199.48471069335938,
+              141.41140747070312
+            ]
+          ],
+          "min_side_px": 37.674747467041016,
+          "border_margin_px": 81.46823120117188
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0024746799879678217,
+        "range_error_m": 0.0022359135049363488,
+        "bearing_error_deg": 0.04430780485645546
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16310,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 506,
+    "clear_pixels": 506,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.130606368866988,
+      0.03751180854606701,
+      2.224478829384057
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 8,
+        "pose": {
+          "tvec_cv_m": [
+            0.13014103413284725,
+            0.037361590755121014,
+            2.2206520760660147
+          ],
+          "rotation_vector": [
+            3.1125546380998337,
+            0.0027409876379163606,
+            0.3208590576004012
+          ],
+          "reprojection_rms_px": 0.14636752929975544,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.1701866679569215,
+          "corners_px": [
+            [
+              160.6925506591797,
+              111.79873657226562
+            ],
+            [
+              182.4233856201172,
+              111.74513244628906
+            ],
+            [
+              182.4233856201172,
+              134.25486755371094
+            ],
+            [
+              160.70492553710938,
+              134.21990966796875
+            ]
+          ],
+          "min_side_px": 21.718488693237305,
+          "border_margin_px": 104.74513244628906
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0038578676437459737,
+        "range_error_m": 0.00384941756338808,
+        "bearing_error_deg": 0.006566623049925204
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16310,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 506,
+    "clear_pixels": 506,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.2647167978211809,
+      0.024600921017067515,
+      2.2161768154836032
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 6,
+        "pose": {
+          "tvec_cv_m": [
+            0.26355037874279347,
+            0.026102961121391353,
+            2.2272779207983975
+          ],
+          "rotation_vector": [
+            -3.1130769692991644,
+            0.002547836895079229,
+            -0.019151743521533458
+          ],
+          "reprojection_rms_px": 0.02200361661244084,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.14185313761658896,
+          "corners_px": [
+            [
+              172.9084930419922,
+              110.76535034179688
+            ],
+            [
+              195.30772399902344,
+              110.69227600097656
+            ],
+            [
+              195.22796630859375,
+              133.101318359375
+            ],
+            [
+              172.90280151367188,
+              133.11602783203125
+            ]
+          ],
+          "min_side_px": 22.325170516967773,
+          "border_margin_px": 105.88397216796875
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.011262823675774048,
+        "range_error_m": 0.010902091536719283,
+        "bearing_error_deg": 0.07240740771194108
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16310,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 529,
+    "clear_pixels": 529,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.3680597733706169,
+      0.029445816774067275,
+      2.20559453171506
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 7,
+        "pose": {
+          "tvec_cv_m": [
+            0.37173265603430705,
+            0.02857150364594635,
+            2.237508790974723
+          ],
+          "rotation_vector": [
+            3.1244974444654536,
+            0.0008337151052695543,
+            -0.009793159067231171
+          ],
+          "reprojection_rms_px": 0.08092866304902811,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.21729233962633973,
+          "corners_px": [
+            [
+              182.94154357910156,
+              111.0006332397461
+            ],
+            [
+              205.07794189453125,
+              111.03292083740234
+            ],
+            [
+              205.30772399902344,
+              133.30772399902344
+            ],
+            [
+              182.8114776611328,
+              133.3157958984375
+            ]
+          ],
+          "min_side_px": 22.13642120361328,
+          "border_margin_px": 105.6842041015625
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0321368080960171,
+        "range_error_m": 0.032070181716986834,
+        "bearing_error_deg": 0.05261593588071832
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16311,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 401,
+    "clear_pixels": 401,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      -0.151513042518989,
+      -0.008776126824094732,
+      2.441160539610135
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 3,
+        "pose": {
+          "tvec_cv_m": [
+            -0.15212944537272505,
+            -0.00964779833821925,
+            2.493058024580986
+          ],
+          "rotation_vector": [
+            3.1227387727605906,
+            -0.023387852383156462,
+            0.3410510344607964
+          ],
+          "reprojection_rms_px": 0.04781613010192205,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.1777444546395314,
+          "corners_px": [
+            [
+              136.70606994628906,
+              108.70606231689453
+            ],
+            [
+              156.4259033203125,
+              108.67794799804688
+            ],
+            [
+              156.8024139404297,
+              128.4346466064453
+            ],
+            [
+              136.92205810546875,
+              128.9670867919922
+            ]
+          ],
+          "min_side_px": 19.7198543548584,
+          "border_margin_px": 108.67794799804688
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.051908464724034854,
+        "range_error_m": 0.05184023860368736,
+        "bearing_error_deg": 0.061673837667828926
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16311,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 441,
+    "clear_pixels": 441,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      -0.030021977233703062,
+      -0.029740180323094452,
+      2.44475861540489
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 6,
+        "pose": {
+          "tvec_cv_m": [
+            -0.0295763056494075,
+            -0.029651378675689004,
+            2.4557274202947634
+          ],
+          "rotation_vector": [
+            3.1343717817466747,
+            -0.0007684675114580121,
+            -0.010420705582936476
+          ],
+          "reprojection_rms_px": 0.0033844900208692135,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.02462578541211922,
+          "corners_px": [
+            [
+              146.8446044921875,
+              106.84459686279297
+            ],
+            [
+              167.14776611328125,
+              106.83267211914062
+            ],
+            [
+              167.16319274902344,
+              127.14317321777344
+            ],
+            [
+              146.8446044921875,
+              127.15540313720703
+            ]
+          ],
+          "min_side_px": 20.303165435791016,
+          "border_margin_px": 106.83267211914062
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.010978214317717769,
+        "range_error_m": 0.01096069300812097,
+        "bearing_error_deg": 0.014495771371018621
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16311,
+    "family": "far",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 420,
+    "clear_pixels": 420,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.07281617886798636,
+      -0.01604706743309448,
+      2.443444052013258
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          7,
+          23
+        ],
+        "target_count": 1,
+        "rejected_quads": 5,
+        "pose": {
+          "tvec_cv_m": [
+            0.07471799737834527,
+            -0.017866304076362926,
+            2.455613087488849
+          ],
+          "rotation_vector": [
+            3.0318489411458036,
+            0.0021106100416365433,
+            -0.23524066826007242
+          ],
+          "reprojection_rms_px": 0.056891776180304006,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 0.1198309461717956,
+          "corners_px": [
+            [
+              155.92205810546875,
+              108.03292083740234
+            ],
+            [
+              176.00067138671875,
+              107.84303283691406
+            ],
+            [
+              175.9670867919922,
+              128.07794189453125
+            ],
+            [
+              155.70928955078125,
+              128.19241333007812
+            ]
+          ],
+          "min_side_px": 20.079511642456055,
+          "border_margin_px": 107.84303283691406
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.01245037991455469,
+        "range_error_m": 0.012233061744267193,
+        "bearing_error_deg": 0.054148331927807956
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16320,
+    "family": "oblique",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 615,
+    "clear_pixels": 615,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.022210910703516454,
+      0.028013712959571502,
+      1.4702973651713585
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 4,
+        "pose": {
+          "tvec_cv_m": [
+            0.024656791145493805,
+            0.02866695768523699,
+            1.471836389674531
+          ],
+          "rotation_vector": [
+            2.701851019835915,
+            0.005794075618457996,
+            -1.5872941841288948
+          ],
+          "reprojection_rms_px": 0.06387350738488105,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.398704577162108,
+          "corners_px": [
+            [
+              155.17042541503906,
+              107.41539764404297
+            ],
+            [
+              172.25051879882812,
+              105.67010498046875
+            ],
+            [
+              172.01583862304688,
+              142.0341033935547
+            ],
+            [
+              154.92428588867188,
+              139.18003845214844
+            ]
+          ],
+          "min_side_px": 17.169031143188477,
+          "border_margin_px": 96.96589660644531
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0029627109594799568,
+        "range_error_m": 0.001590074515152251,
+        "bearing_error_deg": 0.09733541309290597
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16320,
+    "family": "oblique",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 616,
+    "clear_pixels": 616,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.10567136418644393,
+      0.02365487930757164,
+      1.4685222713023187
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 4,
+        "pose": {
+          "tvec_cv_m": [
+            0.10911054680667005,
+            0.02317485476538406,
+            1.4658223560348085
+          ],
+          "rotation_vector": [
+            2.6668360868108874,
+            -0.002081143352437169,
+            -1.6555862791446796
+          ],
+          "reprojection_rms_px": 0.03695561163580686,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.4314810419148234,
+          "corners_px": [
+            [
+              166.89663696289062,
+              106.71743774414062
+            ],
+            [
+              184.3238067626953,
+              104.67737579345703
+            ],
+            [
+              184.36312866210938,
+              141.33670043945312
+            ],
+            [
+              166.86416625976562,
+              138.48858642578125
+            ]
+          ],
+          "min_side_px": 17.546171188354492,
+          "border_margin_px": 97.66329956054688
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.004398629685265929,
+        "range_error_m": 0.002448977583669132,
+        "bearing_error_deg": 0.14228991658425733
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16320,
+    "family": "oblique",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 654,
+    "clear_pixels": 654,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.18469443336648667,
+      0.01472934469957149,
+      1.4633928032962316
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 4,
+        "pose": {
+          "tvec_cv_m": [
+            0.1865445163666216,
+            0.014963762567628235,
+            1.4616500625069964
+          ],
+          "rotation_vector": [
+            2.652139116813861,
+            0.024431943229272952,
+            -1.6785631586904615
+          ],
+          "reprojection_rms_px": 0.15346625159221783,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.510984343121583,
+          "corners_px": [
+            [
+              177.7406005859375,
+              105.48320007324219
+            ],
+            [
+              196.18807983398438,
+              103.49961853027344
+            ],
+            [
+              195.88232421875,
+              140.5465087890625
+            ],
+            [
+              177.0609588623047,
+              137.0599822998047
+            ]
+          ],
+          "min_side_px": 18.553815841674805,
+          "border_margin_px": 98.4534912109375
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.002552431057387569,
+        "range_error_m": 0.0014934960372701145,
+        "bearing_error_deg": 0.08044000617785792
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16321,
+    "family": "oblique",
+    "dim": true,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 1413,
+    "clear_pixels": 1413,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.17185235785963285,
+      -0.07120498576141392,
+      1.2080379644433321
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 1,
+        "pose": {
+          "tvec_cv_m": [
+            0.17232582326633983,
+            -0.07175404394481548,
+            1.2084412062365573
+          ],
+          "rotation_vector": [
+            2.8707808202596343,
+            0.0028336366451573395,
+            -1.2437851209583082
+          ],
+          "reprojection_rms_px": 0.18782623758062328,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.60826418972988,
+          "corners_px": [
+            [
+              174.24887084960938,
+              88.84001159667969
+            ],
+            [
+              206.555419921875,
+              83.92141723632812
+            ],
+            [
+              206.78884887695312,
+              128.4033203125
+            ],
+            [
+              173.7008819580078,
+              127.28636932373047
+            ]
+          ],
+          "min_side_px": 32.678829193115234,
+          "border_margin_px": 83.92141723632812
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 4,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0008296013041888649,
+        "range_error_m": 0.0004972801545430894,
+        "bearing_error_deg": 0.031121463272900732
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16321,
+    "family": "oblique",
+    "dim": true,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 1424,
+    "clear_pixels": 1424,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.256776867461196,
+      -0.08168433092341365,
+      1.1998038727773428
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 6,
+        "pose": {
+          "tvec_cv_m": [
+            0.2589140210762515,
+            -0.08232545764569328,
+            1.2128098402061527
+          ],
+          "rotation_vector": [
+            2.8738331974117832,
+            -0.0016185703275797684,
+            -1.2411281884961827
+          ],
+          "reprojection_rms_px": 0.31021198251478294,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.6012513741531107,
+          "corners_px": [
+            [
+              187.76231384277344,
+              87.59612274169922
+            ],
+            [
+              222.53846740722656,
+              81.7426528930664
+            ],
+            [
+              222.45204162597656,
+              126.65666198730469
+            ],
+            [
+              187.7383270263672,
+              125.3315658569336
+            ]
+          ],
+          "min_side_px": 34.73899459838867,
+          "border_margin_px": 81.7426528930664
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.013195971271855263,
+        "range_error_m": 0.013178918657517746,
+        "bearing_error_deg": 0.031081586387145987
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16321,
+    "family": "oblique",
+    "dim": true,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 1517,
+    "clear_pixels": 1517,
+    "visible_fraction": 1.0,
+    "any_visible": true,
+    "mostly_visible": true,
+    "truth_cv_m": [
+      0.3224002677219294,
+      -0.06594458974741366,
+      1.1918668115707867
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23,
+          7
+        ],
+        "target_count": 1,
+        "rejected_quads": 3,
+        "pose": {
+          "tvec_cv_m": [
+            0.3210716693494719,
+            -0.0646546979350528,
+            1.1908958934357885
+          ],
+          "rotation_vector": [
+            2.8540444521006805,
+            0.008145355866003411,
+            -1.3108674421762863
+          ],
+          "reprojection_rms_px": 0.22671831286911487,
+          "positive_pose_solutions": 2,
+          "second_rms_px": 2.528012545564543,
+          "corners_px": [
+            [
+              198.907958984375,
+              89.67909240722656
+            ],
+            [
+              235.18528747558594,
+              84.48084259033203
+            ],
+            [
+              234.6944580078125,
+              130.25009155273438
+            ],
+            [
+              198.86920166015625,
+              128.20120239257812
+            ]
+          ],
+          "min_side_px": 35.88379669189453,
+          "border_margin_px": 83.81471252441406
+        }
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 4,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": {
+        "position_error_m": 0.0020908554583616446,
+        "range_error_m": 0.0013500884971613392,
+        "bearing_error_deg": 0.07402167138460869
+      },
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16330,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 510,
+    "clear_pixels": 900,
+    "visible_fraction": 0.5666666666666667,
+    "any_visible": true,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      -0.11085575113770256,
+      -0.07959527045899624,
+      1.636291602409076
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 6,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16330,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 480,
+    "clear_pixels": 900,
+    "visible_fraction": 0.5333333333333333,
+    "any_visible": true,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      0.0005943755266774757,
+      -0.07873277605899603,
+      1.6393898923293058
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16330,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 526,
+    "clear_pixels": 960,
+    "visible_fraction": 0.5479166666666667,
+    "any_visible": true,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      0.06476116406149116,
+      -0.06588563740199598,
+      1.638205094199794
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 6,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 4,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16331,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 0,
+    "visible_pixels": 0,
+    "clear_pixels": 1681,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      0.02302988907946122,
+      -0.05527671290899666,
+      1.2123193725551908
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 6,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16331,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 1,
+    "visible_pixels": 0,
+    "clear_pixels": 1722,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      0.09376650062783048,
+      -0.05400487998599676,
+      1.2112823020482737
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16331,
+    "family": "occluded",
+    "dim": false,
+    "target_present": true,
+    "frame": 2,
+    "visible_pixels": 82,
+    "clear_pixels": 1722,
+    "visible_fraction": 0.047619047619047616,
+    "any_visible": true,
+    "mostly_visible": false,
+    "truth_cv_m": [
+      0.18537392111112416,
+      -0.06582226456999662,
+      1.2040896213733314
+    ],
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16340,
+    "family": "distractor",
+    "dim": false,
+    "target_present": false,
+    "frame": 0,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 5,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 0,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16340,
+    "family": "distractor",
+    "dim": false,
+    "target_present": false,
+    "frame": 1,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16340,
+    "family": "distractor",
+    "dim": false,
+    "target_present": false,
+    "frame": 2,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 6,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16341,
+    "family": "distractor",
+    "dim": true,
+    "target_present": false,
+    "frame": 0,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 4,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16341,
+    "family": "distractor",
+    "dim": true,
+    "target_present": false,
+    "frame": 1,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16341,
+    "family": "distractor",
+    "dim": true,
+    "target_present": false,
+    "frame": 2,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 4,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [
+          23
+        ],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16350,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 0,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 0,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16350,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 1,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16350,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 2,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 0,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16351,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 0,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 2,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16351,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 1,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 3,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 0,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  },
+  {
+    "seed": 16351,
+    "family": "pattern",
+    "dim": false,
+    "target_present": false,
+    "frame": 2,
+    "visible_pixels": 0,
+    "clear_pixels": 0,
+    "visible_fraction": 0.0,
+    "any_visible": false,
+    "mostly_visible": false,
+    "truth_cv_m": null,
+    "detections": {
+      "full": {
+        "resolution": "full",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 1,
+        "pose": null
+      },
+      "contract64": {
+        "resolution": "contract64",
+        "detected_ids": [],
+        "target_count": 0,
+        "rejected_quads": 0,
+        "pose": null
+      }
+    },
+    "errors": {
+      "full": null,
+      "contract64": null
+    }
+  }
+]

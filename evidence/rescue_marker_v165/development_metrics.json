@@ -1,0 +1,616 @@
+{
+  "full": {
+    "raw": {
+      "resolution": "full",
+      "gate": {
+        "min_side_px": 0.0,
+        "max_rms_px": 1000000.0,
+        "min_border_px": 0.0
+      },
+      "required_frames": 1,
+      "scene_present": {
+        "count": 8,
+        "positive": 6,
+        "wilson95": [
+          0.40927543031017727,
+          0.9285207872478887
+        ]
+      },
+      "scene_absent_false": {
+        "count": 4,
+        "positive": 0,
+        "wilson95": [
+          0.0,
+          0.48989083645458353
+        ]
+      },
+      "scene_any_visible": {
+        "count": 8,
+        "positive": 6,
+        "wilson95": [
+          0.40927543031017727,
+          0.9285207872478887
+        ]
+      },
+      "scene_mostly_visible": {
+        "count": 6,
+        "positive": 6,
+        "wilson95": [
+          0.6096657120978477,
+          1.0
+        ]
+      },
+      "frame_present": {
+        "count": 24,
+        "positive": 18,
+        "wilson95": [
+          0.5510055599484657,
+          0.8800063377140476
+        ]
+      },
+      "frame_absent_false": {
+        "count": 12,
+        "positive": 0,
+        "wilson95": [
+          0.0,
+          0.24249400665523077
+        ]
+      },
+      "frame_mostly_visible": {
+        "count": 18,
+        "positive": 18,
+        "wilson95": [
+          0.8241207763533505,
+          1.0
+        ]
+      },
+      "per_family": {
+        "distractor": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "far": {
+          "count": 2,
+          "positive": 2,
+          "wilson95": [
+            0.34238022750666547,
+            1.0
+          ]
+        },
+        "near": {
+          "count": 2,
+          "positive": 2,
+          "wilson95": [
+            0.34238022750666547,
+            1.0
+          ]
+        },
+        "oblique": {
+          "count": 2,
+          "positive": 2,
+          "wilson95": [
+            0.34238022750666547,
+            1.0
+          ]
+        },
+        "occluded": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "pattern": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        }
+      },
+      "dim_present": {
+        "count": 2,
+        "positive": 2,
+        "wilson95": [
+          0.34238022750666547,
+          1.0
+        ]
+      },
+      "errors": {
+        "position_error_m": {
+          "n": 6,
+          "median": 0.0033007393257798246,
+          "p95": 0.03989581545396263,
+          "max": 0.051908464724034854
+        },
+        "range_error_m": {
+          "n": 6,
+          "median": 0.0031271452504820774,
+          "p95": 0.03984253334361254,
+          "max": 0.05184023860368736
+        },
+        "bearing_error_deg": {
+          "n": 6,
+          "median": 0.04639765047036483,
+          "p95": 0.08913448638682181,
+          "max": 0.09733541309290597
+        }
+      },
+      "reports": [
+        {
+          "seed": 16300,
+          "family": "near",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.003079873337597256,
+            "range_error_m": 0.0027975100021191412,
+            "bearing_error_deg": 0.06453170626856933
+          }
+        },
+        {
+          "seed": 16301,
+          "family": "near",
+          "dim": true,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.0035216053139623927,
+            "range_error_m": 0.0034567804988450135,
+            "bearing_error_deg": 0.028461985232893765
+          }
+        },
+        {
+          "seed": 16310,
+          "family": "far",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.0038578676437459737,
+            "range_error_m": 0.00384941756338808,
+            "bearing_error_deg": 0.006566623049925204
+          }
+        },
+        {
+          "seed": 16311,
+          "family": "far",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.051908464724034854,
+            "range_error_m": 0.05184023860368736,
+            "bearing_error_deg": 0.061673837667828926
+          }
+        },
+        {
+          "seed": 16320,
+          "family": "oblique",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.0029627109594799568,
+            "range_error_m": 0.001590074515152251,
+            "bearing_error_deg": 0.09733541309290597
+          }
+        },
+        {
+          "seed": 16321,
+          "family": "oblique",
+          "dim": true,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 0,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.0008296013041888649,
+            "range_error_m": 0.0004972801545430894,
+            "bearing_error_deg": 0.031121463272900732
+          }
+        },
+        {
+          "seed": 16330,
+          "family": "occluded",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16331,
+          "family": "occluded",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16340,
+          "family": "distractor",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16341,
+          "family": "distractor",
+          "dim": true,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16350,
+          "family": "pattern",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16351,
+          "family": "pattern",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        }
+      ]
+    }
+  },
+  "contract64": {
+    "raw": {
+      "resolution": "contract64",
+      "gate": {
+        "min_side_px": 0.0,
+        "max_rms_px": 1000000.0,
+        "min_border_px": 0.0
+      },
+      "required_frames": 1,
+      "scene_present": {
+        "count": 8,
+        "positive": 2,
+        "wilson95": [
+          0.07147921275211133,
+          0.5907245696898228
+        ]
+      },
+      "scene_absent_false": {
+        "count": 4,
+        "positive": 0,
+        "wilson95": [
+          0.0,
+          0.48989083645458353
+        ]
+      },
+      "scene_any_visible": {
+        "count": 8,
+        "positive": 2,
+        "wilson95": [
+          0.07147921275211133,
+          0.5907245696898228
+        ]
+      },
+      "scene_mostly_visible": {
+        "count": 6,
+        "positive": 2,
+        "wilson95": [
+          0.09677141110578358,
+          0.7000066848616006
+        ]
+      },
+      "frame_present": {
+        "count": 24,
+        "positive": 2,
+        "wilson95": [
+          0.023158815297044097,
+          0.25848802193210063
+        ]
+      },
+      "frame_absent_false": {
+        "count": 12,
+        "positive": 0,
+        "wilson95": [
+          0.0,
+          0.24249400665523077
+        ]
+      },
+      "frame_mostly_visible": {
+        "count": 18,
+        "positive": 2,
+        "wilson95": [
+          0.031019522645613362,
+          0.3279976513017808
+        ]
+      },
+      "per_family": {
+        "distractor": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "far": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "near": {
+          "count": 2,
+          "positive": 2,
+          "wilson95": [
+            0.34238022750666547,
+            1.0
+          ]
+        },
+        "oblique": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "occluded": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        },
+        "pattern": {
+          "count": 2,
+          "positive": 0,
+          "wilson95": [
+            0.0,
+            0.6576197724933345
+          ]
+        }
+      },
+      "dim_present": {
+        "count": 2,
+        "positive": 1,
+        "wilson95": [
+          0.09453120573423457,
+          0.9054687942657654
+        ]
+      },
+      "errors": {
+        "position_error_m": {
+          "n": 2,
+          "median": 0.08427229995921258,
+          "p95": 0.12864044549270168,
+          "max": 0.13357023944086713
+        },
+        "range_error_m": {
+          "n": 2,
+          "median": 0.08357590861526731,
+          "p95": 0.12848277174460862,
+          "max": 0.13347242320342434
+        },
+        "bearing_error_deg": {
+          "n": 2,
+          "median": 0.3347939722851384,
+          "p95": 0.4515000700541656,
+          "max": 0.4644674142507242
+        }
+      },
+      "reports": [
+        {
+          "seed": 16300,
+          "family": "near",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 2,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.03497436047755803,
+            "range_error_m": 0.03367939402711029,
+            "bearing_error_deg": 0.4644674142507242
+          }
+        },
+        {
+          "seed": 16301,
+          "family": "near",
+          "dim": true,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": true,
+          "report_frame": 1,
+          "report_visible": true,
+          "error": {
+            "position_error_m": 0.13357023944086713,
+            "range_error_m": 0.13347242320342434,
+            "bearing_error_deg": 0.20512053031955263
+          }
+        },
+        {
+          "seed": 16310,
+          "family": "far",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16311,
+          "family": "far",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16320,
+          "family": "oblique",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16321,
+          "family": "oblique",
+          "dim": true,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": true,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16330,
+          "family": "occluded",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16331,
+          "family": "occluded",
+          "dim": false,
+          "target_present": true,
+          "any_visible": true,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16340,
+          "family": "distractor",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16341,
+          "family": "distractor",
+          "dim": true,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16350,
+          "family": "pattern",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        },
+        {
+          "seed": 16351,
+          "family": "pattern",
+          "dim": false,
+          "target_present": false,
+          "any_visible": false,
+          "mostly_visible": false,
+          "report": false,
+          "report_frame": null,
+          "report_visible": false,
+          "error": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3756 @@
+{
+  "split": "calibration",
+  "scenes": [
+    {
+      "seed": 16400,
+      "family": "near",
+      "target_present": true,
+      "true_face_world": [
+        1.4280530058092265,
+        -0.12252035305413067,
+        0.423364896417801
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "f5bd4cd2b1b5cb70209e9a0c8e12b61c3bdbee52c35d406ea015c903f10f25c9",
+      "distance_sample": 1.2100419525865471,
+      "board_yaw": -0.10518278782638849,
+      "brightness": 0.9104513837035434,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.410865808146
+          ],
+          "camera_rotation": [
+            [
+              -0.03385470834520954,
+              0.0,
+              -0.9994267650622836
+            ],
+            [
+              -0.9994267650622836,
+              0.0,
+              0.03385470834520954
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.046571901152773675,
+            -0.012499088271801018,
+            1.2103234836466006
+          ],
+          "visible_pixels": 1696,
+          "clear_pixels": 1696,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "f66d192f00598129371d62b74b6cbb7c2e7ea925e7a658efa02aafd949eff696",
+          "mask_sha": "3193f681c0c9b3507b8c5719d83232d055bcc0090ccbae2e689c627dad189200",
+          "clear_sha": "3193f681c0c9b3507b8c5719d83232d055bcc0090ccbae2e689c627dad189200"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.394589536079
+          ],
+          "camera_rotation": [
+            [
+              0.00568248975931851,
+              0.0,
+              -0.9999838545247294
+            ],
+            [
+              -0.9999838545247294,
+              0.0,
+              -0.00568248975931851
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.12938312373902516,
+            -0.02877536033880101,
+            1.2073372805677574
+          ],
+          "visible_pixels": 1710,
+          "clear_pixels": 1710,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "0632b7eca0f220c90c0b6e819caccabcd8e69acb100a4c9b25bcbe8485396dfd",
+          "mask_sha": "d6393591a6e3e9142197053ac2b8b249ae896f2fbac3a61a8698f3e93d6d92e5",
+          "clear_sha": "d6393591a6e3e9142197053ac2b8b249ae896f2fbac3a61a8698f3e93d6d92e5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.388800904474
+          ],
+          "camera_rotation": [
+            [
+              0.03927225220958985,
+              0.0,
+              -0.9992285475337394
+            ],
+            [
+              -0.9992285475337394,
+              0.0,
+              -0.03927225220958985
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.20484179591597387,
+            -0.034563991943801,
+            1.200934871305236
+          ],
+          "visible_pixels": 1757,
+          "clear_pixels": 1757,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "6d362c55ebb9c0009222ff799c021b2af6a0d261ec5a5674c86ed7e98fa38c58",
+          "mask_sha": "a8bd1233f5dee02e4704735c18ce9cbdd743e31de5aeb070618f0868265cec18",
+          "clear_sha": "a8bd1233f5dee02e4704735c18ce9cbdd743e31de5aeb070618f0868265cec18"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 0
+    },
+    {
+      "seed": 16401,
+      "family": "near",
+      "target_present": true,
+      "true_face_world": [
+        1.491562509713483,
+        0.09236955367129443,
+        0.37281014752524855
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "73a63e032452f715faf71a1ba90b8ced57942b4410d3155ab5e9fdd347454e98",
+      "distance_sample": 1.2734943271689618,
+      "board_yaw": 0.2618654433799229,
+      "brightness": 0.15992906758082273,
+      "dim": true,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.389070436812
+          ],
+          "camera_rotation": [
+            [
+              -0.03873417296490028,
+              5.551115123125783e-17,
+              -0.9992495503350127
+            ],
+            [
+              -0.9992495503350127,
+              -1.6653345369377348e-16,
+              0.03873417296490034
+            ],
+            [
+              -5.551115123125783e-17,
+              1.0,
+              1.6653345369377348e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.17652689141933697,
+            0.01626028928675139,
+            1.2656747117316922
+          ],
+          "visible_pixels": 1538,
+          "clear_pixels": 1538,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "79b54131926e624c8599b987d3870a2d2b48631c5e8dcaa1f2dddd42749bba8d",
+          "mask_sha": "dd5035b9b3492d508ea0e777c3b39ca54386576cf36dd6b28ad3b21f6a708ee3",
+          "clear_sha": "dd5035b9b3492d508ea0e777c3b39ca54386576cf36dd6b28ad3b21f6a708ee3"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.394131607613
+          ],
+          "camera_rotation": [
+            [
+              -0.004377371407749575,
+              1.1102230246251565e-16,
+              -0.999990419263884
+            ],
+            [
+              -0.999990419263884,
+              -1.1102230246251565e-16,
+              0.004377371407749575
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.09793477007616164,
+            0.0213214600877513,
+            1.271145991365435
+          ],
+          "visible_pixels": 1530,
+          "clear_pixels": 1530,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "0d05526b4a0f159da0df7dbf0db96af32eaf066dc56ada01daf49afc4c67ed60",
+          "mask_sha": "ff206ea22570de4910848e15626991085b81a6e60c6d151ee9ef5a1b06f34fda",
+          "clear_sha": "ff206ea22570de4910848e15626991085b81a6e60c6d151ee9ef5a1b06f34fda"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.406407308941
+          ],
+          "camera_rotation": [
+            [
+              0.03626426568150057,
+              1.1102230246251565e-16,
+              -0.9993422351900181
+            ],
+            [
+              -0.9993422351900181,
+              1.1102230246251565e-16,
+              -0.036264265681500596
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.011219537314839684,
+            0.03359716141575133,
+            1.2728065853772663
+          ],
+          "visible_pixels": 1486,
+          "clear_pixels": 1486,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "e1aac7e4cd07651083df3bb6d733525cfb6d9e6c7fa374edeb02b83b8f8e6bef",
+          "mask_sha": "7152843a7530266efa5d9522f3f497201f727a5fb5e001e4ebddb68fbe8e6a1c",
+          "clear_sha": "7152843a7530266efa5d9522f3f497201f727a5fb5e001e4ebddb68fbe8e6a1c"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 1
+    },
+    {
+      "seed": 16402,
+      "family": "near",
+      "target_present": true,
+      "true_face_world": [
+        1.3649305979456328,
+        0.025064412354636325,
+        0.3696345722577083
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "8b0b48ab9fe718b588383a96f1e0f3577b7947da9478dd2f8835bbe4dbc4a0e5",
+      "distance_sample": 1.1469008201657926,
+      "board_yaw": -0.17277721970391074,
+      "brightness": 0.517049421265983,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.402654692049
+          ],
+          "camera_rotation": [
+            [
+              -0.0394559598519143,
+              -1.1102230246251565e-16,
+              -0.9992213104373647
+            ],
+            [
+              -0.9992213104373647,
+              1.1102230246251565e-16,
+              0.0394559598519143
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.10519197652942108,
+            0.03302011979129183,
+            1.1416691533966774
+          ],
+          "visible_pixels": 1891,
+          "clear_pixels": 1891,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "1de160b8d240a9a56b7b157387a24d1b83f2875f942260a7ffd07c21ff14150f",
+          "mask_sha": "793ad83a8bec707b168de6e4598bbbf8ca602da91202633851f8a9f84461eac6",
+          "clear_sha": "793ad83a8bec707b168de6e4598bbbf8ca602da91202633851f8a9f84461eac6"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.398200258051
+          ],
+          "camera_rotation": [
+            [
+              0.004843502044260678,
+              -1.1102230246251565e-16,
+              -0.9999882701751793
+            ],
+            [
+              -0.9999882701751793,
+              -1.1102230246251565e-16,
+              -0.004843502044260706
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.019518644661783897,
+            0.028565685793291846,
+            1.1450385676427648
+          ],
+          "visible_pixels": 1875,
+          "clear_pixels": 1875,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "65a530d950610a54ebd159e05037e38dd5243c0608df2ff5c070386f8e31ae25",
+          "mask_sha": "ec46612b2ea59d3ae2bcbe7cf4f76a17b956e464e0d32e1b643e7dd923f11f32",
+          "clear_sha": "ec46612b2ea59d3ae2bcbe7cf4f76a17b956e464e0d32e1b643e7dd923f11f32"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.392836136127
+          ],
+          "camera_rotation": [
+            [
+              0.04055086207980105,
+              -1.1102230246251565e-16,
+              -0.9991774755190318
+            ],
+            [
+              -0.9991774755190318,
+              -1.1102230246251565e-16,
+              -0.04055086207980102
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.05635533814953006,
+            0.023201563869291862,
+            1.143585967855524
+          ],
+          "visible_pixels": 1878,
+          "clear_pixels": 1878,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "8bc89460698183fabe415c51041eff7292db84d43226ad4b4f647698ae26cf2a",
+          "mask_sha": "2360c6414fc4f267bfb445a97d2d7e04698b2617bca70cdc288485cfb5f31c05",
+          "clear_sha": "2360c6414fc4f267bfb445a97d2d7e04698b2617bca70cdc288485cfb5f31c05"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 2
+    },
+    {
+      "seed": 16403,
+      "family": "near",
+      "target_present": true,
+      "true_face_world": [
+        1.1917516080778103,
+        -0.17699015061183815,
+        0.3963569398983202
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "d394a22db9903188399989cafe97eaef6dc3ca18d6abb07ee6f215dfd5400426",
+      "distance_sample": 0.9736909887492728,
+      "board_yaw": -0.24683608579830932,
+      "brightness": 0.5369163772767871,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.410644254436
+          ],
+          "camera_rotation": [
+            [
+              -0.03408909812881311,
+              0.0,
+              -0.9994187977963813
+            ],
+            [
+              -0.9994187977963813,
+              0.0,
+              0.03408909812881311
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.10878148969881399,
+            0.014287314537679785,
+            0.9760271400793574
+          ],
+          "visible_pixels": 2605,
+          "clear_pixels": 2605,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "204baffb324ba596723f6b0605c3a93755d912839ae24816e3bec368bee4721e",
+          "mask_sha": "b0463957f613dbd21092428a854b35c33ac70a9fcc96e54e7969408b45f435ca",
+          "clear_sha": "b0463957f613dbd21092428a854b35c33ac70a9fcc96e54e7969408b45f435ca"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.401049293427
+          ],
+          "camera_rotation": [
+            [
+              -0.0009736180504557601,
+              0.0,
+              -0.9999995260338337
+            ],
+            [
+              -0.9999995260338337,
+              0.0,
+              0.0009736180504557601
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.176043951818311,
+            0.004692353528679805,
+            0.9719234683058146
+          ],
+          "visible_pixels": 2664,
+          "clear_pixels": 2664,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "5d2b514b60417d0e75865eb159c0e1c21635acf897ba135b374c850089e8a0a7",
+          "mask_sha": "a10f162c55e5722394d682a16a85de7d755b19605ba7a15cef7776f8befc9d2f",
+          "clear_sha": "a10f162c55e5722394d682a16a85de7d755b19605ba7a15cef7776f8befc9d2f"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.411948596186
+          ],
+          "camera_rotation": [
+            [
+              0.04295113589090324,
+              1.1102230246251565e-16,
+              -0.9990771741590742
+            ],
+            [
+              -0.9990771741590742,
+              1.1102230246251565e-16,
+              -0.042951135890903214
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.2535323559935856,
+            0.015591656287679693,
+            0.9617496328164528
+          ],
+          "visible_pixels": 2802,
+          "clear_pixels": 2802,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "d47399219f053e67d53a07cde666d798c60801badd840427f45b2d3dfbd9b611",
+          "mask_sha": "f88b3100a0732ff2ee2d7228733d6889f5e76e0ee27d06efb5cca4d8a5a71b05",
+          "clear_sha": "f88b3100a0732ff2ee2d7228733d6889f5e76e0ee27d06efb5cca4d8a5a71b05"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 3
+    },
+    {
+      "seed": 16410,
+      "family": "far",
+      "target_present": true,
+      "true_face_world": [
+        3.0555039024236508,
+        0.20932473691670125,
+        0.39432146106004473
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "42753daf4242bcc9735f9d7acf932be38580e83dfa2c9dbac068a33658261444",
+      "distance_sample": 2.8374754554198542,
+      "board_yaw": -0.16886295258043205,
+      "brightness": 0.6080219607340733,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.393542626173
+          ],
+          "camera_rotation": [
+            [
+              -0.02901071391349963,
+              0.0,
+              -0.9995791006609878
+            ],
+            [
+              -0.9995791006609878,
+              0.0,
+              0.02901071391349963
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.32648189331025296,
+            -0.0007788348870447215,
+            2.8272224056606725
+          ],
+          "visible_pixels": 324,
+          "clear_pixels": 324,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "2f48d8b6cbc582362e4172b9fe15b064866a615191db37d83579453e109e2758",
+          "mask_sha": "c2b0cb65b728166f0a18560a9e5c6672bf0eb8a855818e162be4e2283c2e5771",
+          "clear_sha": "c2b0cb65b728166f0a18560a9e5c6672bf0eb8a855818e162be4e2283c2e5771"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.390147459018
+          ],
+          "camera_rotation": [
+            [
+              0.00893224596579234,
+              0.0,
+              -0.9999601066952655
+            ],
+            [
+              -0.9999601066952655,
+              0.0,
+              -0.00893224596579234
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.18398896796777087,
+            -0.004174002042044711,
+            2.83726052483926
+          ],
+          "visible_pixels": 295,
+          "clear_pixels": 295,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "29e424c48822be62e60ba2470cb773489b7a6c304bfd38fbc582b6c6e458c895",
+          "mask_sha": "38afe751b4514a33d46e997f2476dfde25a53000a09c63b58ef660417841fe99",
+          "clear_sha": "38afe751b4514a33d46e997f2476dfde25a53000a09c63b58ef660417841fe99"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.397871745664
+          ],
+          "camera_rotation": [
+            [
+              0.030806325347389918,
+              0.0,
+              -0.9995253725236748
+            ],
+            [
+              -0.9995253725236748,
+              0.0,
+              -0.030806325347389918
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.08689054186490068,
+            0.0035502846039552893,
+            2.839528398923887
+          ],
+          "visible_pixels": 300,
+          "clear_pixels": 300,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "9185e9e5728fa3a93c582a4298a8e120501c4abec96673c43969423a1dec0b95",
+          "mask_sha": "05c4a3831be09ac73cd8e54545638b79aba5562025b27783f15f62cc03a5a640",
+          "clear_sha": "05c4a3831be09ac73cd8e54545638b79aba5562025b27783f15f62cc03a5a640"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 4
+    },
+    {
+      "seed": 16411,
+      "family": "far",
+      "target_present": true,
+      "true_face_world": [
+        2.337993947844012,
+        0.05595990428303485,
+        0.40952365631417154
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "c58f3c1d88fc4510c52ca59028a79adf7bf9204ff2fdc7999fe9bdbc9310b14f",
+      "distance_sample": 2.119987371382651,
+      "board_yaw": 0.08111762248877646,
+      "brightness": 0.8308975967603477,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.410697663712
+          ],
+          "camera_rotation": [
+            [
+              -0.03366542305180675,
+              0.0,
+              -0.999433158991
+            ],
+            [
+              -0.999433158991,
+              0.0,
+              0.03366542305180675
+            ],
+            [
+              0.0,
+              0.9999999999999933,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.1622115067544475,
+            0.0011740073978284615,
+            2.11373117835912
+          ],
+          "visible_pixels": 576,
+          "clear_pixels": 576,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "181287c92722a4bbdd510f918ae8a665cf5356146e7a34f8f366b216903f77d7",
+          "mask_sha": "a016eddb8b1afe674d1f1e93fd0f4fb38bccc042b64e54cd3298d4ea10647779",
+          "clear_sha": "a016eddb8b1afe674d1f1e93fd0f4fb38bccc042b64e54cd3298d4ea10647779"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.405368020301
+          ],
+          "camera_rotation": [
+            [
+              0.005605718185482056,
+              0.0,
+              -0.9999842878383765
+            ],
+            [
+              -0.9999842878383765,
+              0.0,
+              -0.005605718185482056
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.04408614784180421,
+            -0.0041556360131715375,
+            2.1182743650338827
+          ],
+          "visible_pixels": 529,
+          "clear_pixels": 529,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "8c32ab7994358f245c34390f81bebc37003508e9d37c2df3cda92d23ec015892",
+          "mask_sha": "b98cccf0390c9bccd6681fa729258be120db906bceff12834c30628e8fc56157",
+          "clear_sha": "b98cccf0390c9bccd6681fa729258be120db906bceff12834c30628e8fc56157"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.396926566173
+          ],
+          "camera_rotation": [
+            [
+              0.030113841299095362,
+              1.1102230246251565e-16,
+              -0.9995464754388426
+            ],
+            [
+              -0.9995464754388426,
+              1.1102230246251565e-16,
+              -0.03011384129909539
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.04283053516617605,
+            -0.01259709014117179,
+            2.1176645687995053
+          ],
+          "visible_pixels": 576,
+          "clear_pixels": 576,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "7a0cc587fc78452ec94315a1e7fada1d598a9cace89d9464c3d24145bfba0edc",
+          "mask_sha": "e26b3cdf66e6af409f9f6282945127d351b9f59ef7b225701fe5885b6252b135",
+          "clear_sha": "e26b3cdf66e6af409f9f6282945127d351b9f59ef7b225701fe5885b6252b135"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 5
+    },
+    {
+      "seed": 16412,
+      "family": "far",
+      "target_present": true,
+      "true_face_world": [
+        2.2674420111637326,
+        0.16066284145750254,
+        0.37900508022441554
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "c69344de33dd6f92c91a8615543446c713f441f8c867593e6aca9eac1c071910",
+      "distance_sample": 2.049414123910372,
+      "board_yaw": -0.1671894244989846,
+      "brightness": 0.718053021000477,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.394715601005
+          ],
+          "camera_rotation": [
+            [
+              -0.02947344000159513,
+              1.1102230246251565e-16,
+              -0.9995655637998301
+            ],
+            [
+              -0.9995655637998301,
+              -1.1102230246251565e-16,
+              0.02947344000159513
+            ],
+            [
+              -1.1102230246251565e-16,
+              0.9999999999999999,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.25592299770892485,
+            0.015710520780584283,
+            2.0407856712180945
+          ],
+          "visible_pixels": 600,
+          "clear_pixels": 600,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "0ec7fc75fb4d38acc55445a7f656803233d503cd467458ab7f6dd3b2d58d0640",
+          "mask_sha": "72ba1d9ff154f4b456cda756f1e7f95aa0a8812e76dbb97417c32faf96c78ce7",
+          "clear_sha": "72ba1d9ff154f4b456cda756f1e7f95aa0a8812e76dbb97417c32faf96c78ce7"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.390068841346
+          ],
+          "camera_rotation": [
+            [
+              0.0032606990113296097,
+              0.0,
+              -0.9999946839068483
+            ],
+            [
+              -0.9999946839068483,
+              0.0,
+              -0.003260699011329582
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.15398589521731504,
+            0.01106376112158447,
+            2.0479549999395763
+          ],
+          "visible_pixels": 552,
+          "clear_pixels": 552,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "65af8d2f53361da620bbb6fe17950850c96118a72ed86f99b9903245e811d29e",
+          "mask_sha": "d8d990eb671e98896f15062a1cb8707ce77044013dc64d8247297b4c1306a970",
+          "clear_sha": "d8d990eb671e98896f15062a1cb8707ce77044013dc64d8247297b4c1306a970"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.409196698779
+          ],
+          "camera_rotation": [
+            [
+              0.0347727850519951,
+              0.0,
+              -0.9993952438448604
+            ],
+            [
+              -0.9993952438448604,
+              0.0,
+              -0.0347727850519951
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.05439158512003776,
+            0.030191618554584465,
+            2.0505734549802144
+          ],
+          "visible_pixels": 576,
+          "clear_pixels": 576,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "8abd1b92340954ffbc93e9b3ec8416b8f639f70c185e54925fceba9c72534e8a",
+          "mask_sha": "2a1a92487a2136b8cd70a35b51ff34fb88b7f5c2a0b9eeea74acf8dd54a859ec",
+          "clear_sha": "2a1a92487a2136b8cd70a35b51ff34fb88b7f5c2a0b9eeea74acf8dd54a859ec"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 6
+    },
+    {
+      "seed": 16413,
+      "family": "far",
+      "target_present": true,
+      "true_face_world": [
+        3.114997913797384,
+        0.16500354151199137,
+        0.4265134631515577
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "f1cb851774901c31f3722f9ce113a17caf560b31ad45d0e51cb7512ea4e5febb",
+      "distance_sample": 2.896988886847991,
+      "board_yaw": 0.09504603128362066,
+      "brightness": 0.2687159276241153,
+      "dim": true,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.409775766775
+          ],
+          "camera_rotation": [
+            [
+              -0.03239535955309414,
+              0.0,
+              -0.9994751325968174
+            ],
+            [
+              -0.9994751325968174,
+              0.0,
+              0.03239535955309414
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.29368306449545434,
+            -0.016737696376557698,
+            2.886999237120977
+          ],
+          "visible_pixels": 289,
+          "clear_pixels": 289,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "e3ffa37752bd204428518b573712a9d4d8c66067a7f93f7112d91bada26dedbe",
+          "mask_sha": "4d874a47f8c8d36b27cc77c2511f6177d6f38b3f64508a0dffa860b184991d64",
+          "clear_sha": "4d874a47f8c8d36b27cc77c2511f6177d6f38b3f64508a0dffa860b184991d64"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.398489637334
+          ],
+          "camera_rotation": [
+            [
+              -0.0017747957147496995,
+              -1.1102230246251565e-16,
+              -0.9999984250488454
+            ],
+            [
+              -0.9999984250488454,
+              1.1102230246251565e-16,
+              0.0017747957147496995
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.17014131153109008,
+            -0.02802382581755739,
+            2.894700506738683
+          ],
+          "visible_pixels": 306,
+          "clear_pixels": 306,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "57af9583b65c21c22f16eb2fdfcdf6e8c347bb63926247dad8138a70300721d0",
+          "mask_sha": "6dcfc884b7970aa53b8ac392fc75d0065d3328ffdd1900bc1a25f7e14c01c50e",
+          "clear_sha": "6dcfc884b7970aa53b8ac392fc75d0065d3328ffdd1900bc1a25f7e14c01c50e"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.396967133307
+          ],
+          "camera_rotation": [
+            [
+              0.031024473743787223,
+              0.0,
+              -0.9995186251535892
+            ],
+            [
+              -0.9995186251535892,
+              0.0,
+              -0.031024473743787195
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.04012517431223745,
+            -0.029546329844557684,
+            2.897637626081509
+          ],
+          "visible_pixels": 310,
+          "clear_pixels": 310,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "057aea8ed64154392ca4e27c364b30fc240f7d5e1ff71309153bea3f1e55e065",
+          "mask_sha": "01aaf877141d4020954ed0ff62be3c1a477f38765450a17730a77db68888370e",
+          "clear_sha": "01aaf877141d4020954ed0ff62be3c1a477f38765450a17730a77db68888370e"
+        }
+      ],
+      "shard": "calibration_00.npz",
+      "shard_index": 7
+    },
+    {
+      "seed": 16420,
+      "family": "oblique",
+      "target_present": true,
+      "true_face_world": [
+        1.6476112293396776,
+        -0.1934670797221127,
+        0.41088939491463816
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "0895c5893cd84d2a7b5f612e20a5a5684dd91b8b50c063d148c63229038852ac",
+      "distance_sample": 1.428650476367166,
+      "board_yaw": 1.0243860816009724,
+      "brightness": 0.5862359221612526,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.403850784828
+          ],
+          "camera_rotation": [
+            [
+              -0.028108001001192262,
+              0.0,
+              -0.9996048920847261
+            ],
+            [
+              -0.9996048920847261,
+              0.0,
+              0.028108001001192262
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.11827717026101117,
+            -0.007038610086638142,
+            1.4315013616785168
+          ],
+          "visible_pixels": 526,
+          "clear_pixels": 526,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "97aee46d24e76281cf804192910df49dd38839ec68fa4712326769ed14e2cc35",
+          "mask_sha": "c7fc76b36e8354d95d4fa80b01d4dc59cd3387d4c91eb243596a64d8a5bb26c4",
+          "clear_sha": "c7fc76b36e8354d95d4fa80b01d4dc59cd3387d4c91eb243596a64d8a5bb26c4"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.406166559152
+          ],
+          "camera_rotation": [
+            [
+              0.0014491221445499247,
+              0.0,
+              -0.9999989500219538
+            ],
+            [
+              -0.9999989500219538,
+              0.0,
+              -0.001449122144549897
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.1955356596321706,
+            -0.004722835762638156,
+            1.4273293729497616
+          ],
+          "visible_pixels": 529,
+          "clear_pixels": 529,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "58d2bd1a9aaefab6dad51dd755e131b3a79f47e7932ebcdb4eb6dcd864836229",
+          "mask_sha": "843ce783c840cd89a193a89430b7fb605806cd4f3691a71ec10a045b66430b0e",
+          "clear_sha": "843ce783c840cd89a193a89430b7fb605806cd4f3691a71ec10a045b66430b0e"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.393021236835
+          ],
+          "camera_rotation": [
+            [
+              0.03913504377880628,
+              0.0,
+              -0.9992339307431624
+            ],
+            [
+              -0.9992339307431624,
+              0.0,
+              -0.03913504377880628
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.28416168607546183,
+            -0.017868158079638152,
+            1.4175765110992233
+          ],
+          "visible_pixels": 496,
+          "clear_pixels": 496,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "d2f828aea769e381301e2885df20122a4a990bae5472fe2c27c234fe8f5b8f03",
+          "mask_sha": "ca402ac8b79801e350e7142d3fca3c18cacd099c8966bd44917aa56bb1e70db7",
+          "clear_sha": "ca402ac8b79801e350e7142d3fca3c18cacd099c8966bd44917aa56bb1e70db7"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 0
+    },
+    {
+      "seed": 16421,
+      "family": "oblique",
+      "target_present": true,
+      "true_face_world": [
+        1.3468684680953846,
+        -0.018605345920310625,
+        0.4765060691231211
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "4b107b0d89e4392b401280eaa2b63921cdf78e5583fc6dcc38168d2071478a17",
+      "distance_sample": 1.127904854693674,
+      "board_yaw": 1.0260591805892925,
+      "brightness": 0.2275837369303025,
+      "dim": true,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.410788380034
+          ],
+          "camera_rotation": [
+            [
+              -0.03687256724279725,
+              0.0,
+              -0.999319975675922
+            ],
+            [
+              -0.999319975675922,
+              0.0,
+              0.03687256724279725
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            -0.05793403867976534,
+            -0.06571768908912112,
+            1.1254976571420676
+          ],
+          "visible_pixels": 1075,
+          "clear_pixels": 1075,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "b4848904cb86dd7f87a11d6fc0d802235e2cf07bf2c4502e6c896f838c4d8811",
+          "mask_sha": "13cc51523290868e82e54b34835cfbdf6be9d8ca662f7a599f5f5837018ff48f",
+          "clear_sha": "13cc51523290868e82e54b34835cfbdf6be9d8ca662f7a599f5f5837018ff48f"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.407055284052
+          ],
+          "camera_rotation": [
+            [
+              -0.002202216491930642,
+              0.0,
+              -0.9999975751183213
+            ],
+            [
+              -0.9999975751183213,
+              0.0,
+              0.002202216491930642
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.016123692479871905,
+            -0.06945078507112112,
+            1.126906708572306
+          ],
+          "visible_pixels": 1032,
+          "clear_pixels": 1032,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "9f666b275ca28412c0dcb9fbf2618b32b408d2ea1015899c53ba21764c659e46",
+          "mask_sha": "fae50eb676ee6828017aff700358fffe17bf2f6e8305c96f5caf5918471d6c77",
+          "clear_sha": "fae50eb676ee6828017aff700358fffe17bf2f6e8305c96f5caf5918471d6c77"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.395793066362
+          ],
+          "camera_rotation": [
+            [
+              0.033042310576488126,
+              0.0,
+              -0.9994539537726422
+            ],
+            [
+              -0.9994539537726422,
+              0.0,
+              -0.033042310576488154
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.09081041282506373,
+            -0.08071300276112109,
+            1.1244819013311937
+          ],
+          "visible_pixels": 1033,
+          "clear_pixels": 1033,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "16f0f478d9f410c0bbb37e30809105719cbb6fbfe6def296b5c4267cc11331fa",
+          "mask_sha": "9a6b82cbd48ce802e5ef4397ac11db8f9a06630cf3d73706d3185e3447e44354",
+          "clear_sha": "9a6b82cbd48ce802e5ef4397ac11db8f9a06630cf3d73706d3185e3447e44354"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 1
+    },
+    {
+      "seed": 16422,
+      "family": "oblique",
+      "target_present": true,
+      "true_face_world": [
+        1.7050546309973584,
+        -0.27169385441803634,
+        0.47939717745232346
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "db1d4ed16ae28d92fe7be603e20a8386d5d36c7b55f2876ab3f64b56b9859756",
+      "distance_sample": 1.4864092859930278,
+      "board_yaw": 0.8266724838890852,
+      "brightness": 0.716576746387121,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.402927780248
+          ],
+          "camera_rotation": [
+            [
+              -0.03039526228318873,
+              0.0,
+              -0.9995379572736276
+            ],
+            [
+              -0.9995379572736276,
+              0.0,
+              0.03039526228318873
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.19144586673019667,
+            -0.07646939720432344,
+            1.4915628440926956
+          ],
+          "visible_pixels": 638,
+          "clear_pixels": 638,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "6e90c48cd16312678f2a41ddf3e904fcf7347b29186781090ed6703ea47afbc5",
+          "mask_sha": "c96ece305e7acdc0a8f4c9f486e80f24c08bc53cc2f5dda332821bbec539f799",
+          "clear_sha": "c96ece305e7acdc0a8f4c9f486e80f24c08bc53cc2f5dda332821bbec539f799"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.403858858193
+          ],
+          "camera_rotation": [
+            [
+              0.006790645303902693,
+              1.1102230246251565e-16,
+              -0.9999769433023725
+            ],
+            [
+              -0.9999769433023725,
+              1.1102230246251565e-16,
+              -0.006790645303902665
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.28177206931100895,
+            -0.07553831925932361,
+            1.4831754139451683
+          ],
+          "visible_pixels": 642,
+          "clear_pixels": 642,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "54303c2ada94399fe99dd9e55a5ac571656edf1985596bfbaa78477a08f1fb65",
+          "mask_sha": "56c2695385f9033779a9fa7c175db0f175e6b4d4d6c2e8a4cc5eab83fd19d74f",
+          "clear_sha": "56c2695385f9033779a9fa7c175db0f175e6b4d4d6c2e8a4cc5eab83fd19d74f"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.405671608797
+          ],
+          "camera_rotation": [
+            [
+              0.02878756437210761,
+              1.1102230246251565e-16,
+              -0.9995855521852652
+            ],
+            [
+              -0.9995855521852652,
+              1.1102230246251565e-16,
+              -0.02878756437210761
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.34931785160621315,
+            -0.0737255686553236,
+            1.4756101842741909
+          ],
+          "visible_pixels": 646,
+          "clear_pixels": 646,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "294c5b9feb55fad35bb171da2e021732e4ac759721f2c18b4124dd782d44ac78",
+          "mask_sha": "86e48e7adbd63d76d70f4d81c1e5f39d934101bf8d2a0c94509d1baa8c6367f7",
+          "clear_sha": "86e48e7adbd63d76d70f4d81c1e5f39d934101bf8d2a0c94509d1baa8c6367f7"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 2
+    },
+    {
+      "seed": 16423,
+      "family": "oblique",
+      "target_present": true,
+      "true_face_world": [
+        1.6049348185911345,
+        -0.1742490628199398,
+        0.4562949933572247
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "55a221ed0fd54bef68258227e683e6eb9f00c48360fc5cb2992e7573755c808b",
+      "distance_sample": 1.386115025146954,
+      "board_yaw": 0.9396095663708726,
+      "brightness": 0.42728496627455775,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.398938948146
+          ],
+          "camera_rotation": [
+            [
+              -0.028447807990594487,
+              -1.1102230246251565e-16,
+              -0.9995952792108066
+            ],
+            [
+              -0.9995952792108066,
+              1.1102230246251565e-16,
+              0.028447807990594487
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.09979434603057145,
+            -0.057356045211224504,
+            1.3883356372803448
+          ],
+          "visible_pixels": 651,
+          "clear_pixels": 651,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "8d05980578222ae5df7a51abf6beca3f3f9310d90066aed579ff001cc4a2b5aa",
+          "mask_sha": "65296f0d29de8adb336bb9bd788ef456dcb74ee159b4d9a968816b461f7c1143",
+          "clear_sha": "65296f0d29de8adb336bb9bd788ef456dcb74ee159b4d9a968816b461f7c1143"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.399724777115
+          ],
+          "camera_rotation": [
+            [
+              1.7518840901814547e-05,
+              0.0,
+              -0.9999999998465451
+            ],
+            [
+              -0.9999999998465451,
+              0.0,
+              -1.7518840901786792e-05
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.1742733252459467,
+            -0.05657021624222469,
+            1.3849317657370006
+          ],
+          "visible_pixels": 652,
+          "clear_pixels": 652,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "f7a4c1c524002bce74c6f96151bb258f4a80c6455d95d1ef37162611db45859f",
+          "mask_sha": "4d06740902396503805fdc2a4b93932b5c446e64dacedc53bee52c176addc926",
+          "clear_sha": "4d06740902396503805fdc2a4b93932b5c446e64dacedc53bee52c176addc926"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.395713750255
+          ],
+          "camera_rotation": [
+            [
+              0.029269573236711532,
+              0.0,
+              -0.9995715542583936
+            ],
+            [
+              -0.9995715542583936,
+              0.0,
+              -0.029269573236711532
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.24969586205086447,
+            -0.06058124310222467,
+            1.3782168183967851
+          ],
+          "visible_pixels": 655,
+          "clear_pixels": 655,
+          "visible_fraction": 1.0,
+          "any_visible": true,
+          "mostly_visible": true,
+          "rgb_sha": "1536d87e3f8fd9ff00b3fa83a0690f0576a631ac8824369be48e84026403270b",
+          "mask_sha": "4809c2d5846fceb50fc1daf5a09a7fe5090e006e6c00ff9780a915a3440edf02",
+          "clear_sha": "4809c2d5846fceb50fc1daf5a09a7fe5090e006e6c00ff9780a915a3440edf02"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 3
+    },
+    {
+      "seed": 16430,
+      "family": "occluded",
+      "target_present": true,
+      "true_face_world": [
+        2.2386964261865323,
+        -0.016510650382544585,
+        0.38023529954800167
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "99a7de2f8809b9bfeb1831c910ed3f987b39ae91239f13243cecd4d9cad125b4",
+      "distance_sample": 2.0206228900755687,
+      "board_yaw": 0.2720132573689906,
+      "brightness": 0.8004761700756745,
+      "dim": false,
+      "occluder_fraction_param": 0.713689385996872,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.404039715346
+          ],
+          "camera_rotation": [
+            [
+              -0.03491000539740219,
+              -1.1102230246251565e-16,
+              -0.9993904599920662
+            ],
+            [
+              -0.9993904599920662,
+              1.1102230246251565e-16,
+              0.03491000539740219
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.08895078275303124,
+            0.023804415797998524,
+            2.0168204866559587
+          ],
+          "visible_pixels": 200,
+          "clear_pixels": 600,
+          "visible_fraction": 0.3333333333333333,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "b5ba833d61006397602ab8bbf31b1dba959107eedbc030e759e688b14504b697",
+          "mask_sha": "a1848d2766460fd3328dec8e44ee346a21dd57215284610d8ffb939213fee4ee",
+          "clear_sha": "082eabb3f3aa7f1eecc98735f718049b28f38385bee0002164e9e42b05353512"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.389655590068
+          ],
+          "camera_rotation": [
+            [
+              0.005859107404629332,
+              -1.1102230246251565e-16,
+              -0.9999828352828969
+            ],
+            [
+              -0.9999828352828969,
+              -1.1102230246251565e-16,
+              -0.005859107404629305
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.02833812616026986,
+            0.009420290519998544,
+            2.0185650381595477
+          ],
+          "visible_pixels": 168,
+          "clear_pixels": 582,
+          "visible_fraction": 0.28865979381443296,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "81e1c5c182c42b0bf42d34ee91c52e60aeccab6d10dd17a9be31868b7984a7f6",
+          "mask_sha": "1543cf75e61ad9c84204800da88d9d9e3ff06ddf873916e0bd55bdcdaba70fde",
+          "clear_sha": "cbe612b26f7b709f5621d2f54cb919dc529beb79beb3771da5627aa5af95f153"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.398418717851
+          ],
+          "camera_rotation": [
+            [
+              0.031147803523905587,
+              0.0,
+              -0.9995147894531807
+            ],
+            [
+              -0.9995147894531807,
+              0.0,
+              -0.031147803523905615
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.11436361652897394,
+            0.018183418302998355,
+            2.0161124897722162
+          ],
+          "visible_pixels": 120,
+          "clear_pixels": 563,
+          "visible_fraction": 0.21314387211367672,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "a13921df3314a9318c56220db445e82e9c284b3a241cd0f2d82ac9d4b5e3a2db",
+          "mask_sha": "8474144375837f09b3c1613a01f7de76c5d2fa17ef08bfb8660e20a5284b5579",
+          "clear_sha": "b3be4c1a9d43b85e52a7b39ed2247aa6bebb39548b697f54e17ddf34a5033001"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 4
+    },
+    {
+      "seed": 16431,
+      "family": "occluded",
+      "target_present": true,
+      "true_face_world": [
+        2.107173372343554,
+        0.2952942783588393,
+        0.5039227672270018
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "be43cd228af26ae180ca106a0160d3df4ee41cae06ffe322bfe1526706bc27ae",
+      "distance_sample": 1.8891063404802324,
+      "board_yaw": 0.2596337528435053,
+      "brightness": 0.6532917643646334,
+      "dim": false,
+      "occluder_fraction_param": 0.4093442773848185,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.394089035455
+          ],
+          "camera_rotation": [
+            [
+              -0.03910414538109602,
+              -1.1102230246251565e-16,
+              -0.999235140401905
+            ],
+            [
+              -0.999235140401905,
+              1.1102230246251565e-16,
+              0.03910414538109602
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.40383795152129626,
+            -0.10983373177200163,
+            1.8728140741969597
+          ],
+          "visible_pixels": 445,
+          "clear_pixels": 742,
+          "visible_fraction": 0.5997304582210242,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "ff5a8df292b9e56b4aff28b59330fad86b23eef697bc4e421da8ec5c2cd5fc04",
+          "mask_sha": "3f099d2ecfd084902df3a5415d95ec0c12fecaa185f4cbec1fa160962a532eed",
+          "clear_sha": "320f8c0831e82f4c811cf4c28cd4120225be72cc10ef97e481e028b230cd6575"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.400707951703
+          ],
+          "camera_rotation": [
+            [
+              0.008360884226286919,
+              1.1102230246251565e-16,
+              -0.9999650471966279
+            ],
+            [
+              -0.9999650471966279,
+              1.1102230246251565e-16,
+              -0.008360884226286946
+            ],
+            [
+              1.1102230246251565e-16,
+              0.9999999999999998,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.279505518914895,
+            -0.10321481552400202,
+            1.889576331617785
+          ],
+          "visible_pixels": 394,
+          "clear_pixels": 691,
+          "visible_fraction": 0.5701881331403763,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "235de15feca04302111778fe56b767b5ab870678553ced41dbb3a88ae74d0d04",
+          "mask_sha": "b591d89cc560561b3ec89ce2717cb9a8e95e73b2d08f331c64392485e9063e68",
+          "clear_sha": "7011895c56745d4592ca1e87d9c031fd6196717922538257389608bc8b8807db"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.399912376277
+          ],
+          "camera_rotation": [
+            [
+              0.03696028123401021,
+              -1.1102230246251565e-16,
+              -0.9993167353802813
+            ],
+            [
+              -0.9993167353802813,
+              -1.1102230246251565e-16,
+              -0.03696028123401024
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.1903659699085683,
+            -0.10401039095000159,
+            1.8955044832787031
+          ],
+          "visible_pixels": 395,
+          "clear_pixels": 692,
+          "visible_fraction": 0.5708092485549133,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "86ced05c479193d053c4f29d1f69e29187646a2b12893ea263413d9e0ef5e4b5",
+          "mask_sha": "03ec91b3c4cd82f7a13da9a276057113cf26e4b6df1a2fff1679094a506ae698",
+          "clear_sha": "79112cf820cf54b82dab7fbdf676fabd7610e80b003c1612232ffb39600affe7"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 5
+    },
+    {
+      "seed": 16432,
+      "family": "occluded",
+      "target_present": true,
+      "true_face_world": [
+        1.926387024951661,
+        -0.07028933103159035,
+        0.4835027374295729
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "7b583c0513fafed81bdef31a97dda125172f22bfae82fc2bd5508707e2a2d20e",
+      "distance_sample": 1.7083546379511103,
+      "board_yaw": 0.18020762970215826,
+      "brightness": 0.9023707476053326,
+      "dim": false,
+      "occluder_fraction_param": 0.5423419105824926,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.401683283985
+          ],
+          "camera_rotation": [
+            [
+              -0.03467241064020393,
+              -1.1102230246251565e-16,
+              -0.9993987312081186
+            ],
+            [
+              -0.9993987312081186,
+              1.1102230246251565e-16,
+              0.03467241064020393
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.023896438982085214,
+            -0.08181945344457274,
+            1.7065845938634319
+          ],
+          "visible_pixels": 409,
+          "clear_pixels": 859,
+          "visible_fraction": 0.47613504074505236,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "2f9b1365a6aaa2eadf63448773e4213fab28db476e38109edcd021ebc027f519",
+          "mask_sha": "c0d2930f71a7dada43a332fc9f66b869106226fcce25ed70f3c0db3337bb474e",
+          "clear_sha": "5e356deea656c0a68956593352d9543e4dd82bbbad28fe775db0650e771554b6"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.404994931818
+          ],
+          "camera_rotation": [
+            [
+              0.004572771184140789,
+              0.0,
+              -0.9999895448271935
+            ],
+            [
+              -0.9999895448271935,
+              0.0,
+              -0.004572771184140789
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": [
+            0.07809151356117865,
+            -0.07850780561157289,
+            1.7060477673529466
+          ],
+          "visible_pixels": 377,
+          "clear_pixels": 841,
+          "visible_fraction": 0.4482758620689655,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "ab1d6cc8806a2f09b5a0a93e148ad757235c4eca63c99fdc8d005814acca5f83",
+          "mask_sha": "35d18f2ac0c6a39ac07f8273a32398bdc053308193833cd5eb4d426be1385a31",
+          "clear_sha": "374dd4710cd9d36e9e4ebd3da86919d9039d6990862d803165894551f45cba04"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.40734919058
+          ],
+          "camera_rotation": [
+            [
+              0.029188775724013793,
+              1.1102230246251565e-16,
+              -0.9995739169124678
+            ],
+            [
+              -0.9995739169124678,
+              1.1102230246251565e-16,
+              -0.029188775724013793
+            ],
+            [
+              1.1102230246251565e-16,
+              0.9999999999999999,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            0.15505181719802139,
+            -0.07615354684957304,
+            1.7025866956299323
+          ],
+          "visible_pixels": 377,
+          "clear_pixels": 841,
+          "visible_fraction": 0.4482758620689655,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "050965397698a1108baeb6e6e3159ec4b85f5b5951288501d2c26d112afb43aa",
+          "mask_sha": "caadf2626cc51612c43e088f1c371d5cfae4c6c5d7505a94af41c14ddbcc5847",
+          "clear_sha": "e1611fe63d59fb9f0c8e6be614fe2530df1186d677782fb53201d8798708af43"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 6
+    },
+    {
+      "seed": 16433,
+      "family": "occluded",
+      "target_present": true,
+      "true_face_world": [
+        2.162375201872099,
+        0.25499737551390195,
+        0.507690232129717
+      ],
+      "target_geoms": [
+        "target_tile_0_0",
+        "target_tile_0_1",
+        "target_tile_0_2",
+        "target_tile_0_3",
+        "target_tile_0_4",
+        "target_tile_0_5",
+        "target_tile_1_0",
+        "target_tile_1_1",
+        "target_tile_1_2",
+        "target_tile_1_3",
+        "target_tile_1_4",
+        "target_tile_1_5",
+        "target_tile_2_0",
+        "target_tile_2_1",
+        "target_tile_2_2",
+        "target_tile_2_3",
+        "target_tile_2_4",
+        "target_tile_2_5",
+        "target_tile_3_0",
+        "target_tile_3_1",
+        "target_tile_3_2",
+        "target_tile_3_3",
+        "target_tile_3_4",
+        "target_tile_3_5",
+        "target_tile_4_0",
+        "target_tile_4_1",
+        "target_tile_4_2",
+        "target_tile_4_3",
+        "target_tile_4_4",
+        "target_tile_4_5",
+        "target_tile_5_0",
+        "target_tile_5_1",
+        "target_tile_5_2",
+        "target_tile_5_3",
+        "target_tile_5_4",
+        "target_tile_5_5"
+      ],
+      "marker_side": 0.24,
+      "scene_xml_sha": "356b5fd2be8d093802ab0de2fe73b63910bf368c9ed34fc99f8ac6ac02dd58f7",
+      "distance_sample": 1.9443340693526634,
+      "board_yaw": -0.20316074465679967,
+      "brightness": 0.1823507718778559,
+      "dim": true,
+      "occluder_fraction_param": 0.6505978108227544,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.395398510255
+          ],
+          "camera_rotation": [
+            [
+              -0.04394303705480479,
+              1.1102230246251565e-16,
+              -0.9990340382061063
+            ],
+            [
+              -0.9990340382061063,
+              -1.1102230246251565e-16,
+              0.04394303705480479
+            ],
+            [
+              -1.1102230246251565e-16,
+              0.9999999999999998,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.3750711145990256,
+            -0.11229172187471713,
+            1.9277555762196803
+          ],
+          "visible_pixels": 234,
+          "clear_pixels": 650,
+          "visible_fraction": 0.36,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "fa9c454c9dda3f6db182da0668bf2bc61e34a1c6b34cc1f9a98084d4d1a949e4",
+          "mask_sha": "72b1a05913b856a8413858dc1191d08c9839d5bff4bd0fcfe6cc2e413878fe38",
+          "clear_sha": "117e47c98f932f948cda4eec1b9d890d338a06f68b815fa06cafb73bb7e9e28f"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.39818994776
+          ],
+          "camera_rotation": [
+            [
+              -0.007298717780267583,
+              1.1102230246251565e-16,
+              -0.9999733640046438
+            ],
+            [
+              -0.9999733640046438,
+              -1.1102230246251565e-16,
+              0.007298717780267583
+            ],
+            [
+              -1.1102230246251565e-16,
+              0.9999999999999999,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.2691674318268466,
+            -0.10950028436971716,
+            1.940462310896657
+          ],
+          "visible_pixels": 234,
+          "clear_pixels": 641,
+          "visible_fraction": 0.36505460218408736,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "ce9f9e1d08ef7aaf46a8ffb506324bc075296148551a238b9afae14b8aa9fe4b",
+          "mask_sha": "46aae17c09a46439a017c18e5f1140d9f86c5ac268f605bfb2f2a657c2f46a86",
+          "clear_sha": "85098ae40f4673faf724371503f62b443f37e138d0f23d0e62fbb9495492ba9f"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.409096870927
+          ],
+          "camera_rotation": [
+            [
+              0.027613481705691695,
+              -1.1102230246251565e-16,
+              -0.9996186751097089
+            ],
+            [
+              -0.9996186751097089,
+              -1.1102230246251565e-16,
+              -0.027613481705691723
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": [
+            -0.16627774293633538,
+            -0.09859336120271678,
+            1.9477094193653943
+          ],
+          "visible_pixels": 206,
+          "clear_pixels": 631,
+          "visible_fraction": 0.3264659270998415,
+          "any_visible": true,
+          "mostly_visible": false,
+          "rgb_sha": "b1d10af2745a6766d36e626d2e284035ac820ef7c707133ce31a3b5ab792a4aa",
+          "mask_sha": "91867c9c60d251a69b60cd0c1160eec416e100eaa7b29c3df594dd2b3845be9a",
+          "clear_sha": "337995fd8591718397ea7731d9ab3360773253fec0090eba9eee19f3ac7a8c45"
+        }
+      ],
+      "shard": "calibration_01.npz",
+      "shard_index": 7
+    },
+    {
+      "seed": 16440,
+      "family": "distractor",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "c34a1d4d10454e00b7f8f619e4be3d29037ece95e00395aeff39f70ff1b44346",
+      "distance_sample": 1.4681845068629278,
+      "board_yaw": -0.2130709314992073,
+      "brightness": 0.5267157672644075,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.406206983032
+          ],
+          "camera_rotation": [
+            [
+              -0.03377767583150898,
+              -1.1102230246251565e-16,
+              -0.999429371499268
+            ],
+            [
+              -0.999429371499268,
+              1.1102230246251565e-16,
+              0.03377767583150898
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "9797db3015147e24039e54b70d2582aaeef76d1af9ee98869714acf6431a1e18",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.39934064039
+          ],
+          "camera_rotation": [
+            [
+              0.0027210542959598127,
+              1.1102230246251565e-16,
+              -0.9999962979249064
+            ],
+            [
+              -0.9999962979249064,
+              1.1102230246251565e-16,
+              -0.0027210542959598127
+            ],
+            [
+              1.1102230246251565e-16,
+              0.9999999999999999,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "7613fd30de4746e6bf55a882aec2a0d8dcf83c6f8920f7026f0136f658ef86c8",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.40719001593
+          ],
+          "camera_rotation": [
+            [
+              0.029133038915596404,
+              0.0,
+              -0.9995755429398732
+            ],
+            [
+              -0.9995755429398732,
+              0.0,
+              -0.029133038915596432
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "47be1c54b2528c115b2188a2a40eb4e79310a8ba07880592e25b3b7c02d4a1a7",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 0
+    },
+    {
+      "seed": 16441,
+      "family": "distractor",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "7ce1aae2de103c56500d415202665fae66660e3375eaaf304c9cf42c64d107a5",
+      "distance_sample": 2.2604524781668043,
+      "board_yaw": 0.2473347196826754,
+      "brightness": 0.265621701805808,
+      "dim": true,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.41025281375
+          ],
+          "camera_rotation": [
+            [
+              -0.03154073947590519,
+              -1.1102230246251565e-16,
+              -0.999502467107167
+            ],
+            [
+              -0.999502467107167,
+              1.1102230246251565e-16,
+              0.03154073947590519
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "2c01f036e064c2191209ea2ef07ec838e8dfc3f0813aad7112d60011daf90ea4",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.398501756618
+          ],
+          "camera_rotation": [
+            [
+              0.008935981030613882,
+              -1.1102230246251565e-16,
+              -0.9999600733244407
+            ],
+            [
+              -0.9999600733244407,
+              -1.1102230246251565e-16,
+              -0.008935981030613882
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "3e731b33ee7353083b945df4f12234ab02bb70b47daa2815c7e0597e080a0f37",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.411730394078
+          ],
+          "camera_rotation": [
+            [
+              0.03297173718051183,
+              1.1102230246251565e-16,
+              -0.9994562844603555
+            ],
+            [
+              -0.9994562844603555,
+              1.1102230246251565e-16,
+              -0.03297173718051183
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "e1d3d3d7ad343c7c5e9ee0f4f0fabe2d2c67df2d63f321eec80e83644228319c",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 1
+    },
+    {
+      "seed": 16442,
+      "family": "distractor",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "a20c73dbd10e9bb6ded57445f49b4fe3f7895d9c721126519e0ff6be5cc506bc",
+      "distance_sample": 2.308383062501162,
+      "board_yaw": -0.17699396516967514,
+      "brightness": 0.6843768234247652,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.404624678898
+          ],
+          "camera_rotation": [
+            [
+              -0.03017379598240283,
+              1.1102230246251565e-16,
+              -0.999544667354097
+            ],
+            [
+              -0.999544667354097,
+              -1.1102230246251565e-16,
+              0.03017379598240283
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0,
+              1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "48cf4c2769f4a79b7b5765af7b2e8028409b49dc450c5109a5971f19fe5f40ad",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.402167571436
+          ],
+          "camera_rotation": [
+            [
+              0.007687223391147913,
+              0.0,
+              -0.9999704528617507
+            ],
+            [
+              -0.9999704528617507,
+              0.0,
+              -0.007687223391147913
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "5e2135d3b8457957864e2cd3bb9d515acf3ea8bbda6b9e1cccb70d49370f3f1c",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.397494611239
+          ],
+          "camera_rotation": [
+            [
+              0.03243501719110353,
+              0.0,
+              -0.9994738464111068
+            ],
+            [
+              -0.9994738464111068,
+              0.0,
+              -0.03243501719110353
+            ],
+            [
+              0.0,
+              0.9999999999999999,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "612adaecad755e277d511a64e617610851892457ecdd1161f1dd3853af74f5de",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 2
+    },
+    {
+      "seed": 16443,
+      "family": "distractor",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "ceeb2384826442c56b087cb73d2c73956f5432374dc8d651e108f7f73cf4d089",
+      "distance_sample": 1.1337060520798041,
+      "board_yaw": -0.13037217607263102,
+      "brightness": 0.8042033889342534,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.41005068112
+          ],
+          "camera_rotation": [
+            [
+              -0.04359408778721502,
+              0.0,
+              -0.9990493258643441
+            ],
+            [
+              -0.9990493258643441,
+              0.0,
+              0.04359408778721502
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "e2a48157ec238978c8fcf65e8035a60c36ada6045234cb85bc3f751b898efc54",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.399575002483
+          ],
+          "camera_rotation": [
+            [
+              0.007394166748582759,
+              0.0,
+              -0.9999726627753852
+            ],
+            [
+              -0.9999726627753852,
+              0.0,
+              -0.007394166748582787
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "e3e43ea1524af3a9a13264cf93337784c9259d5d0355da4253816d5ae5f91084",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.408931038293
+          ],
+          "camera_rotation": [
+            [
+              0.033872389012984394,
+              0.0,
+              -0.9994261659885402
+            ],
+            [
+              -0.9994261659885402,
+              0.0,
+              -0.033872389012984394
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "6a67371633bad73b615f64ca88cdc3d5e4148bcf352ae015ec5ed66e2e1a3cf3",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 3
+    },
+    {
+      "seed": 16450,
+      "family": "pattern",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "7bf4b9fa19135ed9d836bd3712ce7661f6a5ba7755386ac8f8e972fa050dc142",
+      "distance_sample": 2.0998108299414424,
+      "board_yaw": 0.24691152117501824,
+      "brightness": 0.6710200410210243,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.391973112029
+          ],
+          "camera_rotation": [
+            [
+              -0.039840410084514444,
+              0.0,
+              -0.9992060556883638
+            ],
+            [
+              -0.9992060556883638,
+              0.0,
+              0.039840410084514444
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "22422edf2e8ff2131637aa70bdea744b0004069fa1d0c064ec01226d16a3cf4e",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.389080580667
+          ],
+          "camera_rotation": [
+            [
+              -0.001223117721250222,
+              -1.1102230246251565e-16,
+              -0.9999992519912403
+            ],
+            [
+              -0.9999992519912403,
+              1.1102230246251565e-16,
+              0.001223117721250222
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "18be5d155da4d5b3d914caf1e4082330751c634f7f68687b146e80e5de2eae7e",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.395164529038
+          ],
+          "camera_rotation": [
+            [
+              0.03197685019968921,
+              0.0,
+              -0.9994886097656676
+            ],
+            [
+              -0.9994886097656676,
+              0.0,
+              -0.03197685019968921
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "7b15d5a7083e26578e7fc9619838e814f5136ad38a09d876e774fb25eb7eb2d6",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 4
+    },
+    {
+      "seed": 16451,
+      "family": "pattern",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "5072ca13ac8c94bb18affc5330be2d425264b2552bf71008b77bbe0469a15eda",
+      "distance_sample": 1.9495725047368295,
+      "board_yaw": -0.17024764254599745,
+      "brightness": 0.9299712588688231,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.40307131527
+          ],
+          "camera_rotation": [
+            [
+              -0.03285503588108385,
+              0.0,
+              -0.9994601275775101
+            ],
+            [
+              -0.9994601275775101,
+              0.0,
+              0.03285503588108385
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "7c74b30edc74409f05c6cc88b5f744e4c7701ee71909149d0e8a2fc699ddae68",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.395237535629
+          ],
+          "camera_rotation": [
+            [
+              -0.007073856850897342,
+              0.0,
+              -0.9999749799616254
+            ],
+            [
+              -0.9999749799616254,
+              0.0,
+              0.007073856850897342
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "3006cd41ceae87c2b12a85e249e0f23f6c76f5c898bcbfd1d5a7639bd241998a",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.390361939156
+          ],
+          "camera_rotation": [
+            [
+              0.03657999121809427,
+              0.0,
+              -0.9993307281588434
+            ],
+            [
+              -0.9993307281588434,
+              0.0,
+              -0.03657999121809424
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "44275a347014aec453477816e639aeaa4439c06debd68cb266cdf0da3f1fe1af",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 5
+    },
+    {
+      "seed": 16452,
+      "family": "pattern",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "f35eb741b6d4e3d165919c26d4c2c9da01862db4a26fc599d4f6eb634106c675",
+      "distance_sample": 2.2641007044987393,
+      "board_yaw": -0.2627432006882979,
+      "brightness": 0.548990807454063,
+      "dim": false,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.395848771628
+          ],
+          "camera_rotation": [
+            [
+              -0.03718975058251345,
+              -1.1102230246251565e-16,
+              -0.9993082219473683
+            ],
+            [
+              -0.9993082219473683,
+              1.1102230246251565e-16,
+              0.03718975058251345
+            ],
+            [
+              1.1102230246251565e-16,
+              1.0000000000000002,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "9d2453330c39c9f7a33887cf202b4b6b44cab862f0db63adc05c12513337ddbd",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.400161300802
+          ],
+          "camera_rotation": [
+            [
+              8.134572257390005e-05,
+              -1.1102230246251565e-16,
+              -0.9999999966914368
+            ],
+            [
+              -0.9999999966914368,
+              -1.1102230246251565e-16,
+              -8.134572257390005e-05
+            ],
+            [
+              -1.1102230246251565e-16,
+              1.0,
+              -1.1102230246251565e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "ee9add8577698eb3f9875c0e1deeabf2e040e965f39856280ef087200ce07be3",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.394597673664
+          ],
+          "camera_rotation": [
+            [
+              0.029240810570401038,
+              0.0,
+              -0.9995723960760351
+            ],
+            [
+              -0.9995723960760351,
+              0.0,
+              -0.02924081057040101
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "dcd3fe6d4d57058507bf577b96b1ec14547a40e2fcc003036b51c7ce79c51951",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 6
+    },
+    {
+      "seed": 16453,
+      "family": "pattern",
+      "target_present": false,
+      "true_face_world": null,
+      "target_geoms": [],
+      "marker_side": 0.24,
+      "scene_xml_sha": "16af9ab8865c68eb959716cad935d65ec12ac848a891c85bf79b14412d66ad9c",
+      "distance_sample": 1.4316732293072414,
+      "board_yaw": -0.1547564940748789,
+      "brightness": 0.18338318003070478,
+      "dim": true,
+      "occluder_fraction_param": null,
+      "frames": [
+        {
+          "frame": 0,
+          "camera_pos": [
+            0.22,
+            -0.035,
+            0.40996613561
+          ],
+          "camera_rotation": [
+            [
+              -0.036679320475007715,
+              -1.1102230246251565e-16,
+              -0.9993270873190001
+            ],
+            [
+              -0.9993270873190001,
+              1.6653345369377348e-16,
+              0.03667932047500766
+            ],
+            [
+              1.1102230246251565e-16,
+              0.9999999999999923,
+              -1.6653345369377348e-16
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "6a3014d15f40cfea527f92fc4cc9ea2c647b984093b8bf1268c05ca4a87ea609",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 1,
+          "camera_pos": [
+            0.22,
+            0.0,
+            0.411827227083
+          ],
+          "camera_rotation": [
+            [
+              0.006184872023190735,
+              0.0,
+              -0.9999808734961169
+            ],
+            [
+              -0.9999808734961169,
+              0.0,
+              -0.006184872023190735
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "71e69782373a2f8a2898372472859f2256e113e062d015fc925124f7fe3fbc2b",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        },
+        {
+          "frame": 2,
+          "camera_pos": [
+            0.22,
+            0.035,
+            0.394149816169
+          ],
+          "camera_rotation": [
+            [
+              0.02743066281420456,
+              0.0,
+              -0.999623708571167
+            ],
+            [
+              -0.999623708571167,
+              0.0,
+              -0.02743066281420453
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "truth_cv_m": null,
+          "visible_pixels": 0,
+          "clear_pixels": 0,
+          "visible_fraction": 0.0,
+          "any_visible": false,
+          "mostly_visible": false,
+          "rgb_sha": "e47b886de8bac15aa1d0f295c5f1a5aa96001ae47742fa54ce52c336ee184612",
+          "mask_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5",
+          "clear_sha": "e2cc2a1fa6131cf4d86faa3baf78851f35a36853e2467c257b3df9d89e85cce5"
+        }
+      ],
+      "shard": "calibration_02.npz",
+      "shard_index": 7
+    }
+  ],
+  "frames": 72,
+  "native_rgb_renders": 72,
+  "native_segmentation_renders": 144,
+  "dynamics_steps": 0,
+  "opencv_version": "4.13.0",
+  "mujoco_version": "3.3.7",
+  "intrinsics": [
+    [
+      207.84609690826528,
+      0.0,
+      159.5
+    ],
+    [
+      0.0,
+      207.84609690826528,
+      119.5
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}
