@@ -146,7 +146,11 @@ def run_one(task):
     assert np.allclose(m.geom_pos[strip],[1.,0.,.025]) and np.allclose(m.geom_size[strip],[.23,1.2,.025])
     env=Envelope(m);cmd=schedule();g=load_example(upstream,before_finalize=inject_regions)
     assert g.get("region_bounds"),"pre-finalize bounds were not attached"
-    plan=StripPlan(g,d,feet,arm,exit_x=options.get("exit_x"));plan.update(0)
+    if options.get("overlap_mode"):
+        from training_public.terrain_support_overlap_v133 import OverlapPlan
+        plan=OverlapPlan(g,d,feet,arm,options.get("exit_x"),options["overlap_mode"])
+    else:plan=StripPlan(g,d,feet,arm,exit_x=options.get("exit_x"))
+    plan.update(0)
     g["mpc"]=g["ssqpy"].solvers.MPC(g["model"],g["ssqp_params"],sqp_iters=3,qp_iters=100,keep_convergence_data=True)
     state=g["clip_joints_to_limits"](g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel]),m);g["mpc"].reinitialize(state)
     upm=g["mjmodel"];upnames=[mj.mj_id2name(upm,mj.mjtObj.mjOBJ_ACTUATOR,i) for i in range(12)]
@@ -159,6 +163,7 @@ def run_one(task):
         stage=step//12
         state=g["clip_joints_to_limits"](g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel]),m)
         if step%12==0:
+            if getattr(plan,"rejected",False):status="SUPPORT_TRANSFER_REJECT";break
             if options.get("guard_descend",False) and stage>=START_STAGE and stage<END:
                 from training_public.terrain_leg_clearance_v130 import vertical_scan
                 phase=stage%g["GAIT_PERIOD"];period=stage//g["GAIT_PERIOD"]
@@ -238,7 +243,8 @@ def run_one(task):
             for ii in ids:
                 raw=float(mj.mj_geomDistance(m,d,ii,strip,10.,np.zeros(6)));bound=obb_aabb_distance_lower_bound(m,d,ii,strip)
                 receipt.append(dict(geom=int(ii),body=mj.mj_id2name(m,mj.mjtObj.mjOBJ_BODY,int(m.geom_bodyid[ii])),is_foot=ii==foot,raw_distance=raw,aabb_lower=bound,distance=bound if bound>0 else raw))
-            geometry_trace.append(dict(step=steps,stage=stage,foot_center=d.geom_xpos[foot].tolist(),min_nonfoot_m=min(q["distance"] for q in receipt if not q["is_foot"]),min_foot_m=next(q["distance"] for q in receipt if q["is_foot"]),distances=receipt,planned=plan.latest["FL_foot"],nonfoot_force_N=nf))
+            geometry_trace.append(dict(step=steps,stage=stage,foot_center=d.geom_xpos[foot].tolist(),min_nonfoot_m=min(q["distance"] for q in receipt if not q["is_foot"]),min_foot_m=next(q["distance"] for q in receipt if q["is_foot"]),distances=receipt,planned=plan.latest["FL_foot"],nonfoot_force_N=nf,**({"ground_loads":ground.tolist(),"top_loads":top.tolist(),"all_foot_centers":d.geom_xpos[feet].tolist(),"all_planned":plan.latest} if options.get("record_support") else {})))
+            if hasattr(plan,"observe"):plan.observe(stage,ground,top,geometry_trace[-1]["min_nonfoot_m"],geometry_trace[-1]["min_foot_m"])
         up=float(d.xmat[base,8]);bv=d.xmat[base].reshape(3,3).T@d.qvel[:3]
         if step%12==11 or step==0:
             rows.append(dict(time=float(d.time),x=float(d.qpos[0]),y=float(d.qpos[1]),z=float(d.qpos[2]),upright=up,yaw=angles(d),vx=float(bv[0]),speed=float(np.linalg.norm(d.qvel[:2])),angular_speed=float(np.linalg.norm(d.qvel[3:6])),body_lo=lo.tolist(),body_hi=hi.tolist(),loads_ground=ground.tolist(),loads_top=top.tolist(),loads_side=side.tolist(),foot_centers=d.geom_xpos[feet].tolist(),plan=plan.latest,predicted_next_foot_xyz=predicted,cmd=cmd[stage].tolist(),nonfoot=nf))
@@ -257,7 +263,7 @@ def run_one(task):
     flags=sum(bool(s["max_iter_reached"] and not s["loose_success"]) for s in solves);known=sum(s["max_iter_reached"] is not None for s in solves)
     ratio=float(np.mean([r["vx"] for r in steady])/.30) if steady else None
     ok=bool(status=="COMPLETE" and settled and rear_final and steady and min(r["upright"] for r in steady)>=GUARD["min_steady_upright"] and ratio>=GUARD["min_tracking_ratio"] and known==len(solves) and flags/max(1,known)<=GUARD["max_nonconverged_fraction"])
-    return dict(split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":[1.,0.,.23,1.2,.05],"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
+    return dict(split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace,**({"overlap_receipts":plan.receipts} if hasattr(plan,"receipts") else {})} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":[1.,0.,.23,1.2,.05],"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
 
 def tasks(a):
     if a.split=="design":groups=[(d,12700+i) for i,d in enumerate(DOMAINS)];poses=("mpc_nominal","reference_default");arms=ARMS
