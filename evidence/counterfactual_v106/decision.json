@@ -1,0 +1,43 @@
+{
+  "admitted": true,
+  "decision": {
+    "selected": "pulse",
+    "goal": [
+      6,
+      6
+    ],
+    "first": [
+      12,
+      12
+    ],
+    "checks": {
+      "test/combined": {
+        "retain": true,
+        "risk": false,
+        "numeric": true,
+        "first": true
+      },
+      "test/low_friction": {
+        "retain": true,
+        "risk": true,
+        "numeric": true,
+        "first": true
+      },
+      "test/mass_high": {
+        "retain": true,
+        "risk": true,
+        "numeric": true,
+        "first": true
+      },
+      "test/nominal": {
+        "retain": true,
+        "risk": true,
+        "numeric": true,
+        "first": true
+      }
+    },
+    "qualified": false,
+    "promoted": false
+  },
+  "promoted": false
+}

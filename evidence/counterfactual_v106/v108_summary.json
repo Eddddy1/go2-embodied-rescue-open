@@ -1,0 +1,170 @@
+{
+  "routes": 64,
+  "route_steps": 342992,
+  "branch_steps": 25792,
+  "route_valid": 64,
+  "arms": {
+    "frozen": {
+      "n": 32,
+      "qualified": 6,
+      "first": 12,
+      "valid": 32,
+      "falls": 1,
+      "exits": 15,
+      "contacts": 9,
+      "steps": 169965,
+      "active": 0,
+      "active_routes": 0,
+      "statuses": {
+        "FIRST_BODY_CLEARANCE_EXIT": 11,
+        "SUCCESS": 6,
+        "SECOND_BODY_CLEARANCE_EXIT": 4,
+        "SECOND_CONTACT": 1,
+        "SECOND_TIMEOUT": 1,
+        "FIRST_CONTACT": 8,
+        "FIRST_FALL": 1
+      }
+    },
+    "pulse": {
+      "n": 32,
+      "qualified": 6,
+      "first": 12,
+      "valid": 32,
+      "falls": 2,
+      "exits": 14,
+      "contacts": 9,
+      "steps": 173027,
+      "active": 40,
+      "active_routes": 16,
+      "statuses": {
+        "FIRST_BODY_CLEARANCE_EXIT": 10,
+        "SUCCESS": 6,
+        "SECOND_BODY_CLEARANCE_EXIT": 4,
+        "SECOND_CONTACT": 1,
+        "SECOND_TIMEOUT": 1,
+        "FIRST_CONTACT": 8,
+        "FIRST_FALL": 2
+      }
+    }
+  },
+  "all": {
+    "scenes": 32,
+    "snapshots": 130,
+    "complete_valid_triplets": 128,
+    "branches": 520,
+    "new_adverse": 0,
+    "positive_response": 120,
+    "margin_improvement": 80,
+    "median_y_delta_m": [
+      3.0014970963720966e-05,
+      0.0001033339296267477,
+      0.00018882242181567088,
+      0.00028165790622516895,
+      0.0003561683893020251
+    ],
+    "median_vy_delta_mps": [
+      0.002424873578420937,
+      0.004391288221401661,
+      0.004257706749688908,
+      0.004071835421317255,
+      0.00364719332609513
+    ],
+    "median_margin_gain_m": 0.0001409690104561545
+  },
+  "nominal": {
+    "scenes": 8,
+    "snapshots": 35,
+    "complete_valid_triplets": 34,
+    "branches": 140,
+    "new_adverse": 0,
+    "positive_response": 32,
+    "margin_improvement": 20,
+    "median_y_delta_m": [
+      2.903431411963031e-05,
+      9.410194826769969e-05,
+      0.00018125622032991173,
+      0.00026174302677184347,
+      0.00032938519742983785
+    ],
+    "median_vy_delta_mps": [
+      0.002273762447666472,
+      0.004506713418173148,
+      0.004390865567084526,
+      0.003970796065889501,
+      0.0034761170310518424
+    ],
+    "median_margin_gain_m": 0.00014732009243570432
+  },
+  "low_friction": {
+    "scenes": 8,
+    "snapshots": 31,
+    "complete_valid_triplets": 31,
+    "branches": 124,
+    "new_adverse": 0,
+    "positive_response": 27,
+    "margin_improvement": 21,
+    "median_y_delta_m": [
+      2.985507011393773e-05,
+      0.00010365408532186926,
+      0.00018803267323380668,
+      0.0002498981370931408,
+      0.00035507517814059586
+    ],
+    "median_vy_delta_mps": [
+      0.002458962449519396,
+      0.004771834206710145,
+      0.003913473829653664,
+      0.004026853439850542,
+      0.003282944387909187
+    ],
+    "median_margin_gain_m": 0.0001320618394872186
+  },
+  "mass_high": {
+    "scenes": 8,
+    "snapshots": 31,
+    "complete_valid_triplets": 30,
+    "branches": 124,
+    "new_adverse": 0,
+    "positive_response": 29,
+    "margin_improvement": 20,
+    "median_y_delta_m": [
+      3.0881668864057854e-05,
+      0.00010751992771676488,
+      0.0001996369010590915,
+      0.0002918184602675178,
+      0.00039345444195665324
+    ],
+    "median_vy_delta_mps": [
+      0.0024547673865590106,
+      0.004927473157555415,
+      0.004560862855098803,
+      0.004077772735384594,
+      0.005134123683324721
+    ],
+    "median_margin_gain_m": 0.00013625299491740184
+  },
+  "combined": {
+    "scenes": 8,
+    "snapshots": 33,
+    "complete_valid_triplets": 33,
+    "branches": 132,
+    "new_adverse": 0,
+    "positive_response": 32,
+    "margin_improvement": 19,
+    "median_y_delta_m": [
+      3.0299350378015788e-05,
+      0.00010303894352836629,
+      0.000184100887690275,
+      0.0002667673796798997,
+      0.00035596884165589593
+    ],
+    "median_vy_delta_mps": [
+      0.002424501476267979,
+      0.004261874707394198,
+      0.0040353174045809626,
+      0.004548750636232904,
+      0.005230117703358128
+    ],
+    "median_margin_gain_m": 0.00014176865655957105
+  }
+}
