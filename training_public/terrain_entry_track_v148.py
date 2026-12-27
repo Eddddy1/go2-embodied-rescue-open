@@ -18,7 +18,10 @@ def worker(t):
     up,cache,split,domain,seed,pose,variant,out=t
     opt=dict(exit_x=1.332,record_all_geometry=True,record_support=True,record_geom=False,
              capture_end_state=True,record_entry_tracking=True,event_transfer="sweep_resolved",contact_resolve=True)
-    if variant!="base":opt.update(entry_x=ENTRY_X,entry_region=(variant=="region"))
+    if variant!="base":opt.update(entry_x=ENTRY_X,entry_region=(variant!="target"))
+    if variant in ("fl_frame","fl_frame_z"):opt.update(exit_by_foot={"FL_foot":1.392},tracking_end_stage=245)
+    if variant=="fl_frame_z":opt.update(fl_far_frame_z=.009)
+    if split.startswith("certificate"):opt.update(record_certificate=True)
     with fixture(NINE):r=strip.run_one((up,cache,split,domain,seed,pose,"oracle_region",opt))
     r["variant"]=variant
     cap=r.pop("all_leg_trace");z=cap["raw_aabb"];raw=z[...,0];b=z[...,1];dist=np.where(b>0,b,raw)
