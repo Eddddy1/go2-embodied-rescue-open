@@ -47,5 +47,14 @@ class ClearanceProof(unittest.TestCase):
         for p in self.dirs:
             q=json.loads((p/"summary.json").read_text())
             for split,r in q.items():
-                for k in ("n","steps","numeric_valid","queries","variants"):
+                for k in ("n","steps","numeric_valid","queries"):
                     self.assertEqual(r[k],self.q[split][k])
+                for variant,old in r["variants"].items():
+                    actual=self.q[split]["variants"][variant]
+                    for key,expected in old.items():
+                        if key in ("max_recompute_error_m","projection_minus_positive_raw") and expected is not None:
+                            # Cross-runner BLAS operation ordering can differ by
+                            # machine epsilon; the physical 5 mm predicate,
+                            # counts and archived margins stay exact.
+                            self.assertAlmostEqual(actual[key],expected,delta=1e-10)
+                        else:self.assertEqual(actual[key],expected)

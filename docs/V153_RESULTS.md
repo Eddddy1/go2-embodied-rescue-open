@@ -128,3 +128,9 @@ Decision result and native steps are unchanged. References: [SSQP paper](https:/
 [SSQP upstream](https://github.com/upatras-lar/ssqp). This experiment applies the
 paper's contact-model debugging approach, not a reproduction of the authors'
 hardware evaluation.
+
+CI portability note: the first remote unit run failed only on bitwise equality
+of the recomputed floating-point residual (0 locally versus 1.11e-16 m on
+the runner). The residual check uses its existing 1e-10 m numerical tolerance;
+all archived counts, physical predicates and measured margins are unchanged.
+No experiment rerun, control change or altered clearance threshold.
