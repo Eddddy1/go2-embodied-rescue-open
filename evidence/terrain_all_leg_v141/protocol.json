@@ -1,0 +1,5 @@
+{
+ "audit":{"groups":8,"variants":["fixed"],"purpose":"full native all-leg geometry audit of frozen v138 candidate"},
+ "event":{"groups":8,"variants":["fixed","event_fixed","event"],"purpose":"forecast source top to target ground far-edge detection; original conservative prefix margin guard unchanged for event arm. Ungated event_fixed diagnostic uses same plan until rejection."},
+ "validation":{"groups":8,"variants":["event_fixed","event_edge"],"purpose":"fresh independent pilot of phase-specific exact sphere-box geometry admission, not promotion of original full-window rule. Original 5mm full-window conservative diagnostic preserved. Same physical fixture, motor/solver/time/contact guards; exact sphere-box distance>=5mm in true edge band x>=trailing edge-radius, nonfoot full-window >=5mm, early no unsupported penetration or side load, FL original conservative prefix >=5mm, actual incoming support confirmed. Explicitly separates intended top liftoff from far edge passage. All sampled after-release windows separately checked."}
+}
