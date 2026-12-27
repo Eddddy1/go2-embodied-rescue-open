@@ -1,0 +1,557 @@
+{
+  "upstream_commit": "87cdbfa1991eeb8651b997b65ec46be87badccba",
+  "source_digests": {
+    "examples/mujoco_mpc/go2/go2_walking.py": "73c7b7bf26d4b61426118c42e8f4d87419edbaaec35f075f85634209836bff83",
+    "examples/mujoco_mpc/go2/utils_go2_mujoco.py": "414051933059738248abad78951e252318797b7ecd1b05b0b585bb1753d6c794",
+    "examples/assets/mjcf/go2/go2.xml": "56cf82736e88ac4b865e17bf65bd988ccce82f2e41e8038d62c098498fa68f95",
+    "examples/assets/mjcf/go2/scene.xml": "5462199e401dd34db5d9ca9a981eb55e043c1f952f209f0428f4f16cb7bea889"
+  },
+  "external_model_digests": {
+    "examples/assets/mjcf/go2/Go2.png": "78d864b8064817b3468aaefebb29c3138eeb0887667040c7e260ce86dca1b945",
+    "examples/assets/mjcf/go2/assets/base_0.obj": "8cdc53719002a5ee737d867904e534a6d6fa930b616bdcc1b3131e577d4e46c0",
+    "examples/assets/mjcf/go2/assets/base_1.obj": "39d2f4724ff64dd5a0640c308fd98902a2946660a8d033ec8dbf368fd5af0dd6",
+    "examples/assets/mjcf/go2/assets/base_2.obj": "29cae463f95d678e4ede863c36c9b19b0d356b8340412add10670d70bdcc3095",
+    "examples/assets/mjcf/go2/assets/base_3.obj": "f51ba43bf300e68957a0c1aa83eaf3e4926f4ac7e64a0d6c33ae5d21fcbcf5f6",
+    "examples/assets/mjcf/go2/assets/base_4.obj": "49ddec0129546e5dd2075d5beacf7f207baa2860aeff7626818e64d2efbf3821",
+    "examples/assets/mjcf/go2/assets/calf_0.obj": "4a818cd563c5b7e2a271504442d05fd777d38cbaa028d4a10ad29c9f87bb355e",
+    "examples/assets/mjcf/go2/assets/calf_1.obj": "51950c3a153ae3208592df86ea11c9d6756f8f645ebca5caf6910c61aeb03817",
+    "examples/assets/mjcf/go2/assets/calf_mirror_0.obj": "6dc0406207a1c08a5953fd5962aca1a270fd06593d30d100205e05c1b32d4af2",
+    "examples/assets/mjcf/go2/assets/calf_mirror_1.obj": "f84f5af90b914633165beb3a5493ee499169144c5797dcf04c6eb5842f74b31a",
+    "examples/assets/mjcf/go2/assets/foot.obj": "df9e78a7c0110d02557439010f2a5f11f0ec4fd907b32704145dbd6aa7affc0b",
+    "examples/assets/mjcf/go2/assets/hip_0.obj": "cc29932ab4d251ce3f72389ec4c1f757e44eee138b87e772b648c2bc76b506cd",
+    "examples/assets/mjcf/go2/assets/hip_1.obj": "3fd5bd9b2ef6abe622c0739d3c67eaa1679b19b47132951972c4892a779ea7cf",
+    "examples/assets/mjcf/go2/assets/thigh_0.obj": "bb3edfe6a7b04f4f4dff1ce7b05d426ddce941e276cc6372fb542055893c71ec",
+    "examples/assets/mjcf/go2/assets/thigh_1.obj": "3a631822f9f7d2114b1b79dcdff5abf95103630abb7d91d1f3b8b18117132ed2",
+    "examples/assets/mjcf/go2/assets/thigh_mirror_0.obj": "07abaedce761f1dd48647384ac14ba1959276bc78d5a2a62051e8f1c6093933b",
+    "examples/assets/mjcf/go2/assets/thigh_mirror_1.obj": "db984a3e983eabbc9b38183427cca9ab0bb3bdb049f9eab030e06edda36579d6",
+    "examples/assets/mjcf/go2/go2.xml": "56cf82736e88ac4b865e17bf65bd988ccce82f2e41e8038d62c098498fa68f95",
+    "examples/assets/mjcf/go2/height_field.png": "996b940ec9fcbe5551d436f76040f6b3690e90fb056ff8f2ba8c650c91f39e10",
+    "examples/assets/mjcf/go2/scene.xml": "5462199e401dd34db5d9ca9a981eb55e043c1f952f209f0428f4f16cb7bea889",
+    "examples/assets/mjcf/go2/scene_terrain.xml": "1c63b540d69e7ee4eefe7e13c1cf4981de51a7f22d8c21812bdb6a88635a7eea",
+    "examples/assets/mjcf/go2/unitree_hfield.png": "8a3f9777e096c5e8b6a5f8b2ca9382d5b25e2cacc15be7b5ac41f1e432e61a6c"
+  },
+  "original_xml_digest": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+  "upstream": {
+    "nq": 19,
+    "nv": 18,
+    "nu": 12,
+    "timestep": 0.002,
+    "joint_names": [
+      null,
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint"
+    ],
+    "motors": {
+      "FR_hip": {
+        "joint": "FR_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FR_thigh": {
+        "joint": "FR_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FR_calf": {
+        "joint": "FR_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FL_hip": {
+        "joint": "FL_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FL_thigh": {
+        "joint": "FL_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FL_calf": {
+        "joint": "FL_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_hip": {
+        "joint": "RR_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_thigh": {
+        "joint": "RR_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_calf": {
+        "joint": "RR_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_hip": {
+        "joint": "RL_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_thigh": {
+        "joint": "RL_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_calf": {
+        "joint": "RL_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "body_mass": {
+      "base_link": 6.921,
+      "FL_hip": 0.678,
+      "FL_thigh": 1.152,
+      "FL_calf": 0.241352,
+      "FR_hip": 0.678,
+      "FR_thigh": 1.152,
+      "FR_calf": 0.241352,
+      "RL_hip": 0.678,
+      "RL_thigh": 1.152,
+      "RL_calf": 0.241352,
+      "RR_hip": 0.678,
+      "RR_thigh": 1.152,
+      "RR_calf": 0.241352
+    },
+    "total_mass_kg": 15.206408
+  },
+  "original": {
+    "nq": 19,
+    "nv": 18,
+    "nu": 12,
+    "timestep": 0.002,
+    "joint_names": [
+      null,
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint"
+    ],
+    "motors": {
+      "FL_hip": {
+        "joint": "FL_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FL_thigh": {
+        "joint": "FL_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FL_calf": {
+        "joint": "FL_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FR_hip": {
+        "joint": "FR_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FR_thigh": {
+        "joint": "FR_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "FR_calf": {
+        "joint": "FR_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_hip": {
+        "joint": "RL_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_thigh": {
+        "joint": "RL_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RL_calf": {
+        "joint": "RL_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_hip": {
+        "joint": "RR_hip_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_thigh": {
+        "joint": "RR_thigh_joint",
+        "ctrlrange": [
+          -23.7,
+          23.7
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "RR_calf": {
+        "joint": "RR_calf_joint",
+        "ctrlrange": [
+          -45.43,
+          45.43
+        ],
+        "gear": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "body_mass": {
+      "base": 6.921,
+      "FL_hip": 0.678,
+      "FL_thigh": 1.152,
+      "FL_calf": 0.241352,
+      "FR_hip": 0.678,
+      "FR_thigh": 1.152,
+      "FR_calf": 0.241352,
+      "RL_hip": 0.678,
+      "RL_thigh": 1.152,
+      "RL_calf": 0.241352,
+      "RR_hip": 0.678,
+      "RR_thigh": 1.152,
+      "RR_calf": 0.241352
+    },
+    "total_mass_kg": 15.206408
+  },
+  "state_roundtrip_max_error": 2.7755575615628914e-17,
+  "foot_fk": {
+    "FL_foot": {
+      "pinocchio_xyz": [
+        0.15233777904280946,
+        0.1923927531353041,
+        0.0005751688081958584
+      ],
+      "mujoco_xyz": [
+        0.15233777904280946,
+        0.1923927531353041,
+        0.0005751688081959139
+      ],
+      "distance_m": 5.551115123125783e-17
+    },
+    "FR_foot": {
+      "pinocchio_xyz": [
+        0.2365883117126091,
+        -0.07135598090244935,
+        0.002354403192070642
+      ],
+      "mujoco_xyz": [
+        0.23658831171260908,
+        -0.07135598090244936,
+        0.0023544031920706143
+      ],
+      "distance_m": 4.163336342344337e-17
+    },
+    "RL_foot": {
+      "pinocchio_xyz": [
+        -0.23749527024359132,
+        0.0657976284095422,
+        -0.0022284942563164656
+      ],
+      "mujoco_xyz": [
+        -0.23749527024359132,
+        0.06579762840954219,
+        -0.0022284942563164656
+      ],
+      "distance_m": 1.3877787807814457e-17
+    },
+    "RR_foot": {
+      "pinocchio_xyz": [
+        -0.15370915352434605,
+        -0.19788470528727642,
+        -0.007602946657234738
+      ],
+      "mujoco_xyz": [
+        -0.15370915352434616,
+        -0.19788470528727642,
+        -0.00760294665723471
+      ],
+      "distance_m": 1.1443916996305594e-16
+    }
+  },
+  "torque_mapping": [
+    4.0,
+    5.0,
+    6.0,
+    1.0,
+    2.0,
+    3.0,
+    10.0,
+    11.0,
+    12.0,
+    7.0,
+    8.0,
+    9.0
+  ],
+  "expected_by_joint": [
+    4.0,
+    5.0,
+    6.0,
+    1.0,
+    2.0,
+    3.0,
+    10.0,
+    11.0,
+    12.0,
+    7.0,
+    8.0,
+    9.0
+  ],
+  "mapping_equal": true,
+  "native_steps": 0
+}
