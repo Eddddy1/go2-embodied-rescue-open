@@ -1,0 +1,1406 @@
+{
+  "summary": {
+    "fixtures": 32,
+    "explicit_box_center_rays": 128,
+    "physical_steps": 0,
+    "enabled": {
+      "box_centers": 32,
+      "reference_box_hit": 0,
+      "all_group_box_hit": 32
+    },
+    "disabled": {
+      "box_centers": 32,
+      "reference_box_hit": 0,
+      "all_group_box_hit": 0
+    },
+    "box_groups": [
+      0
+    ],
+    "reference_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "rows": [
+    {
+      "seed": 114800,
+      "domain": "nominal",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114800,
+      "domain": "nominal",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114800,
+      "domain": "nominal",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114800,
+      "domain": "nominal",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114801,
+      "domain": "nominal",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.0957666355991118
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07145368981711853
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114801,
+      "domain": "nominal",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.0957666355991118
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.0957666355991118
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07145368981711853
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.07145368981711853
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114801,
+      "domain": "nominal",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114801,
+      "domain": "nominal",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114820,
+      "domain": "low_friction",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114820,
+      "domain": "low_friction",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114820,
+      "domain": "low_friction",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114820,
+      "domain": "low_friction",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114821,
+      "domain": "low_friction",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07492265166826151
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114821,
+      "domain": "low_friction",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07492265166826151
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.07492265166826151
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114821,
+      "domain": "low_friction",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114821,
+      "domain": "low_friction",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114840,
+      "domain": "mass_high",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114840,
+      "domain": "mass_high",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114840,
+      "domain": "mass_high",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114840,
+      "domain": "mass_high",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114841,
+      "domain": "mass_high",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.10269754104582196
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.10334119598030433
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114841,
+      "domain": "mass_high",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.10269754104582196
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.10269754104582196
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.10334119598030433
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.10334119598030433
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114841,
+      "domain": "mass_high",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114841,
+      "domain": "mass_high",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114860,
+      "domain": "combined",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114860,
+      "domain": "combined",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.08999999999999986
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.06999999999999984
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114860,
+      "domain": "combined",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114860,
+      "domain": "combined",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114861,
+      "domain": "combined",
+      "arm": "original",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08360167784188688
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07424846673507224
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114861,
+      "domain": "combined",
+      "arm": "strips_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 2,
+            "top_m": 0.08360167784188688
+          },
+          "all_groups": {
+            "hit": 2,
+            "top_m": 0.08360167784188688
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 4,
+            "top_m": 0.07424846673507224
+          },
+          "all_groups": {
+            "hit": 4,
+            "top_m": 0.07424846673507224
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114861,
+      "domain": "combined",
+      "arm": "boxes_only",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 5,
+            "top_m": 0.45999999999999996
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": true,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 6,
+            "top_m": 0.45999999999999996
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    },
+    {
+      "seed": 114861,
+      "domain": "combined",
+      "arm": "flat",
+      "rows": [
+        {
+          "box_id": 5,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            1.35,
+            0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        },
+        {
+          "box_id": 6,
+          "geom_group": 0,
+          "enabled": false,
+          "xy": [
+            2.7,
+            -0.04
+          ],
+          "reference": {
+            "hit": 0,
+            "top_m": 0.0
+          },
+          "all_groups": {
+            "hit": 0,
+            "top_m": 0.0
+          }
+        }
+      ],
+      "explicit_box_center_rays": 4,
+      "physical_steps": 0
+    }
+  ]
+}

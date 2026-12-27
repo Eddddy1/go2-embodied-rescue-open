@@ -1,0 +1,197 @@
+{
+  "v112": {
+    "trace_parity": {
+      "original/strips_only": {
+        "n": 8,
+        "exact_first": 8,
+        "same_first_status": 8,
+        "valid_pairs": 8
+      },
+      "original/boxes_only": {
+        "n": 8,
+        "exact_first": 0,
+        "same_first_status": 4,
+        "valid_pairs": 8
+      },
+      "strips_only/flat": {
+        "n": 8,
+        "exact_first": 0,
+        "same_first_status": 4,
+        "valid_pairs": 8
+      },
+      "boxes_only/flat": {
+        "n": 8,
+        "exact_first": 8,
+        "same_first_status": 8,
+        "valid_pairs": 8
+      }
+    },
+    "first_stratified_seed_bootstrap": {
+      "remove_strips_boxes_present": [
+        0.25,
+        0.75
+      ],
+      "remove_strips_boxes_absent": [
+        0.25,
+        0.75
+      ],
+      "remove_boxes_strips_present": [
+        0.0,
+        0.0
+      ],
+      "remove_boxes_strips_absent": [
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0,
+        0.0
+      ]
+    },
+    "goal_stratified_seed_bootstrap": null
+  },
+  "v113": {
+    "trace_parity": {
+      "original/strips_only": {
+        "n": 12,
+        "exact_first": 11,
+        "same_first_status": 11,
+        "valid_pairs": 12
+      },
+      "original/boxes_only": {
+        "n": 12,
+        "exact_first": 0,
+        "same_first_status": 7,
+        "valid_pairs": 12
+      },
+      "strips_only/flat": {
+        "n": 12,
+        "exact_first": 0,
+        "same_first_status": 7,
+        "valid_pairs": 12
+      },
+      "boxes_only/flat": {
+        "n": 12,
+        "exact_first": 12,
+        "same_first_status": 12,
+        "valid_pairs": 12
+      }
+    },
+    "first_stratified_seed_bootstrap": {
+      "remove_strips_boxes_present": [
+        0.16666666666666663,
+        0.6666666666666667
+      ],
+      "remove_strips_boxes_absent": [
+        0.16666666666666663,
+        0.6666666666666667
+      ],
+      "remove_boxes_strips_present": [
+        0.0,
+        0.0
+      ],
+      "remove_boxes_strips_absent": [
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0,
+        0.0
+      ]
+    },
+    "goal_stratified_seed_bootstrap": {
+      "remove_strips_boxes_present": [
+        0.75,
+        0.75
+      ],
+      "remove_strips_boxes_absent": [
+        0.75,
+        0.75
+      ],
+      "remove_boxes_strips_present": [
+        0.0,
+        0.0
+      ],
+      "remove_boxes_strips_absent": [
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "v114": {
+    "trace_parity": {
+      "original/strips_only": {
+        "n": 16,
+        "exact_first": 16,
+        "same_first_status": 16,
+        "valid_pairs": 16
+      },
+      "original/boxes_only": {
+        "n": 16,
+        "exact_first": 0,
+        "same_first_status": 7,
+        "valid_pairs": 16
+      },
+      "strips_only/flat": {
+        "n": 16,
+        "exact_first": 0,
+        "same_first_status": 7,
+        "valid_pairs": 16
+      },
+      "boxes_only/flat": {
+        "n": 16,
+        "exact_first": 16,
+        "same_first_status": 16,
+        "valid_pairs": 16
+      }
+    },
+    "first_stratified_seed_bootstrap": {
+      "remove_strips_boxes_present": [
+        0.3125,
+        0.75
+      ],
+      "remove_strips_boxes_absent": [
+        0.3125,
+        0.75
+      ],
+      "remove_boxes_strips_present": [
+        0.0,
+        0.0
+      ],
+      "remove_boxes_strips_absent": [
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0,
+        0.0
+      ]
+    },
+    "goal_stratified_seed_bootstrap": {
+      "remove_strips_boxes_present": [
+        0.5,
+        0.875
+      ],
+      "remove_strips_boxes_absent": [
+        0.5,
+        0.875
+      ],
+      "remove_boxes_strips_present": [
+        0.0,
+        0.0
+      ],
+      "remove_boxes_strips_absent": [
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,958 @@
+{
+  "routes": 64,
+  "steps": 392270,
+  "valid": 64,
+  "pairs": 16,
+  "first": {
+    "all": {
+      "all": {
+        "n": 16,
+        "success": {
+          "original": 6,
+          "strips_only": 6,
+          "boxes_only": 15,
+          "flat": 15
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5625,
+          "positive": 9,
+          "negative": 0,
+          "zero": 7
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5625,
+          "positive": 9,
+          "negative": 0,
+          "zero": 7
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        }
+      },
+      "common_valid": {
+        "n": 16,
+        "success": {
+          "original": 6,
+          "strips_only": 6,
+          "boxes_only": 15,
+          "flat": 15
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5625,
+          "positive": 9,
+          "negative": 0,
+          "zero": 7
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5625,
+          "positive": 9,
+          "negative": 0,
+          "zero": 7
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        }
+      }
+    },
+    "nominal": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "low_friction": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 3,
+          "strips_only": 3,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "zero": 3
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "zero": 3
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 3,
+          "strips_only": 3,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "zero": 3
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.25,
+          "positive": 1,
+          "negative": 0,
+          "zero": 3
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "mass_high": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 3,
+          "flat": 3
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 3,
+          "flat": 3
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "combined": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 1,
+          "strips_only": 1,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 1,
+          "strips_only": 1,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    }
+  },
+  "arms": {
+    "original": {
+      "metrics": {
+        "n": 16,
+        "qualified": 2,
+        "first": 6,
+        "valid": 16,
+        "falls": 0,
+        "exits": 12,
+        "contacts": 0,
+        "steps": 81955,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "FIRST_BODY_CLEARANCE_EXIT": 10,
+          "SECOND_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2
+        }
+      },
+      "first_fail_stage": {
+        "before": 1,
+        "overlap": 9,
+        "after": 0
+      },
+      "first_fail_retained_x_overlap": {
+        "box": 9,
+        "strip": 9
+      },
+      "overlap_scenes": 15,
+      "overlap_scene_mean": {
+        "overlap_mean_abs_vy": 0.14070309684915092,
+        "overlap_peak_nonfoot_N": 200.1368549458449,
+        "overlap_mean_max_slip": 0.22198322925801742,
+        "overlap_low_support_fraction": 0.6954358269891044,
+        "overlap_min_outer_margin": 0.03403310417266587
+      }
+    },
+    "strips_only": {
+      "metrics": {
+        "n": 16,
+        "qualified": 2,
+        "first": 6,
+        "valid": 16,
+        "falls": 0,
+        "exits": 12,
+        "contacts": 0,
+        "steps": 81955,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "FIRST_BODY_CLEARANCE_EXIT": 10,
+          "SECOND_TIMEOUT": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 2
+        }
+      },
+      "first_fail_stage": {
+        "before": 1,
+        "overlap": 9,
+        "after": 0
+      },
+      "first_fail_retained_x_overlap": {
+        "box": 0,
+        "strip": 9
+      },
+      "overlap_scenes": 15,
+      "overlap_scene_mean": {
+        "overlap_mean_abs_vy": 0.14070309684915092,
+        "overlap_peak_nonfoot_N": 200.1368549458449,
+        "overlap_mean_max_slip": 0.22198322925801742,
+        "overlap_low_support_fraction": 0.6954358269891044,
+        "overlap_min_outer_margin": 0.03403310417266587
+      }
+    },
+    "boxes_only": {
+      "metrics": {
+        "n": 16,
+        "qualified": 13,
+        "first": 15,
+        "valid": 16,
+        "falls": 2,
+        "exits": 1,
+        "contacts": 0,
+        "steps": 114180,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 13,
+          "GOAL_FALL": 2,
+          "FIRST_BODY_CLEARANCE_EXIT": 1
+        }
+      },
+      "first_fail_stage": {
+        "before": 1,
+        "overlap": 0,
+        "after": 0
+      },
+      "first_fail_retained_x_overlap": {
+        "box": 0,
+        "strip": 0
+      },
+      "overlap_scenes": 15,
+      "overlap_scene_mean": {
+        "overlap_mean_abs_vy": 0.04884576047551882,
+        "overlap_peak_nonfoot_N": 0.0,
+        "overlap_mean_max_slip": 0.148754545746803,
+        "overlap_low_support_fraction": 0.6065327791476621,
+        "overlap_min_outer_margin": 0.1347671010753334
+      }
+    },
+    "flat": {
+      "metrics": {
+        "n": 16,
+        "qualified": 13,
+        "first": 15,
+        "valid": 16,
+        "falls": 2,
+        "exits": 1,
+        "contacts": 0,
+        "steps": 114180,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 13,
+          "GOAL_FALL": 2,
+          "FIRST_BODY_CLEARANCE_EXIT": 1
+        }
+      },
+      "first_fail_stage": {
+        "before": 1,
+        "overlap": 0,
+        "after": 0
+      },
+      "first_fail_retained_x_overlap": {
+        "box": 0,
+        "strip": 0
+      },
+      "overlap_scenes": 15,
+      "overlap_scene_mean": {
+        "overlap_mean_abs_vy": 0.04884576047551882,
+        "overlap_peak_nonfoot_N": 0.0,
+        "overlap_mean_max_slip": 0.148754545746803,
+        "overlap_low_support_fraction": 0.6065327791476621,
+        "overlap_min_outer_margin": 0.1347671010753334
+      }
+    }
+  },
+  "goal": {
+    "all": {
+      "all": {
+        "n": 16,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 13,
+          "flat": 13
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.6875,
+          "positive": 11,
+          "negative": 0,
+          "zero": 5
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.6875,
+          "positive": 11,
+          "negative": 0,
+          "zero": 5
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        }
+      },
+      "common_valid": {
+        "n": 16,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 13,
+          "flat": 13
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.6875,
+          "positive": 11,
+          "negative": 0,
+          "zero": 5
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.6875,
+          "positive": 11,
+          "negative": 0,
+          "zero": 5
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 16
+        }
+      }
+    },
+    "nominal": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 2,
+          "strips_only": 2,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "low_friction": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 1.0,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 1.0,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 4,
+          "flat": 4
+        },
+        "remove_strips_boxes_present": {
+          "mean": 1.0,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 1.0,
+          "positive": 4,
+          "negative": 0,
+          "zero": 0
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "mass_high": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 2,
+          "flat": 2
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 2,
+          "flat": 2
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.5,
+          "positive": 2,
+          "negative": 0,
+          "zero": 2
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    },
+    "combined": {
+      "all": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 3,
+          "flat": 3
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      },
+      "common_valid": {
+        "n": 4,
+        "success": {
+          "original": 0,
+          "strips_only": 0,
+          "boxes_only": 3,
+          "flat": 3
+        },
+        "remove_strips_boxes_present": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_strips_boxes_absent": {
+          "mean": 0.75,
+          "positive": 3,
+          "negative": 0,
+          "zero": 1
+        },
+        "remove_boxes_strips_present": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "remove_boxes_strips_absent": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        },
+        "interaction": {
+          "mean": 0.0,
+          "positive": 0,
+          "negative": 0,
+          "zero": 4
+        }
+      }
+    }
+  }
+}
