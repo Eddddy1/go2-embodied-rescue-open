@@ -1,0 +1,386 @@
+{
+  "actual_trace": {
+    "gained": 4,
+    "groups": 4,
+    "lost": 0,
+    "n": 8,
+    "static_admission_distance_queries": 0,
+    "static_admission_forward_calls": 0,
+    "static_admission_samples": 0,
+    "steps": 21702,
+    "true_geometry": {
+      "clearance": {
+        "distance_queries": 2640,
+        "min_foot_each": [
+          0.009222974066180445,
+          0.004459577965639117,
+          0.010236214526029838,
+          0.009205804505989734
+        ],
+        "min_nonfoot_each": [
+          0.0013005193717338936,
+          0.0009357218899790909,
+          0.0007942805216317322,
+          0.001704426718224794
+        ],
+        "samples": 528
+      },
+      "old": {
+        "distance_queries": 1470,
+        "min_foot_each": [
+          -0.010538477548722065,
+          -0.01159078405969139,
+          -0.010402792342742558,
+          -0.011494864163526415
+        ],
+        "min_nonfoot_each": [
+          -0.0004780322518587156,
+          -0.000935574793854679,
+          -0.0009392515161982631,
+          -0.0011732269274896318
+        ],
+        "samples": 294
+      }
+    },
+    "valid": 8,
+    "variants": {
+      "clearance": {
+        "edge_loaded_foot_steps": 1559,
+        "flags": 17,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 4,
+        "peak_nonfoot_max_N": 0.0,
+        "peak_nonfoot_median_N": 0.0,
+        "peak_slip_proxy_median_mps": 1.6117962620628652,
+        "rear_final": 4,
+        "rear_last_median_m": 1.2752120950017827,
+        "root_last_median_m": 1.6259850685550616,
+        "settled": 4,
+        "side_foot_steps": 0,
+        "solves": 1120,
+        "statuses": {
+          "COMPLETE": 4
+        },
+        "steps": 13440,
+        "strict": 4,
+        "terminal_peak_speed_median": 0.02787837007056795,
+        "top_foot_steps": 7038,
+        "valid": 4
+      },
+      "old": {
+        "edge_loaded_foot_steps": 1105,
+        "flags": 11,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 4,
+        "peak_nonfoot_max_N": 121.86359971501156,
+        "peak_nonfoot_median_N": 115.21813847167073,
+        "peak_slip_proxy_median_mps": 1.1353186901210766,
+        "rear_final": 0,
+        "rear_last_median_m": 0.6447074608646088,
+        "root_last_median_m": 1.0152449172958138,
+        "settled": 0,
+        "side_foot_steps": 99,
+        "solves": 691,
+        "statuses": {
+          "NONFOOT_CONTACT": 4
+        },
+        "steps": 8262,
+        "strict": 0,
+        "terminal_peak_speed_median": null,
+        "top_foot_steps": 3903,
+        "valid": 4
+      }
+    }
+  },
+  "capture": {
+    "attempts": 8,
+    "corrected_path_samples": 1248,
+    "native_zero_positive_aabb": 110,
+    "raw_first_path_samples": 1248,
+    "restored_exact": 8,
+    "snapshots": 102,
+    "static_distance_queries": 24960,
+    "static_forward_calls": 11120,
+    "static_scan": {
+      "1.262": {
+        "fixed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.0006525568009811993,
+          "max_segment_joint_rate": 11.470932388762044,
+          "min_clearance": 0.00044402101186369336
+        },
+        "observed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.0003920282227495179,
+          "max_segment_joint_rate": 8.698103635655174,
+          "min_clearance": 0.00046603146945933815
+        }
+      },
+      "1.282": {
+        "fixed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.000757034918605716,
+          "max_segment_joint_rate": 11.779052962146096,
+          "min_clearance": 0.0021362295613780447
+        },
+        "observed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.0005679290691392148,
+          "max_segment_joint_rate": 8.685907417435,
+          "min_clearance": 0.0012211685216467552
+        }
+      },
+      "1.302": {
+        "fixed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0009959819104885252,
+          "max_segment_joint_rate": 12.0,
+          "min_clearance": 0.008194746183629692
+        },
+        "observed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0008239794142994028,
+          "max_segment_joint_rate": 8.723065772520288,
+          "min_clearance": 0.005307803359122552
+        }
+      },
+      "1.322": {
+        "fixed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0029729019360359953,
+          "max_segment_joint_rate": 13.82355868137226,
+          "min_clearance": 0.011521516347175312
+        },
+        "observed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0009917695999837176,
+          "max_segment_joint_rate": 10.144463732496177,
+          "min_clearance": 0.011521516347175312
+        }
+      },
+      "1.342": {
+        "fixed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.0222215595736493,
+          "max_segment_joint_rate": 13.11716694914299,
+          "min_clearance": 0.011521516347175312
+        },
+        "observed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0004779760387722599,
+          "max_segment_joint_rate": 11.785002863190872,
+          "min_clearance": 0.011521516347175312
+        }
+      },
+      "1.362": {
+        "fixed_root": {
+          "feasible": 0,
+          "max_ik_error": 0.04161864188430793,
+          "max_segment_joint_rate": 14.85465620831548,
+          "min_clearance": 0.011521516347175312
+        },
+        "observed_root": {
+          "feasible": 8,
+          "max_ik_error": 0.0005224050440129214,
+          "max_segment_joint_rate": 13.474612776017775,
+          "min_clearance": 0.011521516347175312
+        }
+      }
+    },
+    "steps": 16524,
+    "valid": 8
+  },
+  "closed_loop_guard_qualified": false,
+  "design": {
+    "gained": 8,
+    "groups": 8,
+    "lost": 0,
+    "n": 24,
+    "static_admission_distance_queries": 560,
+    "static_admission_forward_calls": 160,
+    "static_admission_samples": 56,
+    "steps": 59532,
+    "valid": 24,
+    "variants": {
+      "clearance": {
+        "edge_loaded_foot_steps": 3114,
+        "flags": 42,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 8,
+        "peak_nonfoot_max_N": 0.0,
+        "peak_nonfoot_median_N": 0.0,
+        "peak_slip_proxy_median_mps": 1.6101685162156039,
+        "rear_final": 8,
+        "rear_last_median_m": 1.2752846501676336,
+        "root_last_median_m": 1.626014351134065,
+        "settled": 8,
+        "side_foot_steps": 0,
+        "solves": 2240,
+        "statuses": {
+          "COMPLETE": 8
+        },
+        "steps": 26880,
+        "strict": 8,
+        "terminal_peak_speed_median": 0.02746766553988586,
+        "top_foot_steps": 14071,
+        "valid": 8
+      },
+      "clearance_guard": {
+        "edge_loaded_foot_steps": 1854,
+        "flags": 31,
+        "guard_first_stage": {
+          "168": 8
+        },
+        "guard_min_clearance_median": 0.0023075676712838097,
+        "guard_receipts": 8,
+        "n": 8,
+        "peak_nonfoot_max_N": 0.0,
+        "peak_nonfoot_median_N": 0.0,
+        "peak_slip_proxy_median_mps": 1.1549322557571802,
+        "rear_final": 0,
+        "rear_last_median_m": 0.6342010734233791,
+        "root_last_median_m": 0.9885118572479864,
+        "settled": 0,
+        "side_foot_steps": 0,
+        "solves": 1344,
+        "statuses": {
+          "DESCENT_ADMISSION_REJECT": 8
+        },
+        "steps": 16128,
+        "strict": 0,
+        "terminal_peak_speed_median": null,
+        "top_foot_steps": 6877,
+        "valid": 8
+      },
+      "old": {
+        "edge_loaded_foot_steps": 2206,
+        "flags": 31,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 8,
+        "peak_nonfoot_max_N": 127.23120376723868,
+        "peak_nonfoot_median_N": 117.77155272798234,
+        "peak_slip_proxy_median_mps": 1.1556723237168551,
+        "rear_final": 0,
+        "rear_last_median_m": 0.644728085566711,
+        "root_last_median_m": 1.015269615786427,
+        "settled": 0,
+        "side_foot_steps": 198,
+        "solves": 1382,
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 16524,
+        "strict": 0,
+        "terminal_peak_speed_median": null,
+        "top_foot_steps": 7803,
+        "valid": 8
+      }
+    }
+  },
+  "selection": {
+    "actual_min_m": 1.302,
+    "criterion": "all 8 common static path reserve >=5mm in fixed/observed-root; desired compensates observed lag, all moving-root scans feasible",
+    "desired_m": 1.342,
+    "fixed_root_feasible_at_desired": false,
+    "observed_max_nextstage_lag_m": 0.025923418714683732
+  },
+  "test": {
+    "gained": 16,
+    "groups": 16,
+    "lost": 0,
+    "n": 48,
+    "static_admission_distance_queries": 1120,
+    "static_admission_forward_calls": 320,
+    "static_admission_samples": 112,
+    "steps": 119064,
+    "valid": 48,
+    "variants": {
+      "clearance": {
+        "edge_loaded_foot_steps": 6227,
+        "flags": 98,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 16,
+        "peak_nonfoot_max_N": 0.0,
+        "peak_nonfoot_median_N": 0.0,
+        "peak_slip_proxy_median_mps": 1.6133463077236436,
+        "rear_final": 16,
+        "rear_last_median_m": 1.2753951467849856,
+        "root_last_median_m": 1.6260040039605186,
+        "settled": 16,
+        "side_foot_steps": 0,
+        "solves": 4480,
+        "statuses": {
+          "COMPLETE": 16
+        },
+        "steps": 53760,
+        "strict": 16,
+        "terminal_peak_speed_median": 0.02774626052658965,
+        "top_foot_steps": 28145,
+        "valid": 16
+      },
+      "clearance_guard": {
+        "edge_loaded_foot_steps": 3706,
+        "flags": 72,
+        "guard_first_stage": {
+          "168": 16
+        },
+        "guard_min_clearance_median": 0.0023079092560691176,
+        "guard_receipts": 16,
+        "n": 16,
+        "peak_nonfoot_max_N": 0.0,
+        "peak_nonfoot_median_N": 0.0,
+        "peak_slip_proxy_median_mps": 1.194042263215771,
+        "rear_final": 0,
+        "rear_last_median_m": 0.6342055057334591,
+        "root_last_median_m": 0.9885098360846192,
+        "settled": 0,
+        "side_foot_steps": 0,
+        "solves": 2688,
+        "statuses": {
+          "DESCENT_ADMISSION_REJECT": 16
+        },
+        "steps": 32256,
+        "strict": 0,
+        "terminal_peak_speed_median": null,
+        "top_foot_steps": 13752,
+        "valid": 16
+      },
+      "old": {
+        "edge_loaded_foot_steps": 4411,
+        "flags": 71,
+        "guard_first_stage": {},
+        "guard_min_clearance_median": null,
+        "guard_receipts": 0,
+        "n": 16,
+        "peak_nonfoot_max_N": 128.34667878284574,
+        "peak_nonfoot_median_N": 116.70977261277183,
+        "peak_slip_proxy_median_mps": 1.194042263215771,
+        "rear_final": 0,
+        "rear_last_median_m": 0.6447357314582414,
+        "root_last_median_m": 1.0152836858781464,
+        "settled": 0,
+        "side_foot_steps": 396,
+        "solves": 2764,
+        "statuses": {
+          "NONFOOT_CONTACT": 16
+        },
+        "steps": 33048,
+        "strict": 0,
+        "terminal_peak_speed_median": null,
+        "top_foot_steps": 15605,
+        "valid": 16
+      }
+    }
+  },
+  "ungated_local_qualified": true
+}

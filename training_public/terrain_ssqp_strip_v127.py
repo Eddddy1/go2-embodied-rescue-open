@@ -75,7 +75,7 @@ def inject_regions(g):
     g["region_bounds"]=regions
 
 class StripPlan(StartupTerminalPlan):
-    def __init__(self,g,d,feet,arm):
+    def __init__(self,g,d,feet,arm,exit_x=None):
         super().__init__(g,d,feet,end_stage=END)
         self.arm=arm;self.geometry=arm!="blind";self.regions=arm=="oracle_region"
         self.latest={};self.horizon_events=[]
@@ -83,7 +83,9 @@ class StripPlan(StartupTerminalPlan):
         if self.geometry:
             oldhold=g["foothold"];oldfoot=g["foot_reference"]
             def foothold(name,period):
-                return safe_target(oldhold(name,period))
+                p=safe_target(oldhold(name,period))
+                if exit_x is not None and p[0]>=X1+EROSION and p[0]<exit_x:p[0]=exit_x
+                return p
             def foot(name,k):
                 if k<START_STAGE:return oldfoot(name,k)
                 period,phase=divmod(k,g["GAIT_PERIOD"]);phase/=g["GAIT_PERIOD"]
@@ -137,31 +139,66 @@ class Envelope:
         return (center-half).min(0),(center+half).max(0)
 
 def run_one(task):
-    upstream,cache,split,domain,seed,pose,arm=task
+    upstream,cache,split,domain,seed,pose,arm,*extra=task
+    options=extra[0] if extra else {}
     m,d,qa,va,aid,base,feet,contract=plant(cache,domain,seed,pose,scene_xml=STRIP_SCENE)
     strip=mj.mj_name2id(m,mj.mjtObj.mjOBJ_GEOM,"terrain_0")
     assert np.allclose(m.geom_pos[strip],[1.,0.,.025]) and np.allclose(m.geom_size[strip],[.23,1.2,.025])
     env=Envelope(m);cmd=schedule();g=load_example(upstream,before_finalize=inject_regions)
     assert g.get("region_bounds"),"pre-finalize bounds were not attached"
-    plan=StripPlan(g,d,feet,arm);plan.update(0)
+    plan=StripPlan(g,d,feet,arm,exit_x=options.get("exit_x"));plan.update(0)
     g["mpc"]=g["ssqpy"].solvers.MPC(g["model"],g["ssqp_params"],sqp_iters=3,qp_iters=100,keep_convergence_data=True)
     state=g["clip_joints_to_limits"](g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel]),m);g["mpc"].reinitialize(state)
     upm=g["mjmodel"];upnames=[mj.mj_id2name(upm,mj.mjtObj.mjOBJ_ACTUATOR,i) for i in range(12)]
     reorder=np.array([upnames.index(n.removesuffix("_joint")) for n in NAMES])
     assert set(reorder)==set(range(12))
     rows=[];solves=[];status="COMPLETE";error=None;steps=0;peak_nf=0.;peak_total=0.;clips=0;peak_req=0.;peak_applied=0.;peak_joint=0.;peak_edge=0.;rear_clear=False;peak_slip=0.;force=np.zeros(6);jac=np.zeros((3,m.nv))
-    stop_receipt=None;predicted=None
+    stop_receipt=None;predicted=None;snapshots=[];admissions=[];geometry_trace=[]
     top_steps=np.zeros(4,dtype=int);side_steps=np.zeros(4,dtype=int);ground_steps=np.zeros(4,dtype=int);edge_loaded_steps=np.zeros(4,dtype=int);mismatch_steps=np.zeros(4,dtype=int);foot_peak_top=np.zeros(4)
     for step in range(STEPS):
         stage=step//12
         state=g["clip_joints_to_limits"](g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel]),m)
         if step%12==0:
+            if options.get("guard_descend",False) and stage>=START_STAGE and stage<END:
+                from training_public.terrain_leg_clearance_v130 import vertical_scan
+                phase=stage%g["GAIT_PERIOD"];period=stage//g["GAIT_PERIOD"]
+                # Anticipate lowering of a foot crossing the far edge.
+                # At the boundary also require actual ground support before
+                # allowing the next pair's scheduled contact switch.
+                if phase in (8,9,0):
+                    pp=period-1 if phase==0 else period
+                    pair=g["SWING_PAIRS"][pp%2]
+                    for n in pair:
+                        src=g["foothold"](n,pp-2);dst=g["foothold"](n,pp)
+                        if src[2]<H/2 or dst[2]>H/2 or dst[0]<X1+EROSION:continue
+                        leg=n.split("_")[0];j=g["foot_names"].index(n)
+                        check=vertical_scan(m,d,leg)
+                        supported=None
+                        if phase==0:
+                            supported=False
+                            for kk in range(d.ncon):
+                                cc=d.contact[kk]
+                                if feet[j] not in (cc.geom1,cc.geom2):continue
+                                other=int(cc.geom2 if cc.geom1==feet[j] else cc.geom1)
+                                if other==mj.mj_name2id(m,mj.mjtObj.mjOBJ_GEOM,"floor"):
+                                    ff=np.zeros(6);mj.mj_contactForce(m,d,kk,ff)
+                                    supported|=bool(ff[0]>1.)
+                        decision=check["admitted"] and (supported is not False)
+                        admissions.append(dict(stage=stage,leg=leg,source=src.tolist(),target=dst.tolist(),ground_support=supported,admitted=decision,scan=check))
+                        if not decision:
+                            status="DESCENT_ADMISSION_REJECT";break
+                    if status!="COMPLETE":break
+            if options.get("capture",False) and 160<=stage<=172:
+                integ=np.zeros(mj.mj_stateSize(m,mj.mjtState.mjSTATE_INTEGRATION))
+                mj.mj_getState(m,d,integ,mj.mjtState.mjSTATE_INTEGRATION)
+                snapshots.append(dict(stage=stage,step=step,time=float(d.time),qpos=d.qpos.tolist(),qvel=d.qvel.tolist(),ctrl=d.ctrl.tolist(),integration=integ.tolist(),sha=packhash(integ),feet=d.geom_xpos[feet].tolist(),plan=plan.latest,strip=int(strip)))
             t=time.perf_counter()
             try:
                 x,u=g["mpc"].step(state);xk=g["ssqp_to_mujoco_state"](x.stage(1));uk=g["ssqp_to_mujoco_control"](np.r_[np.zeros(6),g["model"].getActuatedTorqueVector(state,u.stage(0),g["model"].getStageForces(0))])
                 cv=g["mpc"].getConvergenceData();v=cv[-1] if len(cv) else None
                 solves.append(dict(step=step,seconds=time.perf_counter()-t,max_iter_reached=bool(v.max_iter_reached) if v else None,loose_success=bool(v.loose_success) if v else None,stage_gap=float(v.trajectory_stage_gap) if v else None,constraint_violation=float(v.trajectory_constraint_violation) if v else None,iterations=int(v.iterations) if v else None))
                 predicted=[np.asarray(g["model"].forwardKinematics(x.stage(1)[:19],n)[0]).tolist() for n in g["foot_names"]]
+                if options.get("capture",False) and 160<=stage<=172:snapshots[-1]["predicted_next_qpos"]=xk[:19].tolist()
             except (RuntimeError,ValueError) as exc:status="SOLVER_FAILURE";error=str(exc);break
         req=(g["ssqp_to_mujoco_ctrl_kin"](g["Kp"]*(xk[7:19]-state[7:19]))+g["ssqp_to_mujoco_ctrl_kin"](g["Kd"]*(xk[25:]-state[25:]))+uk[6:18])[reorder]
         if not np.isfinite(req).all():status="NUMERIC_INVALID";break
@@ -195,6 +232,13 @@ def run_one(task):
                     if (top[j]>1. and expected==0.) or (ground[j]>1. and expected==H):mismatch_steps[j]+=1
         peak_nf=max(peak_nf,nf);peak_total=max(peak_total,total)
         mj.mj_kinematics(m,d);lo,hi=env.bounds(d);edgebody=float(max(abs(lo[1]),abs(hi[1])));peak_edge=max(peak_edge,edgebody);rear_clear|=bool(lo[0]>X1+.02)
+        if options.get("record_geom",False) and 166<=stage<=176:
+            from training_public.terrain_leg_clearance_v130 import limb_ids,obb_aabb_distance_lower_bound
+            foot,_,_,_,_,ids=limb_ids(m,"FL");receipt=[]
+            for ii in ids:
+                raw=float(mj.mj_geomDistance(m,d,ii,strip,10.,np.zeros(6)));bound=obb_aabb_distance_lower_bound(m,d,ii,strip)
+                receipt.append(dict(geom=int(ii),body=mj.mj_id2name(m,mj.mjtObj.mjOBJ_BODY,int(m.geom_bodyid[ii])),is_foot=ii==foot,raw_distance=raw,aabb_lower=bound,distance=bound if bound>0 else raw))
+            geometry_trace.append(dict(step=steps,stage=stage,foot_center=d.geom_xpos[foot].tolist(),min_nonfoot_m=min(q["distance"] for q in receipt if not q["is_foot"]),min_foot_m=next(q["distance"] for q in receipt if q["is_foot"]),distances=receipt,planned=plan.latest["FL_foot"],nonfoot_force_N=nf))
         up=float(d.xmat[base,8]);bv=d.xmat[base].reshape(3,3).T@d.qvel[:3]
         if step%12==11 or step==0:
             rows.append(dict(time=float(d.time),x=float(d.qpos[0]),y=float(d.qpos[1]),z=float(d.qpos[2]),upright=up,yaw=angles(d),vx=float(bv[0]),speed=float(np.linalg.norm(d.qvel[:2])),angular_speed=float(np.linalg.norm(d.qvel[3:6])),body_lo=lo.tolist(),body_hi=hi.tolist(),loads_ground=ground.tolist(),loads_top=top.tolist(),loads_side=side.tolist(),foot_centers=d.geom_xpos[feet].tolist(),plan=plan.latest,predicted_next_foot_xyz=predicted,cmd=cmd[stage].tolist(),nonfoot=nf))
@@ -213,7 +257,7 @@ def run_one(task):
     flags=sum(bool(s["max_iter_reached"] and not s["loose_success"]) for s in solves);known=sum(s["max_iter_reached"] is not None for s in solves)
     ratio=float(np.mean([r["vx"] for r in steady])/.30) if steady else None
     ok=bool(status=="COMPLETE" and settled and rear_final and steady and min(r["upright"] for r in steady)>=GUARD["min_steady_upright"] and ratio>=GUARD["min_tracking_ratio"] and known==len(solves) and flags/max(1,known)<=GUARD["max_nonconverged_fraction"])
-    return dict(split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,contract=contract|{"command_sha":packhash(cmd),"strip":[1.,0.,.23,1.2,.05],"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
+    return dict(split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":[1.,0.,.23,1.2,.05],"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
 
 def tasks(a):
     if a.split=="design":groups=[(d,12700+i) for i,d in enumerate(DOMAINS)];poses=("mpc_nominal","reference_default");arms=ARMS

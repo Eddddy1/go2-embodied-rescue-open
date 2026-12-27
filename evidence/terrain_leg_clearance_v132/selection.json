@@ -1,0 +1,7 @@
+{
+  "actual_min_m": 1.302,
+  "observed_max_nextstage_lag_m": 0.025923418714683732,
+  "desired_m": 1.342,
+  "fixed_root_feasible_at_desired": false,
+  "criterion": "all 8 common static path reserve >=5mm in fixed/observed-root; desired compensates observed lag, all moving-root scans feasible"
+}
