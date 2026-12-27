@@ -1,0 +1,2460 @@
+{
+  "contract_debug": {
+    "attempts": 6,
+    "steps": 8464,
+    "numeric_valid": 6,
+    "scope": "discarded pilot with reversed reference linear/angular features, not a valid method comparison"
+  },
+  "smoke": {
+    "arms": {
+      "reference": {
+        "n": 4,
+        "steps": 7200,
+        "valid": 4,
+        "qualified": 2,
+        "settled": 2,
+        "complete": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.08153047847808892,
+        "terminal_four_support_median": 0.5,
+        "tracking_median": 0.16443727369979272,
+        "solves": 0,
+        "nonconverged": 0,
+        "overruns": 0,
+        "p95_solver_s": null,
+        "clip_count": 0,
+        "max_applied_Nm": 19.946873071244443
+      },
+      "continuous_mpc": {
+        "n": 4,
+        "steps": 7200,
+        "valid": 4,
+        "qualified": 0,
+        "settled": 0,
+        "complete": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.1269391474987563,
+        "terminal_four_support_median": 0.1,
+        "tracking_median": 0.9960018773617958,
+        "solves": 600,
+        "nonconverged": 51,
+        "overruns": 8,
+        "p95_solver_s": 0.017897331450058118,
+        "clip_count": 156,
+        "max_applied_Nm": 23.5
+      },
+      "terminal_mpc": {
+        "n": 4,
+        "steps": 7200,
+        "valid": 4,
+        "qualified": 4,
+        "settled": 4,
+        "complete": 4,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.014256001346113684,
+        "terminal_four_support_median": 1.0,
+        "tracking_median": 0.9969843421252389,
+        "solves": 600,
+        "nonconverged": 40,
+        "overruns": 14,
+        "p95_solver_s": 0.019094415199992894,
+        "clip_count": 144,
+        "max_applied_Nm": 23.5
+      }
+    },
+    "terminal_vs_continuous": {
+      "groups": 4,
+      "old_pass": 0,
+      "new_pass": 4,
+      "kept": 0,
+      "gained": 4,
+      "lost": 0,
+      "new_physical_risk": 0,
+      "retained_no_risk": 4
+    },
+    "terminal_vs_reference": {
+      "groups": 4,
+      "old_pass": 2,
+      "new_pass": 4,
+      "kept": 2,
+      "gained": 2,
+      "lost": 0,
+      "new_physical_risk": 0,
+      "retained_no_risk": 4
+    },
+    "by_command": {
+      "settle": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.0012842225626502153,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": null,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 12.909304964326873
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08645104341190023,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": null,
+            "solves": 300,
+            "nonconverged": 23,
+            "overruns": 2,
+            "p95_solver_s": 0.017103860249858372,
+            "clip_count": 10,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.01031598114532178,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": null,
+            "solves": 300,
+            "nonconverged": 17,
+            "overruns": 4,
+            "p95_solver_s": 0.01721495315014181,
+            "clip_count": 10,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 2,
+          "new_pass": 2,
+          "kept": 2,
+          "gained": 0,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      },
+      "forward": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.1777128602392049,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.16443727369979272,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 19.946873071244443
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16983236339316204,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9960018773617958,
+            "solves": 300,
+            "nonconverged": 28,
+            "overruns": 6,
+            "p95_solver_s": 0.01916300539993472,
+            "clip_count": 146,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.01829955490707368,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9969843421252389,
+            "solves": 300,
+            "nonconverged": 23,
+            "overruns": 10,
+            "p95_solver_s": 0.021224498949970902,
+            "clip_count": 134,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      }
+    },
+    "by_domain": {
+      "nominal": {
+        "arms": {
+          "reference": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08153047847808892,
+            "terminal_four_support_median": 0.5,
+            "tracking_median": 0.16443727369979272,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 19.946873071244443
+          },
+          "continuous_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.1269391474987563,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9960018773617958,
+            "solves": 600,
+            "nonconverged": 51,
+            "overruns": 8,
+            "p95_solver_s": 0.017897331450058118,
+            "clip_count": 156,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 4,
+            "settled": 4,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.014256001346113684,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9969843421252389,
+            "solves": 600,
+            "nonconverged": 40,
+            "overruns": 14,
+            "p95_solver_s": 0.019094415199992894,
+            "clip_count": 144,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 4,
+          "old_pass": 0,
+          "new_pass": 4,
+          "kept": 0,
+          "gained": 4,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 4
+        },
+        "terminal_vs_reference": {
+          "groups": 4,
+          "old_pass": 2,
+          "new_pass": 4,
+          "kept": 2,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 4
+        }
+      }
+    },
+    "by_pose": {
+      "mpc_nominal": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 1,
+            "settled": 1,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.09829835299461107,
+            "terminal_four_support_median": 0.5,
+            "tracking_median": 0.156683311473373,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 19.946873071244443
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.1294329152647593,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9980365396067241,
+            "solves": 300,
+            "nonconverged": 26,
+            "overruns": 3,
+            "p95_solver_s": 0.017441330300152914,
+            "clip_count": 63,
+            "max_applied_Nm": 22.743830391604757
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.01416248064139363,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9990482675717914,
+            "solves": 300,
+            "nonconverged": 21,
+            "overruns": 3,
+            "p95_solver_s": 0.016654564899954493,
+            "clip_count": 57,
+            "max_applied_Nm": 22.47874468311429
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 1,
+          "new_pass": 2,
+          "kept": 1,
+          "gained": 1,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      },
+      "reference_default": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 1,
+            "settled": 1,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08069872980724406,
+            "terminal_four_support_median": 0.5,
+            "tracking_median": 0.1721912359262124,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 17.598862266050038
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.12685049154030298,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9939672151168674,
+            "solves": 300,
+            "nonconverged": 25,
+            "overruns": 5,
+            "p95_solver_s": 0.018003627300095106,
+            "clip_count": 93,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.01445305541100183,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9949204166786862,
+            "solves": 300,
+            "nonconverged": 19,
+            "overruns": 11,
+            "p95_solver_s": 0.022151699250036933,
+            "clip_count": 87,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 1,
+          "new_pass": 2,
+          "kept": 1,
+          "gained": 1,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      }
+    },
+    "total_steps": 21600,
+    "total_attempts": 12,
+    "all_numeric_valid": 12,
+    "all_groups": 4,
+    "all_terminal_qualified": true
+  },
+  "validation": {
+    "arms": {
+      "reference": {
+        "n": 8,
+        "steps": 14212,
+        "valid": 8,
+        "qualified": 1,
+        "settled": 1,
+        "complete": 7,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 1,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.19784897233166154,
+        "terminal_four_support_median": 0.0,
+        "tracking_median": 0.23637359769417599,
+        "solves": 0,
+        "nonconverged": 0,
+        "overruns": 0,
+        "p95_solver_s": null,
+        "clip_count": 1132,
+        "max_applied_Nm": 23.5
+      },
+      "continuous_mpc": {
+        "n": 8,
+        "steps": 14400,
+        "valid": 8,
+        "qualified": 0,
+        "settled": 0,
+        "complete": 8,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.16099505973390393,
+        "terminal_four_support_median": 0.1,
+        "tracking_median": 0.994350830441759,
+        "solves": 1200,
+        "nonconverged": 128,
+        "overruns": 106,
+        "p95_solver_s": 0.03106129684989582,
+        "clip_count": 748,
+        "max_applied_Nm": 23.5
+      },
+      "terminal_mpc": {
+        "n": 8,
+        "steps": 14400,
+        "valid": 8,
+        "qualified": 6,
+        "settled": 8,
+        "complete": 8,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.02282692621304048,
+        "terminal_four_support_median": 1.0,
+        "tracking_median": 0.9955656291293995,
+        "solves": 1200,
+        "nonconverged": 108,
+        "overruns": 95,
+        "p95_solver_s": 0.03190456434994075,
+        "clip_count": 711,
+        "max_applied_Nm": 23.5
+      }
+    },
+    "terminal_vs_continuous": {
+      "groups": 8,
+      "old_pass": 0,
+      "new_pass": 6,
+      "kept": 0,
+      "gained": 6,
+      "lost": 0,
+      "new_physical_risk": 0,
+      "retained_no_risk": 8
+    },
+    "terminal_vs_reference": {
+      "groups": 8,
+      "old_pass": 1,
+      "new_pass": 6,
+      "kept": 1,
+      "gained": 5,
+      "lost": 0,
+      "new_physical_risk": 0,
+      "retained_no_risk": 7
+    },
+    "by_command": {
+      "forward": {
+        "arms": {
+          "reference": {
+            "n": 8,
+            "steps": 14212,
+            "valid": 8,
+            "qualified": 1,
+            "settled": 1,
+            "complete": 7,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 1,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.19784897233166154,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.23637359769417599,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 1132,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 8,
+            "steps": 14400,
+            "valid": 8,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 8,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16099505973390393,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.994350830441759,
+            "solves": 1200,
+            "nonconverged": 128,
+            "overruns": 106,
+            "p95_solver_s": 0.03106129684989582,
+            "clip_count": 748,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 8,
+            "steps": 14400,
+            "valid": 8,
+            "qualified": 6,
+            "settled": 8,
+            "complete": 8,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.02282692621304048,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9955656291293995,
+            "solves": 1200,
+            "nonconverged": 108,
+            "overruns": 95,
+            "p95_solver_s": 0.03190456434994075,
+            "clip_count": 711,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 8,
+          "old_pass": 0,
+          "new_pass": 6,
+          "kept": 0,
+          "gained": 6,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 8
+        },
+        "terminal_vs_reference": {
+          "groups": 8,
+          "old_pass": 1,
+          "new_pass": 6,
+          "kept": 1,
+          "gained": 5,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 7
+        }
+      }
+    },
+    "by_domain": {
+      "nominal": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.23159243676775199,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.16765148953266223,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 19.982285543511352
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16676430541355647,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9960378789343391,
+            "solves": 300,
+            "nonconverged": 31,
+            "overruns": 49,
+            "p95_solver_s": 0.036602642400123384,
+            "clip_count": 145,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 1,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.020937684346558474,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9970797262761413,
+            "solves": 300,
+            "nonconverged": 25,
+            "overruns": 39,
+            "p95_solver_s": 0.03839272710000615,
+            "clip_count": 137,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 1,
+          "kept": 0,
+          "gained": 1,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 1,
+          "kept": 0,
+          "gained": 1,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      },
+      "low_friction": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.223506615038778,
+            "terminal_four_support_median": 0.4,
+            "tracking_median": 0.28302222346274286,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 275,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.15468211674369758,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9908649424232326,
+            "solves": 300,
+            "nonconverged": 37,
+            "overruns": 42,
+            "p95_solver_s": 0.03408745995016034,
+            "clip_count": 166,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.016719041633887828,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9918587035956021,
+            "solves": 300,
+            "nonconverged": 28,
+            "overruns": 16,
+            "p95_solver_s": 0.024272177700027008,
+            "clip_count": 155,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      },
+      "high_mass": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.24075902606469476,
+            "terminal_four_support_median": 0.25,
+            "tracking_median": 0.22715298212309948,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 356,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16778428792414732,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9936541469103828,
+            "solves": 300,
+            "nonconverged": 30,
+            "overruns": 3,
+            "p95_solver_s": 0.017566033499883817,
+            "clip_count": 205,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.027033498209430566,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9948965495049547,
+            "solves": 300,
+            "nonconverged": 28,
+            "overruns": 20,
+            "p95_solver_s": 0.025248881600145982,
+            "clip_count": 195,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        }
+      },
+      "combined": {
+        "arms": {
+          "reference": {
+            "n": 2,
+            "steps": 3412,
+            "valid": 2,
+            "qualified": 1,
+            "settled": 1,
+            "complete": 1,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 1,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.052723773270868225,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.48185831484050756,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 501,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16020355973590067,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9872055537384921,
+            "solves": 300,
+            "nonconverged": 30,
+            "overruns": 12,
+            "p95_solver_s": 0.0198176847999207,
+            "clip_count": 232,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 2,
+            "steps": 3600,
+            "valid": 2,
+            "qualified": 1,
+            "settled": 2,
+            "complete": 2,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.02282692621304048,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.988550516222784,
+            "solves": 300,
+            "nonconverged": 27,
+            "overruns": 20,
+            "p95_solver_s": 0.030642324250072784,
+            "clip_count": 224,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 2,
+          "old_pass": 0,
+          "new_pass": 1,
+          "kept": 0,
+          "gained": 1,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 2
+        },
+        "terminal_vs_reference": {
+          "groups": 2,
+          "old_pass": 1,
+          "new_pass": 1,
+          "kept": 1,
+          "gained": 0,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 1
+        }
+      }
+    },
+    "by_pose": {
+      "mpc_nominal": {
+        "arms": {
+          "reference": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 1,
+            "settled": 1,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.1221331077581606,
+            "terminal_four_support_median": 0.25,
+            "tracking_median": 0.27380160789166635,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 457,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16085559699330038,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9953448139547565,
+            "solves": 600,
+            "nonconverged": 57,
+            "overruns": 56,
+            "p95_solver_s": 0.03147938214998474,
+            "clip_count": 318,
+            "max_applied_Nm": 22.76677460443587
+          },
+          "terminal_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 4,
+            "settled": 4,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.02313513692644835,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9963869153335279,
+            "solves": 600,
+            "nonconverged": 48,
+            "overruns": 34,
+            "p95_solver_s": 0.025888930450093994,
+            "clip_count": 302,
+            "max_applied_Nm": 22.579020375583127
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 4,
+          "old_pass": 0,
+          "new_pass": 4,
+          "kept": 0,
+          "gained": 4,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 4
+        },
+        "terminal_vs_reference": {
+          "groups": 4,
+          "old_pass": 1,
+          "new_pass": 4,
+          "kept": 1,
+          "gained": 3,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 4
+        }
+      },
+      "reference_default": {
+        "arms": {
+          "reference": {
+            "n": 4,
+            "steps": 7012,
+            "valid": 4,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 3,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 1,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.28997560988393656,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.23637359769417599,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 675,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16396229281012098,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9891742753788588,
+            "solves": 600,
+            "nonconverged": 71,
+            "overruns": 50,
+            "p95_solver_s": 0.030504092500075325,
+            "clip_count": 430,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 4,
+            "steps": 7200,
+            "valid": 4,
+            "qualified": 2,
+            "settled": 4,
+            "complete": 4,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.020629473633150604,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9903683377670289,
+            "solves": 600,
+            "nonconverged": 60,
+            "overruns": 61,
+            "p95_solver_s": 0.033752220850010416,
+            "clip_count": 409,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 4,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 4
+        },
+        "terminal_vs_reference": {
+          "groups": 4,
+          "old_pass": 0,
+          "new_pass": 2,
+          "kept": 0,
+          "gained": 2,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 3
+        }
+      }
+    },
+    "total_steps": 43012,
+    "total_attempts": 24,
+    "all_numeric_valid": 24,
+    "all_groups": 8,
+    "all_terminal_qualified": false
+  },
+  "test": {
+    "arms": {
+      "reference": {
+        "n": 80,
+        "steps": 143652,
+        "valid": 80,
+        "qualified": 18,
+        "settled": 66,
+        "complete": 78,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 2,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.022777651598497352,
+        "terminal_four_support_median": 1.0,
+        "tracking_median": 0.11229837501976107,
+        "solves": 0,
+        "nonconverged": 0,
+        "overruns": 0,
+        "p95_solver_s": null,
+        "clip_count": 2251,
+        "max_applied_Nm": 23.5
+      },
+      "continuous_mpc": {
+        "n": 80,
+        "steps": 144000,
+        "valid": 80,
+        "qualified": 0,
+        "settled": 0,
+        "complete": 80,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.08437329659864966,
+        "terminal_four_support_median": 0.1,
+        "tracking_median": 0.9955354875883546,
+        "solves": 12000,
+        "nonconverged": 1103,
+        "overruns": 1442,
+        "p95_solver_s": 0.03561813034998518,
+        "clip_count": 2702,
+        "max_applied_Nm": 23.5
+      },
+      "terminal_mpc": {
+        "n": 80,
+        "steps": 144000,
+        "valid": 80,
+        "qualified": 72,
+        "settled": 80,
+        "complete": 80,
+        "risks": {
+          "FALL": 0,
+          "NONFOOT_CONTACT": 0,
+          "NUMERIC_INVALID": 0,
+          "SOLVER_FAILURE": 0
+        },
+        "terminal_peak_speed_median": 0.008190727772506684,
+        "terminal_four_support_median": 1.0,
+        "tracking_median": 0.9961053644053324,
+        "solves": 12000,
+        "nonconverged": 927,
+        "overruns": 1352,
+        "p95_solver_s": 0.03582326340006145,
+        "clip_count": 2597,
+        "max_applied_Nm": 23.5
+      }
+    },
+    "terminal_vs_continuous": {
+      "groups": 80,
+      "old_pass": 0,
+      "new_pass": 72,
+      "kept": 0,
+      "gained": 72,
+      "lost": 0,
+      "new_physical_risk": 0,
+      "retained_no_risk": 80
+    },
+    "terminal_vs_reference": {
+      "groups": 80,
+      "old_pass": 18,
+      "new_pass": 72,
+      "kept": 17,
+      "gained": 55,
+      "lost": 1,
+      "new_physical_risk": 0,
+      "retained_no_risk": 78
+    },
+    "by_command": {
+      "settle": {
+        "arms": {
+          "reference": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 16,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.0014422384195148753,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": null,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 13.153053522125122
+          },
+          "continuous_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08614599025630645,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": null,
+            "solves": 2400,
+            "nonconverged": 210,
+            "overruns": 250,
+            "p95_solver_s": 0.03490969605006739,
+            "clip_count": 255,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 15,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.01020778690102565,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": null,
+            "solves": 2400,
+            "nonconverged": 167,
+            "overruns": 248,
+            "p95_solver_s": 0.033888918600064245,
+            "clip_count": 255,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 15,
+          "kept": 0,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        },
+        "terminal_vs_reference": {
+          "groups": 16,
+          "old_pass": 16,
+          "new_pass": 15,
+          "kept": 15,
+          "gained": 0,
+          "lost": 1,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        }
+      },
+      "forward": {
+        "arms": {
+          "reference": {
+            "n": 16,
+            "steps": 28452,
+            "valid": 16,
+            "qualified": 2,
+            "settled": 2,
+            "complete": 14,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 2,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.17148194856975085,
+            "terminal_four_support_median": 0.0,
+            "tracking_median": 0.23095608793982353,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 2251,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.16305716448522084,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9939224738972537,
+            "solves": 2400,
+            "nonconverged": 237,
+            "overruns": 295,
+            "p95_solver_s": 0.03611826160031341,
+            "clip_count": 1538,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 15,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.021211927522257902,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9949167669402088,
+            "solves": 2400,
+            "nonconverged": 199,
+            "overruns": 205,
+            "p95_solver_s": 0.03338443585003003,
+            "clip_count": 1455,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 15,
+          "kept": 0,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        },
+        "terminal_vs_reference": {
+          "groups": 16,
+          "old_pass": 2,
+          "new_pass": 15,
+          "kept": 2,
+          "gained": 13,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 14
+        }
+      },
+      "left": {
+        "arms": {
+          "reference": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.024532634517755496,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.059022148675122614,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 13.153053522125122
+          },
+          "continuous_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.09228477463884419,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9538406534885802,
+            "solves": 2400,
+            "nonconverged": 218,
+            "overruns": 320,
+            "p95_solver_s": 0.03639089585014971,
+            "clip_count": 262,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 11,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.005400066781360487,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9544640197228138,
+            "solves": 2400,
+            "nonconverged": 207,
+            "overruns": 301,
+            "p95_solver_s": 0.034951927399924865,
+            "clip_count": 262,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 11,
+          "kept": 0,
+          "gained": 11,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        },
+        "terminal_vs_reference": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 11,
+          "kept": 0,
+          "gained": 11,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        }
+      },
+      "right": {
+        "arms": {
+          "reference": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.023319780171883363,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.05881084707480573,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 13.153053522125122
+          },
+          "continuous_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.0723317069033845,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 1.0455334952945234,
+            "solves": 2400,
+            "nonconverged": 210,
+            "overruns": 298,
+            "p95_solver_s": 0.035677610899847424,
+            "clip_count": 330,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 16,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.007906332852093233,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 1.046051124750183,
+            "solves": 2400,
+            "nonconverged": 183,
+            "overruns": 289,
+            "p95_solver_s": 0.03737734045012068,
+            "clip_count": 330,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 16,
+          "kept": 0,
+          "gained": 16,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        },
+        "terminal_vs_reference": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 16,
+          "kept": 0,
+          "gained": 16,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        }
+      },
+      "yaw": {
+        "arms": {
+          "reference": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.001348979985183023,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.2399963290495287,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 13.153053522125122
+          },
+          "continuous_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.06672995949873015,
+            "terminal_four_support_median": 0.15000000000000002,
+            "tracking_median": 0.9978365317242958,
+            "solves": 2400,
+            "nonconverged": 228,
+            "overruns": 279,
+            "p95_solver_s": 0.034938814549627724,
+            "clip_count": 317,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 16,
+            "steps": 28800,
+            "valid": 16,
+            "qualified": 15,
+            "settled": 16,
+            "complete": 16,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.0073925247814620905,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9973219499264309,
+            "solves": 2400,
+            "nonconverged": 171,
+            "overruns": 309,
+            "p95_solver_s": 0.03807368695015608,
+            "clip_count": 295,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 15,
+          "kept": 0,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        },
+        "terminal_vs_reference": {
+          "groups": 16,
+          "old_pass": 0,
+          "new_pass": 15,
+          "kept": 0,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 16
+        }
+      }
+    },
+    "by_domain": {
+      "nominal": {
+        "arms": {
+          "reference": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 4,
+            "settled": 16,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.024209422879002938,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.11027718452925014,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 0,
+            "max_applied_Nm": 22.402160943713046
+          },
+          "continuous_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08643434143725337,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9967671641197513,
+            "solves": 3000,
+            "nonconverged": 254,
+            "overruns": 300,
+            "p95_solver_s": 0.0329213110499495,
+            "clip_count": 376,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 20,
+            "settled": 20,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.007874690851979635,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9969966091955295,
+            "solves": 3000,
+            "nonconverged": 207,
+            "overruns": 384,
+            "p95_solver_s": 0.035873724199632265,
+            "clip_count": 351,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 20,
+          "old_pass": 0,
+          "new_pass": 20,
+          "kept": 0,
+          "gained": 20,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        },
+        "terminal_vs_reference": {
+          "groups": 20,
+          "old_pass": 4,
+          "new_pass": 20,
+          "kept": 4,
+          "gained": 16,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        }
+      },
+      "low_friction": {
+        "arms": {
+          "reference": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 4,
+            "settled": 16,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.0223825061403457,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.1398287915204191,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 578,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08100049090962678,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9947531704887421,
+            "solves": 3000,
+            "nonconverged": 259,
+            "overruns": 395,
+            "p95_solver_s": 0.03840526289977787,
+            "clip_count": 708,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 18,
+            "settled": 20,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.007969908636884428,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9939168928112745,
+            "solves": 3000,
+            "nonconverged": 221,
+            "overruns": 254,
+            "p95_solver_s": 0.031788154949890665,
+            "clip_count": 686,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 20,
+          "old_pass": 0,
+          "new_pass": 18,
+          "kept": 0,
+          "gained": 18,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        },
+        "terminal_vs_reference": {
+          "groups": 20,
+          "old_pass": 4,
+          "new_pass": 18,
+          "kept": 4,
+          "gained": 14,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        }
+      },
+      "high_mass": {
+        "arms": {
+          "reference": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 4,
+            "settled": 16,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.02426823005409471,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.1350927582178887,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 725,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.09344513462162413,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.997183236945471,
+            "solves": 3000,
+            "nonconverged": 297,
+            "overruns": 420,
+            "p95_solver_s": 0.03852947720038169,
+            "clip_count": 610,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 19,
+            "settled": 20,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.009821163697049003,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9975559116107504,
+            "solves": 3000,
+            "nonconverged": 249,
+            "overruns": 361,
+            "p95_solver_s": 0.03671921695008677,
+            "clip_count": 575,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 20,
+          "old_pass": 0,
+          "new_pass": 19,
+          "kept": 0,
+          "gained": 19,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        },
+        "terminal_vs_reference": {
+          "groups": 20,
+          "old_pass": 4,
+          "new_pass": 19,
+          "kept": 4,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        }
+      },
+      "combined": {
+        "arms": {
+          "reference": {
+            "n": 20,
+            "steps": 35652,
+            "valid": 20,
+            "qualified": 6,
+            "settled": 18,
+            "complete": 18,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 2,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.021255165059004127,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.12779472206736528,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 948,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08560302644467352,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9955920023329983,
+            "solves": 3000,
+            "nonconverged": 293,
+            "overruns": 327,
+            "p95_solver_s": 0.03502880050007205,
+            "clip_count": 1008,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 20,
+            "steps": 36000,
+            "valid": 20,
+            "qualified": 15,
+            "settled": 20,
+            "complete": 20,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.007635802125423857,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9958408604354154,
+            "solves": 3000,
+            "nonconverged": 250,
+            "overruns": 353,
+            "p95_solver_s": 0.03674367725011507,
+            "clip_count": 985,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 20,
+          "old_pass": 0,
+          "new_pass": 15,
+          "kept": 0,
+          "gained": 15,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 20
+        },
+        "terminal_vs_reference": {
+          "groups": 20,
+          "old_pass": 6,
+          "new_pass": 15,
+          "kept": 5,
+          "gained": 10,
+          "lost": 1,
+          "new_physical_risk": 0,
+          "retained_no_risk": 18
+        }
+      }
+    },
+    "by_pose": {
+      "mpc_nominal": {
+        "arms": {
+          "reference": {
+            "n": 40,
+            "steps": 72000,
+            "valid": 40,
+            "qualified": 10,
+            "settled": 34,
+            "complete": 40,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.02332583836902684,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.11229837501976107,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 932,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 40,
+            "steps": 72000,
+            "valid": 40,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 40,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08444135369850872,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9976715091148092,
+            "solves": 6000,
+            "nonconverged": 490,
+            "overruns": 647,
+            "p95_solver_s": 0.033817708250194305,
+            "clip_count": 698,
+            "max_applied_Nm": 22.7689289354699
+          },
+          "terminal_mpc": {
+            "n": 40,
+            "steps": 72000,
+            "valid": 40,
+            "qualified": 40,
+            "settled": 40,
+            "complete": 40,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.008026315674842528,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.9984700267258266,
+            "solves": 6000,
+            "nonconverged": 407,
+            "overruns": 593,
+            "p95_solver_s": 0.0332445834501641,
+            "clip_count": 642,
+            "max_applied_Nm": 22.63567023700775
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 40,
+          "old_pass": 0,
+          "new_pass": 40,
+          "kept": 0,
+          "gained": 40,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 40
+        },
+        "terminal_vs_reference": {
+          "groups": 40,
+          "old_pass": 10,
+          "new_pass": 40,
+          "kept": 10,
+          "gained": 30,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 40
+        }
+      },
+      "reference_default": {
+        "arms": {
+          "reference": {
+            "n": 40,
+            "steps": 71652,
+            "valid": 40,
+            "qualified": 8,
+            "settled": 32,
+            "complete": 38,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 2,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.021594321642157036,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.11909801553421882,
+            "solves": 0,
+            "nonconverged": 0,
+            "overruns": 0,
+            "p95_solver_s": null,
+            "clip_count": 1319,
+            "max_applied_Nm": 23.5
+          },
+          "continuous_mpc": {
+            "n": 40,
+            "steps": 72000,
+            "valid": 40,
+            "qualified": 0,
+            "settled": 0,
+            "complete": 40,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.08419524871607956,
+            "terminal_four_support_median": 0.1,
+            "tracking_median": 0.9943124247180652,
+            "solves": 6000,
+            "nonconverged": 613,
+            "overruns": 795,
+            "p95_solver_s": 0.037551704699876606,
+            "clip_count": 2004,
+            "max_applied_Nm": 23.5
+          },
+          "terminal_mpc": {
+            "n": 40,
+            "steps": 72000,
+            "valid": 40,
+            "qualified": 32,
+            "settled": 40,
+            "complete": 40,
+            "risks": {
+              "FALL": 0,
+              "NONFOOT_CONTACT": 0,
+              "NUMERIC_INVALID": 0,
+              "SOLVER_FAILURE": 0
+            },
+            "terminal_peak_speed_median": 0.008404365288193296,
+            "terminal_four_support_median": 1.0,
+            "tracking_median": 0.994284754151608,
+            "solves": 6000,
+            "nonconverged": 520,
+            "overruns": 759,
+            "p95_solver_s": 0.038045787499640944,
+            "clip_count": 1955,
+            "max_applied_Nm": 23.5
+          }
+        },
+        "terminal_vs_continuous": {
+          "groups": 40,
+          "old_pass": 0,
+          "new_pass": 32,
+          "kept": 0,
+          "gained": 32,
+          "lost": 0,
+          "new_physical_risk": 0,
+          "retained_no_risk": 40
+        },
+        "terminal_vs_reference": {
+          "groups": 40,
+          "old_pass": 8,
+          "new_pass": 32,
+          "kept": 7,
+          "gained": 25,
+          "lost": 1,
+          "new_physical_risk": 0,
+          "retained_no_risk": 38
+        }
+      }
+    },
+    "total_steps": 431652,
+    "total_attempts": 240,
+    "all_numeric_valid": 240,
+    "all_groups": 80,
+    "all_terminal_qualified": false
+  },
+  "qualified_for_course": false
+}
