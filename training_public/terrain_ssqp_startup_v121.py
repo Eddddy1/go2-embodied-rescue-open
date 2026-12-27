@@ -22,8 +22,9 @@ class StartupTerminalPlan(TerminalPlan):
     Reuses the observed physical foot centers projected onto the plane. The
     last pre-start landing stays fixed until each planned swing starts.
     """
-    def __init__(self,g,d,feet):
-        super().__init__(g)
+    def __init__(self,g,d,feet,end_stage=None):
+        if end_stage is None:super().__init__(g)
+        else:super().__init__(g,end_stage=end_stage)
         self.startfeet={n:np.r_[d.geom_xpos[i,:2],0.] for n,i in zip(g["foot_names"],feet)}
         self.root=d.qpos[:3].copy()
         self.heading=0.

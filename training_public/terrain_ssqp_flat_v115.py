@@ -35,7 +35,7 @@ def check_files(root):
             raise RuntimeError(f"Unrecognized external version: {rel}")
 
 
-def load_example(root):
+def load_example(root,before_finalize=None):
     """Use only reviewed setup from exact source, skip CLI/gamepad/viewer."""
     check_files(root)
     import importlib.metadata as meta
@@ -53,8 +53,10 @@ def load_example(root):
             continue
         if isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id=="mpc" for t in node.targets):
             node.value.keywords.append(ast.keyword(arg="keep_convergence_data",value=ast.Constant(True)))
+        if before_finalize is not None and isinstance(node,ast.Expr) and isinstance(node.value,ast.Call) and isinstance(node.value.func,ast.Attribute) and isinstance(node.value.func.value,ast.Name) and node.value.func.value.id=="model" and node.value.func.attr=="finalize":
+            nodes.extend(ast.parse("_before_finalize(globals())").body)
         nodes.append(node)
-    ns={"args":types.SimpleNamespace(qp_solver="hpipm"),"__name__":"_headless_ssqp_setup"}
+    ns={"args":types.SimpleNamespace(qp_solver="hpipm"),"__name__":"_headless_ssqp_setup","_before_finalize":before_finalize}
     cwd=Path.cwd()
     sys.path.insert(0,str(source.parent))
     try:

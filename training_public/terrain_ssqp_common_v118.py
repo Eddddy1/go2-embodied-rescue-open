@@ -30,10 +30,10 @@ def schedule(name):
 def packhash(a):
     return hashlib.sha256(np.asarray(a,dtype='<f8').tobytes()).hexdigest()
 
-def plant(cache,domain,seed,pose="mpc_nominal"):
-    p=cache/"go2"/"common_flat_v118.xml"
+def plant(cache,domain,seed,pose="mpc_nominal",scene_xml=SCENE):
+    p=cache/"go2"/("common_flat_v118.xml" if scene_xml==SCENE else "local_fixture_"+hashlib.sha256(scene_xml.encode()).hexdigest()[:12]+".xml")
     tmp=p.with_suffix(f".{os.getpid()}.tmp")
-    tmp.write_text(SCENE);os.replace(tmp,p)
+    tmp.write_text(scene_xml);os.replace(tmp,p)
     m=mj.MjModel.from_xml_path(str(p));d=mj.MjData(m)
     assert (m.nq,m.nv,m.nu)==(19,18,12) and abs(m.opt.timestep-DT)<1e-12
     j=np.array([mj.mj_name2id(m,mj.mjtObj.mjOBJ_JOINT,n) for n in NAMES])
@@ -57,7 +57,7 @@ def plant(cache,domain,seed,pose="mpc_nominal"):
     state=np.zeros(mj.mj_stateSize(m,mj.mjtState.mjSTATE_INTEGRATION));mj.mj_getState(m,d,state,mj.mjtState.mjSTATE_INTEGRATION)
     contract=dict(initial_sha=packhash(state),qpos=d.qpos.tolist(),qvel=d.qvel.tolist(),
         original_xml_sha=hashlib.sha256((cache/"go2"/"go2.xml").read_bytes()).hexdigest(),
-        fixture_sha=hashlib.sha256(SCENE.encode()).hexdigest(),domain=domain,friction=f,mass=mass,plant_nq=m.nq,plant_nv=m.nv,plant_nu=m.nu,
+        fixture_sha=hashlib.sha256(scene_xml.encode()).hexdigest(),domain=domain,friction=f,mass=mass,plant_nq=m.nq,plant_nv=m.nv,plant_nu=m.nu,
         initial_geom_sha=packhash(np.r_[m.geom_pos.ravel(),m.geom_size.ravel(),m.geom_friction.ravel(),m.body_mass,m.body_inertia.ravel()]),
         initial_pose=pose,joint_ids=j.tolist(),actuator_ids=aid.tolist(),effort=C["actuator_effort_limit_Nm"],velocity=C["actuator_velocity_limit_rad_s"])
     return m,d,qa,va,aid,base,feet,contract
@@ -69,41 +69,42 @@ def effort_limit(request,v,xml_range):
 
 class TerminalPlan:
     """Announce a future contact schedule, not a reset or force injection."""
-    def __init__(self,g):
-        self.g=g;self.frozen=None;self.events=[]
+    def __init__(self,g,end_stage=END_STAGE):
+        self.g=g;self.frozen=None;self.events=[];self.end_stage=end_stage;self.terminal_future=None
     def update(self,stage):
         g=self.g
-        if stage<=END_STAGE:
+        if stage<=self.end_stage:
             g["update_model"](stage)
         H=g["mpc_H"]
-        if stage+H<=END_STAGE:return
-        if stage<END_STAGE:
+        if stage+H<=self.end_stage:return
+        if stage<self.end_stage:
             # Each pair's last completed planned swing before the end boundary.
-            end_period=END_STAGE//g["GAIT_PERIOD"]
+            end_period=self.end_stage//g["GAIT_PERIOD"]
             landing={}
             for name in g["foot_names"]:
                 period=end_period-1
                 if name not in g["SWING_PAIRS"][period%2]:period-=1
                 landing[name]=np.asarray(g["foothold"](name,period)).copy()
-            pose=g["poses"][END_STAGE-g["pose_stage"]].copy()
-        elif stage==END_STAGE:
+            pose=g["poses"][self.end_stage-g["pose_stage"]].copy()
+        elif stage==self.end_stage:
             landing={k:np.asarray(v).copy() for k,v in g["landed"].items()}
             pose=g["poses"][0].copy()
         else:
             landing,pose=self.frozen
-        if stage==END_STAGE:
+        if stage==self.end_stage:
             pose[:2]=np.mean([v[:2] for v in landing.values()],axis=0)
             self.frozen=(landing,pose)
             self.events.append(dict(stage=stage,foot_targets={k:v.tolist() for k,v in landing.items()},base_pose=pose.tolist()))
-        elif stage<END_STAGE:
+        elif stage<self.end_stage:
             # Reachable plan from current projected trajectory; final x/y
             # is the centroid of planned feet, not integration beyond stop.
             pose[:2]=np.mean([v[:2] for v in landing.values()],axis=0)
-        if stage>=END_STAGE and self.frozen is not None:
+        if stage>=self.end_stage and self.frozen is not None:
             # Freeze once, with terminal support polygon center.
             pose[:2]=np.mean([v[:2] for v in landing.values()],axis=0)
+        self.terminal_future=(landing,pose)
         for i in range(H):
-            if stage+i<END_STAGE:continue
+            if stage+i<self.end_stage:continue
             g["base_costs"][i].set_desired_translation(np.r_[pose[:2],g["base_height"]])
             g["base_costs"][i].set_desired_rotation(g["rotation_z"](pose[2]))
             for n in g["foot_names"]:

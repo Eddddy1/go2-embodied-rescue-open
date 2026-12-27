@@ -1,0 +1,541 @@
+{
+  "design": {
+    "arms": {
+      "blind": {
+        "all_four_top": 0,
+        "constraint_violation_max": 29.800732567892005,
+        "edge_loaded_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact_stop_receipts": 0,
+        "n": 8,
+        "nonconverged": 40,
+        "numeric_valid": 8,
+        "observed_any_top": 0,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 44.36765946426235,
+        "peak_nonfoot_median_N": 38.47864392818837,
+        "peak_slip_median_mps": 1.6399158931808673,
+        "pred_planar_error_n": 0,
+        "pred_planar_error_p95_m": null,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.29743062492407324,
+        "root_exact_contact_median": null,
+        "root_last_sample_median": 0.6835449188949738,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          785,
+          611,
+          0,
+          0
+        ],
+        "solves": 1012,
+        "stage_gap_p95": 0.03289814001823604,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 12085,
+        "stop_contact_bodies": {},
+        "top_contact_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "oracle_region": {
+        "all_four_top": 8,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          1127,
+          0,
+          1080,
+          0
+        ],
+        "exact_stop_receipts": 0,
+        "n": 8,
+        "nonconverged": 28,
+        "numeric_valid": 8,
+        "observed_any_top": 8,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 126.96866098972873,
+        "peak_nonfoot_median_N": 116.71399451205258,
+        "peak_slip_median_mps": 1.1439123350556106,
+        "pred_planar_error_n": 0,
+        "pred_planar_error_p95_m": null,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6447474305984227,
+        "root_exact_contact_median": null,
+        "root_last_sample_median": 1.0152883395635761,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          198,
+          0,
+          0,
+          0
+        ],
+        "solves": 1382,
+        "stage_gap_p95": 0.027377936958108542,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 16524,
+        "stop_contact_bodies": {},
+        "top_contact_foot_steps": [
+          3225,
+          3312,
+          1080,
+          188
+        ]
+      },
+      "oracle_soft": {
+        "all_four_top": 8,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          1138,
+          0,
+          1102,
+          0
+        ],
+        "exact_stop_receipts": 0,
+        "n": 8,
+        "nonconverged": 39,
+        "numeric_valid": 8,
+        "observed_any_top": 8,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 133.85832488997613,
+        "peak_nonfoot_median_N": 119.96337334247313,
+        "peak_slip_median_mps": 1.1512739026506833,
+        "pred_planar_error_n": 0,
+        "pred_planar_error_p95_m": null,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6439998332363371,
+        "root_exact_contact_median": null,
+        "root_last_sample_median": 1.015146439425517,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          217,
+          0,
+          0,
+          0
+        ],
+        "solves": 1384,
+        "stage_gap_p95": 0.029614856628290196,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 16529,
+        "stop_contact_bodies": {},
+        "top_contact_foot_steps": [
+          3230,
+          3324,
+          1102,
+          193
+        ]
+      }
+    },
+    "matched_groups": 8,
+    "n": 24,
+    "numeric_valid": 24,
+    "oracle_region_vs_blind": {
+      "further_last_sample": 8,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.3317942592451977,
+      "new_physical_risk": 0
+    },
+    "oracle_soft_vs_blind": {
+      "further_last_sample": 8,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.33168829737458705,
+      "new_physical_risk": 0
+    },
+    "steps": 45138
+  },
+  "test": {
+    "arms": {
+      "blind": {
+        "all_four_top": 0,
+        "constraint_violation_max": 31.105413544743694,
+        "edge_loaded_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact_stop_receipts": 16,
+        "n": 16,
+        "nonconverged": 88,
+        "numeric_valid": 16,
+        "observed_any_top": 0,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 46.30211382322253,
+        "peak_nonfoot_median_N": 38.76736041568512,
+        "peak_slip_median_mps": 1.676526320929517,
+        "pred_planar_error_n": 8032,
+        "pred_planar_error_p95_m": 0.0520244669919724,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.297265293307029,
+        "root_exact_contact_median": 0.6854482044113166,
+        "root_last_sample_median": 0.6833970018393458,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          1571,
+          1222,
+          0,
+          0
+        ],
+        "solves": 2024,
+        "stage_gap_p95": 0.03323393894946945,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 16
+        },
+        "steps": 24175,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 8,
+          "FR_calf\u2192terrain_0": 8
+        },
+        "top_contact_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "oracle_region": {
+        "all_four_top": 16,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          2251,
+          0,
+          2160,
+          0
+        ],
+        "exact_stop_receipts": 16,
+        "n": 16,
+        "nonconverged": 65,
+        "numeric_valid": 16,
+        "observed_any_top": 16,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 128.3777995894785,
+        "peak_nonfoot_median_N": 116.51358508256615,
+        "peak_slip_median_mps": 1.170031001901669,
+        "pred_planar_error_n": 11008,
+        "pred_planar_error_p95_m": 0.04073839825519948,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6447318253967853,
+        "root_exact_contact_median": 1.0163505750123867,
+        "root_last_sample_median": 1.0152677915916724,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          396,
+          0,
+          0,
+          0
+        ],
+        "solves": 2764,
+        "stage_gap_p95": 0.027807766950443614,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 16
+        },
+        "steps": 33048,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 16
+        },
+        "top_contact_foot_steps": [
+          6448,
+          6621,
+          2160,
+          376
+        ]
+      },
+      "oracle_soft": {
+        "all_four_top": 16,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          2279,
+          0,
+          2204,
+          0
+        ],
+        "exact_stop_receipts": 16,
+        "n": 16,
+        "nonconverged": 85,
+        "numeric_valid": 16,
+        "observed_any_top": 16,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 133.77422279560415,
+        "peak_nonfoot_median_N": 121.10045285865759,
+        "peak_slip_median_mps": 1.1379780086042968,
+        "pred_planar_error_n": 11008,
+        "pred_planar_error_p95_m": 0.04061869083229509,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6439923894126984,
+        "root_exact_contact_median": 1.0169408888835663,
+        "root_last_sample_median": 1.015160130202816,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          434,
+          0,
+          0,
+          0
+        ],
+        "solves": 2766,
+        "stage_gap_p95": 0.029137409867528098,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 16
+        },
+        "steps": 33058,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 16
+        },
+        "top_contact_foot_steps": [
+          6463,
+          6646,
+          2204,
+          386
+        ]
+      }
+    },
+    "matched_groups": 16,
+    "n": 48,
+    "numeric_valid": 48,
+    "oracle_region_vs_blind": {
+      "further_last_sample": 16,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.3319406656382961,
+      "new_physical_risk": 0
+    },
+    "oracle_soft_vs_blind": {
+      "further_last_sample": 16,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.3318134598477634,
+      "new_physical_risk": 0
+    },
+    "steps": 90281
+  },
+  "validation": {
+    "arms": {
+      "blind": {
+        "all_four_top": 0,
+        "constraint_violation_max": 26.757604975382716,
+        "edge_loaded_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "exact_stop_receipts": 8,
+        "n": 8,
+        "nonconverged": 45,
+        "numeric_valid": 8,
+        "observed_any_top": 0,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 41.260173445685766,
+        "peak_nonfoot_median_N": 38.93178272700662,
+        "peak_slip_median_mps": 1.7046433464486923,
+        "pred_planar_error_n": 4016,
+        "pred_planar_error_p95_m": 0.05204182570667098,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.2977161941210762,
+        "root_exact_contact_median": 0.6858581304811127,
+        "root_last_sample_median": 0.6837352566508599,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          786,
+          611,
+          0,
+          0
+        ],
+        "solves": 1012,
+        "stage_gap_p95": 0.032175727680530446,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 12086,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 4,
+          "FR_calf\u2192terrain_0": 4
+        },
+        "top_contact_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "oracle_region": {
+        "all_four_top": 8,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          1126,
+          0,
+          1080,
+          0
+        ],
+        "exact_stop_receipts": 8,
+        "n": 8,
+        "nonconverged": 34,
+        "numeric_valid": 8,
+        "observed_any_top": 8,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 127.63228756406977,
+        "peak_nonfoot_median_N": 117.62405378861294,
+        "peak_slip_median_mps": 1.1976574008737448,
+        "pred_planar_error_n": 5504,
+        "pred_planar_error_p95_m": 0.04067618381726962,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6447294920732118,
+        "root_exact_contact_median": 1.0163637043802294,
+        "root_last_sample_median": 1.0152721810534304,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          198,
+          0,
+          0,
+          0
+        ],
+        "solves": 1382,
+        "stage_gap_p95": 0.027507602049096844,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 16524,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 8
+        },
+        "top_contact_foot_steps": [
+          3224,
+          3311,
+          1080,
+          188
+        ]
+      },
+      "oracle_soft": {
+        "all_four_top": 8,
+        "constraint_violation_max": 0.0,
+        "edge_loaded_foot_steps": [
+          1138,
+          0,
+          1101,
+          0
+        ],
+        "exact_stop_receipts": 8,
+        "n": 8,
+        "nonconverged": 37,
+        "numeric_valid": 8,
+        "observed_any_top": 8,
+        "pass_count": 0,
+        "peak_nonfoot_max_N": 133.35619093817652,
+        "peak_nonfoot_median_N": 115.59362614153552,
+        "peak_slip_median_mps": 1.1428275683179967,
+        "pred_planar_error_n": 5504,
+        "pred_planar_error_p95_m": 0.04061710036233081,
+        "rear_final": 0,
+        "rear_last_sample_median": 0.6439771529644887,
+        "root_exact_contact_median": 1.0166453390250312,
+        "root_last_sample_median": 1.0151810895001252,
+        "settled": 0,
+        "side_contact_foot_steps": [
+          216,
+          0,
+          0,
+          0
+        ],
+        "solves": 1382,
+        "stage_gap_p95": 0.02837886648047592,
+        "stance_plane_mismatch_foot_steps": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "statuses": {
+          "NONFOOT_CONTACT": 8
+        },
+        "steps": 16528,
+        "stop_contact_bodies": {
+          "FL_calf\u2192terrain_0": 8
+        },
+        "top_contact_foot_steps": [
+          3230,
+          3325,
+          1101,
+          192
+        ]
+      }
+    },
+    "matched_groups": 8,
+    "n": 24,
+    "numeric_valid": 24,
+    "oracle_region_vs_blind": {
+      "further_last_sample": 8,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.33160606566296635,
+      "new_physical_risk": 0
+    },
+    "oracle_soft_vs_blind": {
+      "further_last_sample": 8,
+      "gained": 0,
+      "lost": 0,
+      "median_delta_m": 0.3314837590711718,
+      "new_physical_risk": 0
+    },
+    "steps": 45138
+  }
+}
