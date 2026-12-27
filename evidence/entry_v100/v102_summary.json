@@ -1,0 +1,179 @@
+{
+  "rows": 64,
+  "steps": 326638,
+  "valid": 60,
+  "table": {
+    "test/combined": {
+      "frozen": {
+        "n": 8,
+        "qualified": 0,
+        "first": 2,
+        "valid": 8,
+        "falls": 0,
+        "exits": 6,
+        "contacts": 1,
+        "steps": 33247,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_CONTACT": 1,
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_GAP_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 8,
+        "qualified": 0,
+        "first": 2,
+        "valid": 8,
+        "falls": 0,
+        "exits": 6,
+        "contacts": 1,
+        "steps": 33247,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SECOND_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_CONTACT": 1,
+          "FIRST_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_GAP_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "test/low_friction": {
+      "frozen": {
+        "n": 8,
+        "qualified": 1,
+        "first": 2,
+        "valid": 6,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 3,
+        "steps": 42136,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "FIRST_CONTACT": 2,
+          "SECOND_TIMEOUT": 1,
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 8,
+        "qualified": 1,
+        "first": 2,
+        "valid": 6,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 3,
+        "steps": 42136,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "FIRST_CONTACT": 2,
+          "SECOND_TIMEOUT": 1,
+          "FIRST_BODY_CLEARANCE_EXIT": 2,
+          "FIRST_GAP_TIMEOUT": 1,
+          "SECOND_CONTACT": 1,
+          "SUCCESS": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "test/mass_high": {
+      "frozen": {
+        "n": 8,
+        "qualified": 1,
+        "first": 2,
+        "valid": 8,
+        "falls": 0,
+        "exits": 6,
+        "contacts": 1,
+        "steps": 35294,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 5,
+          "SUCCESS": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 8,
+        "qualified": 1,
+        "first": 2,
+        "valid": 8,
+        "falls": 0,
+        "exits": 6,
+        "contacts": 1,
+        "steps": 35294,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "FIRST_BODY_CLEARANCE_EXIT": 5,
+          "SUCCESS": 1,
+          "FIRST_CONTACT": 1,
+          "SECOND_BODY_CLEARANCE_EXIT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "test/nominal": {
+      "frozen": {
+        "n": 8,
+        "qualified": 2,
+        "first": 7,
+        "valid": 8,
+        "falls": 0,
+        "exits": 5,
+        "contacts": 0,
+        "steps": 52715,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 8,
+        "qualified": 2,
+        "first": 7,
+        "valid": 8,
+        "falls": 0,
+        "exits": 5,
+        "contacts": 0,
+        "steps": 52569,
+        "active": 1,
+        "active_routes": 1,
+        "statuses": {
+          "SUCCESS": 2,
+          "SECOND_BODY_CLEARANCE_EXIT": 4,
+          "FIRST_BODY_CLEARANCE_EXIT": 1,
+          "SECOND_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    }
+  }
+}

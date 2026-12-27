@@ -1,0 +1,132 @@
+{
+  "rows": 50,
+  "steps": 228580,
+  "valid": 50,
+  "table": {
+    "dev/nominal": {
+      "capture_hysteresis": {
+        "n": 6,
+        "qualified": 6,
+        "first": 0,
+        "valid": 6,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 24870,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 6
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "cruise_pd": {
+        "n": 6,
+        "qualified": 6,
+        "first": 0,
+        "valid": 6,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 25040,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 6
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "old_pd": {
+        "n": 6,
+        "qualified": 6,
+        "first": 0,
+        "valid": 6,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 30480,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 6
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "test/low_friction": {
+      "cruise_pd": {
+        "n": 8,
+        "qualified": 8,
+        "first": 0,
+        "valid": 8,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 33030,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 8
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "old_pd": {
+        "n": 8,
+        "qualified": 8,
+        "first": 0,
+        "valid": 8,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 40690,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 8
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "test/nominal": {
+      "cruise_pd": {
+        "n": 8,
+        "qualified": 8,
+        "first": 0,
+        "valid": 8,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 33440,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 8
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "old_pd": {
+        "n": 8,
+        "qualified": 8,
+        "first": 0,
+        "valid": 8,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 0,
+        "steps": 41030,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 8
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    }
+  }
+}

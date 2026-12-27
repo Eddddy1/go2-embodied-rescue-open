@@ -1,0 +1,39 @@
+{
+  "selected": "pre_pose_support",
+  "goal": [
+    4,
+    4
+  ],
+  "first": [
+    13,
+    13
+  ],
+  "checks": {
+    "test/combined": {
+      "retain": true,
+      "risk": true,
+      "numeric": true,
+      "first": true
+    },
+    "test/low_friction": {
+      "retain": true,
+      "risk": true,
+      "numeric": true,
+      "first": true
+    },
+    "test/mass_high": {
+      "retain": true,
+      "risk": true,
+      "numeric": true,
+      "first": true
+    },
+    "test/nominal": {
+      "retain": true,
+      "risk": true,
+      "numeric": true,
+      "first": true
+    }
+  },
+  "qualified": false,
+  "promoted": false
+}

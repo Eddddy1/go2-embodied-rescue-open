@@ -1,0 +1,238 @@
+{
+  "rows": 48,
+  "steps": 189967,
+  "valid": 45,
+  "table": {
+    "dev/combined": {
+      "frozen": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 1,
+        "contacts": 1,
+        "steps": 16411,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "CONTACT": 1,
+          "SUCCESS": 2,
+          "BODY_CLEARANCE_EXIT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose": {
+        "n": 4,
+        "qualified": 1,
+        "first": 1,
+        "valid": 4,
+        "falls": 0,
+        "exits": 1,
+        "contacts": 1,
+        "steps": 16481,
+        "active": 2,
+        "active_routes": 1,
+        "statuses": {
+          "CONTACT": 1,
+          "GAP_TIMEOUT": 1,
+          "SUCCESS": 1,
+          "BODY_CLEARANCE_EXIT": 1
+        },
+        "lost": 1,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 1,
+        "contacts": 1,
+        "steps": 16411,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "CONTACT": 1,
+          "SUCCESS": 2,
+          "BODY_CLEARANCE_EXIT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "dev/low_friction": {
+      "frozen": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 16526,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "BODY_CLEARANCE_EXIT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 16526,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "BODY_CLEARANCE_EXIT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 16526,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "BODY_CLEARANCE_EXIT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "dev/mass_high": {
+      "frozen": {
+        "n": 4,
+        "qualified": 1,
+        "first": 1,
+        "valid": 3,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 14920,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 1,
+          "BODY_CLEARANCE_EXIT": 2,
+          "GAP_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose": {
+        "n": 4,
+        "qualified": 1,
+        "first": 1,
+        "valid": 3,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 14920,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 1,
+          "BODY_CLEARANCE_EXIT": 2,
+          "GAP_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 4,
+        "qualified": 1,
+        "first": 1,
+        "valid": 3,
+        "falls": 0,
+        "exits": 2,
+        "contacts": 0,
+        "steps": 14920,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 1,
+          "BODY_CLEARANCE_EXIT": 2,
+          "GAP_TIMEOUT": 1
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    },
+    "dev/nominal": {
+      "frozen": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 2,
+        "steps": 15442,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "CONTACT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 2,
+        "steps": 15442,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "CONTACT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      },
+      "pre_pose_support": {
+        "n": 4,
+        "qualified": 2,
+        "first": 2,
+        "valid": 4,
+        "falls": 0,
+        "exits": 0,
+        "contacts": 2,
+        "steps": 15442,
+        "active": 0,
+        "active_routes": 0,
+        "statuses": {
+          "SUCCESS": 2,
+          "CONTACT": 2
+        },
+        "lost": 0,
+        "gained": 0
+      }
+    }
+  }
+}

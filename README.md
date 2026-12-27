@@ -348,3 +348,10 @@ fail the worst-scene risk gate. Neither checkpoint is promoted.
 2 ms steps; 144 full original-course attempts. The oracle shows limited gain
 at 0.85 Kp; blind tracking lead gives no degraded-gain full goals and loses
 all three originally successful nominal pairs. No default promotion.
+
+### Experimental v100–102: flat qualification and first-gap diagnosis
+
+[Flat qualification](docs/V100_RESULTS.md) · [Pre-contact ablation](docs/V101_RESULTS.md) · [Locked stage audit](docs/V102_RESULTS.md).
+162 attempts / 745,185 native physics steps. Flat stopped capture qualifies;
+full goal 4/32 vs 4/32 and first pass 13/32 vs 13/32. 14/17 valid first
+failures stop during actual first-box overlap, not before entry. No promotion.
