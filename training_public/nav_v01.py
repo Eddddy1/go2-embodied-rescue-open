@@ -301,18 +301,20 @@ def model_for(cache,name,boxes):
     p=cache/"go2"/f"nav_v01_{name}.xml";p.write_text(xml)
     return mujoco.MjModel.from_xml_path(str(p))
 
-def raycast(m,d,base):
+def raycast(m,d,base,angles=None):
     R=d.xmat[base].reshape(3,3);yaw=math.atan2(R[1,0],R[0,0])
     origin=d.qpos[:3]+R@np.array([CFG["sensor_origin_forward_m"],0.,.02]);gid=np.array([-1],np.int32)
-    groups=np.array([1,0,0,0,0,0],np.uint8);scan=np.full(72,4.)
-    for j,a in enumerate(ANG+yaw):
+    groups=np.array([1,0,0,0,0,0],np.uint8);angles=ANG if angles is None else np.asarray(angles);scan=np.full(len(angles),4.)
+    for j,a in enumerate(angles+yaw):
         dist=mujoco.mj_ray(m,d,origin,np.array([math.cos(a),math.sin(a),0.]),groups,True,base,gid)
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None,range_observer=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None,range_observer=None,auxiliary_scan_observer=None):
     native_steps=0;numeric_valid=True
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
+    if auxiliary_scan_observer is not None:
+        aux_rng=np.random.default_rng(seed+79191);aux_mask=np.arange(360)%5!=0;aux_angles=(np.arange(360)*2*np.pi/360)[aux_mask]
     p0=np.array([0.,0.] if start_xy is None else start_xy,dtype=float)+rng.uniform(-start_offset_m,start_offset_m,2)
     yaw0=float((0. if start_yaw is None else start_yaw)+rng.uniform(-initial_yaw_range,initial_yaw_range))
     d.qpos[:3]=[*p0,.34];d.qpos[3:7]=[math.cos(yaw0/2),0,0,math.sin(yaw0/2)]
@@ -352,6 +354,14 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
                 if range_observer is not None:
                     # Offline receipt only; independent copies, never passed to policy.
                     range_observer(clean_scan,scan.copy(),drop_mask.copy(),odom_pos.copy(),float(odom_yaw))
+                if auxiliary_scan_observer is not None and t%50==0:
+                    # Extra measured rays for localization only. Original 72 noisy values and RNG stay unchanged.
+                    extra=raycast(m,d,base,aux_angles)
+                    if range_noise_m or range_dropout:
+                        extra=np.clip(extra+aux_rng.normal(0.,range_noise_m,len(extra)),.01,4.)
+                        extra[aux_rng.random(len(extra))<range_dropout]=4.
+                    dense=np.empty(360);dense[::5]=scan;dense[aux_mask]=extra
+                    auxiliary_scan_observer(t//5,dense.copy())
                 distance=float(np.linalg.norm(goal-odom_pos))
                 goal_angle=wrap(math.atan2(*(goal-odom_pos)[::-1])-odom_yaw)
                 if method in ("continuous_teacher","continuous_raw","continuous_mix"):

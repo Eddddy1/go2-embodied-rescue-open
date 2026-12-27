@@ -1,0 +1,62 @@
+[
+  {
+    "layout": "replay_frozen",
+    "seed": 86201,
+    "method": "heuristic",
+    "status": "TIMEOUT",
+    "success": false,
+    "duration_s": 38.0,
+    "goal_error_m": 3.622,
+    "travel_m": 4.291,
+    "odometry_xy_error_m": 0.017,
+    "guard_halt_decisions": 3,
+    "detour_side_decisions": 1,
+    "obstacle_contact": false,
+    "mode": "frozen",
+    "layout_seed": 85001,
+    "domain": "extreme",
+    "native_steps": 19000,
+    "numeric_valid": true,
+    "warnings": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dt_s": 0.002
+  },
+  {
+    "layout": "replay_censor",
+    "seed": 86201,
+    "method": "heuristic",
+    "status": "REACHED",
+    "success": true,
+    "duration_s": 37.18,
+    "goal_error_m": 0.349,
+    "travel_m": 7.919,
+    "odometry_xy_error_m": 0.071,
+    "guard_halt_decisions": 2,
+    "detour_side_decisions": 1,
+    "obstacle_contact": false,
+    "mode": "censor",
+    "layout_seed": 85001,
+    "domain": "extreme",
+    "native_steps": 18590,
+    "numeric_valid": true,
+    "warnings": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dt_s": 0.002
+  }
+]

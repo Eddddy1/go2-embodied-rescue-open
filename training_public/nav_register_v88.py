@@ -18,7 +18,7 @@ CONF={'interval_ticks':10,'keyframes':3,'max_range':3.68,'max_gap_m':.35,'min_se
 def rot(yaw):
     c,s=math.cos(yaw),math.sin(yaw);return np.array([[c,-s],[s,c]])
 def points(scan):
-    d=np.asarray(scan);p=np.stack([np.cos(old.ANG)*d+old.CFG['sensor_origin_forward_m'],np.sin(old.ANG)*d],axis=1)
+    d=np.asarray(scan);angles=old.ANG if len(d)==72 else np.arange(len(d))*2*np.pi/len(d);p=np.stack([np.cos(angles)*d+old.CFG['sensor_origin_forward_m'],np.sin(angles)*d],axis=1)
     valid=np.isfinite(d)&(d>.009)&(d<CONF['max_range'])
     return p,valid
 def segments(scan,pos,yaw):

@@ -1,0 +1,649 @@
+{
+  "config": {
+    "interval_ticks": 10,
+    "keyframes": 3,
+    "max_range": 3.68,
+    "max_gap_m": 0.35,
+    "min_segment_m": 0.045,
+    "max_match_m": 0.22,
+    "min_points": 12,
+    "min_eigenvalue": 0.035,
+    "max_condition": 60.0,
+    "huber_m": 0.06,
+    "max_translation_m": 0.08,
+    "max_rotation_rad": 0.04,
+    "prior_weight": 0.08,
+    "gain": 0.65,
+    "min_improvement_m": 0.001,
+    "max_rms_m": 0.12,
+    "auxiliary_beams": 360,
+    "original_beams": 72,
+    "extra_beams": 288
+  },
+  "domains": {
+    "nominal": [
+      0.025,
+      0.025,
+      false
+    ],
+    "extreme": [
+      0.08,
+      0.2,
+      false
+    ],
+    "nominal_drift": [
+      0.025,
+      0.025,
+      true
+    ],
+    "extreme_drift": [
+      0.08,
+      0.2,
+      true
+    ]
+  },
+  "seeds": [
+    91000,
+    91001,
+    91002,
+    91003,
+    91004,
+    91005,
+    91006,
+    91007
+  ],
+  "results": {
+    "nominal": {
+      "frozen": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 125860,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.2915,
+        "executed": {
+          "turn": 547,
+          "translate": 1298,
+          "no_target": 4,
+          "blocked": 3,
+          "no_path": 664,
+          "align_turn": 3
+        },
+        "geometry": {
+          "cell_samples": 10367,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "disabled": 254
+        },
+        "extra_casts": 73152,
+        "auxiliary_frames": 254,
+        "original_finite": 4580,
+        "dense_finite": 23026,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.0,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0
+      },
+      "registered72": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 126130,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.323875,
+        "executed": {
+          "turn": 548,
+          "translate": 1305,
+          "no_path": 668,
+          "align_turn": 3
+        },
+        "geometry": {
+          "cell_samples": 10494,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "initial": 8,
+          "few_points": 67,
+          "no_improvement": 43,
+          "accepted": 42,
+          "few_correspondences": 87,
+          "degenerate": 7
+        },
+        "extra_casts": 73152,
+        "auxiliary_frames": 254,
+        "original_finite": 4623,
+        "dense_finite": 23164,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.02391599511365963,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.01307900424222869,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.005985509698519242,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 125860,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.2905,
+        "executed": {
+          "turn": 547,
+          "translate": 1298,
+          "no_target": 4,
+          "blocked": 3,
+          "no_path": 664,
+          "align_turn": 3
+        },
+        "geometry": {
+          "cell_samples": 10371,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "initial": 8,
+          "degenerate": 65,
+          "few_correspondences": 4,
+          "no_improvement": 175,
+          "accepted": 2
+        },
+        "extra_casts": 73152,
+        "auxiliary_frames": 254,
+        "original_finite": 4582,
+        "dense_finite": 23030,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.0022418399854692715,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0006176757638242525,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0005276705508015511,
+        "paired_wins": [],
+        "paired_losses": []
+      }
+    },
+    "extreme": {
+      "frozen": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 127020,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.8407499999999999,
+        "executed": {
+          "turn": 566,
+          "translate": 1112,
+          "blocked": 89,
+          "align_turn": 23,
+          "no_path": 748,
+          "no_target": 4
+        },
+        "geometry": {
+          "cell_samples": 14531,
+          "far_proxy_cell_samples": 5
+        },
+        "registration": {
+          "disabled": 256
+        },
+        "extra_casts": 73728,
+        "auxiliary_frames": 256,
+        "original_finite": 4114,
+        "dense_finite": 20771,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.0,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0
+      },
+      "registered72": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 127240,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.434125,
+        "executed": {
+          "turn": 521,
+          "translate": 1236,
+          "blocked": 19,
+          "align_turn": 21,
+          "no_path": 748,
+          "no_target": 1
+        },
+        "geometry": {
+          "cell_samples": 15074,
+          "far_proxy_cell_samples": 4
+        },
+        "registration": {
+          "initial": 8,
+          "few_points": 89,
+          "accepted": 51,
+          "no_improvement": 12,
+          "few_correspondences": 94,
+          "degenerate": 2
+        },
+        "extra_casts": 73728,
+        "auxiliary_frames": 256,
+        "original_finite": 3885,
+        "dense_finite": 19623,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.03620087922725927,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.022496590139695346,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.012691231920997914,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 8,
+        "success": 4,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 4,
+          "TIMEOUT": 4
+        },
+        "native_steps": 127090,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 2,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.8402500000000002,
+        "executed": {
+          "turn": 566,
+          "translate": 1115,
+          "blocked": 87,
+          "align_turn": 23,
+          "no_path": 748,
+          "no_target": 4
+        },
+        "geometry": {
+          "cell_samples": 14554,
+          "far_proxy_cell_samples": 5
+        },
+        "registration": {
+          "initial": 8,
+          "degenerate": 97,
+          "few_correspondences": 5,
+          "no_improvement": 128,
+          "accepted": 18
+        },
+        "extra_casts": 73728,
+        "auxiliary_frames": 256,
+        "original_finite": 4111,
+        "dense_finite": 20751,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.005990902839893345,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0029363623850905797,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.004094604813057956,
+        "paired_wins": [],
+        "paired_losses": []
+      }
+    },
+    "nominal_drift": {
+      "frozen": {
+        "n": 8,
+        "success": 1,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 7,
+          "REACHED": 1
+        },
+        "native_steps": 146710,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 2.416875,
+        "executed": {
+          "turn": 704,
+          "translate": 1062,
+          "goal_stop": 346,
+          "no_path": 647,
+          "align_turn": 43,
+          "no_target": 10,
+          "blocked": 123
+        },
+        "geometry": {
+          "cell_samples": 13008,
+          "far_proxy_cell_samples": 1417
+        },
+        "registration": {
+          "disabled": 294
+        },
+        "extra_casts": 84672,
+        "auxiliary_frames": 294,
+        "original_finite": 5081,
+        "dense_finite": 25510,
+        "raw_terminal_m": 0.4165141425948649,
+        "corrected_terminal_m": 0.4165141425948649,
+        "raw_mean_m": 0.18130108089345603,
+        "corrected_mean_m": 0.18130108089345603,
+        "raw_terminal_yaw": 0.3658749999999998,
+        "corrected_terminal_yaw": 0.3658749999999998
+      },
+      "registered72": {
+        "n": 8,
+        "success": 1,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 7,
+          "REACHED": 1
+        },
+        "native_steps": 146930,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 1.93175,
+        "executed": {
+          "turn": 651,
+          "translate": 1170,
+          "goal_stop": 346,
+          "no_path": 749,
+          "align_turn": 21,
+          "no_target": 2
+        },
+        "geometry": {
+          "cell_samples": 12997,
+          "far_proxy_cell_samples": 1145
+        },
+        "registration": {
+          "initial": 8,
+          "few_points": 97,
+          "no_improvement": 44,
+          "accepted": 88,
+          "few_correspondences": 39,
+          "degenerate": 18
+        },
+        "extra_casts": 84672,
+        "auxiliary_frames": 294,
+        "original_finite": 4846,
+        "dense_finite": 24399,
+        "raw_terminal_m": 0.4860125242372624,
+        "corrected_terminal_m": 0.3806013073754461,
+        "raw_mean_m": 0.22552068670930878,
+        "corrected_mean_m": 0.17856590247794685,
+        "raw_terminal_yaw": 0.36637499999999995,
+        "corrected_terminal_yaw": 0.30336043595783696,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 8,
+        "success": 1,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 7,
+          "REACHED": 1
+        },
+        "native_steps": 146790,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 2.43225,
+        "executed": {
+          "turn": 725,
+          "translate": 1180,
+          "goal_stop": 346,
+          "no_path": 633,
+          "align_turn": 32,
+          "no_target": 4,
+          "blocked": 16
+        },
+        "geometry": {
+          "cell_samples": 12617,
+          "far_proxy_cell_samples": 1017
+        },
+        "registration": {
+          "initial": 8,
+          "degenerate": 108,
+          "few_correspondences": 4,
+          "no_improvement": 62,
+          "accepted": 112
+        },
+        "extra_casts": 84672,
+        "auxiliary_frames": 294,
+        "original_finite": 5032,
+        "dense_finite": 25177,
+        "raw_terminal_m": 0.5028686649176762,
+        "corrected_terminal_m": 0.4716116878047956,
+        "raw_mean_m": 0.19361185515637208,
+        "corrected_mean_m": 0.19323201018273772,
+        "raw_terminal_yaw": 0.36599999999999994,
+        "corrected_terminal_yaw": 0.3116039130840719,
+        "paired_wins": [],
+        "paired_losses": []
+      }
+    },
+    "extreme_drift": {
+      "frozen": {
+        "n": 8,
+        "success": 0,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "native_steps": 152000,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 0,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 2.7573749999999997,
+        "executed": {
+          "turn": 654,
+          "translate": 1093,
+          "goal_stop": 307,
+          "blocked": 99,
+          "align_turn": 7,
+          "no_path": 865,
+          "no_target": 15
+        },
+        "geometry": {
+          "cell_samples": 19805,
+          "far_proxy_cell_samples": 2362
+        },
+        "registration": {
+          "disabled": 304
+        },
+        "extra_casts": 87552,
+        "auxiliary_frames": 304,
+        "original_finite": 4608,
+        "dense_finite": 23107,
+        "raw_terminal_m": 0.4937685776098871,
+        "corrected_terminal_m": 0.4937685776098871,
+        "raw_mean_m": 0.19532290897095203,
+        "corrected_mean_m": 0.19532290897095203,
+        "raw_terminal_yaw": 0.3789999999999999,
+        "corrected_terminal_yaw": 0.3789999999999999
+      },
+      "registered72": {
+        "n": 8,
+        "success": 0,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 8
+        },
+        "native_steps": 152000,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 0,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 2.893875,
+        "executed": {
+          "turn": 830,
+          "translate": 974,
+          "goal_stop": 307,
+          "blocked": 23,
+          "align_turn": 30,
+          "no_path": 860,
+          "no_target": 16
+        },
+        "geometry": {
+          "cell_samples": 19722,
+          "far_proxy_cell_samples": 2280
+        },
+        "registration": {
+          "initial": 8,
+          "few_points": 122,
+          "few_correspondences": 75,
+          "accepted": 82,
+          "no_improvement": 16,
+          "degenerate": 1
+        },
+        "extra_casts": 87552,
+        "auxiliary_frames": 304,
+        "original_finite": 4341,
+        "dense_finite": 21808,
+        "raw_terminal_m": 0.44277823395572985,
+        "corrected_terminal_m": 0.4415078591716035,
+        "raw_mean_m": 0.18794586612997882,
+        "corrected_mean_m": 0.19624828151429857,
+        "raw_terminal_yaw": 0.3789999999999999,
+        "corrected_terminal_yaw": 0.3559330188335005,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 8,
+        "success": 1,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 7,
+          "REACHED": 1
+        },
+        "native_steps": 149460,
+        "numeric_valid": 8,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 2,
+        "mean_goal_error": 2.5957500000000002,
+        "executed": {
+          "turn": 632,
+          "translate": 1145,
+          "goal_stop": 307,
+          "blocked": 109,
+          "align_turn": 11,
+          "no_path": 785,
+          "no_target": 1
+        },
+        "geometry": {
+          "cell_samples": 18800,
+          "far_proxy_cell_samples": 1638
+        },
+        "registration": {
+          "initial": 8,
+          "degenerate": 138,
+          "few_correspondences": 5,
+          "no_improvement": 99,
+          "accepted": 49
+        },
+        "extra_casts": 86112,
+        "auxiliary_frames": 299,
+        "original_finite": 4459,
+        "dense_finite": 22530,
+        "raw_terminal_m": 0.5453186499158937,
+        "corrected_terminal_m": 0.5312881183847784,
+        "raw_mean_m": 0.19940051782703114,
+        "corrected_mean_m": 0.1997561839699377,
+        "raw_terminal_yaw": 0.3727499999999999,
+        "corrected_terminal_yaw": 0.34869463254718996,
+        "paired_wins": [
+          91007
+        ],
+        "paired_losses": []
+      }
+    }
+  },
+  "promoted": false
+}

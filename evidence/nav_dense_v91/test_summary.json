@@ -1,0 +1,682 @@
+{
+  "config": {
+    "interval_ticks": 10,
+    "keyframes": 3,
+    "max_range": 3.68,
+    "max_gap_m": 0.35,
+    "min_segment_m": 0.045,
+    "max_match_m": 0.22,
+    "min_points": 12,
+    "min_eigenvalue": 0.035,
+    "max_condition": 60.0,
+    "huber_m": 0.06,
+    "max_translation_m": 0.08,
+    "max_rotation_rad": 0.04,
+    "prior_weight": 0.08,
+    "gain": 0.65,
+    "min_improvement_m": 0.001,
+    "max_rms_m": 0.12,
+    "auxiliary_beams": 360,
+    "original_beams": 72,
+    "extra_beams": 288
+  },
+  "domains": {
+    "nominal": [
+      0.025,
+      0.025,
+      false
+    ],
+    "extreme": [
+      0.08,
+      0.2,
+      false
+    ],
+    "nominal_drift": [
+      0.025,
+      0.025,
+      true
+    ],
+    "extreme_drift": [
+      0.08,
+      0.2,
+      true
+    ]
+  },
+  "seeds": [
+    93000,
+    93001,
+    93002,
+    93003,
+    93004,
+    93005,
+    93006,
+    93007,
+    93008,
+    93009,
+    93010,
+    93011,
+    93012,
+    93013,
+    93014,
+    93015,
+    93102,
+    93106,
+    93110,
+    93114
+  ],
+  "results": {
+    "nominal": {
+      "frozen": {
+        "n": 20,
+        "success": 15,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 15,
+          "TIMEOUT": 5
+        },
+        "native_steps": 288810,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 3,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.0309,
+        "executed": {
+          "turn": 1202,
+          "translate": 3225,
+          "align_turn": 31,
+          "no_path": 1320,
+          "blocked": 5
+        },
+        "geometry": {
+          "cell_samples": 22700,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "disabled": 584
+        },
+        "extra_casts": 168192,
+        "auxiliary_frames": 584,
+        "original_finite": 9677,
+        "dense_finite": 48374,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.0,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0
+      },
+      "registered72": {
+        "n": 20,
+        "success": 15,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 15,
+          "TIMEOUT": 5
+        },
+        "native_steps": 289780,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 3,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.2370999999999999,
+        "executed": {
+          "turn": 1216,
+          "translate": 3034,
+          "align_turn": 24,
+          "no_path": 1324,
+          "goal_stop": 1,
+          "blocked": 204
+        },
+        "geometry": {
+          "cell_samples": 22615,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "initial": 20,
+          "few_points": 180,
+          "no_improvement": 88,
+          "accepted": 92,
+          "few_correspondences": 191,
+          "degenerate": 16
+        },
+        "extra_casts": 169056,
+        "auxiliary_frames": 587,
+        "original_finite": 10151,
+        "dense_finite": 50747,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.01743079001093139,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.010304144063429093,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0049879058045819045,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 20,
+        "success": 14,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 14,
+          "TIMEOUT": 6
+        },
+        "native_steps": 288650,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 2,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.0341500000000001,
+        "executed": {
+          "turn": 1207,
+          "translate": 3219,
+          "align_turn": 29,
+          "no_path": 1320,
+          "blocked": 5
+        },
+        "geometry": {
+          "cell_samples": 22654,
+          "far_proxy_cell_samples": 0
+        },
+        "registration": {
+          "initial": 20,
+          "degenerate": 147,
+          "few_correspondences": 8,
+          "no_improvement": 392,
+          "accepted": 18
+        },
+        "extra_casts": 168480,
+        "auxiliary_frames": 585,
+        "original_finite": 9682,
+        "dense_finite": 48413,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.004083036441051338,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0012696230003203838,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0014253196711510262,
+        "paired_wins": [],
+        "paired_losses": [
+          93005
+        ]
+      }
+    },
+    "extreme": {
+      "frozen": {
+        "n": 20,
+        "success": 13,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 13,
+          "TIMEOUT": 7
+        },
+        "native_steps": 293270,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 1,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.1486500000000002,
+        "executed": {
+          "turn": 1211,
+          "translate": 3126,
+          "align_turn": 32,
+          "no_target": 6,
+          "blocked": 7,
+          "no_path": 1487
+        },
+        "geometry": {
+          "cell_samples": 32993,
+          "far_proxy_cell_samples": 10
+        },
+        "registration": {
+          "disabled": 593
+        },
+        "extra_casts": 170784,
+        "auxiliary_frames": 593,
+        "original_finite": 8150,
+        "dense_finite": 41069,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.0,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.0,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.0
+      },
+      "registered72": {
+        "n": 20,
+        "success": 12,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 12,
+          "TIMEOUT": 8
+        },
+        "native_steps": 293860,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 0,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.20775,
+        "executed": {
+          "turn": 1220,
+          "translate": 3084,
+          "blocked": 48,
+          "align_turn": 42,
+          "no_path": 1479,
+          "no_target": 9
+        },
+        "geometry": {
+          "cell_samples": 33553,
+          "far_proxy_cell_samples": 1
+        },
+        "registration": {
+          "initial": 20,
+          "few_points": 261,
+          "no_improvement": 18,
+          "accepted": 97,
+          "few_correspondences": 198
+        },
+        "extra_casts": 171072,
+        "auxiliary_frames": 594,
+        "original_finite": 8192,
+        "dense_finite": 41142,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.034032460499449746,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.023671349900496064,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.008384506290785087,
+        "paired_wins": [],
+        "paired_losses": [
+          93005
+        ]
+      },
+      "registered360": {
+        "n": 20,
+        "success": 12,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 12,
+          "TIMEOUT": 8
+        },
+        "native_steps": 293220,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 0,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 0,
+        "mean_goal_error": 1.1498000000000004,
+        "executed": {
+          "turn": 1213,
+          "translate": 3126,
+          "align_turn": 29,
+          "no_target": 6,
+          "blocked": 8,
+          "no_path": 1487
+        },
+        "geometry": {
+          "cell_samples": 32942,
+          "far_proxy_cell_samples": 1
+        },
+        "registration": {
+          "initial": 20,
+          "degenerate": 245,
+          "few_correspondences": 16,
+          "no_improvement": 268,
+          "accepted": 43
+        },
+        "extra_casts": 170496,
+        "auxiliary_frames": 592,
+        "original_finite": 8135,
+        "dense_finite": 41015,
+        "raw_terminal_m": 0.0,
+        "corrected_terminal_m": 0.01108156113915138,
+        "raw_mean_m": 0.0,
+        "corrected_mean_m": 0.00477247171426966,
+        "raw_terminal_yaw": 0.0,
+        "corrected_terminal_yaw": 0.004059830469486348,
+        "paired_wins": [],
+        "paired_losses": [
+          93005
+        ]
+      }
+    },
+    "nominal_drift": {
+      "frozen": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 365450,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 10,
+        "mean_goal_error": 1.5238,
+        "executed": {
+          "turn": 1276,
+          "translate": 3096,
+          "goal_stop": 1396,
+          "align_turn": 35,
+          "blocked": 58,
+          "no_path": 1443,
+          "no_target": 6
+        },
+        "geometry": {
+          "cell_samples": 32020,
+          "far_proxy_cell_samples": 4427
+        },
+        "registration": {
+          "disabled": 732
+        },
+        "extra_casts": 210816,
+        "auxiliary_frames": 732,
+        "original_finite": 11074,
+        "dense_finite": 55461,
+        "raw_terminal_m": 0.5263648446041485,
+        "corrected_terminal_m": 0.5263648446041485,
+        "raw_mean_m": 0.2386304621417424,
+        "corrected_mean_m": 0.2386304621417424,
+        "raw_terminal_yaw": 0.3644999999999999,
+        "corrected_terminal_yaw": 0.3644999999999999
+      },
+      "registered72": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 365520,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 10,
+        "mean_goal_error": 1.6718999999999997,
+        "executed": {
+          "turn": 1431,
+          "translate": 3019,
+          "goal_stop": 1393,
+          "align_turn": 38,
+          "blocked": 8,
+          "no_path": 1419,
+          "no_target": 3
+        },
+        "geometry": {
+          "cell_samples": 31423,
+          "far_proxy_cell_samples": 3294
+        },
+        "registration": {
+          "initial": 20,
+          "few_points": 326,
+          "accepted": 174,
+          "no_improvement": 66,
+          "few_correspondences": 101,
+          "degenerate": 45
+        },
+        "extra_casts": 210816,
+        "auxiliary_frames": 732,
+        "original_finite": 10889,
+        "dense_finite": 54412,
+        "raw_terminal_m": 0.4686045601904598,
+        "corrected_terminal_m": 0.40225215453119356,
+        "raw_mean_m": 0.2320118477137611,
+        "corrected_mean_m": 0.19694529531657445,
+        "raw_terminal_yaw": 0.36454999999999993,
+        "corrected_terminal_yaw": 0.31945740288939295,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 20,
+        "success": 3,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 17,
+          "REACHED": 3
+        },
+        "native_steps": 360630,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 2,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 10,
+        "mean_goal_error": 1.5732500000000003,
+        "executed": {
+          "turn": 1293,
+          "translate": 2957,
+          "goal_stop": 1374,
+          "align_turn": 51,
+          "blocked": 57,
+          "no_path": 1473,
+          "no_target": 8
+        },
+        "geometry": {
+          "cell_samples": 29887,
+          "far_proxy_cell_samples": 2805
+        },
+        "registration": {
+          "initial": 20,
+          "degenerate": 235,
+          "no_improvement": 175,
+          "accepted": 289,
+          "few_correspondences": 3
+        },
+        "extra_casts": 207936,
+        "auxiliary_frames": 722,
+        "original_finite": 10952,
+        "dense_finite": 54817,
+        "raw_terminal_m": 0.4902766258411613,
+        "corrected_terminal_m": 0.45526120916268226,
+        "raw_mean_m": 0.2274458999353323,
+        "corrected_mean_m": 0.21590550491560792,
+        "raw_terminal_yaw": 0.3596499999999998,
+        "corrected_terminal_yaw": 0.3066344276763724,
+        "paired_wins": [
+          93015
+        ],
+        "paired_losses": []
+      }
+    },
+    "extreme_drift": {
+      "frozen": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 367570,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 10,
+        "mean_goal_error": 1.7542499999999996,
+        "executed": {
+          "turn": 1312,
+          "translate": 2765,
+          "goal_stop": 1429,
+          "blocked": 94,
+          "no_path": 1721,
+          "align_turn": 16,
+          "no_target": 15
+        },
+        "geometry": {
+          "cell_samples": 44317,
+          "far_proxy_cell_samples": 5115
+        },
+        "registration": {
+          "disabled": 736
+        },
+        "extra_casts": 211968,
+        "auxiliary_frames": 736,
+        "original_finite": 9291,
+        "dense_finite": 46588,
+        "raw_terminal_m": 0.46038697450769056,
+        "corrected_terminal_m": 0.46038697450769056,
+        "raw_mean_m": 0.21651709251823523,
+        "corrected_mean_m": 0.21651709251823523,
+        "raw_terminal_yaw": 0.3665999999999999,
+        "corrected_terminal_yaw": 0.3665999999999999
+      },
+      "registered72": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 367110,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 10,
+        "mean_goal_error": 1.7506499999999996,
+        "executed": {
+          "turn": 1252,
+          "translate": 2859,
+          "goal_stop": 1423,
+          "blocked": 64,
+          "no_path": 1711,
+          "align_turn": 24,
+          "no_target": 10
+        },
+        "geometry": {
+          "cell_samples": 42730,
+          "far_proxy_cell_samples": 4203
+        },
+        "registration": {
+          "initial": 20,
+          "few_points": 389,
+          "no_improvement": 34,
+          "accepted": 139,
+          "few_correspondences": 152,
+          "degenerate": 1
+        },
+        "extra_casts": 211680,
+        "auxiliary_frames": 735,
+        "original_finite": 9163,
+        "dense_finite": 46042,
+        "raw_terminal_m": 0.47422733265845085,
+        "corrected_terminal_m": 0.47741586966008986,
+        "raw_mean_m": 0.21770101005515077,
+        "corrected_mean_m": 0.22695239842754383,
+        "raw_terminal_yaw": 0.3661499999999999,
+        "corrected_terminal_yaw": 0.35092177517185047,
+        "paired_wins": [],
+        "paired_losses": []
+      },
+      "registered360": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 366800,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "goal_stop_timeouts": 11,
+        "mean_goal_error": 1.86615,
+        "executed": {
+          "turn": 1340,
+          "translate": 2860,
+          "goal_stop": 1417,
+          "blocked": 18,
+          "no_path": 1667,
+          "align_turn": 28,
+          "no_target": 7
+        },
+        "geometry": {
+          "cell_samples": 43657,
+          "far_proxy_cell_samples": 4361
+        },
+        "registration": {
+          "initial": 20,
+          "degenerate": 396,
+          "few_correspondences": 16,
+          "no_improvement": 200,
+          "accepted": 102,
+          "few_points": 1
+        },
+        "extra_casts": 211680,
+        "auxiliary_frames": 735,
+        "original_finite": 9293,
+        "dense_finite": 46565,
+        "raw_terminal_m": 0.47306883085268225,
+        "corrected_terminal_m": 0.4576549146735361,
+        "raw_mean_m": 0.2137932067112942,
+        "corrected_mean_m": 0.2114254843966362,
+        "raw_terminal_yaw": 0.3658499999999999,
+        "corrected_terminal_yaw": 0.34547501467512937,
+        "paired_wins": [],
+        "paired_losses": []
+      }
+    }
+  },
+  "promoted": false
+}
