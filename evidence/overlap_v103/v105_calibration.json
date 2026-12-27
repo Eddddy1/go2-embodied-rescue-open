@@ -1,0 +1,271 @@
+{
+  "lock": {
+    "threshold_m": 0.03291852389380277,
+    "validation_target_tp": 60
+  },
+  "validation": {
+    "all": {
+      "persistence": {
+        "tp": 60,
+        "fp": 23,
+        "fn": 4,
+        "tn": 2235,
+        "positive": 64,
+        "samples": 2322
+      },
+      "state_uncalibrated": {
+        "tp": 55,
+        "fp": 2,
+        "fn": 9,
+        "tn": 2256,
+        "positive": 64,
+        "samples": 2322
+      },
+      "state_calibrated": {
+        "tp": 60,
+        "fp": 18,
+        "fn": 4,
+        "tn": 2240,
+        "positive": 64,
+        "samples": 2322
+      }
+    },
+    "nominal": {
+      "persistence": {
+        "tp": 5,
+        "fp": 4,
+        "fn": 0,
+        "tn": 685,
+        "positive": 5,
+        "samples": 694
+      },
+      "state_uncalibrated": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 689,
+        "positive": 5,
+        "samples": 694
+      },
+      "state_calibrated": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 0,
+        "tn": 687,
+        "positive": 5,
+        "samples": 694
+      }
+    },
+    "low_friction": {
+      "persistence": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 505,
+        "positive": 3,
+        "samples": 508
+      },
+      "state_uncalibrated": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 505,
+        "positive": 3,
+        "samples": 508
+      },
+      "state_calibrated": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 505,
+        "positive": 3,
+        "samples": 508
+      }
+    },
+    "mass_high": {
+      "persistence": {
+        "tp": 28,
+        "fp": 4,
+        "fn": 4,
+        "tn": 466,
+        "positive": 32,
+        "samples": 502
+      },
+      "state_uncalibrated": {
+        "tp": 28,
+        "fp": 2,
+        "fn": 4,
+        "tn": 468,
+        "positive": 32,
+        "samples": 502
+      },
+      "state_calibrated": {
+        "tp": 28,
+        "fp": 6,
+        "fn": 4,
+        "tn": 464,
+        "positive": 32,
+        "samples": 502
+      }
+    },
+    "combined": {
+      "persistence": {
+        "tp": 24,
+        "fp": 15,
+        "fn": 0,
+        "tn": 579,
+        "positive": 24,
+        "samples": 618
+      },
+      "state_uncalibrated": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 4,
+        "tn": 594,
+        "positive": 24,
+        "samples": 618
+      },
+      "state_calibrated": {
+        "tp": 24,
+        "fp": 10,
+        "fn": 0,
+        "tn": 584,
+        "positive": 24,
+        "samples": 618
+      }
+    }
+  },
+  "test": {
+    "all": {
+      "persistence": {
+        "tp": 64,
+        "fp": 32,
+        "fn": 9,
+        "tn": 4079,
+        "positive": 73,
+        "samples": 4184
+      },
+      "state_uncalibrated": {
+        "tp": 47,
+        "fp": 5,
+        "fn": 26,
+        "tn": 4106,
+        "positive": 73,
+        "samples": 4184
+      },
+      "state_calibrated": {
+        "tp": 61,
+        "fp": 13,
+        "fn": 12,
+        "tn": 4098,
+        "positive": 73,
+        "samples": 4184
+      }
+    },
+    "nominal": {
+      "persistence": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1161,
+        "positive": 9,
+        "samples": 1170
+      },
+      "state_uncalibrated": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 1,
+        "tn": 1161,
+        "positive": 9,
+        "samples": 1170
+      },
+      "state_calibrated": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1161,
+        "positive": 9,
+        "samples": 1170
+      }
+    },
+    "low_friction": {
+      "persistence": {
+        "tp": 13,
+        "fp": 6,
+        "fn": 5,
+        "tn": 1021,
+        "positive": 18,
+        "samples": 1045
+      },
+      "state_uncalibrated": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 11,
+        "tn": 1026,
+        "positive": 18,
+        "samples": 1045
+      },
+      "state_calibrated": {
+        "tp": 11,
+        "fp": 3,
+        "fn": 7,
+        "tn": 1024,
+        "positive": 18,
+        "samples": 1045
+      }
+    },
+    "mass_high": {
+      "persistence": {
+        "tp": 21,
+        "fp": 12,
+        "fn": 0,
+        "tn": 919,
+        "positive": 21,
+        "samples": 952
+      },
+      "state_uncalibrated": {
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "tn": 927,
+        "positive": 21,
+        "samples": 952
+      },
+      "state_calibrated": {
+        "tp": 21,
+        "fp": 8,
+        "fn": 0,
+        "tn": 923,
+        "positive": 21,
+        "samples": 952
+      }
+    },
+    "combined": {
+      "persistence": {
+        "tp": 21,
+        "fp": 14,
+        "fn": 4,
+        "tn": 978,
+        "positive": 25,
+        "samples": 1017
+      },
+      "state_uncalibrated": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 9,
+        "tn": 992,
+        "positive": 25,
+        "samples": 1017
+      },
+      "state_calibrated": {
+        "tp": 20,
+        "fp": 2,
+        "fn": 5,
+        "tn": 990,
+        "positive": 25,
+        "samples": 1017
+      }
+    }
+  },
+  "scope": "Offline risk screening only. No intervention. Correlated frames, not independent safety trials."
+}

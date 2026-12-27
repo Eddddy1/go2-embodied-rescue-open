@@ -1,0 +1,195 @@
+{
+  "metrics": {
+    "all": {
+      "persistence": {
+        "mae_m": [
+          0.0061149083851604336,
+          0.006578995058326951
+        ],
+        "scene_balanced_mae_m": 0.006337772734976226,
+        "risk_tp": 60,
+        "risk_fp": 23,
+        "risk_n": 64,
+        "samples": 2322,
+        "scenes": 16
+      },
+      "state": {
+        "mae_m": [
+          0.0036013051943786754,
+          0.004262477930052466
+        ],
+        "scene_balanced_mae_m": 0.00390868799856728,
+        "risk_tp": 55,
+        "risk_fp": 2,
+        "risk_n": 64,
+        "samples": 2322,
+        "scenes": 16
+      },
+      "full": {
+        "mae_m": [
+          0.003636701154117762,
+          0.004458743895139846
+        ],
+        "scene_balanced_mae_m": 0.004031079462151102,
+        "risk_tp": 55,
+        "risk_fp": 2,
+        "risk_n": 64,
+        "samples": 2322,
+        "scenes": 16
+      }
+    },
+    "nominal": {
+      "persistence": {
+        "mae_m": [
+          0.00625263944421444,
+          0.006393006095171812
+        ],
+        "scene_balanced_mae_m": 0.006260770247309223,
+        "risk_tp": 5,
+        "risk_fp": 4,
+        "risk_n": 5,
+        "samples": 694,
+        "scenes": 4
+      },
+      "state": {
+        "mae_m": [
+          0.003704032599406354,
+          0.004472360353428532
+        ],
+        "scene_balanced_mae_m": 0.004015492959021564,
+        "risk_tp": 5,
+        "risk_fp": 0,
+        "risk_n": 5,
+        "samples": 694,
+        "scenes": 4
+      },
+      "full": {
+        "mae_m": [
+          0.003724727507087552,
+          0.004541821604672171
+        ],
+        "scene_balanced_mae_m": 0.004058954030199768,
+        "risk_tp": 5,
+        "risk_fp": 0,
+        "risk_n": 5,
+        "samples": 694,
+        "scenes": 4
+      }
+    },
+    "low_friction": {
+      "persistence": {
+        "mae_m": [
+          0.005103900311131334,
+          0.006571453901395082
+        ],
+        "scene_balanced_mae_m": 0.005963445467181229,
+        "risk_tp": 3,
+        "risk_fp": 0,
+        "risk_n": 3,
+        "samples": 508,
+        "scenes": 4
+      },
+      "state": {
+        "mae_m": [
+          0.00284576013232974,
+          0.0035382712682313763
+        ],
+        "scene_balanced_mae_m": 0.0032951184627084676,
+        "risk_tp": 2,
+        "risk_fp": 0,
+        "risk_n": 3,
+        "samples": 508,
+        "scenes": 4
+      },
+      "full": {
+        "mae_m": [
+          0.002907481855101163,
+          0.003744024777520993
+        ],
+        "scene_balanced_mae_m": 0.003431652380755811,
+        "risk_tp": 2,
+        "risk_fp": 0,
+        "risk_n": 3,
+        "samples": 508,
+        "scenes": 4
+      }
+    },
+    "mass_high": {
+      "persistence": {
+        "mae_m": [
+          0.006712139261295479,
+          0.006611533071577982
+        ],
+        "scene_balanced_mae_m": 0.0066290014575271896,
+        "risk_tp": 28,
+        "risk_fp": 4,
+        "risk_n": 32,
+        "samples": 502,
+        "scenes": 4
+      },
+      "state": {
+        "mae_m": [
+          0.0039397404085945945,
+          0.004771697426690098
+        ],
+        "scene_balanced_mae_m": 0.004325696004752291,
+        "risk_tp": 28,
+        "risk_fp": 2,
+        "risk_n": 32,
+        "samples": 502,
+        "scenes": 4
+      },
+      "full": {
+        "mae_m": [
+          0.0039794523505921305,
+          0.005001252507496306
+        ],
+        "scene_balanced_mae_m": 0.004470234215377868,
+        "risk_tp": 28,
+        "risk_fp": 2,
+        "risk_n": 32,
+        "samples": 502,
+        "scenes": 4
+      }
+    },
+    "combined": {
+      "persistence": {
+        "mae_m": [
+          0.006306165418823061,
+          0.006767624775962956
+        ],
+        "scene_balanced_mae_m": 0.00649787376788726,
+        "risk_tp": 24,
+        "risk_fp": 15,
+        "risk_n": 24,
+        "samples": 618,
+        "scenes": 4
+      },
+      "state": {
+        "mae_m": [
+          0.0038320974191282924,
+          0.004208449443110752
+        ],
+        "scene_balanced_mae_m": 0.0039984445677868,
+        "risk_tp": 20,
+        "risk_fp": 0,
+        "risk_n": 24,
+        "samples": 618,
+        "scenes": 4
+      },
+      "full": {
+        "mae_m": [
+          0.0038588565170777347,
+          0.004512274733217525
+        ],
+        "scene_balanced_mae_m": 0.004163477222270958,
+        "risk_tp": 20,
+        "risk_fp": 0,
+        "risk_n": 24,
+        "samples": 618,
+        "scenes": 4
+      }
+    }
+  },
+  "qualified": false
+}

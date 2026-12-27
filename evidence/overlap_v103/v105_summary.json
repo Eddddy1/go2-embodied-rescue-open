@@ -1,0 +1,331 @@
+{
+  "n": 32,
+  "steps": 174964,
+  "valid": 30,
+  "diagnosis": {
+    "nominal": [
+      {
+        "seed": 105000,
+        "first_status": "SUCCESS",
+        "overlap_controls": 140,
+        "tracking_mae_mps": 0.12879832329054516,
+        "opposite_sign_fraction": 0.49019607843137253,
+        "peak_slip_mps": 1.4294418894553713,
+        "mean_loaded_slip_mps": 0.14878412433689536,
+        "max_yawrate_error": 0.294560916007126
+      },
+      {
+        "seed": 105001,
+        "first_status": "SUCCESS",
+        "overlap_controls": 165,
+        "tracking_mae_mps": 0.166249540239355,
+        "opposite_sign_fraction": 0.5741935483870968,
+        "peak_slip_mps": 1.0804453221559098,
+        "mean_loaded_slip_mps": 0.14061100530034926,
+        "max_yawrate_error": 0.4306037615258576
+      },
+      {
+        "seed": 105002,
+        "first_status": "SUCCESS",
+        "overlap_controls": 145,
+        "tracking_mae_mps": 0.11980058975814127,
+        "opposite_sign_fraction": 0.6063829787234043,
+        "peak_slip_mps": 1.4149869661079995,
+        "mean_loaded_slip_mps": 0.13856145161548117,
+        "max_yawrate_error": 0.35170646949117557
+      },
+      {
+        "seed": 105003,
+        "first_status": "SUCCESS",
+        "overlap_controls": 134,
+        "tracking_mae_mps": 0.12944472874025903,
+        "opposite_sign_fraction": 0.45,
+        "peak_slip_mps": 1.299786596118475,
+        "mean_loaded_slip_mps": 0.1680494379860673,
+        "max_yawrate_error": 0.39483624021982017
+      },
+      {
+        "seed": 105004,
+        "first_status": "SUCCESS",
+        "overlap_controls": 138,
+        "tracking_mae_mps": 0.08121101328017238,
+        "opposite_sign_fraction": 0.45161290322580644,
+        "peak_slip_mps": 1.4550837367579288,
+        "mean_loaded_slip_mps": 0.1756447189414075,
+        "max_yawrate_error": 0.3913337754142671
+      },
+      {
+        "seed": 105005,
+        "first_status": "SUCCESS",
+        "overlap_controls": 146,
+        "tracking_mae_mps": 0.13287535236967532,
+        "opposite_sign_fraction": 0.7560975609756098,
+        "peak_slip_mps": 1.554473726376538,
+        "mean_loaded_slip_mps": 0.14944382785064786,
+        "max_yawrate_error": 0.7043486359205045
+      },
+      {
+        "seed": 105006,
+        "first_status": "CONTACT",
+        "overlap_controls": 146,
+        "tracking_mae_mps": 0.14509378691747127,
+        "opposite_sign_fraction": 0.711864406779661,
+        "peak_slip_mps": 1.2656086138934532,
+        "mean_loaded_slip_mps": 0.21216839940016527,
+        "max_yawrate_error": 1.5860365149785303
+      },
+      {
+        "seed": 105007,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 161,
+        "tracking_mae_mps": 0.1599826520350873,
+        "opposite_sign_fraction": 0.5263157894736842,
+        "peak_slip_mps": 1.5353570787486568,
+        "mean_loaded_slip_mps": 0.14819691670667987,
+        "max_yawrate_error": 0.42618264244628384
+      }
+    ],
+    "low_friction": [
+      {
+        "seed": 105020,
+        "first_status": "SUCCESS",
+        "overlap_controls": 195,
+        "tracking_mae_mps": 0.07630415135193273,
+        "opposite_sign_fraction": 0.48484848484848486,
+        "peak_slip_mps": 1.1275491053109372,
+        "mean_loaded_slip_mps": 0.23898102229206317,
+        "max_yawrate_error": 0.3600353862937564
+      },
+      {
+        "seed": 105021,
+        "first_status": "FALL",
+        "overlap_controls": 156,
+        "tracking_mae_mps": 0.1563430789830069,
+        "opposite_sign_fraction": 0.5084745762711864,
+        "peak_slip_mps": 2.5719255398090444,
+        "mean_loaded_slip_mps": 0.2799460369170909,
+        "max_yawrate_error": 1.642325320989794
+      },
+      {
+        "seed": 105022,
+        "first_status": "SUCCESS",
+        "overlap_controls": 132,
+        "tracking_mae_mps": 0.18784693179267778,
+        "opposite_sign_fraction": 0.48739495798319327,
+        "peak_slip_mps": 1.4220797098742715,
+        "mean_loaded_slip_mps": 0.23452819277680512,
+        "max_yawrate_error": 0.5229989530201457
+      },
+      {
+        "seed": 105023,
+        "first_status": "SUCCESS",
+        "overlap_controls": 136,
+        "tracking_mae_mps": 0.12153707957575109,
+        "opposite_sign_fraction": 0.47107438016528924,
+        "peak_slip_mps": 1.352526461475437,
+        "mean_loaded_slip_mps": 0.16356384537103474,
+        "max_yawrate_error": 0.41395954246957334
+      },
+      {
+        "seed": 105024,
+        "first_status": "CONTACT",
+        "overlap_controls": 164,
+        "tracking_mae_mps": 0.1265436195594087,
+        "opposite_sign_fraction": 0.6835443037974683,
+        "peak_slip_mps": 1.733201962651953,
+        "mean_loaded_slip_mps": 0.3373722932461726,
+        "max_yawrate_error": 1.7139202581082742
+      },
+      {
+        "seed": 105025,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 140,
+        "tracking_mae_mps": 0.1486906660441177,
+        "opposite_sign_fraction": 0.6621621621621622,
+        "peak_slip_mps": 1.3773957516880568,
+        "mean_loaded_slip_mps": 0.20352179906938464,
+        "max_yawrate_error": 0.7017937229086247
+      },
+      {
+        "seed": 105026,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 133,
+        "tracking_mae_mps": 0.17365521145681834,
+        "opposite_sign_fraction": 0.5089285714285714,
+        "peak_slip_mps": 1.638551617221364,
+        "mean_loaded_slip_mps": 0.18497760866866478,
+        "max_yawrate_error": 0.5088230249239437
+      }
+    ],
+    "mass_high": [
+      {
+        "seed": 105041,
+        "first_status": "SUCCESS",
+        "overlap_controls": 143,
+        "tracking_mae_mps": 0.10118399303428807,
+        "opposite_sign_fraction": 0.569620253164557,
+        "peak_slip_mps": 1.3127734285399701,
+        "mean_loaded_slip_mps": 0.1578141765924502,
+        "max_yawrate_error": 0.37169429830999906
+      },
+      {
+        "seed": 105042,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 122,
+        "tracking_mae_mps": 0.19594458879976162,
+        "opposite_sign_fraction": 0.5392156862745098,
+        "peak_slip_mps": 1.80340093990319,
+        "mean_loaded_slip_mps": 0.16934292446821364,
+        "max_yawrate_error": 0.5650499042346514
+      },
+      {
+        "seed": 105043,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 185,
+        "tracking_mae_mps": 0.14432342921687583,
+        "opposite_sign_fraction": 0.7719298245614035,
+        "peak_slip_mps": 1.2649911680124204,
+        "mean_loaded_slip_mps": 0.2000461730922504,
+        "max_yawrate_error": 0.8510432856080621
+      },
+      {
+        "seed": 105044,
+        "first_status": "CONTACT",
+        "overlap_controls": 97,
+        "tracking_mae_mps": 0.21675865484187756,
+        "opposite_sign_fraction": 0.6790123456790124,
+        "peak_slip_mps": 1.0676916542488677,
+        "mean_loaded_slip_mps": 0.13935846708755245,
+        "max_yawrate_error": 0.6617239138729845
+      },
+      {
+        "seed": 105045,
+        "first_status": "SUCCESS",
+        "overlap_controls": 155,
+        "tracking_mae_mps": 0.10659114814163798,
+        "opposite_sign_fraction": 0.5204081632653061,
+        "peak_slip_mps": 1.395506233255795,
+        "mean_loaded_slip_mps": 0.1769903871607718,
+        "max_yawrate_error": 0.3805073930208366
+      },
+      {
+        "seed": 105046,
+        "first_status": "SUCCESS",
+        "overlap_controls": 144,
+        "tracking_mae_mps": 0.1480714876015141,
+        "opposite_sign_fraction": 0.5555555555555556,
+        "peak_slip_mps": 1.160986077738906,
+        "mean_loaded_slip_mps": 0.18020113615698335,
+        "max_yawrate_error": 0.6131942193761358
+      },
+      {
+        "seed": 105047,
+        "first_status": "CONTACT",
+        "overlap_controls": 126,
+        "tracking_mae_mps": 0.24273982268961844,
+        "opposite_sign_fraction": 0.6888888888888889,
+        "peak_slip_mps": 1.2155462805117911,
+        "mean_loaded_slip_mps": 0.15948086688662172,
+        "max_yawrate_error": 0.663621644283563
+      }
+    ],
+    "combined": [
+      {
+        "seed": 105060,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 146,
+        "tracking_mae_mps": 0.13894252052850586,
+        "opposite_sign_fraction": 0.7291666666666666,
+        "peak_slip_mps": 1.21735255386274,
+        "mean_loaded_slip_mps": 0.20627605311238212,
+        "max_yawrate_error": 0.7355415852457028
+      },
+      {
+        "seed": 105061,
+        "first_status": "SUCCESS",
+        "overlap_controls": 137,
+        "tracking_mae_mps": 0.1343444000306361,
+        "opposite_sign_fraction": 0.48623853211009177,
+        "peak_slip_mps": 1.0207750905317983,
+        "mean_loaded_slip_mps": 0.10424584244495476,
+        "max_yawrate_error": 0.49268678533660026
+      },
+      {
+        "seed": 105062,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 75,
+        "tracking_mae_mps": 0.24670264659011035,
+        "opposite_sign_fraction": 0.328125,
+        "peak_slip_mps": 2.4300804526234754,
+        "mean_loaded_slip_mps": 0.30097900511442355,
+        "max_yawrate_error": 1.0835224180851624
+      },
+      {
+        "seed": 105063,
+        "first_status": "CONTACT",
+        "overlap_controls": 201,
+        "tracking_mae_mps": 0.19228430320803813,
+        "opposite_sign_fraction": 0.6992481203007519,
+        "peak_slip_mps": 1.4459391982741632,
+        "mean_loaded_slip_mps": 0.20221844740314301,
+        "max_yawrate_error": 0.5033810445208988
+      },
+      {
+        "seed": 105064,
+        "first_status": "SUCCESS",
+        "overlap_controls": 149,
+        "tracking_mae_mps": 0.1461933198878917,
+        "opposite_sign_fraction": 0.5702479338842975,
+        "peak_slip_mps": 1.0021207274383932,
+        "mean_loaded_slip_mps": 0.13931671041221305,
+        "max_yawrate_error": 0.4089464419259202
+      },
+      {
+        "seed": 105066,
+        "first_status": "SUCCESS",
+        "overlap_controls": 139,
+        "tracking_mae_mps": 0.14265857297081724,
+        "opposite_sign_fraction": 0.7671232876712328,
+        "peak_slip_mps": 1.474797920723085,
+        "mean_loaded_slip_mps": 0.1501874976391409,
+        "max_yawrate_error": 0.5192209961395975
+      },
+      {
+        "seed": 105067,
+        "first_status": "SUCCESS",
+        "overlap_controls": 185,
+        "tracking_mae_mps": 0.18399914895228758,
+        "opposite_sign_fraction": 0.5915492957746479,
+        "peak_slip_mps": 1.7267388686486358,
+        "mean_loaded_slip_mps": 0.3025316731215221,
+        "max_yawrate_error": 0.5257386439482455
+      }
+    ]
+  },
+  "arms": {
+    "frozen": {
+      "n": 32,
+      "qualified": 3,
+      "first": 16,
+      "valid": 30,
+      "falls": 3,
+      "exits": 15,
+      "contacts": 7,
+      "steps": 174964,
+      "active": 0,
+      "active_routes": 0,
+      "statuses": {
+        "SECOND_BODY_CLEARANCE_EXIT": 7,
+        "SECOND_CONTACT": 2,
+        "SUCCESS": 3,
+        "GOAL_FALL": 1,
+        "FIRST_CONTACT": 5,
+        "FIRST_BODY_CLEARANCE_EXIT": 8,
+        "FIRST_FALL": 1,
+        "SECOND_TIMEOUT": 3,
+        "SECOND_FALL": 1,
+        "FIRST_GAP_TIMEOUT": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "n": 16,
+  "steps": 67185,
+  "valid": 16,
+  "diagnosis": {
+    "nominal": [
+      {
+        "seed": 104000,
+        "first_status": "SUCCESS",
+        "overlap_controls": 149,
+        "tracking_mae_mps": 0.1536756944494276,
+        "opposite_sign_fraction": 0.5,
+        "peak_slip_mps": 1.2825918064373538,
+        "mean_loaded_slip_mps": 0.19043545603902107,
+        "max_yawrate_error": 0.39160774972937284
+      },
+      {
+        "seed": 104001,
+        "first_status": "SUCCESS",
+        "overlap_controls": 206,
+        "tracking_mae_mps": 0.15618769164534457,
+        "opposite_sign_fraction": 0.5126582278481012,
+        "peak_slip_mps": 1.1387620878522349,
+        "mean_loaded_slip_mps": 0.15540963579764608,
+        "max_yawrate_error": 0.42308634765849834
+      },
+      {
+        "seed": 104002,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 170,
+        "tracking_mae_mps": 0.14398709139098545,
+        "opposite_sign_fraction": 0.5978260869565217,
+        "peak_slip_mps": 1.6053677711895202,
+        "mean_loaded_slip_mps": 0.26641745526236243,
+        "max_yawrate_error": 0.4152717693146555
+      },
+      {
+        "seed": 104003,
+        "first_status": "SUCCESS",
+        "overlap_controls": 174,
+        "tracking_mae_mps": 0.13193420176350698,
+        "opposite_sign_fraction": 0.43609022556390975,
+        "peak_slip_mps": 1.3233271330878922,
+        "mean_loaded_slip_mps": 0.18240394492889395,
+        "max_yawrate_error": 0.38626171907016454
+      }
+    ],
+    "low_friction": [
+      {
+        "seed": 104020,
+        "first_status": "SUCCESS",
+        "overlap_controls": 135,
+        "tracking_mae_mps": 0.16263810111167135,
+        "opposite_sign_fraction": 0.5517241379310345,
+        "peak_slip_mps": 1.194472158254825,
+        "mean_loaded_slip_mps": 0.17915116460249325,
+        "max_yawrate_error": 0.48867107182829367
+      },
+      {
+        "seed": 104021,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 141,
+        "tracking_mae_mps": 0.10119048040205927,
+        "opposite_sign_fraction": 0.48,
+        "peak_slip_mps": 1.2583726385528842,
+        "mean_loaded_slip_mps": 0.17106360528449044,
+        "max_yawrate_error": 0.9961145905408061
+      },
+      {
+        "seed": 104022,
+        "first_status": "SUCCESS",
+        "overlap_controls": 143,
+        "tracking_mae_mps": 0.0882179198631631,
+        "opposite_sign_fraction": 0.6,
+        "peak_slip_mps": 1.095619781963212,
+        "mean_loaded_slip_mps": 0.1654451121715614,
+        "max_yawrate_error": 0.39455891313939134
+      },
+      {
+        "seed": 104023,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 94,
+        "tracking_mae_mps": 0.20676663629112627,
+        "opposite_sign_fraction": 0.6440677966101694,
+        "peak_slip_mps": 1.6595275202202122,
+        "mean_loaded_slip_mps": 0.2569107743243259,
+        "max_yawrate_error": 0.6754130761570825
+      }
+    ],
+    "mass_high": [
+      {
+        "seed": 104040,
+        "first_status": "SUCCESS",
+        "overlap_controls": 129,
+        "tracking_mae_mps": 0.0889227393093106,
+        "opposite_sign_fraction": 0.5365853658536586,
+        "peak_slip_mps": 0.9829798976398892,
+        "mean_loaded_slip_mps": 0.09837654749830341,
+        "max_yawrate_error": 0.38226834071809634
+      },
+      {
+        "seed": 104041,
+        "first_status": "CONTACT",
+        "overlap_controls": 147,
+        "tracking_mae_mps": 0.253275556499879,
+        "opposite_sign_fraction": 0.5039370078740157,
+        "peak_slip_mps": 1.689648980560464,
+        "mean_loaded_slip_mps": 0.24420938545299425,
+        "max_yawrate_error": 0.6167497038638915
+      },
+      {
+        "seed": 104042,
+        "first_status": "CONTACT",
+        "overlap_controls": 118,
+        "tracking_mae_mps": 0.24027250238582032,
+        "opposite_sign_fraction": 0.4423076923076923,
+        "peak_slip_mps": 1.168966117288931,
+        "mean_loaded_slip_mps": 0.17863824756052338,
+        "max_yawrate_error": 1.2512867074894793
+      },
+      {
+        "seed": 104043,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 123,
+        "tracking_mae_mps": 0.18969491087906307,
+        "opposite_sign_fraction": 0.6458333333333334,
+        "peak_slip_mps": 1.4131065496997601,
+        "mean_loaded_slip_mps": 0.1510276459997902,
+        "max_yawrate_error": 0.433982023105567
+      }
+    ],
+    "combined": [
+      {
+        "seed": 104060,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 152,
+        "tracking_mae_mps": 0.20304085949630699,
+        "opposite_sign_fraction": 0.7480314960629921,
+        "peak_slip_mps": 1.2301319180150472,
+        "mean_loaded_slip_mps": 0.17924169688997008,
+        "max_yawrate_error": 0.4286264070430405
+      },
+      {
+        "seed": 104061,
+        "first_status": "SUCCESS",
+        "overlap_controls": 153,
+        "tracking_mae_mps": 0.1694811566794798,
+        "opposite_sign_fraction": 0.5098039215686274,
+        "peak_slip_mps": 1.239701694763379,
+        "mean_loaded_slip_mps": 0.201666647830773,
+        "max_yawrate_error": 0.4254838524823487
+      },
+      {
+        "seed": 104062,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 148,
+        "tracking_mae_mps": 0.1760329325801114,
+        "opposite_sign_fraction": 0.7350427350427351,
+        "peak_slip_mps": 1.346674037806895,
+        "mean_loaded_slip_mps": 0.1514777328453502,
+        "max_yawrate_error": 0.39690968822158695
+      },
+      {
+        "seed": 104063,
+        "first_status": "BODY_CLEARANCE_EXIT",
+        "overlap_controls": 175,
+        "tracking_mae_mps": 0.18400029803212167,
+        "opposite_sign_fraction": 0.5741935483870968,
+        "peak_slip_mps": 1.3665289867410182,
+        "mean_loaded_slip_mps": 0.23111702597038677,
+        "max_yawrate_error": 2.276578279306849
+      }
+    ]
+  },
+  "arms": {
+    "frozen": {
+      "n": 16,
+      "qualified": 7,
+      "first": 7,
+      "valid": 16,
+      "falls": 0,
+      "exits": 7,
+      "contacts": 2,
+      "steps": 67185,
+      "active": 0,
+      "active_routes": 0,
+      "statuses": {
+        "SUCCESS": 7,
+        "BODY_CLEARANCE_EXIT": 7,
+        "CONTACT": 2
+      }
+    }
+  }
+}
