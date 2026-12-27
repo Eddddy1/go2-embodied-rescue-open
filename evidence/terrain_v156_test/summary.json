@@ -1,0 +1,4303 @@
+{
+  "n": 16,
+  "steps": 35520,
+  "numeric_valid": 16,
+  "queries": 710400,
+  "matched_groups": 8,
+  "identical_raw_sha_pairs": 0,
+  "variants": {
+    "proof": {
+      "n": 8,
+      "strict": 0,
+      "status": {
+        "SUPPORT_TRANSFER_REJECT": 8
+      },
+      "rear_final": 0,
+      "max_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        38,
+        16
+      ],
+      "flags": 25,
+      "solves": 1480,
+      "event_releases": 8,
+      "event_actual_support": 8,
+      "old_clearance": 8,
+      "literal_clearance": 6,
+      "cert_clearance": 16,
+      "actual_all_four": 0,
+      "fl_releases": 8,
+      "fr_support": 0,
+      "fr_certified": 8,
+      "fr_edge_min": 0.012446211717499066,
+      "fr_streaks": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fr_z_range": [
+        0.023571334473585892,
+        0.030652580465531543
+      ],
+      "fr_frame_z_error_range": [
+        0.0029867063344480582,
+        0.01071129961939768
+      ],
+      "fr_down_velocity_range": [
+        0.8726054876324641,
+        1.030166459034934
+      ],
+      "fr_req_max": 21.00527279258085,
+      "fr_applied_max": 21.00527279258085,
+      "fr_clips": 78,
+      "fr_joint_speed_max": 8.333615377457905,
+      "fr_descent_clips": 78,
+      "fr_descent_clip_hist": {
+        "181:2": 78
+      },
+      "fr_descent_max_torque_loss": 2.452488271654097,
+      "proof_rows": 2208,
+      "proof_queries": 8832,
+      "projection_axes": 150144,
+      "invalid_proofs": 0,
+      "max_recompute_error_m": 1.457167719820518e-16,
+      "aabb_below5_cert_ge5": 580,
+      "native_zero_positive": 203,
+      "contact_resolved_count": 2,
+      "contact_resolved_accepted": 2,
+      "clone_forwards": 4,
+      "clone_queries": 4
+    },
+    "proof_drop2": {
+      "n": 8,
+      "strict": 0,
+      "status": {
+        "SUPPORT_TRANSFER_REJECT": 8
+      },
+      "rear_final": 0,
+      "max_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        6,
+        38,
+        16
+      ],
+      "flags": 23,
+      "solves": 1480,
+      "event_releases": 8,
+      "event_actual_support": 10,
+      "old_clearance": 6,
+      "literal_clearance": 6,
+      "cert_clearance": 14,
+      "actual_all_four": 0,
+      "fl_releases": 8,
+      "fr_support": 2,
+      "fr_certified": 6,
+      "fr_edge_min": -0.001868233096443104,
+      "fr_streaks": [
+        0,
+        0,
+        4,
+        4,
+        1,
+        1,
+        2,
+        2
+      ],
+      "fr_z_range": [
+        0.01660971322640825,
+        0.024347319648004573
+      ],
+      "fr_frame_z_error_range": [
+        -0.0035075727105476906,
+        0.004948294980155893
+      ],
+      "fr_down_velocity_range": [
+        0.6048921682586308,
+        0.7338015965762529
+      ],
+      "fr_req_max": 9.463700241189608,
+      "fr_applied_max": 9.463700241189608,
+      "fr_clips": 0,
+      "fr_joint_speed_max": 6.348689182871467,
+      "fr_descent_clips": 154,
+      "fr_descent_clip_hist": {
+        "179:1": 90,
+        "179:2": 64
+      },
+      "fr_descent_max_torque_loss": 4.280521299776769,
+      "proof_rows": 2208,
+      "proof_queries": 8832,
+      "projection_axes": 150144,
+      "invalid_proofs": 0,
+      "max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 580,
+      "native_zero_positive": 230,
+      "contact_resolved_count": 2,
+      "contact_resolved_accepted": 2,
+      "clone_forwards": 4,
+      "clone_queries": 4
+    }
+  },
+  "rows": [
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 417,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 3.1496664190944212e-06,
+          "min_step": 2186,
+          "samples_lt_5mm": 18,
+          "side_loaded": 0,
+          "top_loaded": 417
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.017514229313036478,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 455
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.021347642567701386,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.034719518970705035,
+          "min_step": 2092,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 172
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2088,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009544624303354933,
+              "exact_foot_early_no_top_min": 0.009216635370660371,
+              "exact_foot_no_top_min": 0.009216635370660371,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0010785941457114034,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0011722576848387511,
+              "foot_min_non_top": 0.0011722576848387511,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 75,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.013380844235507637,
+              "exact_foot_early_no_top_min": 0.004760590611774827,
+              "exact_foot_no_top_min": 0.004760590611774827,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.017514229313036478,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 3.659255965861308e-05,
+              "foot_min_non_top": 3.659255965861308e-05,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "nominal",
+      "seed": 15600,
+      "pose": "mpc_nominal",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            3,
+            0,
+            0,
+            30
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.012930933641278989
+          },
+          "prefix": {
+            "FL_foot": 0.009216635370660371
+          },
+          "edge": {
+            "FL_foot": 0.009544624303354933
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.039280146715673016
+          },
+          "prefix": {
+            "FR_foot": 0.004760590611774827
+          },
+          "edge": {
+            "FR_foot": 0.013380844235507637
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.457167719820518e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 23,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 4,
+      "solves": 185,
+      "fr": {
+        "z": 0.030652580465531543,
+        "x": 1.3097001123515208,
+        "ground_N": 0.0,
+        "down_velocity": 0.8726054876324641,
+        "frame_z_error": 0.01071129961939768,
+        "frame_pred_z": 0.0031471808608338203,
+        "request_max": 20.605282451324474,
+        "applied_max": 20.605282451324474,
+        "clips": 10,
+        "joint_speed_max": 8.309311892286315,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.20876534063391
+      },
+      "root_x_last": 1.102136768306725,
+      "rawsha": "5be8c7426ba005cba418ba9a289892b731fb578f6ff18ca82064c0af893e6d01",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 437,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 5.8680310038111694e-05,
+          "min_step": 2205,
+          "samples_lt_5mm": 19,
+          "side_loaded": 0,
+          "top_loaded": 417
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.010454506612233284,
+          "min_step": 2172,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 455
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.021537979301184285,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03473517201280635,
+          "min_step": 2092,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 172
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2088,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009575030883941314,
+              "exact_foot_early_no_top_min": 0.009247120999726917,
+              "exact_foot_no_top_min": 0.009247120999726917,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0011234886669837935,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0011998459082317448,
+              "foot_min_non_top": 0.0011998459082317448,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 75,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.010905844571566667,
+              "exact_foot_early_no_top_min": 0.004721207456496561,
+              "exact_foot_no_top_min": 0.004721207456496561,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.010454506612233284,
+              "nonfoot_min_step": 2172,
+              "foot_min_all": 0.00043363902599627413,
+              "foot_min_non_top": 0.00043363902599627413,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "nominal",
+      "seed": 15600,
+      "pose": "mpc_nominal",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            3,
+            0,
+            0,
+            30
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.013021155543876542
+          },
+          "prefix": {
+            "FL_foot": 0.009247120999726917
+          },
+          "edge": {
+            "FL_foot": 0.009575030883941314
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03895677941255916
+          },
+          "prefix": {
+            "FR_foot": 0.004721207456496561
+          },
+          "edge": {
+            "FR_foot": 0.010905844571566667
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 33,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 4,
+      "solves": 185,
+      "fr": {
+        "z": 0.024347319648004573,
+        "x": 1.316768756032538,
+        "ground_N": 0.0,
+        "down_velocity": 0.6048921682586308,
+        "frame_z_error": 0.004948294980155893,
+        "frame_pred_z": 0.0022340760289108474,
+        "request_max": 8.428722015868365,
+        "applied_max": 8.428722015868365,
+        "clips": 0,
+        "joint_speed_max": 5.1069809567005064,
+        "descent_clips": 20,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 9
+        },
+        "descent_max_torque_loss": 1.7885169220363366
+      },
+      "root_x_last": 1.1023961836824103,
+      "rawsha": "c2a6f5df6219319f544a941ad3973e129be66c19c6a193dd42eeae20e9f09d90",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 417,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 1.8914848394224748e-06,
+          "min_step": 2188,
+          "samples_lt_5mm": 23,
+          "side_loaded": 0,
+          "top_loaded": 417
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.017452496913437324,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 455
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.02134831439457907,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.034730736864092476,
+          "min_step": 2092,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 171
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2088,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009506939694620319,
+              "exact_foot_early_no_top_min": 0.009179557386052188,
+              "exact_foot_no_top_min": 0.009179557386052188,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0009878810687767858,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0011177627616281577,
+              "foot_min_non_top": 0.0011177627616281577,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 75,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.013388571857508184,
+              "exact_foot_early_no_top_min": 0.004748700139535732,
+              "exact_foot_no_top_min": 0.004748700139535732,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.017452496913437324,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 3.649469942892947e-05,
+              "foot_min_non_top": 3.649469942892947e-05,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "nominal",
+      "seed": 15600,
+      "pose": "reference_default",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            3,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.012838893157250711
+          },
+          "prefix": {
+            "FL_foot": 0.009179557386052188
+          },
+          "edge": {
+            "FL_foot": 0.009506939694620319
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.039205278934620204
+          },
+          "prefix": {
+            "FR_foot": 0.004748700139535732
+          },
+          "edge": {
+            "FR_foot": 0.013388571857508184
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 24,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.030560630375925213,
+        "x": 1.3095722929102687,
+        "ground_N": 0.0,
+        "down_velocity": 0.8744482430110903,
+        "frame_z_error": 0.010611675251112035,
+        "frame_pred_z": 0.003143109909856945,
+        "request_max": 20.601904733441245,
+        "applied_max": 20.601904733441245,
+        "clips": 10,
+        "joint_speed_max": 8.309221135530631,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.2047612222960886
+      },
+      "root_x_last": 1.1021708093648137,
+      "rawsha": "2f1057301c9a6abb093b23dada35e882983fa4edc9c172bf9f04fdeaeb7b78b5",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 422,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 9.176773523852932e-05,
+          "min_step": 2205,
+          "samples_lt_5mm": 19,
+          "side_loaded": 0,
+          "top_loaded": 417
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.01048288984306547,
+          "min_step": 2172,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 455
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.02157383047445338,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03474858624697148,
+          "min_step": 2092,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 171
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2088,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009539417797192536,
+              "exact_foot_early_no_top_min": 0.009212166486003752,
+              "exact_foot_no_top_min": 0.009212166486003752,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0010232450086103129,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0011471681399710942,
+              "foot_min_non_top": 0.0011471681399710942,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 75,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.01090860713102091,
+              "exact_foot_early_no_top_min": 0.004709595510373581,
+              "exact_foot_no_top_min": 0.004709595510373581,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.01048288984306547,
+              "nonfoot_min_step": 2172,
+              "foot_min_all": 0.0004348768386607388,
+              "foot_min_non_top": 0.0004348768386607388,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "nominal",
+      "seed": 15600,
+      "pose": "reference_default",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            3,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.012917677393841817
+          },
+          "prefix": {
+            "FL_foot": 0.009212166486003752
+          },
+          "edge": {
+            "FL_foot": 0.009539417797192536
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03898047183450446
+          },
+          "prefix": {
+            "FR_foot": 0.004709595510373581
+          },
+          "edge": {
+            "FR_foot": 0.01090860713102091
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 27,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.024244816065953412,
+        "x": 1.3166581461798061,
+        "ground_N": 0.0,
+        "down_velocity": 0.6062062192823727,
+        "frame_z_error": 0.004841611504941362,
+        "frame_pred_z": 0.0022274434093861595,
+        "request_max": 8.432408308656086,
+        "applied_max": 8.432408308656086,
+        "clips": 0,
+        "joint_speed_max": 5.104476789851352,
+        "descent_clips": 20,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 9
+        },
+        "descent_max_torque_loss": 1.782821372785559
+      },
+      "root_x_last": 1.1024219695564592,
+      "rawsha": "46774045def9173fe7789e725dfd90d8185c65e5586d5a5577d7b2d2199e2834",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 405,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 8.584495254623792e-05,
+          "min_step": 2173,
+          "samples_lt_5mm": 52,
+          "side_loaded": 0,
+          "top_loaded": 410
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.012757575020896986,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 457
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.018542762287216963,
+          "min_step": 2100,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 69
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03478270989691068,
+          "min_step": 2090,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 166
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 175,
+          "confirmed_step": 2089,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009034626577736342,
+              "exact_foot_early_no_top_min": 0.008697648058970213,
+              "exact_foot_no_top_min": 0.008697648058970213,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.00014665774344091442,
+              "nonfoot_min_step": 2087,
+              "foot_min_all": 0.0005090008311009891,
+              "foot_min_non_top": 0.0005090008311009891,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 74,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.012446211717499066,
+              "exact_foot_early_no_top_min": -8.354562091773127e-05,
+              "exact_foot_no_top_min": -8.354562091773127e-05,
+              "edge_samples": 76,
+              "early_no_top_samples": 32,
+              "nonfoot_min": 0.012757575020896986,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": -8.354562091773127e-05,
+              "foot_min_non_top": -8.354562091773127e-05,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "low_friction",
+      "seed": 15610,
+      "pose": "mpc_nominal",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 175,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 175,
+          "support": true,
+          "streak": [
+            14,
+            0,
+            0,
+            35
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.006737828173667174
+          },
+          "prefix": {
+            "FL_foot": 0.006737828173667174
+          },
+          "edge": {
+            "FL_foot": 0.009034626577736342
+          },
+          "count": {
+            "FL_foot": 108
+          },
+          "expected": 108
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            69,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": false,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.033428889446812056
+          },
+          "prefix": {
+            "FR_foot": -8.354562091773127e-05
+          },
+          "edge": {
+            "FR_foot": 0.012446211717499066
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.457167719820518e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 20,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 2,
+      "solves": 185,
+      "fr": {
+        "z": 0.023571334473585892,
+        "x": 1.300118115571532,
+        "ground_N": 0.0,
+        "down_velocity": 1.030166459034934,
+        "frame_z_error": 0.0029867063344480582,
+        "frame_pred_z": 0.002923993021244242,
+        "request_max": 21.00527279258085,
+        "applied_max": 21.00527279258085,
+        "clips": 10,
+        "joint_speed_max": 8.333542645435331,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.452488271654097
+      },
+      "root_x_last": 1.1044915355494218,
+      "rawsha": "97d75255e43cd5830f9b99b5c647093d7f7e41be1b345141d45fa11f6275181e",
+      "contact_resolved_count": 1,
+      "contact_resolved_accepted": 1,
+      "clone_forwards": 2,
+      "clone_queries": 2
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 404,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 5.8953677992246156e-05,
+          "min_step": 2176,
+          "samples_lt_5mm": 48,
+          "side_loaded": 0,
+          "top_loaded": 410
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.005998709748791598,
+          "min_step": 2175,
+          "samples_lt_5mm": 0,
+          "side_loaded": 3,
+          "top_loaded": 459
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.019531012809583914,
+          "min_step": 2100,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 69
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.034849555668895735,
+          "min_step": 2090,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 166
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 175,
+          "confirmed_step": 2089,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.00909530995501414,
+              "exact_foot_early_no_top_min": 0.008757402580176009,
+              "exact_foot_no_top_min": 0.008757402580176009,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0014238022598900696,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0005641175848559443,
+              "foot_min_non_top": 0.0005641175848559443,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 74,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": 2219,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": -0.0017657140798312855,
+              "exact_foot_early_no_top_min": -7.668175337603028e-05,
+              "exact_foot_no_top_min": -0.0017657140798312855,
+              "edge_samples": 76,
+              "early_no_top_samples": 32,
+              "nonfoot_min": 0.005998709748791598,
+              "nonfoot_min_step": 2175,
+              "foot_min_all": -0.0017657140798312855,
+              "foot_min_non_top": -0.0017657140798312855,
+              "side_loaded": 3,
+              "top_loaded": 2,
+              "expected_ground_load": 4,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "low_friction",
+      "seed": 15610,
+      "pose": "mpc_nominal",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 175,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 175,
+          "support": true,
+          "streak": [
+            14,
+            0,
+            0,
+            35
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.006655014589279787
+          },
+          "prefix": {
+            "FL_foot": 0.006655014589279787
+          },
+          "edge": {
+            "FL_foot": 0.00909530995501414
+          },
+          "count": {
+            "FL_foot": 108
+          },
+          "expected": 108
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": true,
+          "streak": [
+            0,
+            4,
+            69,
+            0
+          ],
+          "certified": false,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FR_foot": true
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.029057772548077794
+          },
+          "prefix": {
+            "FR_foot": -0.0017657140798312855
+          },
+          "edge": {
+            "FR_foot": -0.0017657140798312855
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 28,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        3,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 2,
+      "solves": 185,
+      "fr": {
+        "z": 0.017033224729112922,
+        "x": 1.3030655986182194,
+        "ground_N": 6.289534457967387,
+        "down_velocity": 0.7294964523457369,
+        "frame_z_error": -0.0030761199915782245,
+        "frame_pred_z": 0.0019341234888447523,
+        "request_max": 9.407766854086491,
+        "applied_max": 9.407766854086491,
+        "clips": 0,
+        "joint_speed_max": 6.315651720653892,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 12,
+          "179:2": 7
+        },
+        "descent_max_torque_loss": 4.093611614685454
+      },
+      "root_x_last": 1.1041045422901279,
+      "rawsha": "f0634bf16c268131829ef9625f083429f5f2f39fbf305a5c51674b241168a080",
+      "contact_resolved_count": 1,
+      "contact_resolved_accepted": 1,
+      "clone_forwards": 2,
+      "clone_queries": 2
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 403,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 9.524282487405333e-05,
+          "min_step": 2173,
+          "samples_lt_5mm": 52,
+          "side_loaded": 0,
+          "top_loaded": 410
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.012763158463531599,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 458
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.018622688479181804,
+          "min_step": 2100,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 69
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.034799445395375175,
+          "min_step": 2090,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 166
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 175,
+          "confirmed_step": 2089,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009041034027309956,
+              "exact_foot_early_no_top_min": 0.008704094560928237,
+              "exact_foot_no_top_min": 0.008704094560928237,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.00010212912307325239,
+              "nonfoot_min_step": 2087,
+              "foot_min_all": 0.0005084752936182629,
+              "foot_min_non_top": 0.0005084752936182629,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 74,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.012446562438004592,
+              "exact_foot_early_no_top_min": -7.042869664817403e-05,
+              "exact_foot_no_top_min": -7.042869664817403e-05,
+              "edge_samples": 76,
+              "early_no_top_samples": 32,
+              "nonfoot_min": 0.012763158463531599,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": -7.042869664817403e-05,
+              "foot_min_non_top": -7.042869664817403e-05,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "low_friction",
+      "seed": 15610,
+      "pose": "reference_default",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 175,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 175,
+          "support": true,
+          "streak": [
+            14,
+            0,
+            0,
+            35
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.006708576610036357
+          },
+          "prefix": {
+            "FL_foot": 0.006708576610036357
+          },
+          "edge": {
+            "FL_foot": 0.009041034027309956
+          },
+          "count": {
+            "FL_foot": 108
+          },
+          "expected": 108
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            69,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": false,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03342184454179462
+          },
+          "prefix": {
+            "FR_foot": -7.042869664817403e-05
+          },
+          "edge": {
+            "FR_foot": 0.012446562438004592
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 26,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.023572828177546662,
+        "x": 1.3000967392601273,
+        "ground_N": 0.0,
+        "down_velocity": 1.0300746637361957,
+        "frame_z_error": 0.002987673386525447,
+        "frame_pred_z": 0.0029235567556113173,
+        "request_max": 21.00501402451348,
+        "applied_max": 21.00501402451348,
+        "clips": 10,
+        "joint_speed_max": 8.333615377457905,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.4522262270280883
+      },
+      "root_x_last": 1.1044791526791784,
+      "rawsha": "fb385afda1218b7a69ccbbf4be2c86451a9c01af44b539c32ab082124c765a8e",
+      "contact_resolved_count": 1,
+      "contact_resolved_accepted": 1,
+      "clone_forwards": 2,
+      "clone_queries": 2
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 410,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 9.987404427147517e-06,
+          "min_step": 2174,
+          "samples_lt_5mm": 50,
+          "side_loaded": 0,
+          "top_loaded": 410
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.005914935542656297,
+          "min_step": 2174,
+          "samples_lt_5mm": 0,
+          "side_loaded": 3,
+          "top_loaded": 460
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.019615480742611213,
+          "min_step": 2100,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 69
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03486628819543726,
+          "min_step": 2090,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 166
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 175,
+          "confirmed_step": 2089,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009101116889925438,
+              "exact_foot_early_no_top_min": 0.008763207162838578,
+              "exact_foot_no_top_min": 0.008763207162838578,
+              "edge_samples": 167,
+              "early_no_top_samples": 1,
+              "nonfoot_min": 0.0013834657581542342,
+              "nonfoot_min_step": 2086,
+              "foot_min_all": 0.0005630347433099175,
+              "foot_min_non_top": 0.0005630347433099175,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 74,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": 2219,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": -0.001868233096443104,
+              "exact_foot_early_no_top_min": -0.00010896255712661979,
+              "exact_foot_no_top_min": -0.0018664738147930425,
+              "edge_samples": 76,
+              "early_no_top_samples": 32,
+              "nonfoot_min": 0.005914935542656297,
+              "nonfoot_min_step": 2174,
+              "foot_min_all": -0.001868233096443104,
+              "foot_min_non_top": -0.0018664738147930425,
+              "side_loaded": 3,
+              "top_loaded": 2,
+              "expected_ground_load": 4,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "low_friction",
+      "seed": 15610,
+      "pose": "reference_default",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 175,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 175,
+          "support": true,
+          "streak": [
+            14,
+            0,
+            0,
+            35
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.00662622784038012
+          },
+          "prefix": {
+            "FL_foot": 0.00662622784038012
+          },
+          "edge": {
+            "FL_foot": 0.009101116889925438
+          },
+          "count": {
+            "FL_foot": 108
+          },
+          "expected": 108
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": true,
+          "streak": [
+            0,
+            4,
+            69,
+            0
+          ],
+          "certified": false,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FR_foot": true
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.028963422714551913
+          },
+          "prefix": {
+            "FR_foot": -0.0018664738147930425
+          },
+          "edge": {
+            "FR_foot": -0.001868233096443104
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 77,
+      "native_zero_positive": 34,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        3,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.01660971322640825,
+        "x": 1.3025116180381182,
+        "ground_N": 7.296392347119091,
+        "down_velocity": 0.7338015965762529,
+        "frame_z_error": -0.0035075727105476906,
+        "frame_pred_z": 0.0019072373923885722,
+        "request_max": 9.463700241189608,
+        "applied_max": 9.463700241189608,
+        "clips": 0,
+        "joint_speed_max": 6.348689182871467,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 12,
+          "179:2": 7
+        },
+        "descent_max_torque_loss": 4.280521299776769
+      },
+      "root_x_last": 1.1042070943432103,
+      "rawsha": "4e8ec48734484c90f253337ae3d56354c215d32a4edb4263153345822f94f19b",
+      "contact_resolved_count": 1,
+      "contact_resolved_accepted": 1,
+      "clone_forwards": 2,
+      "clone_queries": 2
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 401,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 4.823537316300808e-05,
+          "min_step": 2207,
+          "samples_lt_5mm": 28,
+          "side_loaded": 0,
+          "top_loaded": 423
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.01518575311555763,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 460
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.018429434102275377,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03516567674078672,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 170
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.00951852508672673,
+              "exact_foot_early_no_top_min": 0.008888776978894695,
+              "exact_foot_no_top_min": 0.008888776978894695,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 0.0011503773965137187,
+              "nonfoot_min_step": 2084,
+              "foot_min_all": 0.0007865234080267347,
+              "foot_min_non_top": 0.0007865234080267347,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.012727396187395733,
+              "exact_foot_early_no_top_min": 0.004564703361638299,
+              "exact_foot_no_top_min": 0.004564703361638299,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.01518575311555763,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.0003108246548103599,
+              "foot_min_non_top": 0.0003108246548103599,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "high_mass",
+      "seed": 15620,
+      "pose": "mpc_nominal",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.009807779020163119
+          },
+          "prefix": {
+            "FL_foot": 0.008888776978894695
+          },
+          "edge": {
+            "FL_foot": 0.00951852508672673
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03483106303956552
+          },
+          "prefix": {
+            "FR_foot": 0.004564703361638299
+          },
+          "edge": {
+            "FR_foot": 0.012727396187395733
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 23,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 4,
+      "solves": 185,
+      "fr": {
+        "z": 0.027450872180659974,
+        "x": 1.3032014033173023,
+        "ground_N": 0.0,
+        "down_velocity": 0.9387759769655969,
+        "frame_z_error": 0.005496082262418683,
+        "frame_pred_z": 0.004830343751047544,
+        "request_max": 20.529063835401217,
+        "applied_max": 20.529063835401217,
+        "clips": 10,
+        "joint_speed_max": 8.313490306505715,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.125021273971953
+      },
+      "root_x_last": 1.1022824339099049,
+      "rawsha": "9d56eb707b0bf2483306bc8bdd364863369f014c7b5655c927d9435542a5199c",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 415,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 2.7768519559268068e-05,
+          "min_step": 2205,
+          "samples_lt_5mm": 30,
+          "side_loaded": 0,
+          "top_loaded": 423
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.009548156984837856,
+          "min_step": 2172,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 460
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.018372507143566308,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03518816096389876,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 170
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.00952653538939418,
+              "exact_foot_early_no_top_min": 0.008894952411895744,
+              "exact_foot_no_top_min": 0.008894952411895744,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 0.0012408286558037163,
+              "nonfoot_min_step": 2084,
+              "foot_min_all": 0.0007935657030447574,
+              "foot_min_non_top": 0.0007935657030447574,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.010221211536142825,
+              "exact_foot_early_no_top_min": 0.004519522069678199,
+              "exact_foot_no_top_min": 0.004519522069678199,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.009548156984837856,
+              "nonfoot_min_step": 2172,
+              "foot_min_all": 0.00010392920670067307,
+              "foot_min_non_top": 0.00010392920670067307,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 1,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "high_mass",
+      "seed": 15620,
+      "pose": "mpc_nominal",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.009962617208073963
+          },
+          "prefix": {
+            "FL_foot": 0.008894952411895744
+          },
+          "edge": {
+            "FL_foot": 0.00952653538939418
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            1,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03743439033531313
+          },
+          "prefix": {
+            "FR_foot": 0.004519522069678199
+          },
+          "edge": {
+            "FR_foot": 0.010221211536142825
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 32,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.02085998241555223,
+        "x": 1.3117683756646898,
+        "ground_N": 1.2162465735432564,
+        "down_velocity": 0.6517495804144157,
+        "frame_z_error": 0.0013322333015076404,
+        "frame_pred_z": 0.0020985096645236845,
+        "request_max": 8.498114889948184,
+        "applied_max": 8.498114889948184,
+        "clips": 0,
+        "joint_speed_max": 5.033091862846163,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 8
+        },
+        "descent_max_torque_loss": 1.6463456474871805
+      },
+      "root_x_last": 1.1025214504872565,
+      "rawsha": "c4e52cf816a8f596e524e29cc5907ded54a4cf694fda6deb9c685d81a65df5a7",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 409,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 4.785601211697299e-05,
+          "min_step": 2207,
+          "samples_lt_5mm": 28,
+          "side_loaded": 0,
+          "top_loaded": 423
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.01519935622418453,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 457
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.018463808297238704,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03516765216092299,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 170
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009524338238065679,
+              "exact_foot_early_no_top_min": 0.008894478103193292,
+              "exact_foot_no_top_min": 0.008894478103193292,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 0.0011475556758995253,
+              "nonfoot_min_step": 2084,
+              "foot_min_all": 0.000793533535249899,
+              "foot_min_non_top": 0.000793533535249899,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.012725170896956371,
+              "exact_foot_early_no_top_min": 0.004565656999315736,
+              "exact_foot_no_top_min": 0.004565656999315736,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.01519935622418453,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.0003109636982754349,
+              "foot_min_non_top": 0.0003109636982754349,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "high_mass",
+      "seed": 15620,
+      "pose": "reference_default",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.00980313884854576
+          },
+          "prefix": {
+            "FL_foot": 0.008894478103193292
+          },
+          "edge": {
+            "FL_foot": 0.009524338238065679
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.034850685011499995
+          },
+          "prefix": {
+            "FR_foot": 0.004565656999315736
+          },
+          "edge": {
+            "FR_foot": 0.012725170896956371
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 29,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 4,
+      "solves": 185,
+      "fr": {
+        "z": 0.027471737903797505,
+        "x": 1.3032348679296986,
+        "ground_N": 0.0,
+        "down_velocity": 0.9384821081577325,
+        "frame_z_error": 0.005519622939668095,
+        "frame_pred_z": 0.004830421185153588,
+        "request_max": 20.529656217957637,
+        "applied_max": 20.529656217957637,
+        "clips": 10,
+        "joint_speed_max": 8.313520749829149,
+        "descent_clips": 10,
+        "descent_clip_hist": {
+          "181:2": 10
+        },
+        "descent_max_torque_loss": 2.1256780489692524
+      },
+      "root_x_last": 1.1022723698159909,
+      "rawsha": "daa9abe2879226590150de2db40b8a9f5cb4a0bbe0f38ce2504d8dd703dea0e8",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 414,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 2.7397265110695734e-05,
+          "min_step": 2205,
+          "samples_lt_5mm": 30,
+          "side_loaded": 0,
+          "top_loaded": 423
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.009542232735964586,
+          "min_step": 2172,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 457
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.01840656684119657,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 5,
+          "top_loaded": 75
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.035190051220191004,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 170
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009532252152757291,
+              "exact_foot_early_no_top_min": 0.008900546285937637,
+              "exact_foot_no_top_min": 0.008900546285937637,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 0.0012381132846774612,
+              "nonfoot_min_step": 2084,
+              "foot_min_all": 0.0008004960523022575,
+              "foot_min_non_top": 0.0008004960523022575,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.010218860068498876,
+              "exact_foot_early_no_top_min": 0.004521119422783042,
+              "exact_foot_no_top_min": 0.004521119422783042,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.009542232735964586,
+              "nonfoot_min_step": 2172,
+              "foot_min_all": 0.00010175694721928363,
+              "foot_min_non_top": 0.00010175694721928363,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 1,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "high_mass",
+      "seed": 15620,
+      "pose": "reference_default",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            29
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.009958106925015956
+          },
+          "prefix": {
+            "FL_foot": 0.008900546285937637
+          },
+          "edge": {
+            "FL_foot": 0.009532252152757291
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            1,
+            75,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03746667176175512
+          },
+          "prefix": {
+            "FR_foot": 0.004521119422783042
+          },
+          "edge": {
+            "FR_foot": 0.010218860068498876
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 16,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.020890815968736626,
+        "x": 1.3118261979279757,
+        "ground_N": 1.203515607498932,
+        "down_velocity": 0.651402060268295,
+        "frame_z_error": 0.0013657358020205679,
+        "frame_pred_z": 0.002099818023445138,
+        "request_max": 8.499713459625882,
+        "applied_max": 8.499713459625882,
+        "clips": 0,
+        "joint_speed_max": 5.033367527423018,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 8
+        },
+        "descent_max_torque_loss": 1.6470486024600177
+      },
+      "root_x_last": 1.10251254574268,
+      "rawsha": "67b12423721c3f5800611241b46cf33f7cfb04cd4c2d447564de8f7e7a705f6d",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 418,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 9.373907125020953e-06,
+          "min_step": 2205,
+          "samples_lt_5mm": 31,
+          "side_loaded": 0,
+          "top_loaded": 412
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.014080917535356174,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 450
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.016183916931550635,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 4,
+          "top_loaded": 63
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03505352160566613,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 165
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009154009410523113,
+              "exact_foot_early_no_top_min": 0.008505819333647642,
+              "exact_foot_no_top_min": 0.008505819333647642,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 2.7476770847328913e-05,
+              "nonfoot_min_step": 2085,
+              "foot_min_all": 0.00029866240173970215,
+              "foot_min_non_top": 0.00029866240173970215,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.013117030933530636,
+              "exact_foot_early_no_top_min": 0.00484371808968697,
+              "exact_foot_no_top_min": 0.00484371808968697,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.014080917535356174,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.0001801481027936258,
+              "foot_min_non_top": 0.0001801481027936258,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "combined",
+      "seed": 15630,
+      "pose": "mpc_nominal",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            23
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.010242037917836547
+          },
+          "prefix": {
+            "FL_foot": 0.008505819333647642
+          },
+          "edge": {
+            "FL_foot": 0.009154009410523113
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            40,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.0345196956936531
+          },
+          "prefix": {
+            "FR_foot": 0.00484371808968697
+          },
+          "edge": {
+            "FR_foot": 0.013117030933530636
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 28,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.026202333662371347,
+        "x": 1.3034684530286071,
+        "ground_N": 0.0,
+        "down_velocity": 0.9630136752138361,
+        "frame_z_error": 0.0041260632799771935,
+        "frame_pred_z": 0.004881392896084302,
+        "request_max": 20.50979740009165,
+        "applied_max": 20.50979740009165,
+        "clips": 9,
+        "joint_speed_max": 8.305142226682358,
+        "descent_clips": 9,
+        "descent_clip_hist": {
+          "181:2": 9
+        },
+        "descent_max_torque_loss": 2.0921640159061923
+      },
+      "root_x_last": 1.1031698846334637,
+      "rawsha": "fb20c330480120e9b46687781e403b1f928e70301856354880a84b18729e238a",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 441,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 5.3954464079297715e-06,
+          "min_step": 2203,
+          "samples_lt_5mm": 33,
+          "side_loaded": 0,
+          "top_loaded": 412
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.008514040592130567,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 450
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.016655650351712237,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 4,
+          "top_loaded": 60
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.035074741549110666,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 165
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009184325582049464,
+              "exact_foot_early_no_top_min": 0.008537247786309009,
+              "exact_foot_no_top_min": 0.008537247786309009,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 3.50790731346029e-05,
+              "nonfoot_min_step": 2085,
+              "foot_min_all": 0.00032581755279342817,
+              "foot_min_non_top": 0.00032581755279342817,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.01046795177793585,
+              "exact_foot_early_no_top_min": 0.004818171884936516,
+              "exact_foot_no_top_min": 0.004818171884936516,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.008514040592130567,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.00015970937530510043,
+              "foot_min_non_top": 0.00015970937530510043,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 2,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "combined",
+      "seed": 15630,
+      "pose": "mpc_nominal",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            23
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.010292667779684942
+          },
+          "prefix": {
+            "FL_foot": 0.008537247786309009
+          },
+          "edge": {
+            "FL_foot": 0.009184325582049464
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            2,
+            40,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.03574626288105887
+          },
+          "prefix": {
+            "FR_foot": 0.004818171884936516
+          },
+          "edge": {
+            "FR_foot": 0.01046795177793585
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 35,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "rear_final": false,
+      "flags": 3,
+      "solves": 185,
+      "fr": {
+        "z": 0.0189529140075895,
+        "x": 1.3089491412978762,
+        "ground_N": 2.667206961505114,
+        "down_velocity": 0.6766590427749082,
+        "frame_z_error": -0.0007150898195875388,
+        "frame_pred_z": 0.002019223998835612,
+        "request_max": 8.613559144825162,
+        "applied_max": 8.613559144825162,
+        "clips": 0,
+        "joint_speed_max": 4.9843146777261484,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 8
+        },
+        "descent_max_torque_loss": 1.6153956682786301
+      },
+      "root_x_last": 1.1033580322560157,
+      "rawsha": "9c4afed3df11967715ce54cdf8da3295443fa59c5bac87deabd0f15c9d5eec79",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 395,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 1.2415896398998427e-05,
+          "min_step": 2205,
+          "samples_lt_5mm": 31,
+          "side_loaded": 0,
+          "top_loaded": 412
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.014088985749944563,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 450
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.016227654199070907,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 4,
+          "top_loaded": 63
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.035055433489838694,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 165
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009155181356920526,
+              "exact_foot_early_no_top_min": 0.008506946728642072,
+              "exact_foot_no_top_min": 0.008506946728642072,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 2.1712431539172572e-05,
+              "nonfoot_min_step": 2085,
+              "foot_min_all": 0.0002982391266831974,
+              "foot_min_non_top": 0.0002982391266831974,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.01312366375719614,
+              "exact_foot_early_no_top_min": 0.0048473628187152215,
+              "exact_foot_no_top_min": 0.0048473628187152215,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.014088985749944563,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.000187090300207568,
+              "foot_min_non_top": 0.000187090300207568,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 0,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "combined",
+      "seed": 15630,
+      "pose": "reference_default",
+      "variant": "proof",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            23
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.010232924933389573
+          },
+          "prefix": {
+            "FL_foot": 0.008506946728642072
+          },
+          "edge": {
+            "FL_foot": 0.009155181356920526
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            0,
+            40,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.034527063265836634
+          },
+          "prefix": {
+            "FR_foot": 0.0048473628187152215
+          },
+          "edge": {
+            "FR_foot": 0.01312366375719614
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 30,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "rear_final": false,
+      "flags": 2,
+      "solves": 185,
+      "fr": {
+        "z": 0.026212453722970208,
+        "x": 1.30347810085506,
+        "ground_N": 0.0,
+        "down_velocity": 0.9628243490214181,
+        "frame_z_error": 0.004136480128093284,
+        "frame_pred_z": 0.004882080044828513,
+        "request_max": 20.50974055836346,
+        "applied_max": 20.50974055836346,
+        "clips": 9,
+        "joint_speed_max": 8.305141345117507,
+        "descent_clips": 9,
+        "descent_clip_hist": {
+          "181:2": 9
+        },
+        "descent_max_torque_loss": 2.092110315338772
+      },
+      "root_x_last": 1.1031600404942432,
+      "rawsha": "7b2469244b7d502f83ee3684ea1007f5486ffd1df883a6a9ffdebc140070dc07",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    },
+    {
+      "steps": 2220,
+      "queries": 44400,
+      "native_zero_positive_aabb": 398,
+      "analytic_error_m": 0.0,
+      "whole": [
+        {
+          "leg": "FL",
+          "min_nonfoot": 8.595291768553892e-06,
+          "min_step": 2203,
+          "samples_lt_5mm": 33,
+          "side_loaded": 0,
+          "top_loaded": 412
+        },
+        {
+          "leg": "FR",
+          "min_nonfoot": 0.008513289221123654,
+          "min_step": 2220,
+          "samples_lt_5mm": 0,
+          "side_loaded": 0,
+          "top_loaded": 450
+        },
+        {
+          "leg": "RL",
+          "min_nonfoot": 0.01670049472602042,
+          "min_step": 2088,
+          "samples_lt_5mm": 0,
+          "side_loaded": 4,
+          "top_loaded": 60
+        },
+        {
+          "leg": "RR",
+          "min_nonfoot": 0.03507670504338778,
+          "min_step": 2093,
+          "samples_lt_5mm": 0,
+          "side_loaded": 2,
+          "top_loaded": 165
+        }
+      ],
+      "events": [
+        {
+          "boundary": 170,
+          "incoming": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "crossing": [
+            "FL_foot"
+          ],
+          "outgoing": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "release": 174,
+          "confirmed_step": 2087,
+          "actual_confirmed_at_release": true,
+          "legs": [
+            {
+              "leg": "FL_foot",
+              "first_stage": 166,
+              "last_stage": 179,
+              "exact_foot_edge_min": 0.009185222802930458,
+              "exact_foot_early_no_top_min": 0.008538096274556616,
+              "exact_foot_no_top_min": 0.008538096274556616,
+              "edge_samples": 166,
+              "early_no_top_samples": 2,
+              "nonfoot_min": 2.924566769928194e-05,
+              "nonfoot_min_step": 2085,
+              "foot_min_all": 0.0003251400286828632,
+              "foot_min_non_top": 0.0003251400286828632,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 76,
+              "samples": 168,
+              "planned_source": [
+                1.0879279999999987,
+                0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        },
+        {
+          "boundary": 180,
+          "incoming": [
+            "FR_foot",
+            "RL_foot"
+          ],
+          "crossing": [
+            "FR_foot"
+          ],
+          "outgoing": [
+            "FL_foot",
+            "RR_foot"
+          ],
+          "release": null,
+          "confirmed_step": null,
+          "actual_confirmed_at_release": false,
+          "legs": [
+            {
+              "leg": "FR_foot",
+              "first_stage": 176,
+              "last_stage": 189,
+              "exact_foot_edge_min": 0.010467240271222485,
+              "exact_foot_early_no_top_min": 0.004817734273364259,
+              "exact_foot_no_top_min": 0.004817734273364259,
+              "edge_samples": 83,
+              "early_no_top_samples": 25,
+              "nonfoot_min": 0.008513289221123654,
+              "nonfoot_min_step": 2220,
+              "foot_min_all": 0.00015801938832571416,
+              "foot_min_non_top": 0.00015801938832571416,
+              "side_loaded": 0,
+              "top_loaded": 0,
+              "expected_ground_load": 2,
+              "samples": 108,
+              "planned_source": [
+                1.1599279999999985,
+                -0.14200000000000002,
+                0.09
+              ],
+              "planned_target": [
+                1.332,
+                -0.14200000000000002,
+                0.0
+              ]
+            }
+          ]
+        }
+      ],
+      "qualified": false,
+      "status": "SUPPORT_TRANSFER_REJECT",
+      "domain": "combined",
+      "seed": 15630,
+      "pose": "reference_default",
+      "variant": "proof_drop2",
+      "shape": "nine",
+      "events_decision": [
+        {
+          "boundary": 170,
+          "stage": 174,
+          "crossing": [
+            "FL_foot"
+          ],
+          "actual_release": 174,
+          "support": true,
+          "streak": [
+            4,
+            0,
+            0,
+            23
+          ],
+          "certified": true,
+          "old": false,
+          "literal": false,
+          "side": {
+            "FL_foot": false
+          },
+          "unresolved": {
+            "FL_foot": false
+          },
+          "nf": {
+            "FL_foot": 0.010283464729807576
+          },
+          "prefix": {
+            "FL_foot": 0.008538096274556616
+          },
+          "edge": {
+            "FL_foot": 0.009185222802930458
+          },
+          "count": {
+            "FL_foot": 96
+          },
+          "expected": 96
+        },
+        {
+          "boundary": 180,
+          "stage": 185,
+          "crossing": [
+            "FR_foot"
+          ],
+          "actual_release": null,
+          "support": false,
+          "streak": [
+            0,
+            2,
+            40,
+            0
+          ],
+          "certified": true,
+          "old": true,
+          "literal": true,
+          "side": {
+            "FR_foot": false
+          },
+          "unresolved": {
+            "FR_foot": false
+          },
+          "nf": {
+            "FR_foot": 0.035747337811931325
+          },
+          "prefix": {
+            "FR_foot": 0.004817734273364259
+          },
+          "edge": {
+            "FR_foot": 0.010467240271222485
+          },
+          "count": {
+            "FR_foot": 108
+          },
+          "expected": 108
+        }
+      ],
+      "proof_rows": 276,
+      "proof_queries": 1104,
+      "projection_axes": 18768,
+      "invalid_proofs": 0,
+      "proof_max_recompute_error_m": 1.3877787807814457e-16,
+      "aabb_below5_cert_ge5": 68,
+      "native_zero_positive": 25,
+      "peak_nonfoot_N": 0.0,
+      "side_steps": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "rear_final": false,
+      "flags": 2,
+      "solves": 185,
+      "fr": {
+        "z": 0.018953739419447502,
+        "x": 1.3089551987924941,
+        "ground_N": 2.663889048380127,
+        "down_velocity": 0.6771044225015779,
+        "frame_z_error": -0.0007141278620406699,
+        "frame_pred_z": 0.0020195838559008694,
+        "request_max": 8.613692608779763,
+        "applied_max": 8.613692608779763,
+        "clips": 0,
+        "joint_speed_max": 4.984640411095644,
+        "descent_clips": 19,
+        "descent_clip_hist": {
+          "179:1": 11,
+          "179:2": 8
+        },
+        "descent_max_torque_loss": 1.6162021126553299
+      },
+      "root_x_last": 1.1033507460905714,
+      "rawsha": "1b23027a9f80af2ef96de6d32c3dec4ba8f509c8d9967cb3f4aaeee800775875",
+      "contact_resolved_count": 0,
+      "contact_resolved_accepted": 0,
+      "clone_forwards": 0,
+      "clone_queries": 0
+    }
+  ]
+}

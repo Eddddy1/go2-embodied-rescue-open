@@ -61,7 +61,24 @@ class EventTransferPlan(StripPlan):
                     end+=3
             phase=continuous_swing_phase(k,ev["release"],end)
             return swing_ref(hold(name,period-2),hold(name,period),phase,g["step_height"]),True
-        g["foot_reference"]=foot
+        def exit_drop(name,k):
+            p,swing=foot(name,k)
+            delta=g.get("early_exit_drop",{}).get(name,0)
+            if not delta or not swing or p[0]<X1+EROSION:return p,swing
+            # Same horizontal trajectory, contact schedule and original
+            # touchdown deadline. Advance only descent on consecutive
+            # trailing-edge events (forecast-derived, not absolute stages).
+            for b in (k//g["GAIT_PERIOD"]*g["GAIT_PERIOD"],(k//g["GAIT_PERIOD"]+1)*g["GAIT_PERIOD"]):
+                if not b-2<=k<=b+2 or b>=END:continue
+                ev=self.forecast(b)
+                prior=self.event_map.get(b-g["GAIT_PERIOD"])
+                if not ev or name not in ev["crossing"] or not prior or not prior["crossing"]:continue
+                phase=sweep_only_extension_phase(k+delta,prior["release"],b)
+                early=swing_ref(np.asarray(ev["sources"][name]),np.asarray(ev["targets"][name]),phase,g["step_height"])
+                if early[2]<p[2]:
+                    p=np.asarray(p,float).copy();p[2]=early[2]
+            return p,swing
+        g["foot_reference"]=exit_drop if g.get("early_exit_drop") else foot
 
     def forecast(self,boundary):
         g=self.g;period=boundary//g["GAIT_PERIOD"]
@@ -80,10 +97,10 @@ class EventTransferPlan(StripPlan):
             self.event_map[boundary]=dict(boundary=boundary,incoming=incoming,crossing=crossing,
                 targets={n:d.tolist() for n,(s,d) in endpoints.items()},sources={n:s.tolist() for n,(s,d) in endpoints.items()},release=boundary+5,
                 actual_release=None,streak=np.zeros(4,dtype=int),prefix_min={n:None for n in crossing},
-                observed=False,edge_min={n:None for n in crossing},nonfoot_min={n:None for n in crossing},early_penetration={n:False for n in crossing},unresolved_early={n:False for n in crossing},side_loaded={n:False for n in crossing})
+                observed=False,edge_min={n:None for n in crossing},nonfoot_min={n:None for n in crossing},early_penetration={n:False for n in crossing},unresolved_early={n:False for n in crossing},side_loaded={n:False for n in crossing},cert_nf={n:None for n in crossing},cert_prefix={n:None for n in crossing},cert_count={n:0 for n in crossing},cert_invalid={n:False for n in crossing})
         return self.event_map.get(boundary)
 
-    def observe_all(self,stage,step,ground,top,side,dist,foot_idx,foot_centers,exact_foot=None,resolutions=None):
+    def observe_all(self,stage,step,ground,top,side,dist,foot_idx,foot_centers,exact_foot=None,resolutions=None,certificate_values=None):
         for boundary,ev in self.event_map.items():
             if not ev["crossing"] or not boundary-4<=stage<=boundary+9:continue
             for n in ev["incoming"]:
@@ -109,6 +126,14 @@ class EventTransferPlan(StripPlan):
                         ev["early_penetration"][n]=True
                         if not (resolutions or {}).get((boundary,n),False):ev["unresolved_early"][n]=True
                     if side[j]>1.:ev["side_loaded"][n]=True
+                if certificate_values is not None:
+                    c=certificate_values.get(n)
+                    if c is None or exact_foot is None or not np.isfinite(c):ev["cert_invalid"][n]=True
+                    else:
+                        ev["cert_count"][n]+=1
+                        old_c=ev["cert_nf"][n];ev["cert_nf"][n]=c if old_c is None else min(old_c,c)
+                        prefix=c if top[j]>0. and foot_centers[j][0]<=X1+.022 else min(c,float(exact_foot[j]))
+                        old_c=ev["cert_prefix"][n];ev["cert_prefix"][n]=prefix if old_c is None else min(old_c,prefix)
             ev["observed"]=True
 
     def update(self,stage):
@@ -118,7 +143,7 @@ class EventTransferPlan(StripPlan):
             ix=[self.g["foot_names"].index(n) for n in ev["incoming"]]
             support=bool(all(ev["streak"][j]>=3 for j in ix))
             clearance=bool(ev["observed"] and all(x is not None and x>=RESERVE for x in ev["prefix_min"].values()))
-            if self.mode in ("event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved"):
+            if self.mode in ("event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved","sweep_certified_resolved"):
                 # Keep the proved FL conservative prefix requirement.
                 # Other legs: separate intended top lift from actual trailing
                 # edge crossing; exact sphere-box signed distance, same 5mm.
@@ -128,13 +153,25 @@ class EventTransferPlan(StripPlan):
                     and not (ev["unresolved_early"][n] if self.mode.endswith("_resolved") else ev["early_penetration"][n]) and not ev["side_loaded"][n]
                     and (not n.startswith("FL") or (ev["prefix_min"][n] is not None and ev["prefix_min"][n]>=RESERVE))
                     for n in ev["crossing"]))
+            old_clearance=clearance
+            # Exact number of actual 2ms samples from the beginning of the
+            # observed window to the completed stage; missing proof is rejection.
+            expected=12*(stage-(boundary-4))
+            certified=bool(ev["observed"] and all(
+                ev["cert_count"][n]==expected and not ev["cert_invalid"][n]
+                and ev["cert_nf"][n] is not None and ev["cert_nf"][n]>=RESERVE
+                and ev["edge_min"][n] is not None and ev["edge_min"][n]>=RESERVE
+                and not ev["unresolved_early"][n] and not ev["side_loaded"][n]
+                and (not n.startswith("FL") or (ev["cert_prefix"][n] is not None and ev["cert_prefix"][n]>=RESERVE))
+                for n in ev["crossing"]))
+            if self.mode=="sweep_certified_resolved":clearance=certified
             if stage>=boundary+4:
-                if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved") and support and clearance:
+                if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved","sweep_certified_resolved") and support and clearance:
                     ev["release"]=stage;ev["actual_release"]=stage
                 elif stage==boundary+5:
-                    if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved"):self.rejected=True
+                    if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved","sweep_certified_resolved"):self.rejected=True
                     else:ev["actual_release"]=stage
             self.receipts.append(dict(stage=stage,boundary=boundary,crossing=ev["crossing"],incoming=ev["incoming"],
                 support=support,streak=ev["streak"].tolist(),prefix_min=dict(ev["prefix_min"]),nonfoot_min=dict(ev["nonfoot_min"]),edge_exact_min=dict(ev["edge_min"]),early_penetration=dict(ev["early_penetration"]),unresolved_early=dict(ev["unresolved_early"]),side_loaded=dict(ev["side_loaded"]),clearance=clearance,
-                scheduled_release=ev["release"],actual_release=ev["actual_release"],rejected=self.rejected))
+                scheduled_release=ev["release"],actual_release=ev["actual_release"],rejected=self.rejected,old_clearance=old_clearance,certified_clearance=certified,cert_nf=dict(ev["cert_nf"]),cert_prefix=dict(ev["cert_prefix"]),cert_count=dict(ev["cert_count"]),cert_invalid=dict(ev["cert_invalid"]),cert_expected=expected))
         super().update(stage)

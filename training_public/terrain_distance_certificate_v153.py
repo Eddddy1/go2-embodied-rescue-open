@@ -37,6 +37,21 @@ def certificate(m,d,a,b):
     aabb=obb_aabb_distance_lower_bound(m,d,a,b)
     return dict(geom=int(a),geom_kind=int(m.geom_type[a]),raw_m=raw,aabb_m=aabb,projection_m=vals[i],lower_m=max(aabb,vals[i]),axis=axes[i].tolist(),native_witness=witness.tolist(),axis_index=i,center=d.geom_xpos[a].tolist(),rotation=A.tolist(),size=m.geom_size[a].tolist())
 
+def checked_certificate(m,d,a,b):
+    """Fail-closed primitive/transform validation for prospective sampled use."""
+    for i in (a,b):
+        kind=int(m.geom_type[i]);size=np.asarray(m.geom_size[i]);R=d.geom_xmat[i].reshape(3,3)
+        need={int(mj.mjtGeom.mjGEOM_BOX):3,int(mj.mjtGeom.mjGEOM_CYLINDER):2,
+              int(mj.mjtGeom.mjGEOM_SPHERE):1,int(mj.mjtGeom.mjGEOM_CAPSULE):2}.get(kind)
+        if need is None or not np.isfinite(size).all() or not np.all(size[:need]>0):return None
+        if not np.isfinite(d.geom_xpos[i]).all() or not np.isfinite(R).all():return None
+        if np.max(abs(R.T@R-np.eye(3)))>1e-10 or abs(np.linalg.det(R)-1.)>1e-10:return None
+    r=certificate(m,d,a,b)
+    if not np.isfinite([r["raw_m"],r["aabb_m"],r["projection_m"],r["lower_m"],*r["axis"],*r["native_witness"]]).all():return None
+    # AABB bound also receives a floating-point slack for online use.
+    r["lower_m"]=max(0.,r["aabb_m"]-1e-10,r["projection_m"])
+    return r
+
 class Capture:
     def __init__(self,m,strip):
         self.m=m;self.strip=strip

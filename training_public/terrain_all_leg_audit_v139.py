@@ -28,6 +28,7 @@ class AllLegCapture:
         self.all_ids=np.r_[self.flat,strip];self.aabb=m.geom_aabb[self.all_ids].copy()
         self.dist=[];self.loads=[];self.feet=[];self.plans=[];self.steps=[]
         self.tmp=np.zeros(6)
+        self.proof=[]
     def record(self,d,stage,step,ground,top,side,plan,resolver=None):
         # Read-only post-step kinematics. Native signed geometry query plus
         # independent positive conservative world-AABB separation.
@@ -47,10 +48,21 @@ class AllLegCapture:
             from training_public.terrain_event_transfer_v140 import sphere_box_signed
             exact=sphere_box_signed(self.feet[-1],d.geom_xpos[self.strip],self.m.geom_size[self.strip],.022,d.geom_xmat[self.strip].reshape(3,3))
             assert np.max(abs(exact-raw.reshape(4,5)[np.arange(4),self.foot]))<1e-10
-            if resolver is None:plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact)
+            certificate_values=None
+            if self.g.get("record_prospective_certificate"):
+                from training_public.terrain_distance_certificate_v153 import checked_certificate
+                certificate_values={}
+                names={n for boundary,ev in plan.event_map.items() if boundary-4<=stage<=boundary+9 for n in ev["crossing"]}
+                for name in sorted(names):
+                    j=self.g["foot_names"].index(name)
+                    records=[checked_certificate(self.m,d,i,self.strip) for k,i in enumerate(self.ids[j]) if k!=self.foot[j]]
+                    value=min(r["lower_m"] for r in records) if all(r is not None for r in records) else None
+                    certificate_values[name]=value
+                    self.proof.append(dict(step=step,stage=stage,leg=name,nonfoot_lower_m=value,exact_foot_m=float(exact[j]),center=self.feet[-1][j].tolist(),ground_N=float(ground[j]),top_N=float(top[j]),side_N=float(side[j]),geoms=records))
+            if resolver is None:plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact,certificate_values=certificate_values)
             else:
                 decisions=resolver.classify(d,stage,step,plan,exact,top,side,self.feet[-1])
-                plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact,decisions)
+                plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact,decisions,certificate_values=certificate_values)
         if step%12==1:
             period=stage//self.g["GAIT_PERIOD"];target={}
             if START_STAGE<=stage<END:
@@ -60,7 +72,7 @@ class AllLegCapture:
     def finish(self):
         return dict(raw_aabb=np.asarray(self.dist),loads=np.asarray(self.loads),feet=np.asarray(self.feet),
             steps=np.asarray(self.steps,dtype=np.int32),foot_idx=np.asarray(self.foot,dtype=np.int32),
-            labels=self.labels,plans=self.plans)
+            labels=self.labels,plans=self.plans,prospective_proof=self.proof)
 
 def worker(t):
     upstream,cache,split,d,seed,p,variant,out=t

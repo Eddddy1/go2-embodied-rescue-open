@@ -164,6 +164,8 @@ def run_one(task):
     g["entry_x"]=options.get("entry_x");g["entry_region"]=options.get("entry_region",False)
     g["exit_by_foot"]=options.get("exit_by_foot",{})
     g["fl_far_frame_z"]=options.get("fl_far_frame_z",0.)
+    g["record_prospective_certificate"]=options.get("record_prospective_certificate",False)
+    g["early_exit_drop"]=options.get("early_exit_drop",{})
     if g["entry_x"] is not None:assert g["entry_x"]<=X0-EROSION
     if options.get("event_transfer"):
         from training_public.terrain_event_transfer_v140 import EventTransferPlan
