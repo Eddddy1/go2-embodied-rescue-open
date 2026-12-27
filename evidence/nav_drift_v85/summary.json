@@ -1,0 +1,353 @@
+{
+  "config": {
+    "tick_s": 0.1,
+    "scale": 1.02,
+    "yaw_rate_rad_s": 0.01,
+    "same_guards": true,
+    "timeout_s": 38.0,
+    "goal_tolerance_m": 0.35
+  },
+  "domains": {
+    "nominal": [
+      0.025,
+      0.025,
+      false
+    ],
+    "extreme": [
+      0.08,
+      0.2,
+      false
+    ],
+    "nominal_drift": [
+      0.025,
+      0.025,
+      true
+    ],
+    "extreme_drift": [
+      0.08,
+      0.2,
+      true
+    ]
+  },
+  "seeds": [
+    85000,
+    85001,
+    85002,
+    85003,
+    85004,
+    85005,
+    85006,
+    85007,
+    85008,
+    85009,
+    85010,
+    85011,
+    85012,
+    85013,
+    85014,
+    85015,
+    85102,
+    85106,
+    85110,
+    85114
+  ],
+  "results": {
+    "nominal": {
+      "frozen": {
+        "n": 20,
+        "success": 14,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 14,
+          "TIMEOUT": 6
+        },
+        "native_steps": 293460,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 2,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.0,
+        "max_peak_offset_m": 0.0,
+        "mean_abs_terminal_yaw_rad": 0.0,
+        "executed": {
+          "turn": 1289,
+          "translate": 3263,
+          "align_turn": 22,
+          "no_path": 1298,
+          "blocked": 2
+        },
+        "geometry": {
+          "cell_samples": 22445,
+          "far_proxy_cell_samples": 0
+        }
+      },
+      "censor": {
+        "n": 20,
+        "success": 14,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 14,
+          "TIMEOUT": 6
+        },
+        "native_steps": 293460,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 2,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.0,
+        "max_peak_offset_m": 0.0,
+        "mean_abs_terminal_yaw_rad": 0.0,
+        "executed": {
+          "turn": 1289,
+          "translate": 3263,
+          "align_turn": 22,
+          "no_path": 1298,
+          "blocked": 2
+        },
+        "geometry": {
+          "cell_samples": 22445,
+          "far_proxy_cell_samples": 0
+        }
+      },
+      "paired_wins": [],
+      "paired_losses": []
+    },
+    "extreme": {
+      "frozen": {
+        "n": 20,
+        "success": 3,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 3,
+          "TIMEOUT": 17
+        },
+        "native_steps": 359530,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 1,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.0,
+        "max_peak_offset_m": 0.0,
+        "mean_abs_terminal_yaw_rad": 0.0,
+        "executed": {
+          "turn": 1007,
+          "translate": 1339,
+          "align_turn": 22,
+          "no_path": 4769,
+          "no_target": 2,
+          "blocked": 53
+        },
+        "geometry": {
+          "cell_samples": 41272,
+          "far_proxy_cell_samples": 5182
+        }
+      },
+      "censor": {
+        "n": 20,
+        "success": 14,
+        "unsafe": 0,
+        "status": {
+          "REACHED": 14,
+          "TIMEOUT": 6
+        },
+        "native_steps": 296500,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 4,
+          "U": 2,
+          "compact": 4,
+          "feasible_stagger_control": 4,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.0,
+        "max_peak_offset_m": 0.0,
+        "mean_abs_terminal_yaw_rad": 0.0,
+        "executed": {
+          "turn": 1233,
+          "translate": 3134,
+          "align_turn": 27,
+          "blocked": 58,
+          "no_path": 1481,
+          "no_target": 2
+        },
+        "geometry": {
+          "cell_samples": 32903,
+          "far_proxy_cell_samples": 29
+        }
+      },
+      "paired_wins": [
+        85001,
+        85003,
+        85004,
+        85005,
+        85007,
+        85008,
+        85012,
+        85015,
+        85102,
+        85106,
+        85110
+      ],
+      "paired_losses": []
+    },
+    "nominal_drift": {
+      "frozen": {
+        "n": 20,
+        "success": 3,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 17,
+          "REACHED": 3
+        },
+        "native_steps": 358570,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 2,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.4826363062952172,
+        "max_peak_offset_m": 1.1476470331365887,
+        "mean_abs_terminal_yaw_rad": 0.35764999999999997,
+        "executed": {
+          "turn": 1502,
+          "translate": 3001,
+          "goal_stop": 1139,
+          "align_turn": 52,
+          "no_path": 1425,
+          "blocked": 47,
+          "no_target": 7
+        },
+        "geometry": {
+          "cell_samples": 31222,
+          "far_proxy_cell_samples": 4203
+        }
+      },
+      "censor": {
+        "n": 20,
+        "success": 3,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 17,
+          "REACHED": 3
+        },
+        "native_steps": 358570,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 1,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 2,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.4826363062952172,
+        "max_peak_offset_m": 1.1476470331365887,
+        "mean_abs_terminal_yaw_rad": 0.35764999999999997,
+        "executed": {
+          "turn": 1502,
+          "translate": 3001,
+          "goal_stop": 1139,
+          "align_turn": 52,
+          "no_path": 1425,
+          "blocked": 47,
+          "no_target": 7
+        },
+        "geometry": {
+          "cell_samples": 31222,
+          "far_proxy_cell_samples": 4203
+        }
+      },
+      "paired_wins": [],
+      "paired_losses": []
+    },
+    "extreme_drift": {
+      "frozen": {
+        "n": 20,
+        "success": 1,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 19,
+          "REACHED": 1
+        },
+        "native_steps": 371870,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 0,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 1,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.17869479721625056,
+        "max_peak_offset_m": 0.6151816241203604,
+        "mean_abs_terminal_yaw_rad": 0.3708999999999999,
+        "executed": {
+          "turn": 1173,
+          "translate": 1196,
+          "goal_stop": 141,
+          "align_turn": 22,
+          "no_path": 4864,
+          "no_target": 11,
+          "blocked": 31
+        },
+        "geometry": {
+          "cell_samples": 51165,
+          "far_proxy_cell_samples": 12568
+        }
+      },
+      "censor": {
+        "n": 20,
+        "success": 2,
+        "unsafe": 0,
+        "status": {
+          "TIMEOUT": 18,
+          "REACHED": 2
+        },
+        "native_steps": 363720,
+        "numeric_valid": 20,
+        "goal_by_family": {
+          "L": 0,
+          "U": 0,
+          "compact": 0,
+          "feasible_stagger_control": 2,
+          "stagger": 0
+        },
+        "terminal_mean_offset_m": 0.46777125063269753,
+        "max_peak_offset_m": 1.1129956722094945,
+        "mean_abs_terminal_yaw_rad": 0.36275,
+        "executed": {
+          "turn": 1513,
+          "translate": 2836,
+          "goal_stop": 1167,
+          "align_turn": 50,
+          "no_path": 1504,
+          "no_target": 27,
+          "blocked": 178
+        },
+        "geometry": {
+          "cell_samples": 44122,
+          "far_proxy_cell_samples": 5226
+        }
+      },
+      "paired_wins": [
+        85102
+      ],
+      "paired_losses": []
+    }
+  },
+  "promoted": false
+}
