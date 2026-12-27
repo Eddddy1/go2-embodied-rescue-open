@@ -1,0 +1,270 @@
+{
+  "stage": "v97",
+  "arms": [
+    "frozen",
+    "known_gain",
+    "measured_lead"
+  ],
+  "gains": [
+    1.0,
+    0.85,
+    0.7
+  ],
+  "cap": 0.1,
+  "lead": 0.25,
+  "deadband": 0.045,
+  "trace_fields": [
+    "time",
+    "x",
+    "y",
+    "upright",
+    "joint_mse",
+    "loaded_feet",
+    "max_loaded_slip",
+    "nonfoot_N",
+    "eligible",
+    "delta_max_rad"
+  ],
+  "routes": 48,
+  "native_substeps": 196724,
+  "table": {
+    "flat/nominal/0.7": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 4,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 9640,
+        "mean_route_rmse_rad": 0.3773024732912088,
+        "mean_saturation_fraction": 0.0038937622769137257,
+        "changed_substeps": 0,
+        "statuses": {
+          "FALL": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 1,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 16130,
+        "mean_route_rmse_rad": 0.3412096624413222,
+        "mean_saturation_fraction": 0.003079916305394991,
+        "changed_substeps": 16130,
+        "statuses": {
+          "FALL": 1,
+          "TIMEOUT": 3
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    },
+    "flat/nominal/0.85": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 2,
+        "contacts": 0,
+        "exits": 1,
+        "steps": 16683,
+        "mean_route_rmse_rad": 0.34731932947173316,
+        "mean_saturation_fraction": 0.01194115075746319,
+        "changed_substeps": 0,
+        "statuses": {
+          "BODY_CLEARANCE_EXIT": 1,
+          "FALL": 2,
+          "TIMEOUT": 1
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 19200,
+        "mean_route_rmse_rad": 0.23924895733567533,
+        "mean_saturation_fraction": 0.001098090277777778,
+        "changed_substeps": 19200,
+        "statuses": {
+          "TIMEOUT": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    },
+    "flat/nominal/1.0": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 19200,
+        "mean_route_rmse_rad": 0.22820996949419148,
+        "mean_saturation_fraction": 0.0013281249999999999,
+        "changed_substeps": 0,
+        "statuses": {
+          "TIMEOUT": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 19200,
+        "mean_route_rmse_rad": 0.22820996949419148,
+        "mean_saturation_fraction": 0.0013281249999999999,
+        "changed_substeps": 0,
+        "statuses": {
+          "TIMEOUT": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    },
+    "strip/nominal/0.7": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 2,
+        "contacts": 0,
+        "exits": 1,
+        "steps": 13623,
+        "mean_route_rmse_rad": 0.42735007989529494,
+        "mean_saturation_fraction": 0.01042645698498461,
+        "changed_substeps": 0,
+        "statuses": {
+          "TIMEOUT": 1,
+          "FALL": 2,
+          "BODY_CLEARANCE_EXIT": 1
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 1,
+        "contacts": 0,
+        "exits": 3,
+        "steps": 12076,
+        "mean_route_rmse_rad": 0.3635210882208083,
+        "mean_saturation_fraction": 0.006253626060713763,
+        "changed_substeps": 12076,
+        "statuses": {
+          "BODY_CLEARANCE_EXIT": 3,
+          "FALL": 1
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    },
+    "strip/nominal/0.85": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 2,
+        "steps": 14590,
+        "mean_route_rmse_rad": 0.3532553389837982,
+        "mean_saturation_fraction": 0.010848906217315272,
+        "changed_substeps": 0,
+        "statuses": {
+          "BODY_CLEARANCE_EXIT": 2,
+          "TIMEOUT": 2
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 1,
+        "contacts": 0,
+        "exits": 1,
+        "steps": 17982,
+        "mean_route_rmse_rad": 0.2954940627002577,
+        "mean_saturation_fraction": 0.006515960096981679,
+        "changed_substeps": 17982,
+        "statuses": {
+          "FALL": 1,
+          "BODY_CLEARANCE_EXIT": 1,
+          "TIMEOUT": 2
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    },
+    "strip/nominal/1.0": {
+      "frozen": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 19200,
+        "mean_route_rmse_rad": 0.2891479085504377,
+        "mean_saturation_fraction": 0.010099826388888889,
+        "changed_substeps": 0,
+        "statuses": {
+          "TIMEOUT": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      },
+      "known_gain": {
+        "n": 4,
+        "success": 0,
+        "valid": 4,
+        "first_pass": 0,
+        "falls": 0,
+        "contacts": 0,
+        "exits": 0,
+        "steps": 19200,
+        "mean_route_rmse_rad": 0.2891479085504377,
+        "mean_saturation_fraction": 0.010099826388888889,
+        "changed_substeps": 0,
+        "statuses": {
+          "TIMEOUT": 4
+        },
+        "success_lost": 0,
+        "success_gained": 0
+      }
+    }
+  },
+  "promoted": false
+}

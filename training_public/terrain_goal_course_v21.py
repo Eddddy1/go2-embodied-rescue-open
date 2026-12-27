@@ -122,11 +122,15 @@ class CourseProbe(v18.DomainProbe):
             if self.active_kind=="step":nominal=np.clip(nominal,self.lo_lim,self.hi_lim)
             target=np.clip(nominal+delta,self.lo_lim,self.hi_lim)
             self.last_delta=target-np.clip(nominal,self.lo_lim,self.hi_lim);self.reference_last=raw.astype(np.float32).copy();self.last=mapped.copy()
+        audit=getattr(self,"motor_audit",None)
+        if audit is not None:audit.begin(self,target)
         for _ in range(DECIMATION):
             v=d.qvel[self.va];kp,kd=((32.,.8) if direct is not None and self.course_arm=="v20" else self.v19_motor_gains() if direct is not None and self.course_arm=="v19" else (25.,.5));tau=kp*(target-d.qpos[self.qa])-kd*v
+            if audit is not None:tau=audit.torque(self,target,kp,kd,tau)
             effort=RC["actuator_effort_limit_Nm"];limit=RC["actuator_velocity_limit_rad_s"]
             lo=np.clip(-effort*(1+v/limit),-effort,0.);hi=np.clip(effort*(1-v/limit),0.,effort)
             applied=np.clip(np.clip(tau,lo,hi),m.actuator_ctrlrange[self.aids,0],m.actuator_ctrlrange[self.aids,1])
+            if audit is not None:audit.applied(self,target,tau,applied)
             if self.active:self.saturations+=int(np.sum(np.abs(applied-tau)>1e-8));self.motor_samples+=12
             d.ctrl[self.aids]=applied
             mujoco.mj_step(m,d);self.substeps+=1;mujoco.mj_kinematics(m,d);self.sample_n+=1

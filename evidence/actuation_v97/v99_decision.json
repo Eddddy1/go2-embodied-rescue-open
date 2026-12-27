@@ -1,0 +1,47 @@
+{
+  "scope": "No truth-gain oracle eligible. Require >=1 additional full goal at both degraded gains, per-domain success/risk/numeric nonregression, and every nominal matched success retained.",
+  "conditions": {
+    "full/low_friction/0.7": {
+      "domain_success_nonregression": true,
+      "risk_nonregression": true,
+      "numeric_nonregression": true,
+      "nominal_pair_retention": true
+    },
+    "full/low_friction/0.85": {
+      "domain_success_nonregression": true,
+      "risk_nonregression": false,
+      "numeric_nonregression": true,
+      "nominal_pair_retention": true
+    },
+    "full/low_friction/1.0": {
+      "domain_success_nonregression": true,
+      "risk_nonregression": true,
+      "numeric_nonregression": false,
+      "nominal_pair_retention": false
+    },
+    "full/nominal/0.7": {
+      "domain_success_nonregression": true,
+      "risk_nonregression": false,
+      "numeric_nonregression": true,
+      "nominal_pair_retention": true
+    },
+    "full/nominal/0.85": {
+      "domain_success_nonregression": true,
+      "risk_nonregression": true,
+      "numeric_nonregression": true,
+      "nominal_pair_retention": true
+    },
+    "full/nominal/1.0": {
+      "domain_success_nonregression": false,
+      "risk_nonregression": true,
+      "numeric_nonregression": false,
+      "nominal_pair_retention": false
+    }
+  },
+  "degraded_net_goals": {
+    "0.7": 0,
+    "0.85": 0
+  },
+  "qualified": false,
+  "promoted": false
+}

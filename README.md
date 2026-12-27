@@ -340,3 +340,11 @@ still contacts a tall obstacle; stop this family, no default promotion.
 corridor labels; two actual 1,295-update models. New measured disagreement
 features improve extreme recall but sacrifice nominal/stress coverage and
 fail the worst-scene risk gate. Neither checkpoint is promoted.
+
+### Experimental v97–99: actuator tracking and capability retention
+
+[Gain diagnostic](docs/V97_RESULTS.md) · [Blind lead](docs/V98_RESULTS.md) ·
+[Locked full course](docs/V99_RESULTS.md). 300 native attempts, 1,162,968
+2 ms steps; 144 full original-course attempts. The oracle shows limited gain
+at 0.85 Kp; blind tracking lead gives no degraded-gain full goals and loses
+all three originally successful nominal pairs. No default promotion.
