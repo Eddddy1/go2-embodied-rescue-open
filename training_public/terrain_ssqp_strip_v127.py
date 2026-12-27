@@ -146,7 +146,10 @@ def run_one(task):
     assert np.allclose(m.geom_pos[strip],[1.,0.,.025]) and np.allclose(m.geom_size[strip],[.23,1.2,.025])
     env=Envelope(m);cmd=schedule();g=load_example(upstream,before_finalize=inject_regions)
     assert g.get("region_bounds"),"pre-finalize bounds were not attached"
-    if options.get("overlap_mode"):
+    if options.get("late_transfer"):
+        from training_public.terrain_late_transfer_v136 import LateTransferPlan
+        plan=LateTransferPlan(g,d,feet,arm,options.get("exit_x"),options["late_transfer"])
+    elif options.get("overlap_mode"):
         from training_public.terrain_support_overlap_v133 import OverlapPlan
         plan=OverlapPlan(g,d,feet,arm,options.get("exit_x"),options["overlap_mode"])
     else:plan=StripPlan(g,d,feet,arm,exit_x=options.get("exit_x"))
@@ -237,7 +240,7 @@ def run_one(task):
                     if (top[j]>1. and expected==0.) or (ground[j]>1. and expected==H):mismatch_steps[j]+=1
         peak_nf=max(peak_nf,nf);peak_total=max(peak_total,total)
         mj.mj_kinematics(m,d);lo,hi=env.bounds(d);edgebody=float(max(abs(lo[1]),abs(hi[1])));peak_edge=max(peak_edge,edgebody);rear_clear|=bool(lo[0]>X1+.02)
-        if options.get("record_geom",False) and 166<=stage<=176:
+        if options.get("record_geom",False) and 166<=stage<=options.get("geometry_end",176):
             from training_public.terrain_leg_clearance_v130 import limb_ids,obb_aabb_distance_lower_bound
             foot,_,_,_,_,ids=limb_ids(m,"FL");receipt=[]
             for ii in ids:
