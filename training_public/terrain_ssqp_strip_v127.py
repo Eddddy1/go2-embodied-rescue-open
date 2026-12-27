@@ -85,6 +85,8 @@ class StripPlan(StartupTerminalPlan):
             oldhold=g["foothold"];oldfoot=g["foot_reference"]
             def foothold(name,period):
                 p=safe_target(oldhold(name,period))
+                entry=g.get("entry_x")
+                if entry is not None and p[2]==0. and p[0]<X0 and p[0]>entry:p[0]=entry
                 if exit_x is not None and p[0]>=X1+EROSION and p[0]<exit_x:p[0]=exit_x
                 return p
             def foot(name,k):
@@ -115,7 +117,9 @@ class StripPlan(StartupTerminalPlan):
                         con.set_terrain(self.planes[h]);stance_z.append(h)
                         if self.regions:
                             if h>0:lo,hi=X0+EROSION,X1-EROSION
-                            elif p[0]<X0:lo,hi=-3.,X0-EROSION
+                            elif p[0]<X0:
+                                lo,hi=-3.,X0-EROSION
+                                if g.get("entry_region") and g.get("entry_x") is not None:hi=min(hi,g["entry_x"])
                             else:lo,hi=X1+EROSION,5.
                             cb.set_lower_bound(np.array([lo,-.8,-10.]));cb.set_upper_bound(np.array([hi,.8,10.]));cb.set_enabled(True)
                         else:cb.set_enabled(False)
@@ -148,6 +152,8 @@ def run_one(task):
     assert np.allclose(m.geom_pos[strip],[cx,cy,height/2]) and np.allclose(m.geom_size[strip],[hx,hy,height/2])
     env=Envelope(m);cmd=schedule();g=load_example(upstream,before_finalize=inject_regions)
     assert g.get("region_bounds"),"pre-finalize bounds were not attached"
+    g["entry_x"]=options.get("entry_x");g["entry_region"]=options.get("entry_region",False)
+    if g["entry_x"] is not None:assert g["entry_x"]<=X0-EROSION
     if options.get("event_transfer"):
         from training_public.terrain_event_transfer_v140 import EventTransferPlan
         plan=EventTransferPlan(g,d,feet,arm,options.get("exit_x"),options["event_transfer"])
@@ -175,7 +181,7 @@ def run_one(task):
     reorder=np.array([upnames.index(n.removesuffix("_joint")) for n in NAMES])
     assert set(reorder)==set(range(12))
     rows=[];solves=[];status="COMPLETE";error=None;steps=0;peak_nf=0.;peak_total=0.;clips=0;peak_req=0.;peak_applied=0.;peak_joint=0.;peak_edge=0.;rear_clear=False;peak_slip=0.;force=np.zeros(6);jac=np.zeros((3,m.nv))
-    stop_receipt=None;predicted=None;snapshots=[];admissions=[];geometry_trace=[];end_states=[]
+    stop_receipt=None;predicted=None;snapshots=[];admissions=[];geometry_trace=[];end_states=[];entry_tracking=[]
     top_steps=np.zeros(4,dtype=int);side_steps=np.zeros(4,dtype=int);ground_steps=np.zeros(4,dtype=int);edge_loaded_steps=np.zeros(4,dtype=int);mismatch_steps=np.zeros(4,dtype=int);foot_peak_top=np.zeros(4)
     for step in range(STEPS):
         stage=step//12
@@ -226,6 +232,13 @@ def run_one(task):
         req=(g["ssqp_to_mujoco_ctrl_kin"](g["Kp"]*(xk[7:19]-state[7:19]))+g["ssqp_to_mujoco_ctrl_kin"](g["Kd"]*(xk[25:]-state[25:]))+uk[6:18])[reorder]
         if not np.isfinite(req).all():status="NUMERIC_INVALID";break
         applied=effort_limit(req,d.qvel[va],m.actuator_ctrlrange[aid]);clips+=int(np.count_nonzero(abs(req-applied)>1e-8));peak_req=max(peak_req,float(max(abs(req))));peak_applied=max(peak_applied,float(max(abs(applied))));peak_joint=max(peak_joint,float(max(abs(d.qvel[va]))));d.ctrl[aid]=applied
+        entry_pre=None
+        if options.get("record_entry_tracking") and 150<=stage<=175:
+            near=plan.latest["RL_foot"]
+            entry_pre=dict(step=steps+1,stage=stage,requested=req.tolist(),applied=applied.tolist(),joint_velocity=d.qvel[va].tolist(),
+                rl_clip_count=int(np.count_nonzero(abs(req[6:9]-applied[6:9])>1e-8)),
+                rl_near_stance=bool(not near["swing"] and near["plane"]==0. and X0-.10<=near["target"][0]<X0),
+                rl_target=near["target"],predicted_next=predicted)
         if options.get("capture_end_state"):
             integ=np.zeros(mj.mj_stateSize(m,mj.mjtState.mjSTATE_INTEGRATION))
             mj.mj_getState(m,d,integ,mj.mjtState.mjSTATE_INTEGRATION)
@@ -263,6 +276,12 @@ def run_one(task):
                     if (top[j]>1. and expected==0.) or (ground[j]>1. and expected==H):mismatch_steps[j]+=1
         peak_nf=max(peak_nf,nf);peak_total=max(peak_total,total)
         mj.mj_kinematics(m,d);lo,hi=env.bounds(d);edgebody=float(max(abs(lo[1]),abs(hi[1])));peak_edge=max(peak_edge,edgebody);rear_clear|=bool(lo[0]>X1+.02)
+        if entry_pre is not None:
+            if step%12==11:
+                actual_state=g["mujoco_to_ssqp_state"](np.r_[d.qpos,d.qvel])
+                entry_pre["actual_frame"]=[np.asarray(g["model"].forwardKinematics(actual_state[:19],n)[0]).tolist() for n in g["foot_names"]]
+            entry_pre.update(ground=ground.tolist(),top=top.tolist(),side=side.tolist(),feet=d.geom_xpos[feet].tolist(),root=d.qpos[:3].tolist())
+            entry_tracking.append(entry_pre)
         if all_capture is not None:all_capture.record(d,stage,steps,ground,top,side,plan,contact_resolver)
         if options.get("record_geom",False) and 166<=stage<=options.get("geometry_end",176):
             from training_public.terrain_leg_clearance_v130 import limb_ids,obb_aabb_distance_lower_bound
@@ -290,7 +309,7 @@ def run_one(task):
     flags=sum(bool(s["max_iter_reached"] and not s["loose_success"]) for s in solves);known=sum(s["max_iter_reached"] is not None for s in solves)
     ratio=float(np.mean([r["vx"] for r in steady])/.30) if steady else None
     ok=bool(status=="COMPLETE" and settled and rear_final and steady and min(r["upright"] for r in steady)>=GUARD["min_steady_upright"] and ratio>=GUARD["min_tracking_ratio"] and known==len(solves) and flags/max(1,known)<=GUARD["max_nonconverged_fraction"])
-    return dict(**({"end_state_history":end_states} if options.get("capture_end_state") else {}),**({"all_leg_trace":all_capture.finish()} if all_capture is not None else {}),**({"contact_sync":contact_sync.rows} if contact_sync is not None else {}),**({"contact_resolved":dict(rows=contact_resolver.rows,forward_calls=contact_resolver.forward_calls,distance_calls=contact_resolver.distance_calls)} if contact_resolver is not None else {}),split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace,**({"overlap_receipts":plan.receipts} if hasattr(plan,"receipts") else {})} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":list(STRIP_SPEC),"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
+    return dict(**({"entry_tracking":entry_tracking} if options.get("record_entry_tracking") else {}),**({"end_state_history":end_states} if options.get("capture_end_state") else {}),**({"all_leg_trace":all_capture.finish()} if all_capture is not None else {}),**({"contact_sync":contact_sync.rows} if contact_sync is not None else {}),**({"contact_resolved":dict(rows=contact_resolver.rows,forward_calls=contact_resolver.forward_calls,distance_calls=contact_resolver.distance_calls)} if contact_resolver is not None else {}),split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace,**({"overlap_receipts":plan.receipts} if hasattr(plan,"receipts") else {})} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":list(STRIP_SPEC),"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
 
 def tasks(a):
     if a.split=="design":groups=[(d,12700+i) for i,d in enumerate(DOMAINS)];poses=("mpc_nominal","reference_default");arms=ARMS
