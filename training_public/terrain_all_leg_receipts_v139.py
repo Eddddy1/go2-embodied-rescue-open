@@ -21,7 +21,8 @@ def analyze(p,r):
     assert dist.shape[:2]==(r["steps"],4) and dist.shape[2] in (2,5) and loads.shape==(r["steps"],4,3)
     nf=np.stack([np.min(np.delete(dist[:,j],idx[j],axis=1),axis=1) for j in range(4)],axis=1)
     foot=np.stack([dist[:,j,idx[j]] for j in range(4)],axis=1)
-    exact=sphere_box_signed(a["feet"],[1.,0.,.025],[.23,1.2,.025],.022)
+    cx,cy,hx,hy,H=r["contract"]["strip"];X1=cx+hx
+    exact=sphere_box_signed(a["feet"],[cx,cy,H/2],[hx,hy,H/2],.022)
     native_foot=np.stack([raw[:,j,idx[j]] for j in range(4)],axis=1)
     analytic_error=float(np.max(abs(exact-native_foot)))
     assert analytic_error<1e-10

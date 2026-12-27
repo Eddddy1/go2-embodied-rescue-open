@@ -28,7 +28,7 @@ class AllLegCapture:
         self.all_ids=np.r_[self.flat,strip];self.aabb=m.geom_aabb[self.all_ids].copy()
         self.dist=[];self.loads=[];self.feet=[];self.plans=[];self.steps=[]
         self.tmp=np.zeros(6)
-    def record(self,d,stage,step,ground,top,side,plan):
+    def record(self,d,stage,step,ground,top,side,plan,resolver=None):
         # Read-only post-step kinematics. Native signed geometry query plus
         # independent positive conservative world-AABB separation.
         R=d.geom_xmat[self.all_ids].reshape(-1,3,3)
@@ -47,7 +47,10 @@ class AllLegCapture:
             from training_public.terrain_event_transfer_v140 import sphere_box_signed
             exact=sphere_box_signed(self.feet[-1],d.geom_xpos[self.strip],self.m.geom_size[self.strip],.022,d.geom_xmat[self.strip].reshape(3,3))
             assert np.max(abs(exact-raw.reshape(4,5)[np.arange(4),self.foot]))<1e-10
-            plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact)
+            if resolver is None:plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact)
+            else:
+                decisions=resolver.classify(d,stage,step,plan,exact,top,side,self.feet[-1])
+                plan.observe_all(stage,step,ground,top,side,effective,self.foot,self.feet[-1],exact,decisions)
         if step%12==1:
             period=stage//self.g["GAIT_PERIOD"];target={}
             if START_STAGE<=stage<END:

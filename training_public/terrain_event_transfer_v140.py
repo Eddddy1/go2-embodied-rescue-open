@@ -80,10 +80,10 @@ class EventTransferPlan(StripPlan):
             self.event_map[boundary]=dict(boundary=boundary,incoming=incoming,crossing=crossing,
                 targets={n:d.tolist() for n,(s,d) in endpoints.items()},sources={n:s.tolist() for n,(s,d) in endpoints.items()},release=boundary+5,
                 actual_release=None,streak=np.zeros(4,dtype=int),prefix_min={n:None for n in crossing},
-                observed=False,edge_min={n:None for n in crossing},nonfoot_min={n:None for n in crossing},early_penetration={n:False for n in crossing},side_loaded={n:False for n in crossing})
+                observed=False,edge_min={n:None for n in crossing},nonfoot_min={n:None for n in crossing},early_penetration={n:False for n in crossing},unresolved_early={n:False for n in crossing},side_loaded={n:False for n in crossing})
         return self.event_map.get(boundary)
 
-    def observe_all(self,stage,step,ground,top,side,dist,foot_idx,foot_centers,exact_foot=None):
+    def observe_all(self,stage,step,ground,top,side,dist,foot_idx,foot_centers,exact_foot=None,resolutions=None):
         for boundary,ev in self.event_map.items():
             if not ev["crossing"] or not boundary-4<=stage<=boundary+9:continue
             for n in ev["incoming"]:
@@ -105,7 +105,9 @@ class EventTransferPlan(StripPlan):
                     exact=float(exact_foot[j])
                     if foot_centers[j][0]>=X1-.022:
                         old_edge=ev["edge_min"][n];ev["edge_min"][n]=exact if old_edge is None else min(old_edge,exact)
-                    elif top[j]<=0. and exact<0.:ev["early_penetration"][n]=True
+                    elif top[j]<=0. and exact<0.:
+                        ev["early_penetration"][n]=True
+                        if not (resolutions or {}).get((boundary,n),False):ev["unresolved_early"][n]=True
                     if side[j]>1.:ev["side_loaded"][n]=True
             ev["observed"]=True
 
@@ -116,23 +118,23 @@ class EventTransferPlan(StripPlan):
             ix=[self.g["foot_names"].index(n) for n in ev["incoming"]]
             support=bool(all(ev["streak"][j]>=3 for j in ix))
             clearance=bool(ev["observed"] and all(x is not None and x>=RESERVE for x in ev["prefix_min"].values()))
-            if self.mode in ("event_edge","continuous_edge","sweep_edge"):
+            if self.mode in ("event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved"):
                 # Keep the proved FL conservative prefix requirement.
                 # Other legs: separate intended top lift from actual trailing
                 # edge crossing; exact sphere-box signed distance, same 5mm.
                 clearance=bool(ev["observed"] and all(
                     ev["nonfoot_min"][n] is not None and ev["nonfoot_min"][n]>=RESERVE
                     and ev["edge_min"][n] is not None and ev["edge_min"][n]>=RESERVE
-                    and not ev["early_penetration"][n] and not ev["side_loaded"][n]
+                    and not (ev["unresolved_early"][n] if self.mode.endswith("_resolved") else ev["early_penetration"][n]) and not ev["side_loaded"][n]
                     and (not n.startswith("FL") or (ev["prefix_min"][n] is not None and ev["prefix_min"][n]>=RESERVE))
                     for n in ev["crossing"]))
             if stage>=boundary+4:
-                if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge") and support and clearance:
+                if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved") and support and clearance:
                     ev["release"]=stage;ev["actual_release"]=stage
                 elif stage==boundary+5:
-                    if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge"):self.rejected=True
+                    if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge","event_resolved","sweep_resolved"):self.rejected=True
                     else:ev["actual_release"]=stage
             self.receipts.append(dict(stage=stage,boundary=boundary,crossing=ev["crossing"],incoming=ev["incoming"],
-                support=support,streak=ev["streak"].tolist(),prefix_min=dict(ev["prefix_min"]),nonfoot_min=dict(ev["nonfoot_min"]),edge_exact_min=dict(ev["edge_min"]),early_penetration=dict(ev["early_penetration"]),side_loaded=dict(ev["side_loaded"]),clearance=clearance,
+                support=support,streak=ev["streak"].tolist(),prefix_min=dict(ev["prefix_min"]),nonfoot_min=dict(ev["nonfoot_min"]),edge_exact_min=dict(ev["edge_min"]),early_penetration=dict(ev["early_penetration"]),unresolved_early=dict(ev["unresolved_early"]),side_loaded=dict(ev["side_loaded"]),clearance=clearance,
                 scheduled_release=ev["release"],actual_release=ev["actual_release"],rejected=self.rejected))
         super().update(stage)

@@ -1,0 +1,2382 @@
+[
+  {
+    "steps": 1996,
+    "queries": 39920,
+    "native_zero_positive_aabb": 371,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.02750915587383536,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 420
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.02912812121358689,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 359
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.0009015546360212623,
+        "min_step": 1996,
+        "samples_lt_5mm": 55,
+        "side_loaded": 62,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.04695053800608543,
+        "min_step": 1996,
+        "samples_lt_5mm": 0,
+        "side_loaded": 1,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": [
+          {
+            "leg": "FL_foot",
+            "first_stage": 166,
+            "last_stage": 179,
+            "exact_foot_edge_min": 0.008690347981705933,
+            "exact_foot_early_no_top_min": 0.008010910728025795,
+            "exact_foot_no_top_min": 0.008010910728025795,
+            "edge_samples": 2,
+            "early_no_top_samples": 2,
+            "nonfoot_min": 0.05445749640833045,
+            "nonfoot_min_step": 1993,
+            "foot_min_all": 0.0003626418472878895,
+            "foot_min_non_top": 0.0003626418472878895,
+            "side_loaded": 0,
+            "top_loaded": 0,
+            "expected_ground_load": 0,
+            "samples": 4,
+            "planned_source": [
+              1.0879279999999987,
+              0.14200000000000002,
+              0.09
+            ],
+            "planned_target": [
+              1.332,
+              0.14200000000000002,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "nominal",
+    "seed": 14700,
+    "pose": "reference_default",
+    "variant": "oracle_region",
+    "contract": {
+      "initial_sha": "39e18dd20e895924164f936081593f2c8b19cc4d9b92fd2da9071e0ff08cff1e",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10086155002561414,
+        0.8028765523131974,
+        -1.503084228570932,
+        -0.09788619246926647,
+        0.8019958075882042,
+        -1.504939494840953,
+        0.1010972379676472,
+        1.0046272792761524,
+        -1.498592984701056,
+        -0.09605203261239494,
+        1.0038861987031824,
+        -1.496940166847473
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "nominal",
+      "friction": 1.0,
+      "mass": 1.0,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "f03a39a4b36bdc6d7d1b4962e62c71f6d1a914bc10c102297f2bd8dce0d23ead",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 17.213643933094513,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1996,
+      "time": 3.991999999999782,
+      "root": [
+        0.9698646809607869,
+        -0.00475064216208233,
+        0.3738802442248421
+      ],
+      "body_lo": [
+        0.5953890992972479,
+        -0.17063526426494463,
+        -0.023143503475520986
+      ],
+      "body_hi": [
+        1.3116745590054661,
+        0.15738115895430738,
+        0.43525528450805523
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 17.213643933094513,
+          "pos": [
+            0.7795043012487058,
+            0.12793207691100728,
+            0.051516788201578165
+          ],
+          "normal": [
+            0.999999999999998,
+            -6.424014136325219e-08,
+            1.0094041387544952e-09
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.2058432290864278,
+          0.1351706075272386,
+          0.12102936620680665
+        ],
+        [
+          1.144297646244357,
+          -0.13141195051168736,
+          0.09837720879548184
+        ],
+        [
+          0.7692842245740763,
+          0.12659645455933366,
+          0.007804659531509883
+        ],
+        [
+          0.7663488536819469,
+          -0.1483990414369748,
+          0.10498518384819489
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.2709819999999996,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.809127999999999,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.3118911510309448,
+          0.14197854914352814,
+          0.12177702600601426
+        ],
+        [
+          1.1578952239554854,
+          -0.14348038874166302,
+          0.08913387648358806
+        ],
+        [
+          0.7387386596483433,
+          0.13946088423500153,
+          -0.0021077054068850964
+        ],
+        [
+          0.8359393363344915,
+          -0.14169774194298532,
+          0.11818649591419197
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 2006,
+    "queries": 40120,
+    "native_zero_positive_aabb": 381,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.02750915587383536,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 418
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.02912812121358689,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 369
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.0008711371099834331,
+        "min_step": 2006,
+        "samples_lt_5mm": 60,
+        "side_loaded": 72,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.044589765256014505,
+        "min_step": 2000,
+        "samples_lt_5mm": 0,
+        "side_loaded": 3,
+        "top_loaded": 9
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": [
+          {
+            "leg": "FL_foot",
+            "first_stage": 166,
+            "last_stage": 179,
+            "exact_foot_edge_min": 0.007709218877609163,
+            "exact_foot_early_no_top_min": 0.007350985069558107,
+            "exact_foot_no_top_min": 0.007350985069558107,
+            "edge_samples": 13,
+            "early_no_top_samples": 1,
+            "nonfoot_min": 0.053790064237625196,
+            "nonfoot_min_step": 1993,
+            "foot_min_all": 0.00031147316575341755,
+            "foot_min_non_top": 0.00031147316575341755,
+            "side_loaded": 0,
+            "top_loaded": 0,
+            "expected_ground_load": 0,
+            "samples": 14,
+            "planned_source": [
+              1.0879279999999987,
+              0.14200000000000002,
+              0.09
+            ],
+            "planned_target": [
+              1.332,
+              0.14200000000000002,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "nominal",
+    "seed": 14700,
+    "pose": "reference_default",
+    "variant": "sweep_resolved",
+    "contract": {
+      "initial_sha": "39e18dd20e895924164f936081593f2c8b19cc4d9b92fd2da9071e0ff08cff1e",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10086155002561414,
+        0.8028765523131974,
+        -1.503084228570932,
+        -0.09788619246926647,
+        0.8019958075882042,
+        -1.504939494840953,
+        0.1010972379676472,
+        1.0046272792761524,
+        -1.498592984701056,
+        -0.09605203261239494,
+        1.0038861987031824,
+        -1.496940166847473
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "nominal",
+      "friction": 1.0,
+      "mass": 1.0,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "f03a39a4b36bdc6d7d1b4962e62c71f6d1a914bc10c102297f2bd8dce0d23ead",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 22.352958884673225,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 2006,
+      "time": 4.01199999999978,
+      "root": [
+        0.975980075976683,
+        -0.006575969511288622,
+        0.3725617380412019
+      ],
+      "body_lo": [
+        0.6056497293496848,
+        -0.16926359639206676,
+        -0.022730205039793273
+      ],
+      "body_hi": [
+        1.318040054379601,
+        0.1563293688378558,
+        0.43463394981625286
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 22.352958884673225,
+          "pos": [
+            0.7795129258230103,
+            0.12878067297325407,
+            0.05146046641580343
+          ],
+          "normal": [
+            0.999999999999998,
+            -6.48621654198629e-08,
+            9.250711578141776e-10
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.244341387456594,
+          0.13421309610673038,
+          0.12467216687112893
+        ],
+        [
+          1.1449422272669003,
+          -0.132003501197604,
+          0.09810528981939842
+        ],
+        [
+          0.768664260573866,
+          0.12782455619726493,
+          0.00792432791123679
+        ],
+        [
+          0.7874725335221857,
+          -0.14712395580230175,
+          0.10892865552277223
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.3156502761762376,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.8354818290724786,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.3312622913777703,
+          0.1420514737827235,
+          0.11829294096934352
+        ],
+        [
+          1.1578120802485155,
+          -0.145292857237086,
+          0.08906195063136502
+        ],
+        [
+          0.7399824558724772,
+          0.13860871460492602,
+          -0.0019941294524954134
+        ],
+        [
+          0.8459056144351935,
+          -0.141936468914066,
+          0.11759845219925354
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 1945,
+    "queries": 38900,
+    "native_zero_positive_aabb": 342,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.027673243404483072,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 410
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.02927297632292751,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 303
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.00021142183808675608,
+        "min_step": 1945,
+        "samples_lt_5mm": 7,
+        "side_loaded": 12,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.06270243917964025,
+        "min_step": 1920,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": []
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "low_friction",
+    "seed": 14701,
+    "pose": "reference_default",
+    "variant": "oracle_region",
+    "contract": {
+      "initial_sha": "dc86d86fd60b7333b2837ea3c07e6bff9bd46ce8738685ed7a94e5318edf71ab",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10409223983383725,
+        0.7965422196617863,
+        -1.4954290694281664,
+        -0.10488903153625338,
+        0.795801360157154,
+        -1.4976828260808615,
+        0.09997332469472718,
+        0.9984842970452181,
+        -1.499346869333322,
+        -0.10429075269377812,
+        1.0009490558683487,
+        -1.5009314473279258
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "low_friction",
+      "friction": 0.65,
+      "mass": 1.0,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "96d08d7fa05ee3f13bd0e1affe3e87d93571c06c03c75a65d68e3e7cc0a63e8b",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 36.96891124073395,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1945,
+      "time": 3.889999999999793,
+      "root": [
+        0.9493401011691485,
+        -0.00679665519636738,
+        0.37113646290871694
+      ],
+      "body_lo": [
+        0.5752766328812983,
+        -0.1717975164167683,
+        -0.026912423392291947
+      ],
+      "body_hi": [
+        1.2918607623109237,
+        0.16109672572732373,
+        0.4342179021303117
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 36.96891124073395,
+          "pos": [
+            0.7797170406461137,
+            0.12654323876961437,
+            0.04920789381949166
+          ],
+          "normal": [
+            0.9999999999985834,
+            -3.1337059623041558e-12,
+            -1.6832463510793413e-06
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.0769701934528908,
+          0.1386135369548743,
+          0.10923147028345065
+        ],
+        [
+          1.1447535744244104,
+          -0.13180660161043856,
+          0.09576846830674118
+        ],
+        [
+          0.7728327375712702,
+          0.12500960239787903,
+          0.004438469560712227
+        ],
+        [
+          0.6787438891435458,
+          -0.14959142263822556,
+          0.04553322108088917
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.0879279999999987,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.7011279999999988,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.1065185543812577,
+          0.1433738589576779,
+          0.1159152218406089
+        ],
+        [
+          1.1569130919972592,
+          -0.148846364836726,
+          0.08980782191876915
+        ],
+        [
+          0.7399000547508026,
+          0.13655069937697475,
+          -0.003625395682402832
+        ],
+        [
+          0.7149659213191887,
+          -0.14166929117603833,
+          0.10837597182267805
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 2029,
+    "queries": 40580,
+    "native_zero_positive_aabb": 378,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.027673243404483072,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 410
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.02927297632292751,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 387
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.0007862653333656766,
+        "min_step": 2029,
+        "samples_lt_5mm": 90,
+        "side_loaded": 96,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.04446996865538928,
+        "min_step": 2000,
+        "samples_lt_5mm": 0,
+        "side_loaded": 3,
+        "top_loaded": 10
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": [
+          {
+            "leg": "FL_foot",
+            "first_stage": 166,
+            "last_stage": 179,
+            "exact_foot_edge_min": 0.0072872839882064736,
+            "exact_foot_early_no_top_min": 0.00690925695152466,
+            "exact_foot_no_top_min": 0.00690925695152466,
+            "edge_samples": 36,
+            "early_no_top_samples": 1,
+            "nonfoot_min": 0.04168639290923487,
+            "nonfoot_min_step": 2029,
+            "foot_min_all": 0.00034788376213801264,
+            "foot_min_non_top": 0.00034788376213801264,
+            "side_loaded": 0,
+            "top_loaded": 0,
+            "expected_ground_load": 0,
+            "samples": 37,
+            "planned_source": [
+              1.0879279999999987,
+              0.14200000000000002,
+              0.09
+            ],
+            "planned_target": [
+              1.332,
+              0.14200000000000002,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "low_friction",
+    "seed": 14701,
+    "pose": "reference_default",
+    "variant": "sweep_resolved",
+    "contract": {
+      "initial_sha": "dc86d86fd60b7333b2837ea3c07e6bff9bd46ce8738685ed7a94e5318edf71ab",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10409223983383725,
+        0.7965422196617863,
+        -1.4954290694281664,
+        -0.10488903153625338,
+        0.795801360157154,
+        -1.4976828260808615,
+        0.09997332469472718,
+        0.9984842970452181,
+        -1.499346869333322,
+        -0.10429075269377812,
+        1.0009490558683487,
+        -1.5009314473279258
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "low_friction",
+      "friction": 0.65,
+      "mass": 1.0,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "96d08d7fa05ee3f13bd0e1affe3e87d93571c06c03c75a65d68e3e7cc0a63e8b",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 20.395785306475215,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 2029,
+      "time": 4.057999999999775,
+      "root": [
+        0.9882508717697255,
+        -0.00839224724218126,
+        0.37374116541365954
+      ],
+      "body_lo": [
+        0.6259807708673937,
+        -0.1680598253043622,
+        -0.021970342528058143
+      ],
+      "body_hi": [
+        1.329946621018554,
+        0.15506298363724094,
+        0.4344278489431189
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 20.395785306475215,
+          "pos": [
+            0.77954888459944,
+            0.12758279612968237,
+            0.05117107651576866
+          ],
+          "normal": [
+            0.9999999999999981,
+            -6.16280038660481e-08,
+            6.679085221485659e-10
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.2954281016285085,
+          0.13302813690006132,
+          0.11223252045787314
+        ],
+        [
+          1.1474184887405727,
+          -0.13199346773328563,
+          0.0979666821775641
+        ],
+        [
+          0.7665019805690284,
+          0.12672207590330636,
+          0.008211660459338743
+        ],
+        [
+          0.8193172601031462,
+          -0.1455264578992566,
+          0.11488694016295364
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.332,
+            0.14200000000000002,
+            0.06000000000000003
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.845127999999999,
+            -0.14200000000000002,
+            0.10500000000000001
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.3253584378650078,
+          0.13930015309680438,
+          0.01434954569287139
+        ],
+        [
+          1.158586822447652,
+          -0.14429907550548682,
+          0.08951657904829402
+        ],
+        [
+          0.7406088681379792,
+          0.14018239533099117,
+          -0.0016232238063922377
+        ],
+        [
+          0.8457734771141106,
+          -0.1407814087425642,
+          0.09023198694226545
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 1949,
+    "queries": 38980,
+    "native_zero_positive_aabb": 325,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.02724581619136371,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 424
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.029164616677074803,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 316
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.0008332852369755672,
+        "min_step": 1949,
+        "samples_lt_5mm": 11,
+        "side_loaded": 16,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.06065203047276846,
+        "min_step": 1920,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": []
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "high_mass",
+    "seed": 14702,
+    "pose": "reference_default",
+    "variant": "oracle_region",
+    "contract": {
+      "initial_sha": "1bada0b5e0b965b6ce6aad8d686c3fd8fc42b80afd4538ff232c0b999aa39ae7",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09544150594859314,
+        0.7970260242306831,
+        -1.5015558928966688,
+        -0.09661975772436922,
+        0.7955263769130332,
+        -1.5024457324118974,
+        0.09934081613158506,
+        1.0005964211102132,
+        -1.5009110908691643,
+        -0.09625262625645473,
+        1.0024104318112603,
+        -1.497711882225506
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "high_mass",
+      "friction": 1.0,
+      "mass": 1.15,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "68e520f8bf895031b888a99787ca74f0d6c241ba4bb08c2cbef6861a09ef8f2f",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 113.2660921922479,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1949,
+      "time": 3.8979999999997923,
+      "root": [
+        0.951664697057699,
+        -0.006414451772638165,
+        0.3693959637235431
+      ],
+      "body_lo": [
+        0.5718644970044839,
+        -0.1741853001802417,
+        -0.027356249272039952
+      ],
+      "body_hi": [
+        1.2939544565581247,
+        0.1608871638962285,
+        0.4319440415793171
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 113.2660921922479,
+          "pos": [
+            0.7795160072404979,
+            0.1260773666172318,
+            0.04813860974641234
+          ],
+          "normal": [
+            0.9999999999986503,
+            -6.9529634065037825e-12,
+            -1.6429587447838564e-06
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.0775277362698856,
+          0.1384566612642081,
+          0.11073147838829908
+        ],
+        [
+          1.1431317428689538,
+          -0.13302748829766955,
+          0.09753577742543282
+        ],
+        [
+          0.7721221097575215,
+          0.1245581178665141,
+          0.004038312313732001
+        ],
+        [
+          0.6782665196505797,
+          -0.1517892038009006,
+          0.05479433441918713
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.0879279999999987,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.7011279999999988,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.1064830745047984,
+          0.14334733994938664,
+          0.11592876535961932
+        ],
+        [
+          1.1576597770214896,
+          -0.1477250712856006,
+          0.08954629008252235
+        ],
+        [
+          0.740279337568641,
+          0.137493849880674,
+          -0.0037530427144002454
+        ],
+        [
+          0.7147914851816074,
+          -0.14206169688877568,
+          0.10834291577141844
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 1996,
+    "queries": 39920,
+    "native_zero_positive_aabb": 348,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.02724581619136371,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 424
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.029164616677074803,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 363
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.0008809597585276441,
+        "min_step": 1996,
+        "samples_lt_5mm": 55,
+        "side_loaded": 62,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.046606879232941996,
+        "min_step": 1996,
+        "samples_lt_5mm": 0,
+        "side_loaded": 1,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": [
+          {
+            "leg": "FL_foot",
+            "first_stage": 166,
+            "last_stage": 179,
+            "exact_foot_edge_min": 0.0073248064010941125,
+            "exact_foot_early_no_top_min": 0.006967388778712509,
+            "exact_foot_no_top_min": 0.006967388778712509,
+            "edge_samples": 3,
+            "early_no_top_samples": 1,
+            "nonfoot_min": 0.053482236706760417,
+            "nonfoot_min_step": 1993,
+            "foot_min_all": 0.00037554561241422146,
+            "foot_min_non_top": 0.00037554561241422146,
+            "side_loaded": 0,
+            "top_loaded": 0,
+            "expected_ground_load": 0,
+            "samples": 4,
+            "planned_source": [
+              1.0879279999999987,
+              0.14200000000000002,
+              0.09
+            ],
+            "planned_target": [
+              1.332,
+              0.14200000000000002,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "high_mass",
+    "seed": 14702,
+    "pose": "reference_default",
+    "variant": "sweep_resolved",
+    "contract": {
+      "initial_sha": "1bada0b5e0b965b6ce6aad8d686c3fd8fc42b80afd4538ff232c0b999aa39ae7",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09544150594859314,
+        0.7970260242306831,
+        -1.5015558928966688,
+        -0.09661975772436922,
+        0.7955263769130332,
+        -1.5024457324118974,
+        0.09934081613158506,
+        1.0005964211102132,
+        -1.5009110908691643,
+        -0.09625262625645473,
+        1.0024104318112603,
+        -1.497711882225506
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "high_mass",
+      "friction": 1.0,
+      "mass": 1.15,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "68e520f8bf895031b888a99787ca74f0d6c241ba4bb08c2cbef6861a09ef8f2f",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 19.225703166375418,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1996,
+      "time": 3.991999999999782,
+      "root": [
+        0.9720616610428329,
+        -0.006023357935207735,
+        0.37096033864456235
+      ],
+      "body_lo": [
+        0.5957705211980071,
+        -0.17050152979819908,
+        -0.023239184273460806
+      ],
+      "body_hi": [
+        1.3137943188890624,
+        0.15769411554672003,
+        0.4321340354775064
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 19.225703166375418,
+          "pos": [
+            0.7795154521015064,
+            0.12736976495331392,
+            0.051449885894595954
+          ],
+          "normal": [
+            0.999999999999998,
+            -6.338186061445833e-08,
+            1.041279856997264e-09
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.2061379396307572,
+          0.13566178541279042,
+          0.12003309345523983
+        ],
+        [
+          1.1448262829492362,
+          -0.1328649436807083,
+          0.09808549672802938
+        ],
+        [
+          0.7695407194408787,
+          0.1261376231653518,
+          0.007696000485129528
+        ],
+        [
+          0.7665568556425038,
+          -0.14842340620150635,
+          0.10463962767668278
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.2709819999999996,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.809127999999999,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.3127158918033668,
+          0.14221621320357342,
+          0.1213776555916974
+        ],
+        [
+          1.1579935726542416,
+          -0.14483161899921462,
+          0.08924637431523197
+        ],
+        [
+          0.7395423264385853,
+          0.13853488520245477,
+          -0.0018311962231271073
+        ],
+        [
+          0.8363033916825088,
+          -0.14153557278335,
+          0.11813698837635803
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 1950,
+    "queries": 39000,
+    "native_zero_positive_aabb": 309,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.027646850450937177,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 412
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.029048463506343047,
+        "min_step": 1936,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 311
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": -0.0006786982769461814,
+        "min_step": 1946,
+        "samples_lt_5mm": 14,
+        "side_loaded": 18,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.05740511144332261,
+        "min_step": 1920,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": []
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "combined",
+    "seed": 14703,
+    "pose": "reference_default",
+    "variant": "oracle_region",
+    "contract": {
+      "initial_sha": "4d18b8df7a1ebce473d1938eebc3d59799393e16e28580071ae399a4a36a3530",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09808378835620278,
+        0.7994752721456159,
+        -1.4985189152236744,
+        -0.09574843496404127,
+        0.8048267158763174,
+        -1.496296067112649,
+        0.09581872577220917,
+        1.002041414862804,
+        -1.4979105432574187,
+        -0.10039491112876421,
+        0.9971293920155504,
+        -1.4982768271819735
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "combined",
+      "friction": 0.65,
+      "mass": 1.15,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "743c72627dd74914baba2da609c647f08e6688c384f83ce601ff38d08ea5beaa",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 13.976443216826135,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1950,
+      "time": 3.899999999999792,
+      "root": [
+        0.9529054569247833,
+        -0.0072381535474191384,
+        0.3689978671615392
+      ],
+      "body_lo": [
+        0.5716881561233399,
+        -0.17430189179554342,
+        -0.02658326058877284
+      ],
+      "body_hi": [
+        1.2951187087876037,
+        0.16145568337081173,
+        0.43140173674106735
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 13.976443216826135,
+          "pos": [
+            0.7801107646807184,
+            0.1252859036645657,
+            0.048838961205910275
+          ],
+          "normal": [
+            0.9999999999986392,
+            -3.272182508369618e-12,
+            -1.6498346706783474e-06
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.0790834015226576,
+          0.1388898824588625,
+          0.11081098930498212
+        ],
+        [
+          1.1451678631200557,
+          -0.13263451020994277,
+          0.0978249120270536
+        ],
+        [
+          0.7731669952339106,
+          0.12379269099715842,
+          0.004826363843946663
+        ],
+        [
+          0.6781165211143991,
+          -0.15197220921970525,
+          0.056471570628297774
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.0879279999999987,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.7011279999999988,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.1065326629395413,
+          0.14338735025675015,
+          0.1158775547183909
+        ],
+        [
+          1.1573216693066528,
+          -0.1483823459528046,
+          0.08963447583925138
+        ],
+        [
+          0.740029713652678,
+          0.13697705567543936,
+          -0.003697986174636403
+        ],
+        [
+          0.7149013096943695,
+          -0.14188831146723274,
+          0.10830560052633312
+        ]
+      ]
+    }
+  },
+  {
+    "steps": 1945,
+    "queries": 38900,
+    "native_zero_positive_aabb": 311,
+    "analytic_error_m": 0.0,
+    "whole": [
+      {
+        "leg": "FL",
+        "min_nonfoot": 0.027646850450937177,
+        "min_step": 1335,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 412
+      },
+      {
+        "leg": "FR",
+        "min_nonfoot": 0.02933021102015293,
+        "min_step": 1454,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 306
+      },
+      {
+        "leg": "RL",
+        "min_nonfoot": 0.00021317987706648278,
+        "min_step": 1945,
+        "samples_lt_5mm": 8,
+        "side_loaded": 12,
+        "top_loaded": 0
+      },
+      {
+        "leg": "RR",
+        "min_nonfoot": 0.057492983167843015,
+        "min_step": 1920,
+        "samples_lt_5mm": 0,
+        "side_loaded": 0,
+        "top_loaded": 0
+      }
+    ],
+    "events": [
+      {
+        "boundary": 170,
+        "incoming": [
+          "FL_foot",
+          "RR_foot"
+        ],
+        "crossing": [
+          "FL_foot"
+        ],
+        "outgoing": [
+          "FR_foot",
+          "RL_foot"
+        ],
+        "release": null,
+        "confirmed_step": null,
+        "actual_confirmed_at_release": false,
+        "legs": []
+      }
+    ],
+    "qualified": false,
+    "status": "NONFOOT_CONTACT",
+    "domain": "combined",
+    "seed": 14703,
+    "pose": "reference_default",
+    "variant": "sweep_resolved",
+    "contract": {
+      "initial_sha": "4d18b8df7a1ebce473d1938eebc3d59799393e16e28580071ae399a4a36a3530",
+      "qpos": [
+        0.0,
+        0.0,
+        0.34,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09808378835620278,
+        0.7994752721456159,
+        -1.4985189152236744,
+        -0.09574843496404127,
+        0.8048267158763174,
+        -1.496296067112649,
+        0.09581872577220917,
+        1.002041414862804,
+        -1.4979105432574187,
+        -0.10039491112876421,
+        0.9971293920155504,
+        -1.4982768271819735
+      ],
+      "qvel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_xml_sha": "50adb09a4365293e2acdaf2010ae35a82b0f09fea18ae51806fef91e310ed04a",
+      "fixture_sha": "01ebab7c2f4af6eb7cbd589176468f3328fe77dda85896a3e0ed58eab28794fa",
+      "domain": "combined",
+      "friction": 0.65,
+      "mass": 1.15,
+      "plant_nq": 19,
+      "plant_nv": 18,
+      "plant_nu": 12,
+      "initial_geom_sha": "743c72627dd74914baba2da609c647f08e6688c384f83ce601ff38d08ea5beaa",
+      "initial_pose": "reference_default",
+      "joint_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "actuator_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "effort": 23.5,
+      "velocity": 30.0,
+      "command_sha": "85da6c6db8244e5a6c3fce718ab690ad250751abd3c22fc107fbf4714526bef1",
+      "strip": [
+        1.0,
+        0.0,
+        0.22,
+        1.2,
+        0.09
+      ],
+      "erosion_m": 0.032,
+      "end_stage": 260,
+      "native_budget": 3360
+    },
+    "peak_nonfoot_N": 31.605623196210434,
+    "rear_final": false,
+    "stop_receipt": {
+      "step": 1945,
+      "time": 3.889999999999793,
+      "root": [
+        0.9511033870440573,
+        -0.007679224292536947,
+        0.3689982182861812
+      ],
+      "body_lo": [
+        0.5755399471692775,
+        -0.1704641923264607,
+        -0.026795911596012502
+      ],
+      "body_hi": [
+        1.293557284163809,
+        0.16223336293479604,
+        0.4318202257892055
+      ],
+      "contacts": [
+        {
+          "robot_geom": 43,
+          "robot_geom_name": null,
+          "robot_body": "RL_calf",
+          "world_geom": "terrain_0",
+          "normal_force_N": 31.605623196210434,
+          "pos": [
+            0.7797254474359485,
+            0.12660077551944665,
+            0.049305600440085376
+          ],
+          "normal": [
+            0.9999999999985787,
+            -3.1399683477175844e-12,
+            -1.6861139022389055e-06
+          ]
+        }
+      ],
+      "feet": [
+        [
+          1.0771331260590156,
+          0.13954431282145285,
+          0.10897863618771403
+        ],
+        [
+          1.1451235596389566,
+          -0.13317139689985452,
+          0.09589167802296678
+        ],
+        [
+          0.7730106315330338,
+          0.12519505238534318,
+          0.004513702846160039
+        ],
+        [
+          0.6801308088624086,
+          -0.1483375453096788,
+          0.045459203899899964
+        ]
+      ],
+      "plan": {
+        "FL_foot": {
+          "target": [
+            1.0879279999999987,
+            0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        },
+        "FR_foot": {
+          "target": [
+            1.1599279999999985,
+            -0.14200000000000002,
+            0.09
+          ],
+          "swing": false,
+          "plane": 0.09
+        },
+        "RL_foot": {
+          "target": [
+            0.748,
+            0.14200000000000002,
+            0.0
+          ],
+          "swing": false,
+          "plane": 0.0
+        },
+        "RR_foot": {
+          "target": [
+            0.7011279999999988,
+            -0.14200000000000002,
+            0.12
+          ],
+          "swing": true,
+          "plane": 0.0
+        }
+      },
+      "predicted_next_foot_xyz": [
+        [
+          1.1065249464969507,
+          0.14328288127124808,
+          0.11581643428781002
+        ],
+        [
+          1.1558608251329252,
+          -0.15076314092968512,
+          0.09009899552045483
+        ],
+        [
+          0.7422251883936491,
+          0.13473153298408327,
+          -0.0035049291591562337
+        ],
+        [
+          0.7151336177347742,
+          -0.1411910772575483,
+          0.10861537053619183
+        ]
+      ]
+    }
+  }
+]
