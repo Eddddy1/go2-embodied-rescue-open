@@ -12,6 +12,21 @@ def sphere_box_signed(center,box_center,half,radius,rotation=None):
     q=np.abs(local)-np.asarray(half)
     return np.linalg.norm(np.maximum(q,0.),axis=-1)+np.minimum(np.max(q,axis=-1),0.)-radius
 
+def continuous_swing_phase(k,release,touchdown):
+    """Phase of uninterrupted swing, with existing physical touch deadline."""
+    if touchdown<=release:raise ValueError("touchdown must follow release")
+    return float(np.clip((k-release)/(touchdown-release),0.,1.))
+
+def sweep_only_extension_phase(k,release,original_touchdown,extension=2.):
+    """Keep the original .2/.2 lift/drop durations, lengthen sweep only."""
+    short=original_touchdown-release
+    if short<=0 or extension<0:raise ValueError("invalid swing duration")
+    t=float(np.clip(k-release,0.,short+extension))
+    rise=.2*short;drop=.2*short;end=short+extension
+    if t<rise:return .2*t/rise
+    if t>end-drop:return .8+.2*(t-(end-drop))/drop
+    return .2+.6*(t-rise)/(end-rise-drop)
+
 def far_edge_exit(src,dst,height,edge,erosion):
     return bool(src[2]>height/2 and dst[2]<height/2 and dst[0]>=edge+erosion)
 
@@ -27,9 +42,24 @@ class EventTransferPlan(StripPlan):
             ev=self.forecast(boundary)
             if not ev or not ev["crossing"]:return original(name,k)
             hold=g["foothold"];incoming=ev["incoming"]
-            if name in incoming:return hold(name,period-1),bool(k<boundary+3)
+            if name in incoming:
+                prior=self.event_map.get(boundary-g["GAIT_PERIOD"])
+                if self.mode.startswith(("continuous","sweep")) and k<boundary+3 and prior and prior["crossing"]:
+                    # Source/destination latched before upstream updates
+                    # landed at boundary. Complete prior compressed swing
+                    # through existing intended touchdown boundary+3.
+                    phase=sweep_only_extension_phase(k,prior["release"],boundary) if self.mode.startswith("sweep") else continuous_swing_phase(k,prior["release"],boundary+3)
+                    return swing_ref(np.asarray(ev["sources"][name]),np.asarray(ev["targets"][name]),phase,g["step_height"]),True
+                return hold(name,period-1),bool(k<boundary+3)
             if k<ev["release"]:return hold(name,period-2),False
-            phase=(k-ev["release"])/(boundary+g["GAIT_PERIOD"]-ev["release"])
+            end=boundary+g["GAIT_PERIOD"]
+            if self.mode.startswith(("continuous","sweep")):
+                follow=self.forecast(end) if end<END else None
+                if follow and follow["crossing"]:
+                    if self.mode.startswith("sweep"):
+                        return swing_ref(hold(name,period-2),hold(name,period),sweep_only_extension_phase(k,ev["release"],end),g["step_height"]),True
+                    end+=3
+            phase=continuous_swing_phase(k,ev["release"],end)
             return swing_ref(hold(name,period-2),hold(name,period),phase,g["step_height"]),True
         g["foot_reference"]=foot
 
@@ -45,9 +75,10 @@ class EventTransferPlan(StripPlan):
             old=self.event_map.get(boundary)
             if old is not None and old["crossing"]==crossing:
                 old["targets"]={n:d.tolist() for n,(s,d) in endpoints.items()}
+                old["sources"]={n:s.tolist() for n,(s,d) in endpoints.items()}
                 return old
             self.event_map[boundary]=dict(boundary=boundary,incoming=incoming,crossing=crossing,
-                targets={n:d.tolist() for n,(s,d) in endpoints.items()},release=boundary+5,
+                targets={n:d.tolist() for n,(s,d) in endpoints.items()},sources={n:s.tolist() for n,(s,d) in endpoints.items()},release=boundary+5,
                 actual_release=None,streak=np.zeros(4,dtype=int),prefix_min={n:None for n in crossing},
                 observed=False,edge_min={n:None for n in crossing},nonfoot_min={n:None for n in crossing},early_penetration={n:False for n in crossing},side_loaded={n:False for n in crossing})
         return self.event_map.get(boundary)
@@ -85,7 +116,7 @@ class EventTransferPlan(StripPlan):
             ix=[self.g["foot_names"].index(n) for n in ev["incoming"]]
             support=bool(all(ev["streak"][j]>=3 for j in ix))
             clearance=bool(ev["observed"] and all(x is not None and x>=RESERVE for x in ev["prefix_min"].values()))
-            if self.mode=="event_edge":
+            if self.mode in ("event_edge","continuous_edge","sweep_edge"):
                 # Keep the proved FL conservative prefix requirement.
                 # Other legs: separate intended top lift from actual trailing
                 # edge crossing; exact sphere-box signed distance, same 5mm.
@@ -96,10 +127,10 @@ class EventTransferPlan(StripPlan):
                     and (not n.startswith("FL") or (ev["prefix_min"][n] is not None and ev["prefix_min"][n]>=RESERVE))
                     for n in ev["crossing"]))
             if stage>=boundary+4:
-                if self.mode in ("event_confirmed","event_edge") and support and clearance:
+                if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge") and support and clearance:
                     ev["release"]=stage;ev["actual_release"]=stage
                 elif stage==boundary+5:
-                    if self.mode in ("event_confirmed","event_edge"):self.rejected=True
+                    if self.mode in ("event_confirmed","event_edge","continuous_edge","sweep_edge"):self.rejected=True
                     else:ev["actual_release"]=stage
             self.receipts.append(dict(stage=stage,boundary=boundary,crossing=ev["crossing"],incoming=ev["incoming"],
                 support=support,streak=ev["streak"].tolist(),prefix_min=dict(ev["prefix_min"]),nonfoot_min=dict(ev["nonfoot_min"]),edge_exact_min=dict(ev["edge_min"]),early_penetration=dict(ev["early_penetration"]),side_loaded=dict(ev["side_loaded"]),clearance=clearance,
