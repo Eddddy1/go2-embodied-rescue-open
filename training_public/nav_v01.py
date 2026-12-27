@@ -310,7 +310,7 @@ def raycast(m,d,base,angles=None):
         if dist>=0:scan[j]=min(dist,4.)
     return scan
 
-def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None,range_observer=None,auxiliary_scan_observer=None):
+def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_probability=.85,continuous_model=None,command_observer=None,range_noise_m=0.,range_dropout=0.,goal_override=None,start_offset_m=.07,initial_yaw_range=.1,timeout_s=None,terrain_policy=None,terrain_command_adapter=None,start_xy=None,start_yaw=None,range_command_guard=None,navigation_override=None,physics_receipt=None,range_observer=None,auxiliary_scan_observer=None,pose_audit_observer=None):
     native_steps=0;numeric_valid=True
     rng=np.random.default_rng(seed);d=mujoco.MjData(m)
     if auxiliary_scan_observer is not None:
@@ -345,6 +345,9 @@ def rollout(m,ppo,net,name,seed,method,video=None,dagger_observer=None,teacher_p
             # Transform the velocity sensor into the base frame, not the inertial frame.
             vel=np.r_[d.qvel[3:6],R.T@d.qvel[:3]]
             if t%5==0:
+                if pose_audit_observer is not None:
+                    # Diagnostic copy only; no physical pose to control callbacks.
+                    pose_audit_observer(t//5,p.copy(),float(math.atan2(R[1,0],R[0,0])))
                 scan=raycast(m,d,base)
                 if range_observer is not None:clean_scan=scan.copy();drop_mask=np.zeros(72,dtype=bool)
                 if range_noise_m or range_dropout:

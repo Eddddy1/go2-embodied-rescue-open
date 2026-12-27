@@ -26,7 +26,7 @@ def segments(scan,pos,yaw):
     q=np.roll(p,-1,axis=0);length=np.linalg.norm(q-p,axis=1)
     good=valid&np.roll(valid,-1)&(length>=CONF['min_segment_m'])&(length<=CONF['max_gap_m'])
     return np.stack([p[good],q[good]],axis=1)
-def register(scan,pos,yaw,ref):
+def register(scan,pos,yaw,ref,projected=False):
     """One robust point-to-line step, with unobservable/poor matches rejected."""
     if not len(ref):return np.zeros(3),dict(reason='no_reference',n=0)
     p,v=points(scan);z=p[v]@rot(yaw).T;world=z+pos
@@ -46,10 +46,24 @@ def register(scan,pos,yaw,ref):
     weight=np.minimum(1.,CONF['huber_m']/np.maximum(np.abs(residual),1e-8))
     H=J.T@(weight[:,None]*J)/n;g=J.T@(weight*residual)/n
     vals=np.linalg.eigvalsh(H);rms=float(np.sqrt(np.mean(residual**2)));record=dict(n=n,rms_before=rms,eigenvalues=vals.tolist())
-    if vals[0]<CONF['min_eigenvalue'] or vals[-1]/max(vals[0],1e-12)>CONF['max_condition']:
+    if projected:
+        # Restrict corrections to the well-conditioned eigenspace under the
+        # same thresholds as the original all-axis gate. Weak increments
+        # retain the odometry prior instead of estimating unobservable motion.
+        eig,vec=np.linalg.eigh(H)
+        strong=eig>=max(CONF['min_eigenvalue'],float(eig[-1])/CONF['max_condition'])
+        basis=vec[:,strong];rank=int(strong.sum())
+        record.update(observable_rank=rank,observability_threshold=float(max(CONF['min_eigenvalue'],float(eig[-1])/CONF['max_condition'])))
+        if rank==0:return np.zeros(3),dict(record,reason='degenerate')
+    elif vals[0]<CONF['min_eigenvalue'] or vals[-1]/max(vals[0],1e-12)>CONF['max_condition']:
         return np.zeros(3),dict(record,reason='degenerate')
     if rms>CONF['max_rms_m']:return np.zeros(3),dict(record,reason='high_residual')
-    delta=-np.linalg.solve(H+CONF['prior_weight']*np.eye(3),g)*CONF['gain']
+    if projected and rank<3:
+        delta=-(basis@((basis.T@g)/(eig[strong]+CONF['prior_weight'])))*CONF['gain']
+        record['weak_component_norm']=float(np.linalg.norm(vec[:,~strong].T@delta))
+    else:
+        delta=-np.linalg.solve(H+CONF['prior_weight']*np.eye(3),g)*CONF['gain']
+        if projected:record['weak_component_norm']=0.
     if np.linalg.norm(delta[:2])>CONF['max_translation_m'] or abs(delta[2])>CONF['max_rotation_rad']:
         return np.zeros(3),dict(record,reason='unbounded',proposal=delta.tolist())
     new=(z@rot(delta[2]).T+pos+delta[:2]-a[ix])*normal
@@ -60,7 +74,7 @@ def register(scan,pos,yaw,ref):
 class Localizer:
     def __init__(self,tracker,enabled):
         self.tracker=tracker;self.enabled=enabled;self.tick=0;self.prev=None;self.prev_yaw=None
-        self.pos=None;self.yaw=None;self.frames=deque(maxlen=CONF['keyframes']);self.receipt=[];self.samples=[]
+        self.pos=None;self.yaw=None;self.frames=deque(maxlen=CONF['keyframes']);self.receipt=[];self.samples=[];self.register_fn=register
     def __call__(self,scan,pos,yaw,goal,proposal):
         if self.prev is None:self.pos=pos.copy();self.yaw=yaw
         elif self.enabled:
@@ -70,7 +84,7 @@ class Localizer:
         if self.tick%CONF['interval_ticks']==0:
             delta=np.zeros(3)
             if self.enabled and self.frames:
-                delta,record=register(scan,self.pos,self.yaw,np.concatenate(list(self.frames),axis=0))
+                delta,record=self.register_fn(scan,self.pos,self.yaw,np.concatenate(list(self.frames),axis=0))
                 self.pos+=delta[:2];self.yaw=float(old.wrap(self.yaw+delta[2]))
             else:record=dict(reason='initial' if self.enabled else 'disabled',n=0)
             self.receipt.append(dict(tick=self.tick,**record,applied=delta.tolist()))
