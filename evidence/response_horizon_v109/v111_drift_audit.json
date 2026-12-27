@@ -1,0 +1,188 @@
+{
+  "v109": {
+    "flat/4": {
+      "n": 33,
+      "scenes": 11,
+      "median_abs_baseline_drift_m": 0.0026845410697198258,
+      "median_one_sided_inward_displacement_m": 0.00017518203286176481,
+      "median_margin_gain_m": 0.0003056087383435657,
+      "one_sided_effect_larger_than_abs_baseline_drift": 0,
+      "median_signed_differential_m": 0.0003485006663300205,
+      "median_command_integral_m": 0.0088
+    },
+    "flat/10": {
+      "n": 33,
+      "scenes": 11,
+      "median_abs_baseline_drift_m": 0.006429503500165912,
+      "median_one_sided_inward_displacement_m": 0.001255519436740682,
+      "median_margin_gain_m": 0.0011537461180279873,
+      "one_sided_effect_larger_than_abs_baseline_drift": 4,
+      "median_signed_differential_m": 0.0025657814506245824,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "flat/20": {
+      "n": 33,
+      "scenes": 11,
+      "median_abs_baseline_drift_m": 0.013452446840419463,
+      "median_one_sided_inward_displacement_m": 0.00745079719448849,
+      "median_margin_gain_m": -0.004650831590872845,
+      "one_sided_effect_larger_than_abs_baseline_drift": 4,
+      "median_signed_differential_m": 0.014723943674447237,
+      "median_command_integral_m": 0.044000000000000004
+    },
+    "obstacle/4": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.008014592019441047,
+      "median_one_sided_inward_displacement_m": 0.00018541415711542664,
+      "median_margin_gain_m": 0.00021208067143851927,
+      "one_sided_effect_larger_than_abs_baseline_drift": 0,
+      "median_signed_differential_m": 0.00036791642300118554,
+      "median_command_integral_m": 0.0088
+    },
+    "obstacle/10": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.020245187107055557,
+      "median_one_sided_inward_displacement_m": 0.0012636881893635654,
+      "median_margin_gain_m": 0.0006452969532886876,
+      "one_sided_effect_larger_than_abs_baseline_drift": 0,
+      "median_signed_differential_m": 0.0027745268841010695,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "obstacle/20": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.032695548110496964,
+      "median_one_sided_inward_displacement_m": 0.007081832271514377,
+      "median_margin_gain_m": 0.0038538929400456085,
+      "one_sided_effect_larger_than_abs_baseline_drift": 4,
+      "median_signed_differential_m": 0.013632441446053717,
+      "median_command_integral_m": 0.044000000000000004
+    }
+  },
+  "v110": {
+    "flat/4": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.0025795275087333036,
+      "median_one_sided_inward_displacement_m": 0.00016623764193177126,
+      "median_margin_gain_m": 8.730674236556712e-05,
+      "one_sided_effect_larger_than_abs_baseline_drift": 3,
+      "median_signed_differential_m": 0.0003479350234907863,
+      "median_command_integral_m": 0.0088
+    },
+    "flat/10": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.005566761082966554,
+      "median_one_sided_inward_displacement_m": 0.0016172626480107644,
+      "median_margin_gain_m": 0.00026826436671213705,
+      "one_sided_effect_larger_than_abs_baseline_drift": 2,
+      "median_signed_differential_m": 0.0033626243983221615,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "flat/20": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.008212961712399908,
+      "median_one_sided_inward_displacement_m": 0.008075761209033222,
+      "median_margin_gain_m": -0.005654420924051912,
+      "one_sided_effect_larger_than_abs_baseline_drift": 18,
+      "median_signed_differential_m": 0.016767044779658347,
+      "median_command_integral_m": 0.044000000000000004
+    },
+    "obstacle/4": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.006715574485119696,
+      "median_one_sided_inward_displacement_m": 0.00018816576392918782,
+      "median_margin_gain_m": 0.0001334244801393658,
+      "one_sided_effect_larger_than_abs_baseline_drift": 0,
+      "median_signed_differential_m": 0.0003747577026447513,
+      "median_command_integral_m": 0.0088
+    },
+    "obstacle/10": {
+      "n": 36,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.017300199829915014,
+      "median_one_sided_inward_displacement_m": 0.001161761737861311,
+      "median_margin_gain_m": 0.001007336675594439,
+      "one_sided_effect_larger_than_abs_baseline_drift": 0,
+      "median_signed_differential_m": 0.00233817599337266,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "obstacle/20": {
+      "n": 35,
+      "scenes": 12,
+      "median_abs_baseline_drift_m": 0.04100024706074834,
+      "median_one_sided_inward_displacement_m": 0.007314509118871326,
+      "median_margin_gain_m": 0.00527791822246193,
+      "one_sided_effect_larger_than_abs_baseline_drift": 4,
+      "median_signed_differential_m": 0.015415703321076946,
+      "median_command_integral_m": 0.044000000000000004
+    }
+  },
+  "v111": {
+    "flat/4": {
+      "n": 69,
+      "scenes": 23,
+      "median_abs_baseline_drift_m": 0.002366892913161389,
+      "median_one_sided_inward_displacement_m": 0.00016133722487443602,
+      "median_margin_gain_m": 9.208117173353791e-05,
+      "one_sided_effect_larger_than_abs_baseline_drift": 5,
+      "median_signed_differential_m": 0.00033002321870290174,
+      "median_command_integral_m": 0.0088
+    },
+    "flat/10": {
+      "n": 69,
+      "scenes": 23,
+      "median_abs_baseline_drift_m": 0.0071784539336635644,
+      "median_one_sided_inward_displacement_m": 0.0011958150144748547,
+      "median_margin_gain_m": 0.000970421516554576,
+      "one_sided_effect_larger_than_abs_baseline_drift": 7,
+      "median_signed_differential_m": 0.0024035982144624546,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "flat/20": {
+      "n": 69,
+      "scenes": 23,
+      "median_abs_baseline_drift_m": 0.010580867086384338,
+      "median_one_sided_inward_displacement_m": 0.007592669410550035,
+      "median_margin_gain_m": -0.003335936829458458,
+      "one_sided_effect_larger_than_abs_baseline_drift": 20,
+      "median_signed_differential_m": 0.015139247654308075,
+      "median_command_integral_m": 0.044000000000000004
+    },
+    "obstacle/4": {
+      "n": 65,
+      "scenes": 22,
+      "median_abs_baseline_drift_m": 0.007871711949557603,
+      "median_one_sided_inward_displacement_m": 0.00020838519471111372,
+      "median_margin_gain_m": 0.00019941533791972832,
+      "one_sided_effect_larger_than_abs_baseline_drift": 1,
+      "median_signed_differential_m": 0.00042720195944923045,
+      "median_command_integral_m": 0.0088
+    },
+    "obstacle/10": {
+      "n": 63,
+      "scenes": 22,
+      "median_abs_baseline_drift_m": 0.016538691064280298,
+      "median_one_sided_inward_displacement_m": 0.0013104320565742178,
+      "median_margin_gain_m": 0.0011049248380185506,
+      "one_sided_effect_larger_than_abs_baseline_drift": 2,
+      "median_signed_differential_m": 0.002696251740225364,
+      "median_command_integral_m": 0.022000000000000002
+    },
+    "obstacle/20": {
+      "n": 60,
+      "scenes": 22,
+      "median_abs_baseline_drift_m": 0.026558926452859566,
+      "median_one_sided_inward_displacement_m": 0.006811214420531897,
+      "median_margin_gain_m": 0.002890570088855793,
+      "one_sided_effect_larger_than_abs_baseline_drift": 3,
+      "median_signed_differential_m": 0.014423464765698113,
+      "median_command_integral_m": 0.044000000000000004
+    }
+  }
+}

@@ -1,0 +1,1371 @@
+{
+  "routes": 48,
+  "route_steps": 224341,
+  "branch_steps": 105613,
+  "route_valid": 48,
+  "snapshots": 134,
+  "branch_count": 536,
+  "branch_valid": 536,
+  "surfaces": {
+    "flat": {
+      "arms": {
+        "frozen": {
+          "n": 24,
+          "qualified": 23,
+          "first": 23,
+          "valid": 24,
+          "falls": 0,
+          "exits": 1,
+          "contacts": 0,
+          "steps": 96155,
+          "active": 0,
+          "active_routes": 0,
+          "statuses": {
+            "SUCCESS": 23,
+            "BODY_CLEARANCE_EXIT": 1
+          }
+        }
+      },
+      "groups": {
+        "all": {
+          "4": {
+            "snapshots": 69,
+            "complete": 69,
+            "new_adverse": 0,
+            "positive": 69,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 69,
+              "scenes": 23,
+              "median_y_delta_m": 0.00033002321870290174,
+              "median_vy_delta_mps": 0.007214778583357839,
+              "median_margin_gain_m": 9.208117173353791e-05,
+              "median_displacement_ratio": 0.0375026384889661,
+              "y_q10_q90_m": [
+                0.0002616325046036927,
+                0.0005613430753376395
+              ]
+            },
+            "loaded_le2": {
+              "n": 44,
+              "scenes": 21,
+              "median_y_delta_m": 0.00030849849749384206,
+              "median_vy_delta_mps": 0.006913120208847706,
+              "median_margin_gain_m": 8.82704160880543e-05,
+              "median_displacement_ratio": 0.035056647442482054,
+              "y_q10_q90_m": [
+                0.00024285638819714905,
+                0.0007010742858523218
+              ]
+            },
+            "loaded_ge3": {
+              "n": 25,
+              "scenes": 16,
+              "median_y_delta_m": 0.00037462120196041226,
+              "median_vy_delta_mps": 0.008178519059711196,
+              "median_margin_gain_m": 0.0001078364530548992,
+              "median_displacement_ratio": 0.04257059113186502,
+              "y_q10_q90_m": [
+                0.0002736914152119185,
+                0.0005219455482686763
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 69,
+            "complete": 69,
+            "new_adverse": 0,
+            "positive": 69,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 69,
+              "scenes": 23,
+              "median_y_delta_m": 0.0024035982144624546,
+              "median_vy_delta_mps": 0.028500578841753457,
+              "median_margin_gain_m": 0.000970421516554576,
+              "median_displacement_ratio": 0.10925446429374792,
+              "y_q10_q90_m": [
+                0.0014041356006383788,
+                0.005047359023213672
+              ]
+            },
+            "loaded_le2": {
+              "n": 44,
+              "scenes": 21,
+              "median_y_delta_m": 0.002788443104867616,
+              "median_vy_delta_mps": 0.03679880250797363,
+              "median_margin_gain_m": 0.0009633443137015973,
+              "median_displacement_ratio": 0.12674741385761892,
+              "y_q10_q90_m": [
+                0.001443368129710565,
+                0.005362160384395581
+              ]
+            },
+            "loaded_ge3": {
+              "n": 25,
+              "scenes": 16,
+              "median_y_delta_m": 0.001948598568437876,
+              "median_vy_delta_mps": 0.018855092986182077,
+              "median_margin_gain_m": 0.000970421516554576,
+              "median_displacement_ratio": 0.08857266220172164,
+              "y_q10_q90_m": [
+                0.0013825701410580705,
+                0.003640262995347921
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 69,
+            "complete": 69,
+            "new_adverse": 0,
+            "positive": 69,
+            "meaningful_margin": 1,
+            "all": {
+              "n": 69,
+              "scenes": 23,
+              "median_y_delta_m": 0.015139247654308075,
+              "median_vy_delta_mps": 0.08951825971163946,
+              "median_margin_gain_m": -0.003335936829458458,
+              "median_displacement_ratio": 0.3440738103251835,
+              "y_q10_q90_m": [
+                0.008803257342526493,
+                0.020529026082378932
+              ]
+            },
+            "loaded_le2": {
+              "n": 44,
+              "scenes": 21,
+              "median_y_delta_m": 0.016584736014481655,
+              "median_vy_delta_mps": 0.09202409893756663,
+              "median_margin_gain_m": -0.0006679736987507956,
+              "median_displacement_ratio": 0.37692581851094664,
+              "y_q10_q90_m": [
+                0.010728398667243465,
+                0.02124913013860048
+              ]
+            },
+            "loaded_ge3": {
+              "n": 25,
+              "scenes": 16,
+              "median_y_delta_m": 0.013477943802468806,
+              "median_vy_delta_mps": 0.08244570588154931,
+              "median_margin_gain_m": -0.005279632390304934,
+              "median_displacement_ratio": 0.30631690460156374,
+              "y_q10_q90_m": [
+                0.00748957668989283,
+                0.017066298515568644
+              ]
+            }
+          }
+        },
+        "nominal": {
+          "4": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.0003491061241013005,
+              "median_vy_delta_mps": 0.007448616708782264,
+              "median_margin_gain_m": 0.00026412733961100887,
+              "median_displacement_ratio": 0.039671150466056876,
+              "y_q10_q90_m": [
+                0.00027336068750496436,
+                0.0005893248028427836
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 6,
+              "median_y_delta_m": 0.0003682800050207047,
+              "median_vy_delta_mps": 0.006936098346682823,
+              "median_margin_gain_m": 0.00025216518671722365,
+              "median_displacement_ratio": 0.04185000057053462,
+              "y_q10_q90_m": [
+                0.00027315177257891676,
+                0.0008866511105845021
+              ]
+            },
+            "loaded_ge3": {
+              "n": 7,
+              "scenes": 6,
+              "median_y_delta_m": 0.0003325088690641631,
+              "median_vy_delta_mps": 0.007814617608429678,
+              "median_margin_gain_m": 0.000283803996151355,
+              "median_displacement_ratio": 0.03778509875729127,
+              "y_q10_q90_m": [
+                0.0002976050952979259,
+                0.0003943719255674827
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.001852101419696578,
+              "median_vy_delta_mps": 0.028476384827165763,
+              "median_margin_gain_m": 0.0010506819149695978,
+              "median_displacement_ratio": 0.08418642816802627,
+              "y_q10_q90_m": [
+                0.0015652587954811004,
+                0.005084682057109752
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 6,
+              "median_y_delta_m": 0.002703112083494996,
+              "median_vy_delta_mps": 0.02898234703649371,
+              "median_margin_gain_m": 0.0011309423133846197,
+              "median_displacement_ratio": 0.12286873106795436,
+              "y_q10_q90_m": [
+                0.0015858053442114883,
+                0.005345943294382316
+              ]
+            },
+            "loaded_ge3": {
+              "n": 7,
+              "scenes": 6,
+              "median_y_delta_m": 0.0017099942081871267,
+              "median_vy_delta_mps": 0.016269822184619726,
+              "median_margin_gain_m": 0.000970421516554576,
+              "median_displacement_ratio": 0.0777270094630512,
+              "y_q10_q90_m": [
+                0.0015758517890832157,
+                0.0035682125454400415
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 1,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.015107818575517712,
+              "median_vy_delta_mps": 0.09205624549361516,
+              "median_margin_gain_m": -0.004218617714120576,
+              "median_displacement_ratio": 0.343359513079948,
+              "y_q10_q90_m": [
+                0.012171054363993383,
+                0.020762331756173896
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 6,
+              "median_y_delta_m": 0.016506368798794357,
+              "median_vy_delta_mps": 0.09629208765148076,
+              "median_margin_gain_m": -0.003691969179451665,
+              "median_displacement_ratio": 0.37514474542714443,
+              "y_q10_q90_m": [
+                0.013116046731031561,
+                0.02207086087323673
+              ]
+            },
+            "loaded_ge3": {
+              "n": 7,
+              "scenes": 6,
+              "median_y_delta_m": 0.014267790122947377,
+              "median_vy_delta_mps": 0.08244570588154931,
+              "median_margin_gain_m": -0.004745266248789487,
+              "median_displacement_ratio": 0.32426795733971314,
+              "y_q10_q90_m": [
+                0.010090170049209025,
+                0.017403606435081567
+              ]
+            }
+          }
+        },
+        "low_friction": {
+          "4": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.00038561793537500444,
+              "median_vy_delta_mps": 0.008792057073551006,
+              "median_margin_gain_m": 0.00019363687318427192,
+              "median_displacement_ratio": 0.04382021992897778,
+              "y_q10_q90_m": [
+                0.0002954719385453219,
+                0.0007996187324383732
+              ]
+            },
+            "loaded_le2": {
+              "n": 10,
+              "scenes": 4,
+              "median_y_delta_m": 0.000375592531118768,
+              "median_vy_delta_mps": 0.008792057073551006,
+              "median_margin_gain_m": 0.00019363687318427192,
+              "median_displacement_ratio": 0.04268096944531455,
+              "y_q10_q90_m": [
+                0.00030200956603047,
+                0.0010473714892553553
+              ]
+            },
+            "loaded_ge3": {
+              "n": 8,
+              "scenes": 3,
+              "median_y_delta_m": 0.0003870565942642179,
+              "median_vy_delta_mps": 0.008677851555576986,
+              "median_margin_gain_m": 0.00018822220171085813,
+              "median_displacement_ratio": 0.04398370389366113,
+              "y_q10_q90_m": [
+                0.0003028415315184385,
+                0.000538321877505965
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.0032535647354883235,
+              "median_vy_delta_mps": 0.037440604177824,
+              "median_margin_gain_m": 0.0010326423161179932,
+              "median_displacement_ratio": 0.14788930615856016,
+              "y_q10_q90_m": [
+                0.0017539840104609072,
+                0.005851754442861667
+              ]
+            },
+            "loaded_le2": {
+              "n": 10,
+              "scenes": 4,
+              "median_y_delta_m": 0.004441463832782572,
+              "median_vy_delta_mps": 0.05469703748499806,
+              "median_margin_gain_m": 0.0020820222387685217,
+              "median_displacement_ratio": 0.20188471967193508,
+              "y_q10_q90_m": [
+                0.0030444820307060803,
+                0.006096398729657848
+              ]
+            },
+            "loaded_ge3": {
+              "n": 8,
+              "scenes": 3,
+              "median_y_delta_m": 0.00196855988531891,
+              "median_vy_delta_mps": 0.018999344667072395,
+              "median_margin_gain_m": 0.0009598602021226865,
+              "median_displacement_ratio": 0.08947999478722318,
+              "y_q10_q90_m": [
+                0.0015365000142125718,
+                0.002902102919771826
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.0167790641365253,
+              "median_vy_delta_mps": 0.09522854676653104,
+              "median_margin_gain_m": -0.0072915752881673734,
+              "median_displacement_ratio": 0.38134236673921135,
+              "y_q10_q90_m": [
+                0.01422382379880473,
+                0.021630761066488563
+              ]
+            },
+            "loaded_le2": {
+              "n": 10,
+              "scenes": 4,
+              "median_y_delta_m": 0.02014690852726983,
+              "median_vy_delta_mps": 0.10048966581929394,
+              "median_margin_gain_m": -0.0054325818666623865,
+              "median_displacement_ratio": 0.45788428471067794,
+              "y_q10_q90_m": [
+                0.01650053501566458,
+                0.02238303874541219
+              ]
+            },
+            "loaded_ge3": {
+              "n": 8,
+              "scenes": 3,
+              "median_y_delta_m": 0.01509088055675803,
+              "median_vy_delta_mps": 0.093173955438694,
+              "median_margin_gain_m": -0.007447303092342178,
+              "median_displacement_ratio": 0.34297455810813704,
+              "y_q10_q90_m": [
+                0.012720785770986908,
+                0.016628887052129206
+              ]
+            }
+          }
+        },
+        "mass_high": {
+          "4": {
+            "snapshots": 15,
+            "complete": 15,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 15,
+              "scenes": 5,
+              "median_y_delta_m": 0.00028948347627960613,
+              "median_vy_delta_mps": 0.006833953860179258,
+              "median_margin_gain_m": 6.635479071948058e-05,
+              "median_displacement_ratio": 0.032895849577227965,
+              "y_q10_q90_m": [
+                0.0002205203110698717,
+                0.0004989011838805845
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 5,
+              "median_y_delta_m": 0.0002717440210004973,
+              "median_vy_delta_mps": 0.00638717281613118,
+              "median_margin_gain_m": 6.635479071948058e-05,
+              "median_displacement_ratio": 0.030880002386420143,
+              "y_q10_q90_m": [
+                0.0002015294697855774,
+                0.0004540844878715422
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.0004158694557414022,
+              "median_vy_delta_mps": 0.009158863284435093,
+              "median_margin_gain_m": 2.532295974139176e-05,
+              "median_displacement_ratio": 0.04725789269788661,
+              "y_q10_q90_m": [
+                0.00032614935390453683,
+                0.0004956889851813418
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 15,
+            "complete": 15,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 15,
+              "scenes": 5,
+              "median_y_delta_m": 0.0024035982144624546,
+              "median_vy_delta_mps": 0.023772755965564753,
+              "median_margin_gain_m": 0.0008084631743869863,
+              "median_displacement_ratio": 0.10925446429374792,
+              "y_q10_q90_m": [
+                0.0014522254076923756,
+                0.004200763088316117
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 5,
+              "median_y_delta_m": 0.0024035982144624546,
+              "median_vy_delta_mps": 0.024064982245421845,
+              "median_margin_gain_m": 0.0009118561894516652,
+              "median_displacement_ratio": 0.10925446429374792,
+              "y_q10_q90_m": [
+                0.0014167962957651326,
+                0.0037328177239540627
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.0024300029764372233,
+              "median_vy_delta_mps": 0.01977352654664382,
+              "median_margin_gain_m": 8.92034659422114e-06,
+              "median_displacement_ratio": 0.11045468074714651,
+              "y_q10_q90_m": [
+                0.0017474901418387367,
+                0.004980561321207461
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 15,
+            "complete": 15,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 15,
+              "scenes": 5,
+              "median_y_delta_m": 0.012344703689349146,
+              "median_vy_delta_mps": 0.07866988068458355,
+              "median_margin_gain_m": 0.0015639748609157789,
+              "median_displacement_ratio": 0.28056144748520784,
+              "y_q10_q90_m": [
+                0.008460503474781689,
+                0.018438547567924714
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 5,
+              "median_y_delta_m": 0.013885929995274437,
+              "median_vy_delta_mps": 0.08972171132106507,
+              "median_margin_gain_m": 0.005372398707311987,
+              "median_displacement_ratio": 0.315589318074419,
+              "y_q10_q90_m": [
+                0.008807677030503558,
+                0.018049383341216696
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.011304811444227708,
+              "median_vy_delta_mps": 0.06733181145470353,
+              "median_margin_gain_m": -0.005286140653593341,
+              "median_displacement_ratio": 0.256927532823357,
+              "y_q10_q90_m": [
+                0.008112050776768126,
+                0.021679524662072576
+              ]
+            }
+          }
+        },
+        "combined": {
+          "4": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.00028894413655849993,
+              "median_vy_delta_mps": 0.006838695014946051,
+              "median_margin_gain_m": 8.044458172812297e-05,
+              "median_displacement_ratio": 0.03283456097255681,
+              "y_q10_q90_m": [
+                0.00023860808999285888,
+                0.0005188590160537632
+              ]
+            },
+            "loaded_le2": {
+              "n": 12,
+              "scenes": 6,
+              "median_y_delta_m": 0.00028894413655849993,
+              "median_vy_delta_mps": 0.006838695014946051,
+              "median_margin_gain_m": 8.044458172812297e-05,
+              "median_displacement_ratio": 0.03283456097255681,
+              "y_q10_q90_m": [
+                0.00023538308055499058,
+                0.00038943016732549966
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.00034239279474723716,
+              "median_vy_delta_mps": 0.007680811759890389,
+              "median_margin_gain_m": 0.00015938839066101385,
+              "median_displacement_ratio": 0.038908272130367856,
+              "y_q10_q90_m": [
+                0.00026716712529534226,
+                0.0005880571420014968
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.0018272900169466755,
+              "median_vy_delta_mps": 0.02488372544347224,
+              "median_margin_gain_m": 0.0008559851793124296,
+              "median_displacement_ratio": 0.0830586371339398,
+              "y_q10_q90_m": [
+                0.0012995068469458637,
+                0.0038973080953869036
+              ]
+            },
+            "loaded_le2": {
+              "n": 12,
+              "scenes": 6,
+              "median_y_delta_m": 0.0018272900169466755,
+              "median_vy_delta_mps": 0.03109524196377589,
+              "median_margin_gain_m": 0.0007040545754802285,
+              "median_displacement_ratio": 0.0830586371339398,
+              "y_q10_q90_m": [
+                0.0012989375266750035,
+                0.0038186762736889756
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.002026843308889442,
+              "median_vy_delta_mps": 0.018091484389237078,
+              "median_margin_gain_m": 0.0010074654584022597,
+              "median_displacement_ratio": 0.09212924131315645,
+              "y_q10_q90_m": [
+                0.001335081264017074,
+                0.0035272092434178726
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.012442046053821543,
+              "median_vy_delta_mps": 0.0797322948305918,
+              "median_margin_gain_m": 0.005192908866593543,
+              "median_displacement_ratio": 0.2827737739504896,
+              "y_q10_q90_m": [
+                0.008204676755486818,
+                0.017786864856655416
+              ]
+            },
+            "loaded_le2": {
+              "n": 12,
+              "scenes": 6,
+              "median_y_delta_m": 0.014390480133006256,
+              "median_vy_delta_mps": 0.08524739408689992,
+              "median_margin_gain_m": 0.005693578016748399,
+              "median_displacement_ratio": 0.3270563666592331,
+              "y_q10_q90_m": [
+                0.00899995461995196,
+                0.018152528696859148
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.010235014179341029,
+              "median_vy_delta_mps": 0.06577221434751471,
+              "median_margin_gain_m": 0.0017157646296100393,
+              "median_displacement_ratio": 0.232613958621387,
+              "y_q10_q90_m": [
+                0.006717378776238264,
+                0.014962169145575521
+              ]
+            }
+          }
+        }
+      }
+    },
+    "obstacle": {
+      "arms": {
+        "frozen": {
+          "n": 24,
+          "qualified": 3,
+          "first": 8,
+          "valid": 24,
+          "falls": 2,
+          "exits": 13,
+          "contacts": 1,
+          "steps": 128186,
+          "active": 0,
+          "active_routes": 0,
+          "statuses": {
+            "SECOND_BODY_CLEARANCE_EXIT": 1,
+            "FIRST_CONTACT": 1,
+            "GOAL_TIMEOUT": 1,
+            "FIRST_BODY_CLEARANCE_EXIT": 12,
+            "SECOND_TIMEOUT": 3,
+            "SUCCESS": 3,
+            "FIRST_FALL": 2,
+            "FIRST_GAP_TIMEOUT": 1
+          }
+        }
+      },
+      "groups": {
+        "all": {
+          "4": {
+            "snapshots": 65,
+            "complete": 65,
+            "new_adverse": 0,
+            "positive": 65,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 65,
+              "scenes": 22,
+              "median_y_delta_m": 0.00042720195944923045,
+              "median_vy_delta_mps": 0.009207735875848166,
+              "median_margin_gain_m": 0.00019941533791972832,
+              "median_displacement_ratio": 0.04854567721013982,
+              "y_q10_q90_m": [
+                0.0001975171204418924,
+                0.0007211068349059158
+              ]
+            },
+            "loaded_le2": {
+              "n": 45,
+              "scenes": 21,
+              "median_y_delta_m": 0.00038089586479927995,
+              "median_vy_delta_mps": 0.008861655504154742,
+              "median_margin_gain_m": 0.0001860359237045861,
+              "median_displacement_ratio": 0.04328362099991817,
+              "y_q10_q90_m": [
+                0.00015239233275796683,
+                0.0007611299684731732
+              ]
+            },
+            "loaded_ge3": {
+              "n": 20,
+              "scenes": 14,
+              "median_y_delta_m": 0.00045238237595640607,
+              "median_vy_delta_mps": 0.01040128085206073,
+              "median_margin_gain_m": 0.00025629203420418634,
+              "median_displacement_ratio": 0.05140708817686433,
+              "y_q10_q90_m": [
+                0.00024147484566378608,
+                0.0006629621563748856
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 65,
+            "complete": 63,
+            "new_adverse": 0,
+            "positive": 63,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 63,
+              "scenes": 22,
+              "median_y_delta_m": 0.002696251740225364,
+              "median_vy_delta_mps": 0.02593080127115717,
+              "median_margin_gain_m": 0.0011049248380185506,
+              "median_displacement_ratio": 0.12255689728297109,
+              "y_q10_q90_m": [
+                0.0012994363003876463,
+                0.005153004053736989
+              ]
+            },
+            "loaded_le2": {
+              "n": 43,
+              "scenes": 20,
+              "median_y_delta_m": 0.0028037038516015578,
+              "median_vy_delta_mps": 0.03203644931232723,
+              "median_margin_gain_m": 0.001153112408321777,
+              "median_displacement_ratio": 0.12744108416370717,
+              "y_q10_q90_m": [
+                0.001253234824508853,
+                0.00535465724536266
+              ]
+            },
+            "loaded_ge3": {
+              "n": 20,
+              "scenes": 14,
+              "median_y_delta_m": 0.0025621198766948294,
+              "median_vy_delta_mps": 0.018532490700925944,
+              "median_margin_gain_m": 0.0010300902537889178,
+              "median_displacement_ratio": 0.11645999439521951,
+              "y_q10_q90_m": [
+                0.0016333609995206832,
+                0.004086721738717348
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 65,
+            "complete": 60,
+            "new_adverse": 0,
+            "positive": 58,
+            "meaningful_margin": 2,
+            "all": {
+              "n": 60,
+              "scenes": 22,
+              "median_y_delta_m": 0.014423464765698113,
+              "median_vy_delta_mps": 0.07885635790557356,
+              "median_margin_gain_m": 0.002890570088855793,
+              "median_displacement_ratio": 0.3278060174022298,
+              "y_q10_q90_m": [
+                0.006317964538478549,
+                0.02024388642860735
+              ]
+            },
+            "loaded_le2": {
+              "n": 40,
+              "scenes": 19,
+              "median_y_delta_m": 0.0162372103539129,
+              "median_vy_delta_mps": 0.08881420728331756,
+              "median_margin_gain_m": 0.001393266427255388,
+              "median_displacement_ratio": 0.369027508043475,
+              "y_q10_q90_m": [
+                0.008605200357453924,
+                0.02165183753016624
+              ]
+            },
+            "loaded_ge3": {
+              "n": 20,
+              "scenes": 14,
+              "median_y_delta_m": 0.010509320070053396,
+              "median_vy_delta_mps": 0.058428827646581846,
+              "median_margin_gain_m": 0.0038226925332257022,
+              "median_displacement_ratio": 0.23884818341030445,
+              "y_q10_q90_m": [
+                0.0053557882844687986,
+                0.018121943860274842
+              ]
+            }
+          }
+        },
+        "nominal": {
+          "4": {
+            "snapshots": 15,
+            "complete": 15,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 15,
+              "scenes": 5,
+              "median_y_delta_m": 0.00039483452588484624,
+              "median_vy_delta_mps": 0.008530282295284242,
+              "median_margin_gain_m": 0.000199182690077071,
+              "median_displacement_ratio": 0.044867559759641615,
+              "y_q10_q90_m": [
+                0.00018930434717923106,
+                0.0006445047007652471
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 4,
+              "median_y_delta_m": 0.00035596853356933966,
+              "median_vy_delta_mps": 0.008176164659956159,
+              "median_margin_gain_m": 0.00014058972405550652,
+              "median_displacement_ratio": 0.0404509697237886,
+              "y_q10_q90_m": [
+                0.00016965790368139722,
+                0.0005954093838799746
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 2,
+              "median_y_delta_m": 0.000580442235283446,
+              "median_vy_delta_mps": 0.01465952610628432,
+              "median_margin_gain_m": 0.0004936190274744401,
+              "median_displacement_ratio": 0.06595934491857341,
+              "y_q10_q90_m": [
+                0.0004776281260447712,
+                0.0006490000539383977
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 15,
+            "complete": 15,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 15,
+              "scenes": 5,
+              "median_y_delta_m": 0.0031039243521358006,
+              "median_vy_delta_mps": 0.028663477749484537,
+              "median_margin_gain_m": 0.0012332066018762022,
+              "median_displacement_ratio": 0.1410874705516273,
+              "y_q10_q90_m": [
+                0.0012578502225939702,
+                0.00472294364153506
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 4,
+              "median_y_delta_m": 0.002962041518636216,
+              "median_vy_delta_mps": 0.028663477749484537,
+              "median_margin_gain_m": 0.0005736650873442717,
+              "median_displacement_ratio": 0.1346382508471007,
+              "y_q10_q90_m": [
+                0.001248619426423736,
+                0.003844793694556148
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 2,
+              "median_y_delta_m": 0.00398244137347567,
+              "median_vy_delta_mps": 0.03453914207877708,
+              "median_margin_gain_m": 0.0024442770298821193,
+              "median_displacement_ratio": 0.18102006243071228,
+              "y_q10_q90_m": [
+                0.00208540146018753,
+                0.005361514845096594
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 15,
+            "complete": 14,
+            "new_adverse": 0,
+            "positive": 14,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 14,
+              "scenes": 5,
+              "median_y_delta_m": 0.01717086050973965,
+              "median_vy_delta_mps": 0.09220639479752755,
+              "median_margin_gain_m": -0.002238870518633529,
+              "median_displacement_ratio": 0.39024682976681024,
+              "y_q10_q90_m": [
+                0.010006371549590293,
+                0.0200408915058392
+              ]
+            },
+            "loaded_le2": {
+              "n": 10,
+              "scenes": 4,
+              "median_y_delta_m": 0.01717086050973965,
+              "median_vy_delta_mps": 0.09220639479752755,
+              "median_margin_gain_m": -0.0032599054639549374,
+              "median_displacement_ratio": 0.39024682976681024,
+              "y_q10_q90_m": [
+                0.009295737109011886,
+                0.019793328875987875
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 2,
+              "median_y_delta_m": 0.017807159428764263,
+              "median_vy_delta_mps": 0.08635541136134102,
+              "median_margin_gain_m": 0.0022965369267782254,
+              "median_displacement_ratio": 0.4047081688355514,
+              "y_q10_q90_m": [
+                0.012173091481602071,
+                0.019944713540609747
+              ]
+            }
+          }
+        },
+        "low_friction": {
+          "4": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.0004125662333192559,
+              "median_vy_delta_mps": 0.009179029145482805,
+              "median_margin_gain_m": 0.00022353283922163514,
+              "median_displacement_ratio": 0.046882526513551806,
+              "y_q10_q90_m": [
+                0.0002892301070561487,
+                0.0007450245161795378
+              ]
+            },
+            "loaded_le2": {
+              "n": 14,
+              "scenes": 6,
+              "median_y_delta_m": 0.0004125662333192559,
+              "median_vy_delta_mps": 0.009887306664570952,
+              "median_margin_gain_m": 0.00022926074141108033,
+              "median_displacement_ratio": 0.046882526513551806,
+              "y_q10_q90_m": [
+                0.00029956040413468555,
+                0.0008014338400633593
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.00040800720858871764,
+              "median_vy_delta_mps": 0.00758961755434838,
+              "median_margin_gain_m": 0.00012231754687822005,
+              "median_displacement_ratio": 0.04636445552144519,
+              "y_q10_q90_m": [
+                0.0002758853114936344,
+                0.0005641234832984787
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 18,
+            "complete": 17,
+            "new_adverse": 0,
+            "positive": 17,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 17,
+              "scenes": 6,
+              "median_y_delta_m": 0.002696251740225364,
+              "median_vy_delta_mps": 0.03203644931232723,
+              "median_margin_gain_m": 0.001367537651784656,
+              "median_displacement_ratio": 0.12255689728297109,
+              "y_q10_q90_m": [
+                0.0016781616161534285,
+                0.005496450036692702
+              ]
+            },
+            "loaded_le2": {
+              "n": 13,
+              "scenes": 5,
+              "median_y_delta_m": 0.0028037038516015578,
+              "median_vy_delta_mps": 0.032822274242548424,
+              "median_margin_gain_m": 0.0014257726491671563,
+              "median_displacement_ratio": 0.12744108416370717,
+              "y_q10_q90_m": [
+                0.0017714044751011126,
+                0.005766884604918055
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.0022036218412700703,
+              "median_vy_delta_mps": 0.021501491182970747,
+              "median_margin_gain_m": 0.0010257343877883018,
+              "median_displacement_ratio": 0.10016462914863955,
+              "y_q10_q90_m": [
+                0.0016535388715324174,
+                0.003425822251094163
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 18,
+            "complete": 17,
+            "new_adverse": 0,
+            "positive": 17,
+            "meaningful_margin": 1,
+            "all": {
+              "n": 17,
+              "scenes": 6,
+              "median_y_delta_m": 0.015968645246721314,
+              "median_vy_delta_mps": 0.09042241829820485,
+              "median_margin_gain_m": 0.00616419684645908,
+              "median_displacement_ratio": 0.3629237556073026,
+              "y_q10_q90_m": [
+                0.00875656598293606,
+                0.02151804891524004
+              ]
+            },
+            "loaded_le2": {
+              "n": 13,
+              "scenes": 5,
+              "median_y_delta_m": 0.016092302084050547,
+              "median_vy_delta_mps": 0.0963414832599872,
+              "median_margin_gain_m": 0.0070743043113350446,
+              "median_displacement_ratio": 0.365734138273876,
+              "y_q10_q90_m": [
+                0.011733055511802037,
+                0.02280673689379277
+              ]
+            },
+            "loaded_ge3": {
+              "n": 4,
+              "scenes": 3,
+              "median_y_delta_m": 0.010264590556798653,
+              "median_vy_delta_mps": 0.06489316178070756,
+              "median_margin_gain_m": 0.004766491719072674,
+              "median_displacement_ratio": 0.23328614901815123,
+              "y_q10_q90_m": [
+                0.005932889261484964,
+                0.016415720216763963
+              ]
+            }
+          }
+        },
+        "mass_high": {
+          "4": {
+            "snapshots": 18,
+            "complete": 18,
+            "new_adverse": 0,
+            "positive": 18,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 18,
+              "scenes": 6,
+              "median_y_delta_m": 0.00028598564265674975,
+              "median_vy_delta_mps": 0.006308318966733506,
+              "median_margin_gain_m": 0.00019737886916111613,
+              "median_displacement_ratio": 0.032498368483721556,
+              "y_q10_q90_m": [
+                0.0001246553870129008,
+                0.0007809177687411684
+              ]
+            },
+            "loaded_le2": {
+              "n": 12,
+              "scenes": 6,
+              "median_y_delta_m": 0.00025589978399784274,
+              "median_vy_delta_mps": 0.006229967444397286,
+              "median_margin_gain_m": 0.00019872934129731845,
+              "median_displacement_ratio": 0.029079520908845764,
+              "y_q10_q90_m": [
+                9.220225675400928e-05,
+                0.0008341307893308503
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.00030850159074832795,
+              "median_vy_delta_mps": 0.007668177114050545,
+              "median_margin_gain_m": 0.00019163370612149122,
+              "median_displacement_ratio": 0.035056998948673625,
+              "y_q10_q90_m": [
+                0.0002400073766642974,
+                0.0006106127609156464
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 18,
+            "complete": 17,
+            "new_adverse": 0,
+            "positive": 17,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 17,
+              "scenes": 6,
+              "median_y_delta_m": 0.0020701378567983264,
+              "median_vy_delta_mps": 0.01774314184963316,
+              "median_margin_gain_m": 0.0007376287332735432,
+              "median_displacement_ratio": 0.09409717530901483,
+              "y_q10_q90_m": [
+                0.0008375570663586296,
+                0.004768391078517576
+              ]
+            },
+            "loaded_le2": {
+              "n": 11,
+              "scenes": 6,
+              "median_y_delta_m": 0.0020701378567983264,
+              "median_vy_delta_mps": 0.01774314184963316,
+              "median_margin_gain_m": 0.0005866445502252793,
+              "median_displacement_ratio": 0.09409717530901483,
+              "y_q10_q90_m": [
+                0.00065367830999985,
+                0.005775507403089519
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.0020838344499809203,
+              "median_vy_delta_mps": 0.016707791691690357,
+              "median_margin_gain_m": 0.0008479567677642241,
+              "median_displacement_ratio": 0.09471974772640546,
+              "y_q10_q90_m": [
+                0.0013764652790785592,
+                0.0027348338090499302
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 18,
+            "complete": 16,
+            "new_adverse": 0,
+            "positive": 15,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 16,
+              "scenes": 6,
+              "median_y_delta_m": 0.011163750634219871,
+              "median_vy_delta_mps": 0.060338475363072096,
+              "median_margin_gain_m": 0.002078664202907504,
+              "median_displacement_ratio": 0.2537216053231789,
+              "y_q10_q90_m": [
+                0.005384010404606593,
+                0.018712183492969325
+              ]
+            },
+            "loaded_le2": {
+              "n": 10,
+              "scenes": 6,
+              "median_y_delta_m": 0.011778839553256037,
+              "median_vy_delta_mps": 0.061100591722622374,
+              "median_margin_gain_m": -0.00017155875527360975,
+              "median_displacement_ratio": 0.26770089893763716,
+              "y_q10_q90_m": [
+                0.004599878378162553,
+                0.019518504821737438
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 4,
+              "median_y_delta_m": 0.010152870111011347,
+              "median_vy_delta_mps": 0.060338475363072096,
+              "median_margin_gain_m": 0.0035299645916330724,
+              "median_displacement_ratio": 0.23074704797753062,
+              "y_q10_q90_m": [
+                0.007337306156093071,
+                0.013497140603034252
+              ]
+            }
+          }
+        },
+        "combined": {
+          "4": {
+            "snapshots": 14,
+            "complete": 14,
+            "new_adverse": 0,
+            "positive": 14,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 14,
+              "scenes": 5,
+              "median_y_delta_m": 0.00045158649549476015,
+              "median_vy_delta_mps": 0.011667694489834651,
+              "median_margin_gain_m": 0.00020647808421717095,
+              "median_displacement_ratio": 0.051316647215313656,
+              "y_q10_q90_m": [
+                0.00030474300958952536,
+                0.0006992371574733759
+              ]
+            },
+            "loaded_le2": {
+              "n": 8,
+              "scenes": 5,
+              "median_y_delta_m": 0.00044401335435825806,
+              "median_vy_delta_mps": 0.01037120672008604,
+              "median_margin_gain_m": 6.880802204115022e-05,
+              "median_displacement_ratio": 0.050456062995256595,
+              "y_q10_q90_m": [
+                0.000237986613738006,
+                0.0005755129967753402
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 5,
+              "median_y_delta_m": 0.0005190263502999615,
+              "median_vy_delta_mps": 0.01393922050497165,
+              "median_margin_gain_m": 0.0005095007425477971,
+              "median_displacement_ratio": 0.05898026707954108,
+              "y_q10_q90_m": [
+                0.0003764567493938775,
+                0.0006764843451231295
+              ]
+            }
+          },
+          "10": {
+            "snapshots": 14,
+            "complete": 14,
+            "new_adverse": 0,
+            "positive": 14,
+            "meaningful_margin": 0,
+            "all": {
+              "n": 14,
+              "scenes": 5,
+              "median_y_delta_m": 0.0028894483375106195,
+              "median_vy_delta_mps": 0.02432870285859711,
+              "median_margin_gain_m": 0.0011290186231701638,
+              "median_displacement_ratio": 0.13133856079593725,
+              "y_q10_q90_m": [
+                0.0020169399641629003,
+                0.004215501062316912
+              ]
+            },
+            "loaded_le2": {
+              "n": 8,
+              "scenes": 5,
+              "median_y_delta_m": 0.0031758062019824618,
+              "median_vy_delta_mps": 0.035465630119054785,
+              "median_margin_gain_m": 0.0010915833545418197,
+              "median_displacement_ratio": 0.14435482736283917,
+              "y_q10_q90_m": [
+                0.0023762418591839916,
+                0.00463133773611426
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 5,
+              "median_y_delta_m": 0.0027781832389875694,
+              "median_vy_delta_mps": 0.01725422391025575,
+              "median_margin_gain_m": 0.0013534842115145163,
+              "median_displacement_ratio": 0.12628105631761677,
+              "y_q10_q90_m": [
+                0.0019127108511903523,
+                0.003739069789173821
+              ]
+            }
+          },
+          "20": {
+            "snapshots": 14,
+            "complete": 13,
+            "new_adverse": 0,
+            "positive": 12,
+            "meaningful_margin": 1,
+            "all": {
+              "n": 13,
+              "scenes": 5,
+              "median_y_delta_m": 0.01412509150415897,
+              "median_vy_delta_mps": 0.07791695462444627,
+              "median_margin_gain_m": 0.004726327035863953,
+              "median_displacement_ratio": 0.32102480691270385,
+              "y_q10_q90_m": [
+                0.0064232548900584495,
+                0.02193779230684823
+              ]
+            },
+            "loaded_le2": {
+              "n": 7,
+              "scenes": 4,
+              "median_y_delta_m": 0.019122441127124024,
+              "median_vy_delta_mps": 0.11302913937388273,
+              "median_margin_gain_m": 0.0070085682614420275,
+              "median_displacement_ratio": 0.4346009347073641,
+              "y_q10_q90_m": [
+                0.012665921455358475,
+                0.02476596391655248
+              ]
+            },
+            "loaded_ge3": {
+              "n": 6,
+              "scenes": 5,
+              "median_y_delta_m": 0.0074580803189694955,
+              "median_vy_delta_mps": 0.041970633483659814,
+              "median_margin_gain_m": 0.001897647651229295,
+              "median_displacement_ratio": 0.1695018254311249,
+              "y_q10_q90_m": [
+                0.0022671616876880907,
+                0.013554440229643805
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
