@@ -1,0 +1,37 @@
+{
+  "config": {
+    "min_heading_rad": 0.3,
+    "max_heading_rad": 0.7,
+    "goal_min_m": 0.65,
+    "sector_n": 5,
+    "arc_vx_m_s": 0.18,
+    "required_progress_u_pairs": 2,
+    "required_progress_m": 0.15
+  },
+  "development": [
+    17901,
+    17905,
+    17909,
+    17913,
+    17917,
+    17900,
+    17903,
+    17902
+  ],
+  "test": [
+    18001,
+    18005,
+    18009,
+    18013,
+    18017,
+    18021,
+    18025,
+    18029,
+    18000,
+    18004,
+    18003,
+    18002
+  ],
+  "source_sha256": "7bfb8c82e5d7712b3e6150901a3e2934eede8e6785866b07fc8e46bb2a47e56b",
+  "flat_probe_sha256": "0bfeb59882209907795360adc82c4a09eaab6ca279d4e3ea898c5932824ac4ba"
+}

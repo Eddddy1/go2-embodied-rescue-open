@@ -4,6 +4,10 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v180 — final guarded turning/translation qualification (experimental)
+
+- [Overnight research synthesis: 75 phases, evidence and decisions](docs/OVERNIGHT_RESEARCH_20261228.md). Final batch 56 native executions / 721,290 2 ms steps. Flat paired arc qualification 8/8; held-out route goals 5/12→6/12 (U 2/8→3/8), no lost goals or observed unsafe events, but U median residual unchanged and one large regression. Limited research admission only, no default promotion. [Final phase report](docs/V180_RESULTS.md) · [Actual held-out paths](assets/nav_arc_v180_paths.png).
+
 ## v177 — native U-route time-budget and heading-cost diagnosis (experimental)
 
 - 72 primary actual normal-origin attempts / 972,230 2 ms steps (56 navigation routes, 16 signed flat probes), plus 12 separately archived serialization preflight repeats. All eight development U routes were grid-feasible but physically timed out; first forward command 6.5–11.5s. Reverse probe fails minimum progress 0/8.

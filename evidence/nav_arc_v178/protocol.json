@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    17800,
+    17801,
+    17802,
+    17803,
+    17804,
+    17805,
+    17806,
+    17807
+  ],
+  "vx_m_s": 0.18,
+  "yaw_rad_s": 0.8,
+  "move_s": 3.0,
+  "stop_s": 1.5,
+  "minimum_signed_yaw_ratio": 0.9,
+  "minimum_added_forward_m": 0.08,
+  "minimum_upright": 0.85,
+  "minimum_base_m": 0.19,
+  "maximum_final_speed_m_s": 0.1,
+  "required_paired_qualifications": 8
+}
