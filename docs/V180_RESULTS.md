@@ -134,3 +134,7 @@ eligibility from preserved inputs, verifies archive hashes, compares all
 reported quantities and fails on empty/saturated scans. Separate
 [overnight research synthesis](OVERNIGHT_RESEARCH_20261228.md) gives
 all phase decisions and evidence limitations.
+
+### CI dependency receipt
+
+The initial v180 full training workflow (52202791978) failed at test collection because the new arc tests share the historical native Trace utility in the optional marker module, which imports OpenCV. The local environment and the independent marker job already had the pinned optional dependency. The repair installs `requirements-marker.txt` only in the full-suite CI environment alongside the existing training requirements; navigation/core requirements, recorded experiment source hashes, physics, admission criteria and data remain unchanged. No result or test assertion was weakened.

@@ -13,7 +13,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
-      - run: python -m pip install -r requirements-residual.txt
+      # Full suite includes research-only visual receipt utilities; keep core runtime requirements separate.
+      - run: python -m pip install -r requirements-residual.txt -r requirements-marker.txt
       - run: python -m compileall -q sim training_reference training_public benchmark
       - run: python -m benchmark.fetch_assets
       - run: python -c "from benchmark.fetch_assets import ROOT; from training_public.rough_reference_v04 import fetch_reference; fetch_reference(ROOT / '.asset_cache' / 'rough_reference_v04')"
