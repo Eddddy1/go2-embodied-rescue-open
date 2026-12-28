@@ -1,0 +1,472 @@
+{
+  "source_sha256": {
+    "rescue_fixture_ood_v190.py": "eec576fb17ab191ac8cf93a579cc3b6f3e273af966f258b0ff5150fabd309091",
+    "rescue_mission_ood_v190.py": "208b9965d45e0abf5c86f847c526e8a562073e2cfa7e9035cb000d96447787b0",
+    "rescue_active_qualified_v186.py": "e6b2cae912d54472f2118129040a3d810ea9af605756f2503b1203a9a687c765",
+    "rescue_active_v185.py": "3c2d5358ec5d560d02f0bb29c40aa887f9e783c63ffc92cecfe2f1e4fecb00e9",
+    "rescue_task_v182.py": "1b63945fc02637772f7f0071f38ef6adbdfaf2296feb421d7fc0b38ed3c96176",
+    "rescue_session_v181.py": "c9646082565d9f1ad5a6374c7566d0af46629393995ba02fc3f1e73af935440b"
+  },
+  "diagnosis": [
+    19000,
+    19001,
+    19002,
+    19003,
+    19004,
+    19005,
+    19006,
+    19007,
+    19008,
+    19009,
+    19010,
+    19011
+  ],
+  "test_reserved": [
+    19200,
+    19201,
+    19202,
+    19203,
+    19204,
+    19205,
+    19206,
+    19207,
+    19208,
+    19209,
+    19210,
+    19211
+  ],
+  "nominal_reserved": [
+    19280,
+    19281,
+    19282,
+    19283
+  ],
+  "strata": [
+    "shifted_panel",
+    "yawed_board",
+    "long_range",
+    "dual_panel",
+    "clear_ood",
+    "absent_ood"
+  ],
+  "mission_config": {
+    "total_s": 65.0,
+    "leg_ticks": 120,
+    "scan_ticks": 30,
+    "return_ticks": 180,
+    "settle_ticks": 12,
+    "arrival_m": 0.3,
+    "physical_arrival_m": 0.35,
+    "blocked_streak": 8,
+    "verify_min_viewpoint_m": 0.25,
+    "verify_max_xy_delta_m": 0.2,
+    "report_max_error_m": 0.2,
+    "stop_m_s": 0.1
+  },
+  "frozen_active_config": {
+    "max_observations": 18,
+    "min_remaining_images": 3,
+    "min_remaining_s": 26.0,
+    "step_m": [
+      0.68,
+      0.62
+    ],
+    "direction_offsets_deg": [
+      0.0,
+      -12.0,
+      12.0,
+      -24.0,
+      24.0
+    ],
+    "min_standoff_m": 0.55,
+    "max_standoff_m": 2.8,
+    "max_uncertainty_m": 0.2,
+    "base_uncertainty_m": 0.06,
+    "motion_separation_margin_m": 0.045,
+    "fov_margin_deg": 9.0,
+    "alignment_ticks": 60,
+    "align_speed_rad_s": 0.65,
+    "settle_ticks": 3,
+    "maximum_extra_scans": 3,
+    "max_extra_scan_ticks": 26
+  },
+  "frozen_gate_sha256": "b79f9a7ffbec23272c5c920d0f30df4f6017307239821bef88a3a495987e1b56",
+  "modes": [
+    "early",
+    "frozen"
+  ],
+  "cases": [
+    {
+      "group": "ood_diagnosis",
+      "seed": 19000,
+      "stratum": "shifted_panel",
+      "side": 1,
+      "center": [
+        2.3478369916353383,
+        0.3501483483300445,
+        0.4129187569348062
+      ],
+      "board_yaw": 0.1926068360791763,
+      "panels": [
+        {
+          "x": 2.041810271677232,
+          "y": 0.27150667986637633,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1593426223063362,
+          "hz": 0.22,
+          "yaw": -0.12815876661823122
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19001,
+      "stratum": "shifted_panel",
+      "side": -1,
+      "center": [
+        2.231580405729429,
+        -0.4005999911042323,
+        0.40163817430704335
+      ],
+      "board_yaw": -0.0641713010432006,
+      "panels": [
+        {
+          "x": 1.822788459165034,
+          "y": -0.3380455981249903,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.20399605530732945,
+          "hz": 0.22,
+          "yaw": -0.0682809961437148
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19002,
+      "stratum": "yawed_board",
+      "side": 1,
+      "center": [
+        2.2869653788065234,
+        0.29242370535144674,
+        0.46818233850342694
+      ],
+      "board_yaw": 0.8118800528035786,
+      "panels": [
+        {
+          "x": 1.965291425710758,
+          "y": 0.21421292611346648,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1515945549037195,
+          "hz": 0.22,
+          "yaw": 0.14133066165591684
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19003,
+      "stratum": "yawed_board",
+      "side": -1,
+      "center": [
+        2.242272371725849,
+        -0.21004390531687672,
+        0.407753094170714
+      ],
+      "board_yaw": 0.5265611140276589,
+      "panels": [
+        {
+          "x": 1.863402269621913,
+          "y": -0.18275243743698977,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1887232824405657,
+          "hz": 0.22,
+          "yaw": 0.09636079168870787
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19004,
+      "stratum": "long_range",
+      "side": 1,
+      "center": [
+        2.783456602621033,
+        0.121764671915597,
+        0.4701916712579327
+      ],
+      "board_yaw": 0.15387087290058934,
+      "panels": [
+        {
+          "x": 2.3915485920544435,
+          "y": 0.03954284103718629,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.2044370807838337,
+          "hz": 0.22,
+          "yaw": 0.11551927192620134
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19005,
+      "stratum": "long_range",
+      "side": -1,
+      "center": [
+        2.917366253438978,
+        -0.2974718741792541,
+        0.4390096580521938
+      ],
+      "board_yaw": -0.024684890349907784,
+      "panels": [
+        {
+          "x": 2.4979213520695405,
+          "y": -0.22390918380443975,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.20656878019685357,
+          "hz": 0.22,
+          "yaw": 0.0978695730542305
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        -0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19006,
+      "stratum": "dual_panel",
+      "side": 1,
+      "center": [
+        2.2257188484374884,
+        0.1303724652724497,
+        0.40436047317401314
+      ],
+      "board_yaw": 0.19814764106625984,
+      "panels": [
+        {
+          "x": 1.8557188484374882,
+          "y": 0.0853724652724497,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": -0.03769416924460088
+        },
+        {
+          "x": 2.0329073218956286,
+          "y": 0.3043870153584455,
+          "z": 0.45,
+          "hx": 0.024,
+          "hy": 0.07975787641457956,
+          "hz": 0.22,
+          "yaw": 0.09915326204658045
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19007,
+      "stratum": "dual_panel",
+      "side": -1,
+      "center": [
+        2.248456426835772,
+        -0.10394703252082546,
+        0.427927440282899
+      ],
+      "board_yaw": -0.153352878490556,
+      "panels": [
+        {
+          "x": 1.878456426835772,
+          "y": -0.05894703252082546,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": 0.004883470974307441
+        },
+        {
+          "x": 2.084409231499759,
+          "y": -0.24715310492900172,
+          "z": 0.45,
+          "hx": 0.024,
+          "hy": 0.06832551809223596,
+          "hz": 0.22,
+          "yaw": -0.02390451919814518
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": 0.0018
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19008,
+      "stratum": "clear_ood",
+      "side": 1,
+      "center": [
+        2.7088024224713165,
+        0.4242009328059635,
+        0.46812733175737964
+      ],
+      "board_yaw": -0.23384032192784673,
+      "panels": [],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19009,
+      "stratum": "clear_ood",
+      "side": -1,
+      "center": [
+        2.571124565921469,
+        -0.3721020655002329,
+        0.39371044406573447
+      ],
+      "board_yaw": 0.30431270070634886,
+      "panels": [],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": 0.0018
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19010,
+      "stratum": "absent_ood",
+      "side": 1,
+      "center": [
+        2.718730985724354,
+        0.36525796476455596,
+        0.47301381801735265
+      ],
+      "board_yaw": -0.268912976211217,
+      "panels": [],
+      "target_present": false,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_diagnosis",
+      "seed": 19011,
+      "stratum": "absent_ood",
+      "side": -1,
+      "center": [
+        2.203025547216909,
+        -0.30706530972242074,
+        0.481936676835488
+      ],
+      "board_yaw": -0.21904319338146153,
+      "panels": [
+        {
+          "x": 1.8330255472169088,
+          "y": -0.25706530972242075,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": 0.0
+        }
+      ],
+      "target_present": false,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    }
+  ]
+}

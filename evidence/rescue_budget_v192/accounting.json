@@ -1,0 +1,19 @@
+{
+  "v190_diagnosis_runs": 24,
+  "v190_native_steps": 452850,
+  "v190_static_rgb": 180,
+  "v190_static_segmentation": 180,
+  "v190_static_physics_steps": 0,
+  "v191_development_new_runs": 12,
+  "v191_native_steps": 228850,
+  "v192_independent_runs": 32,
+  "v192_native_steps": 610500,
+  "primary_native_runs": 68,
+  "primary_native_steps": 1292200,
+  "numeric_valid": 68,
+  "dynamic_rgb": 996,
+  "dynamic_segmentation": 996,
+  "new_training_gradient_steps": 0,
+  "scope": "native flat simulated instrumented marker; not real/human rescue",
+  "illustrated_seed": 19203
+}

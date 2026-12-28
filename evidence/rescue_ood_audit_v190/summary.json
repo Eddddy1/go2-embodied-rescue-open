@@ -1,0 +1,102 @@
+{
+  "frozen_rows": 12,
+  "archived_rgb": 201,
+  "positive_failures": {
+    "single_view_no_active_point_or_budget": 1,
+    "no_initial_visibility": 1,
+    "no_initial_pose_visible": 1,
+    "physical_return": 2
+  },
+  "static_failures": 5,
+  "static_rgb": 180,
+  "static_segmentation": 180,
+  "native_steps": 0,
+  "minimum_reconstruction_iou": 0.994661921708185,
+  "failure_rows": [
+    {
+      "seed": 19000,
+      "kind": "shifted_panel",
+      "actual_planned_arrivals": 3,
+      "returned": true,
+      "first_accepted_index": 17,
+      "first_accepted_station": 2,
+      "accepted_frames": 1,
+      "active_decisions": 0,
+      "extra_station": null,
+      "selected_rgb": 18,
+      "failure": "single_view_no_active_point_or_budget",
+      "categories": {
+        "zero_board_pixels": 16,
+        "visible_without_unique_pose": 1,
+        "accepted": 1
+      }
+    },
+    {
+      "seed": 19002,
+      "kind": "yawed_board",
+      "actual_planned_arrivals": 3,
+      "returned": true,
+      "first_accepted_index": null,
+      "first_accepted_station": null,
+      "accepted_frames": 0,
+      "active_decisions": 0,
+      "extra_station": null,
+      "selected_rgb": 18,
+      "failure": "no_initial_visibility",
+      "categories": {
+        "zero_board_pixels": 18
+      }
+    },
+    {
+      "seed": 19006,
+      "kind": "dual_panel",
+      "actual_planned_arrivals": 3,
+      "returned": true,
+      "first_accepted_index": null,
+      "first_accepted_station": null,
+      "accepted_frames": 0,
+      "active_decisions": 0,
+      "extra_station": null,
+      "selected_rgb": 18,
+      "failure": "no_initial_pose_visible",
+      "categories": {
+        "zero_board_pixels": 16,
+        "pose_gate_side": 2
+      }
+    },
+    {
+      "seed": 19007,
+      "kind": "dual_panel",
+      "actual_planned_arrivals": 3,
+      "returned": false,
+      "first_accepted_index": null,
+      "first_accepted_station": null,
+      "accepted_frames": 0,
+      "active_decisions": 0,
+      "extra_station": null,
+      "selected_rgb": 18,
+      "failure": "physical_return",
+      "categories": {
+        "zero_board_pixels": 16,
+        "visible_without_unique_pose": 2
+      }
+    },
+    {
+      "seed": 19009,
+      "kind": "clear_ood",
+      "actual_planned_arrivals": 3,
+      "returned": false,
+      "first_accepted_index": 0,
+      "first_accepted_station": 0,
+      "accepted_frames": 3,
+      "active_decisions": 0,
+      "extra_station": null,
+      "selected_rgb": 14,
+      "failure": "physical_return",
+      "categories": {
+        "accepted": 3,
+        "zero_board_pixels": 11
+      }
+    }
+  ]
+}
