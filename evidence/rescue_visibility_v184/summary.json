@@ -1,0 +1,205 @@
+{
+  "old_rows": 8,
+  "true_archived_frames": 144,
+  "new_render_rgb": 864,
+  "new_render_segmentation": 864,
+  "native_steps": 0,
+  "categories": {
+    "panel_necessary_for_gate_failure": 17,
+    "fov_or_self_visibility": 112,
+    "accepted": 12,
+    "frozen_gate_rejection": 2,
+    "decoded_pose_missing_despite_pixels": 1
+  },
+  "selected_reconstruction_iou_min": 0.9892183288409704,
+  "selected_reconstruction_iou_ge90": 144,
+  "alternate_camera_gate_opportunity": 28,
+  "scenes": [
+    {
+      "seed": 18202,
+      "label": "dev",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 2,
+          "any_actual_camera_gate": 6,
+          "hidden_panel_gate": 6
+        }
+      }
+    },
+    {
+      "seed": 18206,
+      "label": "dev",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 1,
+          "any_actual_camera_gate": 5,
+          "hidden_panel_gate": 5
+        }
+      }
+    },
+    {
+      "seed": 18302,
+      "label": "old_test",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 1,
+          "any_actual_camera_gate": 5,
+          "hidden_panel_gate": 5
+        }
+      }
+    },
+    {
+      "seed": 18306,
+      "label": "old_test",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 2,
+          "any_actual_camera_gate": 6,
+          "hidden_panel_gate": 6
+        }
+      }
+    },
+    {
+      "seed": 18310,
+      "label": "old_test",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 2,
+          "any_actual_camera_gate": 6,
+          "hidden_panel_gate": 6
+        }
+      }
+    },
+    {
+      "seed": 18314,
+      "label": "old_test",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 2,
+          "any_actual_camera_gate": 6,
+          "hidden_panel_gate": 6
+        }
+      }
+    },
+    {
+      "seed": 18202,
+      "label": "old_align",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 1,
+          "any_actual_camera_gate": 3,
+          "hidden_panel_gate": 3
+        },
+        "3": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        }
+      }
+    },
+    {
+      "seed": 18206,
+      "label": "old_align",
+      "frames": 18,
+      "stations": {
+        "0": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 6
+        },
+        "1": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 0
+        },
+        "2": {
+          "actual_accepted": 1,
+          "any_actual_camera_gate": 3,
+          "hidden_panel_gate": 3
+        },
+        "3": {
+          "actual_accepted": 0,
+          "any_actual_camera_gate": 0,
+          "hidden_panel_gate": 3
+        }
+      }
+    }
+  ]
+}

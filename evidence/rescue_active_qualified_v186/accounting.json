@@ -1,0 +1,20 @@
+{
+  "v184_old_archived_frames": 144,
+  "v184_new_static_rgb": 864,
+  "v184_new_static_segmentation": 864,
+  "v184_native_steps": 0,
+  "v185_a_development_runs": 16,
+  "v185_a_native_steps": 298650,
+  "v185_b_revised_development_runs": 8,
+  "v185_b_native_steps": 150150,
+  "v186_independent_runs": 32,
+  "v186_native_steps": 604250,
+  "primary_native_runs": 56,
+  "primary_native_steps": 1053050,
+  "actual_dynamic_rgb": 805,
+  "actual_dynamic_segmentation": 805,
+  "numeric_valid": 56,
+  "new_training_gradient_steps": 0,
+  "scope": "Native MuJoCo simulated instrumented marker, no hardware/person identification.",
+  "illustrated_independent_seed": 18602
+}

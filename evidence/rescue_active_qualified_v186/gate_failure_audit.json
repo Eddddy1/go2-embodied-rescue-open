@@ -1,0 +1,681 @@
+{
+  "scope": "archive-only redetection; no new rendering/dynamics",
+  "gate": {
+    "min_side_px": 12.0,
+    "max_rms_px": 1.0,
+    "min_border_px": 2.0,
+    "max_rms_per_side": null
+  },
+  "rows": [
+    {
+      "split": "A development",
+      "seed": 18502,
+      "kind": "occluded",
+      "tick": 275,
+      "view": 0,
+      "source_rgb_sha": "83dd8ae0097d2423a6bb49152090a7d744bdffed1dc8b81c0ff53a0a669356c4",
+      "board_pixels": 6148,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          -0.07325126787611803,
+          -0.03932249818942452,
+          0.5532992387289707
+        ],
+        "rotation_vector": [
+          2.9646038134822215,
+          -0.012903365369324418,
+          -0.9680230955693871
+        ],
+        "reprojection_rms_px": 0.1317621144775627,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 15.316332800897147,
+        "corners_px": [
+          [
+            103.08892059326172,
+            67.41671752929688
+          ],
+          [
+            169.55557250976562,
+            50.39590835571289
+          ],
+          [
+            169.7808837890625,
+            153.81130981445312
+          ],
+          [
+            102.60567474365234,
+            146.95602416992188
+          ]
+        ],
+        "min_side_px": 67.52410125732422,
+        "border_margin_px": 50.39590835571289
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "A development",
+      "seed": 18505,
+      "kind": "blocked",
+      "tick": 210,
+      "view": 0,
+      "source_rgb_sha": "6b650dffd255abe1625fc9d3d1941c888ae5743de6550f2145f3f58b542c9c87",
+      "board_pixels": 4726,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.028339590421018936,
+          -0.057051289050777575,
+          0.6292978656968823
+        ],
+        "rotation_vector": [
+          2.9247184222727576,
+          0.006128731031032484,
+          1.094424785982651
+        ],
+        "reprojection_rms_px": 0.1787575662450998,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 11.494956638296536,
+        "corners_px": [
+          [
+            135.84384155273438,
+            52.327640533447266
+          ],
+          [
+            194.26239013671875,
+            68.19735717773438
+          ],
+          [
+            194.50535583496094,
+            138.2938995361328
+          ],
+          [
+            136.22442626953125,
+            142.99290466308594
+          ]
+        ],
+        "min_side_px": 58.470054626464844,
+        "border_margin_px": 52.327640533447266
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "A development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 265,
+      "view": 0,
+      "source_rgb_sha": "cb47b7a4c36dd76bbd3f735989875d3af7d470e1f148f7cdcc0cb56485f36ebf",
+      "board_pixels": 4773,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04254099205812218,
+          -0.032263697816410516,
+          0.5608840625617072
+        ],
+        "rotation_vector": [
+          2.824521100619,
+          0.026961905358006227,
+          1.3278688220473716
+        ],
+        "reprojection_rms_px": 1.2871282533833255,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.480083057158676,
+        "corners_px": [
+          [
+            144.4490966796875,
+            49.765010833740234
+          ],
+          [
+            197.64625549316406,
+            73.50019073486328
+          ],
+          [
+            196.94671630859375,
+            147.3953399658203
+          ],
+          [
+            144.63734436035156,
+            158.43247985839844
+          ]
+        ],
+        "min_side_px": 53.461097717285156,
+        "border_margin_px": 49.765010833740234
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "A development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 270,
+      "view": 0,
+      "source_rgb_sha": "71380d5972b6537b7c60f10d3cad12a57f3e08b886bb83a68f8c2a6a7b07298f",
+      "board_pixels": 4785,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04367739152668826,
+          -0.031792043413393305,
+          0.5623184294272695
+        ],
+        "rotation_vector": [
+          2.8310669135018545,
+          0.029820376957474748,
+          1.3217527513747749
+        ],
+        "reprojection_rms_px": 1.5149822639963493,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.5492486743799,
+        "corners_px": [
+          [
+            144.7128448486328,
+            49.955047607421875
+          ],
+          [
+            198.3319854736328,
+            73.92749786376953
+          ],
+          [
+            197.13572692871094,
+            147.39744567871094
+          ],
+          [
+            145.11582946777344,
+            158.5288848876953
+          ]
+        ],
+        "min_side_px": 53.19754409790039,
+        "border_margin_px": 49.955047607421875
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "A development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 275,
+      "view": 0,
+      "source_rgb_sha": "6e4bd4718304fa2abe482fce5273b5e6f7146fd011a16cc1924ee8c452db53d7",
+      "board_pixels": 4808,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04356744085691018,
+          -0.03148068644463477,
+          0.5619053267354047
+        ],
+        "rotation_vector": [
+          2.830179906006645,
+          0.03487580668904077,
+          1.3223959999106443
+        ],
+        "reprojection_rms_px": 1.4471576589540034,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.458873899540297,
+        "corners_px": [
+          [
+            144.82156372070312,
+            49.973567962646484
+          ],
+          [
+            198.39659118652344,
+            74.05873107910156
+          ],
+          [
+            197.0154266357422,
+            147.71511840820312
+          ],
+          [
+            144.91917419433594,
+            158.47789001464844
+          ]
+        ],
+        "min_side_px": 53.19639587402344,
+        "border_margin_px": 49.973567962646484
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "B development",
+      "seed": 18502,
+      "kind": "occluded",
+      "tick": 275,
+      "view": 0,
+      "source_rgb_sha": "83dd8ae0097d2423a6bb49152090a7d744bdffed1dc8b81c0ff53a0a669356c4",
+      "board_pixels": 6148,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          -0.07325126787611803,
+          -0.03932249818942452,
+          0.5532992387289707
+        ],
+        "rotation_vector": [
+          2.9646038134822215,
+          -0.012903365369324418,
+          -0.9680230955693871
+        ],
+        "reprojection_rms_px": 0.1317621144775627,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 15.316332800897147,
+        "corners_px": [
+          [
+            103.08892059326172,
+            67.41671752929688
+          ],
+          [
+            169.55557250976562,
+            50.39590835571289
+          ],
+          [
+            169.7808837890625,
+            153.81130981445312
+          ],
+          [
+            102.60567474365234,
+            146.95602416992188
+          ]
+        ],
+        "min_side_px": 67.52410125732422,
+        "border_margin_px": 50.39590835571289
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "B development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 265,
+      "view": 0,
+      "source_rgb_sha": "cb47b7a4c36dd76bbd3f735989875d3af7d470e1f148f7cdcc0cb56485f36ebf",
+      "board_pixels": 4773,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04254099205812218,
+          -0.032263697816410516,
+          0.5608840625617072
+        ],
+        "rotation_vector": [
+          2.824521100619,
+          0.026961905358006227,
+          1.3278688220473716
+        ],
+        "reprojection_rms_px": 1.2871282533833255,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.480083057158676,
+        "corners_px": [
+          [
+            144.4490966796875,
+            49.765010833740234
+          ],
+          [
+            197.64625549316406,
+            73.50019073486328
+          ],
+          [
+            196.94671630859375,
+            147.3953399658203
+          ],
+          [
+            144.63734436035156,
+            158.43247985839844
+          ]
+        ],
+        "min_side_px": 53.461097717285156,
+        "border_margin_px": 49.765010833740234
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "B development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 270,
+      "view": 0,
+      "source_rgb_sha": "71380d5972b6537b7c60f10d3cad12a57f3e08b886bb83a68f8c2a6a7b07298f",
+      "board_pixels": 4785,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04367739152668826,
+          -0.031792043413393305,
+          0.5623184294272695
+        ],
+        "rotation_vector": [
+          2.8310669135018545,
+          0.029820376957474748,
+          1.3217527513747749
+        ],
+        "reprojection_rms_px": 1.5149822639963493,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.5492486743799,
+        "corners_px": [
+          [
+            144.7128448486328,
+            49.955047607421875
+          ],
+          [
+            198.3319854736328,
+            73.92749786376953
+          ],
+          [
+            197.13572692871094,
+            147.39744567871094
+          ],
+          [
+            145.11582946777344,
+            158.5288848876953
+          ]
+        ],
+        "min_side_px": 53.19754409790039,
+        "border_margin_px": 49.955047607421875
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "B development",
+      "seed": 18506,
+      "kind": "occluded",
+      "tick": 275,
+      "view": 0,
+      "source_rgb_sha": "6e4bd4718304fa2abe482fce5273b5e6f7146fd011a16cc1924ee8c452db53d7",
+      "board_pixels": 4808,
+      "accepted": false,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.04356744085691018,
+          -0.03148068644463477,
+          0.5619053267354047
+        ],
+        "rotation_vector": [
+          2.830179906006645,
+          0.03487580668904077,
+          1.3223959999106443
+        ],
+        "reprojection_rms_px": 1.4471576589540034,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 20.458873899540297,
+        "corners_px": [
+          [
+            144.82156372070312,
+            49.973567962646484
+          ],
+          [
+            198.39659118652344,
+            74.05873107910156
+          ],
+          [
+            197.0154266357422,
+            147.71511840820312
+          ],
+          [
+            144.91917419433594,
+            158.47789001464844
+          ]
+        ],
+        "min_side_px": 53.19639587402344,
+        "border_margin_px": 49.973567962646484
+      },
+      "rejection_reasons": [
+        "rms"
+      ]
+    },
+    {
+      "split": "B independent",
+      "seed": 18602,
+      "kind": "occluded",
+      "tick": 265,
+      "view": 0,
+      "source_rgb_sha": "05c584889c88f7443028564513f79270c2785dc80d57e5e118d3f0382f3658ba",
+      "board_pixels": 3892,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.021878561318389375,
+          -0.04347969506331452,
+          0.6908604485911989
+        ],
+        "rotation_vector": [
+          2.904679020869628,
+          0.0053135442671839615,
+          1.1323878126778055
+        ],
+        "reprojection_rms_px": 0.10209439696230693,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 9.58654485911363,
+        "corners_px": [
+          [
+            136.79452514648438,
+            63.476078033447266
+          ],
+          [
+            188.83963012695312,
+            76.11377716064453
+          ],
+          [
+            189.49880981445312,
+            140.46189880371094
+          ],
+          [
+            136.89906311035156,
+            145.3074493408203
+          ]
+        ],
+        "min_side_px": 52.82246398925781,
+        "border_margin_px": 63.476078033447266
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "B independent",
+      "seed": 18606,
+      "kind": "occluded",
+      "tick": 270,
+      "view": 0,
+      "source_rgb_sha": "98b3ffea2363077231a7f0f23cfe257225104718624027b88e117e58111d015e",
+      "board_pixels": 3055,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          -0.056640068478266296,
+          -0.0012037676126884877,
+          0.6790525965523547
+        ],
+        "rotation_vector": [
+          -2.8004034314528834,
+          0.040718712189018035,
+          1.4201771827748744
+        ],
+        "reprojection_rms_px": 0.6795174806519336,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 13.55090102936386,
+        "corners_px": [
+          [
+            124.94015502929688,
+            88.22261047363281
+          ],
+          [
+            163.0,
+            75.0
+          ],
+          [
+            166.09225463867188,
+            161.6891326904297
+          ],
+          [
+            125.79814147949219,
+            151.4647674560547
+          ]
+        ],
+        "min_side_px": 40.29130554199219,
+        "border_margin_px": 75.0
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "B independent",
+      "seed": 18610,
+      "kind": "occluded",
+      "tick": 270,
+      "view": 0,
+      "source_rgb_sha": "8d0f5dad4cae00abf9f23e5b4336342154a0ba1cc6b7de75e0888d0ef28274d8",
+      "board_pixels": 4955,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          0.00010938323027419475,
+          -0.032946708200747715,
+          0.6027597349984156
+        ],
+        "rotation_vector": [
+          2.852915310947518,
+          0.018860993576943128,
+          1.227719283391905
+        ],
+        "reprojection_rms_px": 0.436010356675924,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 13.962104733953423,
+        "corners_px": [
+          [
+            126.66096496582031,
+            56.84011459350586
+          ],
+          [
+            184.0,
+            75.0
+          ],
+          [
+            184.7388153076172,
+            146.36962890625
+          ],
+          [
+            125.9774169921875,
+            154.10101318359375
+          ]
+        ],
+        "min_side_px": 59.2678337097168,
+        "border_margin_px": 56.84011459350586
+      },
+      "rejection_reasons": []
+    },
+    {
+      "split": "B independent",
+      "seed": 18614,
+      "kind": "occluded",
+      "tick": 265,
+      "view": 0,
+      "source_rgb_sha": "621b5bc842878e0050374041be2a8a9e903c08ad777ff6501d231c29fcc6b41b",
+      "board_pixels": 4462,
+      "accepted": true,
+      "detected_ids": [
+        7
+      ],
+      "pose": {
+        "tvec_cv_m": [
+          -0.054479795353097465,
+          -0.01909482674112532,
+          0.6392084356088616
+        ],
+        "rotation_vector": [
+          2.9260235559332393,
+          -0.006543323774881288,
+          -1.0952069633070431
+        ],
+        "reprojection_rms_px": 0.15439422407239461,
+        "positive_pose_solutions": 2,
+        "second_rms_px": 11.831575673419971,
+        "corners_px": [
+          [
+            117.6673812866211,
+            79.83727264404297
+          ],
+          [
+            173.00616455078125,
+            67.52684020996094
+          ],
+          [
+            172.69956970214844,
+            156.7242889404297
+          ],
+          [
+            117.40192413330078,
+            149.03245544433594
+          ]
+        ],
+        "min_side_px": 55.83004379272461,
+        "border_margin_px": 67.52684020996094
+      },
+      "rejection_reasons": []
+    }
+  ],
+  "counts": {
+    "A development": {
+      "frames": 5,
+      "accepted": 2,
+      "reasons": {
+        "rms": 3
+      }
+    },
+    "B development": {
+      "frames": 4,
+      "accepted": 1,
+      "reasons": {
+        "rms": 3
+      }
+    },
+    "B independent": {
+      "frames": 4,
+      "accepted": 4,
+      "reasons": {}
+    }
+  }
+}
