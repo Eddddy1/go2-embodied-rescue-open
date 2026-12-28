@@ -1,0 +1,523 @@
+{
+  "source_sha256": {
+    "rescue_discovery_audit_v196.py": "c11b7657c8c12984924b68ab4832bb9a06fbcb8c8b8d43b22dbb1bfb46a2b7a2",
+    "rescue_discovery_v197.py": "d8d3787d54e8989d6d45652468b61bfea799a0d6bf1b485c1c07a3963416b717",
+    "rescue_fixture_discovery_v196.py": "555372e5c6283a1f66c8dd3faf8b7b6f15247d9cc25c927163c1a154838949de",
+    "rescue_mission_discovery_v198.py": "a15f97bd65e2082d0fdc36484352f3909fa9294bfe3d0085293b28bc4e146cbe",
+    "rescue_mission_ood_v190.py": "208b9965d45e0abf5c86f847c526e8a562073e2cfa7e9035cb000d96447787b0",
+    "rescue_active_v191.py": "3feed7562affa8817b46892468a8475678b59858016c949bc528353c67f31bbb",
+    "rescue_active_v185.py": "3c2d5358ec5d560d02f0bb29c40aa887f9e783c63ffc92cecfe2f1e4fecb00e9",
+    "rescue_task_v182.py": "1b63945fc02637772f7f0071f38ef6adbdfaf2296feb421d7fc0b38ed3c96176"
+  },
+  "reference_sha256": "e0b791e1b3a21530a608fc603a9d8376fd0d4fbc35f8de4d047ec2c2693a649c",
+  "diagnostic_sha256": "3a0ad951301672c3ccf4c0f26fc0dea257a6c5bb0eef72f441d1cb4b03e5485e",
+  "development": [
+    19200,
+    19201,
+    19202,
+    19203,
+    19204,
+    19205,
+    19206,
+    19207,
+    19208,
+    19209,
+    19210,
+    19211
+  ],
+  "ood_holdout": [
+    19800,
+    19801,
+    19802,
+    19803,
+    19804,
+    19805,
+    19806,
+    19807,
+    19808,
+    19809,
+    19810,
+    19811
+  ],
+  "nominal_holdout": [
+    19880,
+    19881,
+    19882,
+    19883
+  ],
+  "holdout_cases": [
+    {
+      "group": "ood_holdout",
+      "seed": 19800,
+      "stratum": "shifted_panel",
+      "side": 1,
+      "center": [
+        2.303990703265741,
+        0.3922490991643853,
+        0.3951860901835699
+      ],
+      "board_yaw": -0.21118843512677193,
+      "panels": [
+        {
+          "x": 1.9088854902792047,
+          "y": 0.24833513083655046,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1509533733009267,
+          "hz": 0.22,
+          "yaw": 0.05200331811584674
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19801,
+      "stratum": "shifted_panel",
+      "side": -1,
+      "center": [
+        2.3113771972478667,
+        -0.33189766368238444,
+        0.4073624151487532
+      ],
+      "board_yaw": -0.03144962517499167,
+      "panels": [
+        {
+          "x": 1.960104133903606,
+          "y": -0.22502321048859034,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1809498670184041,
+          "hz": 0.22,
+          "yaw": -0.008126264236373193
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        -0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19802,
+      "stratum": "yawed_board",
+      "side": 1,
+      "center": [
+        2.402389904619463,
+        0.13611350881751544,
+        0.4876645093384041
+      ],
+      "board_yaw": 0.6355835921764669,
+      "panels": [
+        {
+          "x": 2.03097443431776,
+          "y": 0.08656054579547554,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1670900553141667,
+          "hz": 0.22,
+          "yaw": -0.14689104376386763
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19803,
+      "stratum": "yawed_board",
+      "side": -1,
+      "center": [
+        2.2418397406404127,
+        -0.26870161161183653,
+        0.42201022452057624
+      ],
+      "board_yaw": 0.6311495857863678,
+      "panels": [
+        {
+          "x": 1.91023589236895,
+          "y": -0.22714442029593646,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.21171553080992905,
+          "hz": 0.22,
+          "yaw": -0.08326232875260105
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": 0.0018
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19804,
+      "stratum": "long_range",
+      "side": 1,
+      "center": [
+        2.895866058928659,
+        0.27359976061944613,
+        0.3949941861894239
+      ],
+      "board_yaw": 0.1656535239035303,
+      "panels": [
+        {
+          "x": 2.560921380425053,
+          "y": 0.20939182529567815,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.2146367035685675,
+          "hz": 0.22,
+          "yaw": -0.0014988770906007587
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19805,
+      "stratum": "long_range",
+      "side": -1,
+      "center": [
+        2.7855018144524535,
+        -0.14762820844048447,
+        0.41646025984512397
+      ],
+      "board_yaw": 0.04003416069173618,
+      "panels": [
+        {
+          "x": 2.3698368184244805,
+          "y": -0.09262812898557653,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.1650003381185377,
+          "hz": 0.22,
+          "yaw": 0.08298443145582993
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19806,
+      "stratum": "dual_panel",
+      "side": 1,
+      "center": [
+        2.2331683082044904,
+        0.19463541403499351,
+        0.3968683902995485
+      ],
+      "board_yaw": -0.08439625195668635,
+      "panels": [
+        {
+          "x": 1.8631683082044903,
+          "y": 0.14963541403499353,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": -0.002589753504729689
+        },
+        {
+          "x": 2.0760251508353393,
+          "y": 0.32375635987610496,
+          "z": 0.45,
+          "hx": 0.024,
+          "hy": 0.0657856236327135,
+          "hz": 0.22,
+          "yaw": -0.05395420417889632
+        }
+      ],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19807,
+      "stratum": "dual_panel",
+      "side": -1,
+      "center": [
+        2.5096878939044402,
+        -0.18898283518705083,
+        0.4441458918493361
+      ],
+      "board_yaw": -0.15902212639721974,
+      "panels": [
+        {
+          "x": 2.13968789390444,
+          "y": -0.14398283518705085,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": -0.01415022708721786
+        },
+        {
+          "x": 2.3188728402151355,
+          "y": -0.3407311148735864,
+          "z": 0.45,
+          "hx": 0.024,
+          "hy": 0.08428630159083599,
+          "hz": 0.22,
+          "yaw": -0.10943980152406625
+        }
+      ],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        -0.0014,
+        0.0011
+      ],
+      "drift_yaw_rad_s": -0.0018
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19808,
+      "stratum": "clear_ood",
+      "side": 1,
+      "center": [
+        2.733279529605805,
+        0.31518375606782817,
+        0.42837305265768977
+      ],
+      "board_yaw": -0.04175090731992054,
+      "panels": [],
+      "target_present": true,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19809,
+      "stratum": "clear_ood",
+      "side": -1,
+      "center": [
+        2.63114577282784,
+        -0.28671835622881153,
+        0.47585745702177307
+      ],
+      "board_yaw": 0.2425220817355379,
+      "panels": [],
+      "target_present": true,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        0.0014,
+        -0.0011
+      ],
+      "drift_yaw_rad_s": 0.0018
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19810,
+      "stratum": "absent_ood",
+      "side": 1,
+      "center": [
+        2.554318043599989,
+        0.26553503768705344,
+        0.40103106493187546
+      ],
+      "board_yaw": -0.26559215381171103,
+      "panels": [],
+      "target_present": false,
+      "negative_style": "other_id",
+      "domain": "nominal",
+      "synthetic_odom_drift": false,
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0
+    },
+    {
+      "group": "ood_holdout",
+      "seed": 19811,
+      "stratum": "absent_ood",
+      "side": -1,
+      "center": [
+        2.695820292748426,
+        -0.30811392824601797,
+        0.4484139672755305
+      ],
+      "board_yaw": 0.1968643450494436,
+      "panels": [
+        {
+          "x": 2.3258202927484257,
+          "y": -0.258113928246018,
+          "z": 0.45,
+          "hx": 0.035,
+          "hy": 0.18,
+          "hz": 0.22,
+          "yaw": 0.0
+        }
+      ],
+      "target_present": false,
+      "negative_style": "one_bit",
+      "domain": "extreme",
+      "synthetic_odom_drift": true,
+      "drift_xy_m_s": [
+        0.0014,
+        -0.0011
+      ],
+      "drift_yaw_rad_s": 0.0018
+    },
+    {
+      "group": "nominal_holdout",
+      "seed": 19880,
+      "stratum": "nominal",
+      "domain": "nominal",
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0,
+      "synthetic_odom_drift": false
+    },
+    {
+      "group": "nominal_holdout",
+      "seed": 19881,
+      "stratum": "nominal",
+      "domain": "nominal",
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0,
+      "synthetic_odom_drift": false
+    },
+    {
+      "group": "nominal_holdout",
+      "seed": 19882,
+      "stratum": "nominal",
+      "domain": "nominal",
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0,
+      "synthetic_odom_drift": false
+    },
+    {
+      "group": "nominal_holdout",
+      "seed": 19883,
+      "stratum": "nominal",
+      "domain": "nominal",
+      "drift_xy_m_s": [
+        0.0,
+        0.0
+      ],
+      "drift_yaw_rad_s": 0.0,
+      "synthetic_odom_drift": false
+    }
+  ],
+  "discovery": {
+    "sweep_deg": 90.0,
+    "sweep_ticks": 65,
+    "sweep_heading_rad": 0.2,
+    "sweep_min_remaining_s": 40.0,
+    "search_images": 5,
+    "search_s": 33.0,
+    "search_scan_limit": 2,
+    "recovery_images": 3,
+    "recovery_s": 26.0,
+    "max_extra": 2,
+    "step_m": [
+      0.68,
+      0.78
+    ],
+    "angles": [
+      0.0,
+      -35.0,
+      35.0,
+      -65.0,
+      65.0,
+      -90.0,
+      90.0,
+      -120.0,
+      120.0,
+      180.0
+    ],
+    "weak_min_side_px": 6.0,
+    "weak_max_rms_px": 3.0,
+    "weak_min_border_px": 1.0,
+    "weak_max_uncertainty_m": 0.45,
+    "weak_max_range_m": 3.5,
+    "min_standoff_m": 0.6,
+    "max_standoff_m": 2.8,
+    "max_origin_m": 2.65
+  },
+  "mission_config": {
+    "total_s": 65.0,
+    "leg_ticks": 120,
+    "scan_ticks": 30,
+    "return_ticks": 180,
+    "settle_ticks": 12,
+    "arrival_m": 0.3,
+    "physical_arrival_m": 0.35,
+    "blocked_streak": 8,
+    "verify_min_viewpoint_m": 0.25,
+    "verify_max_xy_delta_m": 0.2,
+    "report_max_error_m": 0.2,
+    "stop_m_s": 0.1
+  },
+  "gate_sha": "b79f9a7ffbec23272c5c920d0f30df4f6017307239821bef88a3a495987e1b56",
+  "comparator": "v192 budget candidate",
+  "scope": "new observed-only discovery never reports weak pose; original three actual stations required for strict negative"
+}
