@@ -1,0 +1,290 @@
+{
+  "arms": {
+    "fixed": {
+      "n": 8,
+      "positive": 6,
+      "negative": 2,
+      "actual_steps": 159800,
+      "numeric_valid": 8,
+      "unsafe": 0,
+      "returned": 8,
+      "report_present": 4,
+      "correct_report": 4,
+      "strict_positive": 4,
+      "strict_negative": 2,
+      "false_report": 0,
+      "rgb": 119,
+      "segmentation": 119,
+      "report_error_median_m": 0.014492594408746793,
+      "report_error_p95_m": 0.018503684923657716,
+      "guard_violations": 0,
+      "first_station_block_recoveries": 0,
+      "by_kind": {
+        "clear": {
+          "n": 2,
+          "correct": 2,
+          "strict": 2
+        },
+        "blocked": {
+          "n": 2,
+          "correct": 2,
+          "strict": 2
+        },
+        "occluded": {
+          "n": 2,
+          "correct": 0,
+          "strict": 0
+        },
+        "absent": {
+          "n": 2,
+          "correct": 0,
+          "strict": 2
+        }
+      }
+    },
+    "adaptive": {
+      "n": 8,
+      "positive": 6,
+      "negative": 2,
+      "actual_steps": 158250,
+      "numeric_valid": 8,
+      "unsafe": 0,
+      "returned": 7,
+      "report_present": 3,
+      "correct_report": 3,
+      "strict_positive": 3,
+      "strict_negative": 2,
+      "false_report": 0,
+      "rgb": 123,
+      "segmentation": 123,
+      "report_error_median_m": 0.010740814836586891,
+      "report_error_p95_m": 0.01411816656930737,
+      "guard_violations": 0,
+      "first_station_block_recoveries": 2,
+      "by_kind": {
+        "clear": {
+          "n": 2,
+          "correct": 2,
+          "strict": 2
+        },
+        "blocked": {
+          "n": 2,
+          "correct": 1,
+          "strict": 1
+        },
+        "occluded": {
+          "n": 2,
+          "correct": 0,
+          "strict": 0
+        },
+        "absent": {
+          "n": 2,
+          "correct": 0,
+          "strict": 2
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "seed": 18200,
+      "kind": "clear",
+      "base_correct": true,
+      "adaptive_correct": true,
+      "base_strict": true,
+      "adaptive_strict": true,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 35.3,
+      "adaptive_time": 35.3
+    },
+    {
+      "seed": 18201,
+      "kind": "blocked",
+      "base_correct": true,
+      "adaptive_correct": true,
+      "base_strict": true,
+      "adaptive_strict": true,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 46.4,
+      "adaptive_time": 36.1
+    },
+    {
+      "seed": 18202,
+      "kind": "occluded",
+      "base_correct": false,
+      "adaptive_correct": false,
+      "base_strict": false,
+      "adaptive_strict": false,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 36.6,
+      "adaptive_time": 43.6
+    },
+    {
+      "seed": 18203,
+      "kind": "absent",
+      "base_correct": false,
+      "adaptive_correct": false,
+      "base_strict": true,
+      "adaptive_strict": true,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 37.1,
+      "adaptive_time": 37.1
+    },
+    {
+      "seed": 18204,
+      "kind": "clear",
+      "base_correct": true,
+      "adaptive_correct": true,
+      "base_strict": true,
+      "adaptive_strict": true,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 37.5,
+      "adaptive_time": 37.5
+    },
+    {
+      "seed": 18205,
+      "kind": "blocked",
+      "base_correct": true,
+      "adaptive_correct": false,
+      "base_strict": true,
+      "adaptive_strict": false,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": false,
+      "base_time": 50.8,
+      "adaptive_time": 40.6
+    },
+    {
+      "seed": 18206,
+      "kind": "occluded",
+      "base_correct": false,
+      "adaptive_correct": false,
+      "base_strict": false,
+      "adaptive_strict": false,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 37.3,
+      "adaptive_time": 47.7
+    },
+    {
+      "seed": 18207,
+      "kind": "absent",
+      "base_correct": false,
+      "adaptive_correct": false,
+      "base_strict": true,
+      "adaptive_strict": true,
+      "base_safe": true,
+      "adaptive_safe": true,
+      "base_return": true,
+      "adaptive_return": true,
+      "base_time": 38.6,
+      "adaptive_time": 38.6
+    }
+  ],
+  "strict_gain": 0,
+  "strict_loss": 1,
+  "correct_gain": 0,
+  "correct_loss": 1,
+  "new_unsafe": 0,
+  "scope": "active candidate versus original fixed; fixed rows reused, not new simulations",
+  "early_vs_active": [
+    {
+      "seed": 18200,
+      "kind": "clear",
+      "early_strict": true,
+      "active_strict": true,
+      "early_report": true,
+      "active_report": true,
+      "selected": 0,
+      "safe": true
+    },
+    {
+      "seed": 18201,
+      "kind": "blocked",
+      "early_strict": true,
+      "active_strict": true,
+      "early_report": true,
+      "active_report": true,
+      "selected": 0,
+      "safe": true
+    },
+    {
+      "seed": 18202,
+      "kind": "occluded",
+      "early_strict": false,
+      "active_strict": false,
+      "early_report": false,
+      "active_report": false,
+      "selected": 1,
+      "safe": true
+    },
+    {
+      "seed": 18203,
+      "kind": "absent",
+      "early_strict": true,
+      "active_strict": true,
+      "early_report": false,
+      "active_report": false,
+      "selected": 0,
+      "safe": true
+    },
+    {
+      "seed": 18204,
+      "kind": "clear",
+      "early_strict": true,
+      "active_strict": true,
+      "early_report": true,
+      "active_report": true,
+      "selected": 0,
+      "safe": true
+    },
+    {
+      "seed": 18205,
+      "kind": "blocked",
+      "early_strict": false,
+      "active_strict": false,
+      "early_report": false,
+      "active_report": false,
+      "selected": 0,
+      "safe": true
+    },
+    {
+      "seed": 18206,
+      "kind": "occluded",
+      "early_strict": false,
+      "active_strict": false,
+      "early_report": false,
+      "active_report": false,
+      "selected": 1,
+      "safe": true
+    },
+    {
+      "seed": 18207,
+      "kind": "absent",
+      "early_strict": true,
+      "active_strict": true,
+      "early_report": false,
+      "active_report": false,
+      "selected": 0,
+      "safe": true
+    }
+  ]
+}

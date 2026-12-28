@@ -4,6 +4,10 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v183 — native task-level closed-loop rescue harness (experimental)
+
+- XR-Harness-inspired persistent native session, observed-block recovery, two spatially distinct RGB receipts, position report and actual safe return. 72 native executions / 1,273,850 physics steps, prior loop parity 4/4. Independent strict positive report+return 6/12→7/12 (blocked 2/4→3/4), strict negative 4/4 both, all 16 return per arm. Occluded 0/4 both; development one lost old success and two active-view variants not qualified. No default/hardware/RAP or full rubble-course claim. [Report](docs/V183_RESULTS.md) · [Actual paths and RGB](assets/rescue_mission_v183_paths.png).
+
 ## v180 — final guarded turning/translation qualification (experimental)
 
 - [Overnight research synthesis: 75 phases, evidence and decisions](docs/OVERNIGHT_RESEARCH_20261228.md). Final batch 56 native executions / 721,290 2 ms steps. Flat paired arc qualification 8/8; held-out route goals 5/12→6/12 (U 2/8→3/8), no lost goals or observed unsafe events, but U median residual unchanged and one large regression. Limited research admission only, no default promotion. [Final phase report](docs/V180_RESULTS.md) · [Actual held-out paths](assets/nav_arc_v180_paths.png).

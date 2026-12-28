@@ -1,0 +1,47 @@
+{
+  "config": {
+    "max_observations": 18,
+    "minimum_remaining_observations": 3,
+    "minimum_remaining_s": 23.0,
+    "candidate_step_m": 0.65,
+    "minimum_target_distance_m": 0.8,
+    "maximum_target_distance_m": 3.0,
+    "min_known_free_samples": 1.0,
+    "minimum_capture_station_delta_m": 0.5,
+    "max_extra_waypoints": 1
+  },
+  "development": [
+    18200,
+    18201,
+    18202,
+    18203,
+    18204,
+    18205,
+    18206,
+    18207
+  ],
+  "test": [
+    18300,
+    18301,
+    18302,
+    18303,
+    18304,
+    18305,
+    18306,
+    18307,
+    18308,
+    18309,
+    18310,
+    18311,
+    18312,
+    18313,
+    18314,
+    18315
+  ],
+  "base_protocol_sha": "2fec91211e70f76fcb2ee5cef21a7e1ed215c172c550f52ba3a4552f9e80fbd7",
+  "source_sha": {
+    "training_public/rescue_active_verify_v183.py": "a86d7b591c56001713d35a1793e8a9f6da505cef38ee003b61b05ff20e1e9a8b",
+    "training_public/rescue_mission_active_v183.py": "e0b5064dd8bfedd88f95d89924da8c40c1b661a0b3410c7cf090c1240a273cdc"
+  },
+  "hypothesis": "If last planned waypoint yields an accepted observation but no second independent station, use one known-free measured lateral viewpoint, keeping 65 seconds and 18 RGB cap. No test tuning or claim of continuous safety."
+}

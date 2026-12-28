@@ -1,0 +1,77 @@
+{
+  "parity_attempts": 8,
+  "parity_steps": 24000,
+  "mission_attempts": 64,
+  "mission_steps": 1249850,
+  "total_attempts": 72,
+  "total_native_steps": 1273850,
+  "numeric_valid": 72,
+  "rgb_renders": 960,
+  "segmentation_renders": 960,
+  "blocked_elapsed_reduction_s": [
+    11.299999999999997,
+    10.799999999999997,
+    11.799999999999997,
+    11.200000000000003
+  ],
+  "blocked_median_reduction_s": 11.25,
+  "heldout_adaptive_verified_count": 7,
+  "development_active_alignment": [
+    {
+      "seed": 18200,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": true
+    },
+    {
+      "seed": 18201,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": true
+    },
+    {
+      "seed": 18202,
+      "active_decisions": 1,
+      "selected": 1,
+      "guarded_turn_ticks": 41,
+      "verified": false
+    },
+    {
+      "seed": 18203,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": false
+    },
+    {
+      "seed": 18204,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": true
+    },
+    {
+      "seed": 18205,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": false
+    },
+    {
+      "seed": 18206,
+      "active_decisions": 1,
+      "selected": 1,
+      "guarded_turn_ticks": 47,
+      "verified": false
+    },
+    {
+      "seed": 18207,
+      "active_decisions": 0,
+      "selected": 0,
+      "guarded_turn_ticks": 0,
+      "verified": false
+    }
+  ]
+}

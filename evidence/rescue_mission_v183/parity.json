@@ -1,0 +1,370 @@
+[
+  {
+    "seed": 18100,
+    "legacy": {
+      "layout": "parity_18100",
+      "seed": 19390,
+      "method": "heuristic",
+      "status": "TIMEOUT",
+      "success": false,
+      "duration_s": 6.0,
+      "goal_error_m": 3.379,
+      "travel_m": 1.144,
+      "odometry_xy_error_m": 0.004,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 1,
+      "obstacle_contact": false
+    },
+    "legacy_physics": {
+      "native_steps": 3000,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dt_s": 0.002
+    },
+    "legacy_trace": {
+      "hashes": {
+        "range": "8df894b9e38cd60be33f12a2d89e37f96a7b1c038e4213fec19067fe40a9eb88",
+        "pose": "dc47a754b5a7d9d73c90d84ece381c787f0da6275bda48679e568f2084f07cf3",
+        "command": "04b9a570388b46dbbf39eee4ae022b2e06b6b8c0b821bb774da0bae639098611",
+        "dynamics": "61dc36c3b9160e2ed2c5b636f584fbac9b1d471a806feed31a56adbc045ae3ae"
+      },
+      "counts": {
+        "dynamics": 300,
+        "pose": 60,
+        "range": 60,
+        "command": 60
+      }
+    },
+    "persistent": {
+      "status": "TIMEOUT",
+      "duration_s": 6.0,
+      "native_steps": 3000,
+      "controls_20ms": 300,
+      "reset_count": 1,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "obstacle_contact": false,
+      "dt_s": 0.002,
+      "travel_m": 1.1437260402238858,
+      "actual_final_xy": [
+        0.5940207235884664,
+        0.8955436364938271
+      ],
+      "estimated_final_xy": [
+        0.5899295199477667,
+        0.8947752323080344
+      ],
+      "final_speed_m_s": 0.2913296956099373,
+      "trace": {
+        "hashes": {
+          "range": "8df894b9e38cd60be33f12a2d89e37f96a7b1c038e4213fec19067fe40a9eb88",
+          "pose": "dc47a754b5a7d9d73c90d84ece381c787f0da6275bda48679e568f2084f07cf3",
+          "command": "04b9a570388b46dbbf39eee4ae022b2e06b6b8c0b821bb774da0bae639098611",
+          "dynamics": "61dc36c3b9160e2ed2c5b636f584fbac9b1d471a806feed31a56adbc045ae3ae"
+        },
+        "counts": {
+          "dynamics": 300,
+          "pose": 60,
+          "range": 60,
+          "command": 60
+        }
+      },
+      "transitions": []
+    },
+    "exact": true
+  },
+  {
+    "seed": 18101,
+    "legacy": {
+      "layout": "parity_18101",
+      "seed": 19391,
+      "method": "heuristic",
+      "status": "TIMEOUT",
+      "success": false,
+      "duration_s": 6.0,
+      "goal_error_m": 3.602,
+      "travel_m": 0.39,
+      "odometry_xy_error_m": 0.001,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 1,
+      "obstacle_contact": false
+    },
+    "legacy_physics": {
+      "native_steps": 3000,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dt_s": 0.002
+    },
+    "legacy_trace": {
+      "hashes": {
+        "range": "20559798bc24be2603178d4939eac9aeb131a9d530c4ce587c84d35b3fc4580c",
+        "pose": "3e294e615d48e6ce777063196d7ee3051b970500a13c93abec89c6db146325d6",
+        "command": "3bbfda2f152bced7b4a4912dc765a5dcb352b4337e208262820d526653669f2a",
+        "dynamics": "a8f39006e5e94c853a9756e82212419e14e5831a9f1c7dfc49d8857dfc39400e"
+      },
+      "counts": {
+        "dynamics": 300,
+        "pose": 60,
+        "range": 60,
+        "command": 60
+      }
+    },
+    "persistent": {
+      "status": "TIMEOUT",
+      "duration_s": 6.0,
+      "native_steps": 3000,
+      "controls_20ms": 300,
+      "reset_count": 1,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "obstacle_contact": false,
+      "dt_s": 0.002,
+      "travel_m": 0.3903114788125176,
+      "actual_final_xy": [
+        0.1281114549797051,
+        -0.07613193790651099
+      ],
+      "estimated_final_xy": [
+        0.1283197154519571,
+        -0.07685523574356927
+      ],
+      "final_speed_m_s": 0.03905764666178044,
+      "trace": {
+        "hashes": {
+          "range": "20559798bc24be2603178d4939eac9aeb131a9d530c4ce587c84d35b3fc4580c",
+          "pose": "3e294e615d48e6ce777063196d7ee3051b970500a13c93abec89c6db146325d6",
+          "command": "3bbfda2f152bced7b4a4912dc765a5dcb352b4337e208262820d526653669f2a",
+          "dynamics": "a8f39006e5e94c853a9756e82212419e14e5831a9f1c7dfc49d8857dfc39400e"
+        },
+        "counts": {
+          "dynamics": 300,
+          "pose": 60,
+          "range": 60,
+          "command": 60
+        }
+      },
+      "transitions": []
+    },
+    "exact": true
+  },
+  {
+    "seed": 18102,
+    "legacy": {
+      "layout": "parity_18102",
+      "seed": 19392,
+      "method": "heuristic",
+      "status": "TIMEOUT",
+      "success": false,
+      "duration_s": 6.0,
+      "goal_error_m": 3.717,
+      "travel_m": 0.786,
+      "odometry_xy_error_m": 0.002,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 1,
+      "obstacle_contact": false
+    },
+    "legacy_physics": {
+      "native_steps": 3000,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dt_s": 0.002
+    },
+    "legacy_trace": {
+      "hashes": {
+        "range": "bc0cb7f5aa88d11b4a339018073c1d3b9038974a50203c1ed8c7b14944a5909c",
+        "pose": "25635b2ae169635b30c558c7cec14664842406b567f181213d35aebb3847d934",
+        "command": "1578c0c75aa4c9329a459778c8ae18cb76a214a34e79d6b29d12c17a6f7ccf2e",
+        "dynamics": "39662d381499d45dab0e174f4e6a71a99f104e0c4781a825079436754eda6181"
+      },
+      "counts": {
+        "dynamics": 300,
+        "pose": 60,
+        "range": 60,
+        "command": 60
+      }
+    },
+    "persistent": {
+      "status": "TIMEOUT",
+      "duration_s": 6.0,
+      "native_steps": 3000,
+      "controls_20ms": 300,
+      "reset_count": 1,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "obstacle_contact": false,
+      "dt_s": 0.002,
+      "travel_m": 0.7864945591740441,
+      "actual_final_xy": [
+        0.24514766571348875,
+        0.5392963464836573
+      ],
+      "estimated_final_xy": [
+        0.24416244022298042,
+        0.5405252906042193
+      ],
+      "final_speed_m_s": 0.0032705952149611394,
+      "trace": {
+        "hashes": {
+          "range": "bc0cb7f5aa88d11b4a339018073c1d3b9038974a50203c1ed8c7b14944a5909c",
+          "pose": "25635b2ae169635b30c558c7cec14664842406b567f181213d35aebb3847d934",
+          "command": "1578c0c75aa4c9329a459778c8ae18cb76a214a34e79d6b29d12c17a6f7ccf2e",
+          "dynamics": "39662d381499d45dab0e174f4e6a71a99f104e0c4781a825079436754eda6181"
+        },
+        "counts": {
+          "dynamics": 300,
+          "pose": 60,
+          "range": 60,
+          "command": 60
+        }
+      },
+      "transitions": []
+    },
+    "exact": true
+  },
+  {
+    "seed": 18103,
+    "legacy": {
+      "layout": "parity_18103",
+      "seed": 19393,
+      "method": "heuristic",
+      "status": "TIMEOUT",
+      "success": false,
+      "duration_s": 6.0,
+      "goal_error_m": 3.415,
+      "travel_m": 0.928,
+      "odometry_xy_error_m": 0.002,
+      "guard_halt_decisions": 0,
+      "detour_side_decisions": 1,
+      "obstacle_contact": false
+    },
+    "legacy_physics": {
+      "native_steps": 3000,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dt_s": 0.002
+    },
+    "legacy_trace": {
+      "hashes": {
+        "range": "78d08ee370d09c1cdfda3fe382804f74c81d589c2ca2ed723962d0bcc66f5f85",
+        "pose": "21d7f5537deaced3fbd0e9ef54d2f29a8b60dc1e7ff0d76835b683fe1ea7a1e0",
+        "command": "d32ef6143d637a2254292dccee8d3a5af84aef1cd5c48eac4df80636a48a7569",
+        "dynamics": "30019558c66e8058af4e77fb40eb611b47aa952e04dfdd53897e58249436770f"
+      },
+      "counts": {
+        "dynamics": 300,
+        "pose": 60,
+        "range": 60,
+        "command": 60
+      }
+    },
+    "persistent": {
+      "status": "TIMEOUT",
+      "duration_s": 6.0,
+      "native_steps": 3000,
+      "controls_20ms": 300,
+      "reset_count": 1,
+      "numeric_valid": true,
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "obstacle_contact": false,
+      "dt_s": 0.002,
+      "travel_m": 0.9284202188760812,
+      "actual_final_xy": [
+        0.3896620997373201,
+        0.6858633733934566
+      ],
+      "estimated_final_xy": [
+        0.38849944035188055,
+        0.6843432905842401
+      ],
+      "final_speed_m_s": 0.23080205856040772,
+      "trace": {
+        "hashes": {
+          "range": "78d08ee370d09c1cdfda3fe382804f74c81d589c2ca2ed723962d0bcc66f5f85",
+          "pose": "21d7f5537deaced3fbd0e9ef54d2f29a8b60dc1e7ff0d76835b683fe1ea7a1e0",
+          "command": "d32ef6143d637a2254292dccee8d3a5af84aef1cd5c48eac4df80636a48a7569",
+          "dynamics": "30019558c66e8058af4e77fb40eb611b47aa952e04dfdd53897e58249436770f"
+        },
+        "counts": {
+          "dynamics": 300,
+          "pose": 60,
+          "range": 60,
+          "command": 60
+        }
+      },
+      "transitions": []
+    },
+    "exact": true
+  }
+]

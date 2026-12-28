@@ -1,0 +1,54 @@
+{
+  "config": {
+    "max_observations": 18,
+    "minimum_remaining_observations": 3,
+    "minimum_remaining_s": 23.0,
+    "candidate_step_m": 0.65,
+    "minimum_target_distance_m": 0.8,
+    "maximum_target_distance_m": 3.0,
+    "min_known_free_samples": 1.0,
+    "minimum_capture_station_delta_m": 0.5,
+    "max_extra_waypoints": 1
+  },
+  "align": {
+    "required_current_station_cycle": 3,
+    "align_ticks": 80,
+    "heading_rad": 0.3,
+    "yaw_speed_rad_s": 0.8
+  },
+  "development": [
+    18200,
+    18201,
+    18202,
+    18203,
+    18204,
+    18205,
+    18206,
+    18207
+  ],
+  "test": [
+    18300,
+    18301,
+    18302,
+    18303,
+    18304,
+    18305,
+    18306,
+    18307,
+    18308,
+    18309,
+    18310,
+    18311,
+    18312,
+    18313,
+    18314,
+    18315
+  ],
+  "base_protocol_sha": "2fec91211e70f76fcb2ee5cef21a7e1ed215c172c550f52ba3a4552f9e80fbd7",
+  "failed_candidate_lock_sha": "e9596361442119756160c80b2fd78725904da05b68c3912e154bf13b1b3c43a6",
+  "source_sha": {
+    "training_public/rescue_active_align_v183.py": "0e10f58e863540d538d469b56b3fce6ec6847e04602027a386497d2589f7f76e",
+    "training_public/rescue_mission_align_v183.py": "2256e6e7f02f96b41319b0d8ee5f64881757016a38f3d2513750c0bdb9082bd2"
+  },
+  "hypothesis": "Development v182A left a station before observing its cycle and turned the camera away after lateral movement. Require a completed current-station cycle, current accepted evidence, and measured safe yaw alignment at a new waypoint. Same 65 seconds / 18 image cap / unchanged marker and motion guard."
+}
