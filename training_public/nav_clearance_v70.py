@@ -50,6 +50,10 @@ class ClearanceTracker(v67.Lookahead):
             ox=old.BOUNDS[0]+(occ[:,1]+.5)*old.RES;oy=old.BOUNDS[2]+(occ[:,0]+.5)*old.RES
             d=np.minimum(d,np.sqrt(np.min((X[...,None]-ox)**2+(Y[...,None]-oy)**2,axis=2)))
         return c+np.where(d<CONF['soft_radius_m'],CONF['soft_weight']*np.exp(-np.maximum(0.,d-CONF['hard_radius_m'])/CONF['soft_decay_m']),0.)
+    def plan_path(self,blocked,cost,start,goal,yaw):
+        # Preserve the historical cell-only planner exactly; experiment hooks
+        # may override this pure planning operation without changing guards.
+        return v64.pathfind(blocked,cost,start,goal)
     def __call__(self,scan,pos,yaw,goal,proposal):
         self.tick+=1;self.update(scan,pos,yaw);b=self.blocked();start=old.cell(pos)
         if self.last_pos is not None:
@@ -59,7 +63,7 @@ class ClearanceTracker(v67.Lookahead):
         if self.tick%v64.CONF['replan_every']==1 or not self.path:
             c=self.cost()
             if 0<=start[0]<b.shape[0] and 0<=start[1]<b.shape[1]:b[start]=False
-            self.path=v64.pathfind(b,c,start,old.cell(goal));self.plans+=1
+            self.path=self.plan_path(b,c,start,old.cell(goal),yaw);self.plans+=1
             if not self.path:self.no_path+=1
         if not self.path:
             self.target=None;self.counts['no_path']+=1;self.previous_reason='no_path';return np.zeros(3)

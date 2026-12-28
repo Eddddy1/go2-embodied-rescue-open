@@ -4,6 +4,11 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v177 — native U-route time-budget and heading-cost diagnosis (experimental)
+
+- 72 primary actual normal-origin attempts / 972,230 2 ms steps (56 navigation routes, 16 signed flat probes), plus 12 separately archived serialization preflight repeats. All eight development U routes were grid-feasible but physically timed out; first forward command 6.5–11.5s. Reverse probe fails minimum progress 0/8.
+- Heading-aware A* reduces same-map planned objective 1,070/1,135 feasible held-out comparisons but original goal success stays 6/16→6/16, U0/8 both, six U residuals worsen. No promotion. [Report](docs/V177_RESULTS.md) · [Actual paths](assets/nav_heading_cost_v177_paths.png).
+
 ## v174 — independent virtual optical report qualification (experimental)
 
 - 40 actual normal-origin simulations / 632,120 native steps, 7,617 RGB; 72 static groups / 216 RGB separate. Calibrated side≥12px, reprojection≤1px, border≥2px locked before test. Equal 2Hz cyclic reports 3→4/12 positive scenes, joint physical goal+report 2→3/12, no lost scene; conditional world XY P95 3.78→6.50cm, limited improvement not a default promotion.

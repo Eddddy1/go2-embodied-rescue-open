@@ -1,0 +1,9 @@
+{
+  "diagnostic_source": "actual v175 U development physical rates: 1728 forward (cmd>0.4), 1186 turn (cmd>0.7) intervals; no heldout data",
+  "forward_actual_m_s": 0.2631619659671702,
+  "turn_actual_rad_s": 0.4038416973009118,
+  "turn_equivalent_m_per_rad": 0.65164634490698,
+  "objective": "original weighted observed occupancy route distance + equivalent measured turn distance; actual control/guard unchanged",
+  "report_rule": "candidate may be promoted only independent extra physical goals with no baseline loss/unsafe/numeric regression and same goals/physics/guard/time",
+  "source_sha256": "8e8f22691a27cd2ec9e488eec3529b0edc4f2bde7e649cc35589ecea864a31a6"
+}

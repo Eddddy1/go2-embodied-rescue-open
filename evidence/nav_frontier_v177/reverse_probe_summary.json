@@ -1,0 +1,26 @@
+{
+  "-1": {
+    "n": 8,
+    "progress_min_m": 0.1566919317989408,
+    "progress_median_m": 0.15669193179894148,
+    "lateral_max_m": 0.014212286647967582,
+    "min_upright": 0.999249986828471,
+    "min_z_m": 0.3059886808884833,
+    "max_final_speed_m_s": 0.0006528153890067873,
+    "actual_steps": 18000,
+    "numeric_valid": 8,
+    "qualified": 0
+  },
+  "1": {
+    "n": 8,
+    "progress_min_m": 0.40533132451365156,
+    "progress_median_m": 0.4053313245136524,
+    "lateral_max_m": 0.0373175494402533,
+    "min_upright": 0.9992181306855283,
+    "min_z_m": 0.30601414875279015,
+    "max_final_speed_m_s": 0.00028290809549240647,
+    "actual_steps": 18000,
+    "numeric_valid": 8,
+    "qualified": 8
+  }
+}
