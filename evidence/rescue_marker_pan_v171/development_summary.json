@@ -1,0 +1,713 @@
+{
+  "arms": {
+    "front_2hz": {
+      "scenes": 8,
+      "present": 6,
+      "absent": 2,
+      "report_present": 2,
+      "report_absent": 0,
+      "report_present_wilson95": [
+        0.09677141110578358,
+        0.7000066848616006
+      ],
+      "report_absent_wilson95": [
+        0.0,
+        0.6576197724933345
+      ],
+      "captured_frames": 516,
+      "present_frames": 378,
+      "absent_frames": 138,
+      "absent_reports": 0,
+      "full_projection_scenes": 5,
+      "clear_qualified_scenes": 5,
+      "actual_qualified_scenes": 2,
+      "any_visible_scenes": 4,
+      "qualified_frames": 22,
+      "qualified_report_frames": 18,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 2,
+        "median": 0.1104334353310172,
+        "p95": 0.19454473241948417,
+        "max": 0.2038904320959805
+      },
+      "world_xy_error_m": {
+        "n": 2,
+        "median": 0.10533977815309062,
+        "p95": 0.1824369366326085,
+        "max": 0.19100328757477714
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 2,
+        "median": 0.11042168958472283,
+        "p95": 0.1945388431548095,
+        "max": 0.2038851935514858
+      },
+      "scene_receipts": [
+        {
+          "seed": 16900,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 44,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16901,
+          "kind": "oblique",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16902,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16903,
+          "kind": "other",
+          "present": false,
+          "nav_status": "REACHED",
+          "captured_frames": 62,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16904,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 46,
+          "reports": 6,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 6,
+          "qualified_report_frames": 6,
+          "report": true,
+          "first_report_tick": 5,
+          "first_report_view": "front",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.01697643856605389,
+              "range_error_m": 0.016929551750480165,
+              "bearing_error_deg": 0.037916253645256776
+            },
+            "world_xy_error_m": 0.019676268731404115,
+            "offline_exact_pose_world_xy_error_m": 0.01695818561795986
+          }
+        },
+        {
+          "seed": 16905,
+          "kind": "distant",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 76,
+          "reports": 12,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 16,
+          "qualified_report_frames": 12,
+          "report": true,
+          "first_report_tick": 215,
+          "first_report_view": "front",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.2038904320959805,
+              "range_error_m": 0.20388202632780272,
+              "bearing_error_deg": 0.02832839243610377
+            },
+            "world_xy_error_m": 0.19100328757477714,
+            "offline_exact_pose_world_xy_error_m": 0.2038851935514858
+          }
+        },
+        {
+          "seed": 16906,
+          "kind": "lookalike",
+          "present": false,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16907,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 60,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        }
+      ]
+    },
+    "cyclic_2hz": {
+      "scenes": 8,
+      "present": 6,
+      "absent": 2,
+      "report_present": 3,
+      "report_absent": 0,
+      "report_present_wilson95": [
+        0.18761630648265576,
+        0.8123836935173443
+      ],
+      "report_absent_wilson95": [
+        0.0,
+        0.6576197724933345
+      ],
+      "captured_frames": 516,
+      "present_frames": 378,
+      "absent_frames": 138,
+      "absent_reports": 0,
+      "full_projection_scenes": 6,
+      "clear_qualified_scenes": 6,
+      "actual_qualified_scenes": 3,
+      "any_visible_scenes": 6,
+      "qualified_frames": 23,
+      "qualified_report_frames": 15,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.018856193241325224,
+        "p95": 0.08461648777630464,
+        "max": 0.09192318716908013
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.021358585070476173,
+        "p95": 0.07086839122082532,
+        "max": 0.07636948079308634
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 3,
+        "median": 0.018854879436689728,
+        "p95": 0.08461598190938907,
+        "max": 0.09192277107302234
+      },
+      "scene_receipts": [
+        {
+          "seed": 16900,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 44,
+          "reports": 2,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 5,
+          "qualified_report_frames": 2,
+          "report": true,
+          "first_report_tick": 80,
+          "first_report_view": "left",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.013475977244978244,
+              "range_error_m": 0.013391161695767817,
+              "bearing_error_deg": 0.06215074574060094
+            },
+            "world_xy_error_m": 0.012964481172611125,
+            "offline_exact_pose_world_xy_error_m": 0.013475178588688238
+          }
+        },
+        {
+          "seed": 16901,
+          "kind": "oblique",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16902,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16903,
+          "kind": "other",
+          "present": false,
+          "nav_status": "REACHED",
+          "captured_frames": 62,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16904,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 46,
+          "reports": 8,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 9,
+          "qualified_report_frames": 8,
+          "report": true,
+          "first_report_tick": 5,
+          "first_report_view": "left",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.018856193241325224,
+              "range_error_m": 0.018852027099260482,
+              "bearing_error_deg": 0.01191321165936237
+            },
+            "world_xy_error_m": 0.021358585070476173,
+            "offline_exact_pose_world_xy_error_m": 0.018854879436689728
+          }
+        },
+        {
+          "seed": 16905,
+          "kind": "distant",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 76,
+          "reports": 5,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 9,
+          "qualified_report_frames": 5,
+          "report": true,
+          "first_report_tick": 225,
+          "first_report_view": "front",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.09192318716908013,
+              "range_error_m": 0.09191017818100367,
+              "bearing_error_deg": 0.026105363863192108
+            },
+            "world_xy_error_m": 0.07636948079308634,
+            "offline_exact_pose_world_xy_error_m": 0.09192277107302234
+          }
+        },
+        {
+          "seed": 16906,
+          "kind": "lookalike",
+          "present": false,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 76,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16907,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 60,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        }
+      ]
+    },
+    "all_6hz": {
+      "scenes": 8,
+      "present": 6,
+      "absent": 2,
+      "report_present": 3,
+      "report_absent": 0,
+      "report_present_wilson95": [
+        0.18761630648265576,
+        0.8123836935173443
+      ],
+      "report_absent_wilson95": [
+        0.0,
+        0.6576197724933345
+      ],
+      "captured_frames": 1548,
+      "present_frames": 1134,
+      "absent_frames": 414,
+      "absent_reports": 0,
+      "full_projection_scenes": 6,
+      "clear_qualified_scenes": 6,
+      "actual_qualified_scenes": 3,
+      "any_visible_scenes": 6,
+      "qualified_frames": 71,
+      "qualified_report_frames": 47,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.023939629990095152,
+        "p95": 0.06775667342452542,
+        "max": 0.07262523380612879
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.023938825308046665,
+        "p95": 0.05954909894936149,
+        "max": 0.06350579602061869
+      },
+      "offline_exact_pose_world_xy_error_m": {
+        "n": 3,
+        "median": 0.023938825308046918,
+        "p95": 0.06772116846206278,
+        "max": 0.07258587325695343
+      },
+      "scene_receipts": [
+        {
+          "seed": 16900,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 132,
+          "reports": 4,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 13,
+          "qualified_report_frames": 4,
+          "report": true,
+          "first_report_tick": 80,
+          "first_report_view": "left",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.013475977244978244,
+              "range_error_m": 0.013391161695767817,
+              "bearing_error_deg": 0.06215074574060094
+            },
+            "world_xy_error_m": 0.012964481172611125,
+            "offline_exact_pose_world_xy_error_m": 0.013475178588688238
+          }
+        },
+        {
+          "seed": 16901,
+          "kind": "oblique",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 228,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16902,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 228,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16903,
+          "kind": "other",
+          "present": false,
+          "nav_status": "REACHED",
+          "captured_frames": 186,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16904,
+          "kind": "clear",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 138,
+          "reports": 21,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 27,
+          "qualified_report_frames": 21,
+          "report": true,
+          "first_report_tick": 0,
+          "first_report_view": "left",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.023939629990095152,
+              "range_error_m": 0.023938793410446024,
+              "bearing_error_deg": 0.006012766113587097
+            },
+            "world_xy_error_m": 0.023938825308046665,
+            "offline_exact_pose_world_xy_error_m": 0.023938825308046918
+          }
+        },
+        {
+          "seed": 16905,
+          "kind": "distant",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 228,
+          "reports": 22,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": true,
+          "any_visible": true,
+          "qualified_frames": 31,
+          "qualified_report_frames": 22,
+          "report": true,
+          "first_report_tick": 210,
+          "first_report_view": "right",
+          "first_error": {
+            "relative": {
+              "position_error_m": 0.07262523380612879,
+              "range_error_m": 0.07233309676481436,
+              "bearing_error_deg": 0.09837491977851968
+            },
+            "world_xy_error_m": 0.06350579602061869,
+            "offline_exact_pose_world_xy_error_m": 0.07258587325695343
+          }
+        },
+        {
+          "seed": 16906,
+          "kind": "lookalike",
+          "present": false,
+          "nav_status": "TIMEOUT",
+          "captured_frames": 228,
+          "reports": 0,
+          "full_projection": false,
+          "clear_qualified": false,
+          "actual_qualified": false,
+          "any_visible": false,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        },
+        {
+          "seed": 16907,
+          "kind": "occluded",
+          "present": true,
+          "nav_status": "REACHED",
+          "captured_frames": 180,
+          "reports": 0,
+          "full_projection": true,
+          "clear_qualified": true,
+          "actual_qualified": false,
+          "any_visible": true,
+          "qualified_frames": 0,
+          "qualified_report_frames": 0,
+          "report": false,
+          "first_report_tick": null,
+          "first_report_view": null,
+          "first_error": null
+        }
+      ]
+    }
+  },
+  "native_attempts": 16,
+  "native_steps": 256700,
+  "numeric_valid": 16,
+  "rgb_renders": 2064,
+  "segmentation_renders": 4128,
+  "physical_status": {
+    "REACHED": 5,
+    "TIMEOUT": 3
+  },
+  "paired_parity": [
+    {
+      "seed": 16900,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 44
+    },
+    {
+      "seed": 16901,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 76
+    },
+    {
+      "seed": 16902,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 76
+    },
+    {
+      "seed": 16903,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 62
+    },
+    {
+      "seed": 16904,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 46
+    },
+    {
+      "seed": 16905,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 76
+    },
+    {
+      "seed": 16906,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 76
+    },
+    {
+      "seed": 16907,
+      "trace_equal": true,
+      "physics_equal": true,
+      "status_equal": true,
+      "front_frames_equal": true,
+      "front_frames": 60
+    }
+  ]
+}

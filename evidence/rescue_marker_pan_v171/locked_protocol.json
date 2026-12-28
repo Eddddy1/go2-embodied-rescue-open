@@ -1,0 +1,76 @@
+{
+  "scope": "read-only instrumented virtual marker; unchanged v82 navigation, no target command, no person detection",
+  "development_layout_seeds": [
+    16900,
+    16901,
+    16902,
+    16903,
+    16904,
+    16905,
+    16906,
+    16907
+  ],
+  "test_layout_seeds": [
+    17100,
+    17101,
+    17102,
+    17103,
+    17104,
+    17105,
+    17106,
+    17107,
+    17108,
+    17109,
+    17110,
+    17111,
+    17112,
+    17113,
+    17114,
+    17115,
+    17116,
+    17117,
+    17118,
+    17119
+  ],
+  "robot_seed_offset": 1290,
+  "test_marker_types_per_four": [
+    "clear",
+    "oblique",
+    "occluded",
+    "other",
+    "lookalike"
+  ],
+  "capture_dt_s": 0.5,
+  "virtual_yaw_deg": [
+    0,
+    65,
+    -65
+  ],
+  "camera_mount_m": [
+    0.36,
+    0,
+    0.08
+  ],
+  "camera_fov_y_deg": 60,
+  "cyclic_view_order": [
+    "front",
+    "left",
+    "right"
+  ],
+  "gate_sha256": "87380590b8d3e5718a8cae87e20ac15108dffb411d5989513d29bf17f09ddd34",
+  "static_oracle": {
+    "grid_clearance_m": 0.55,
+    "detour_budget_m": 2.0,
+    "candidate_count": 8,
+    "spacing_m": 0.3,
+    "front_distance_body_m": [
+      0.8,
+      3.35
+    ],
+    "ranking": "analytic center-ray clear then shortest grid path then grid cell; known map and target evaluator only; no integration"
+  },
+  "source_sha256": {
+    "rescue_marker_pan_v169.py": "c9a5908c953d4c42c6d6fbc3dba8ace7e41e6d777fd4293cd901bf53300cde09",
+    "rescue_marker_pan_report_v171.py": "90f88d6d1431794e8ec1824c6a7e4e65aba6d42849a8380b17defa880df0f291"
+  }
+}

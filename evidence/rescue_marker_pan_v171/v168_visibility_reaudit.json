@@ -1,0 +1,142 @@
+{
+  "scenes": [
+    {
+      "seed": 16800,
+      "kind": "clear",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 4,
+        "clear_oracle_qualified": 4,
+        "actual_qualified": 0,
+        "any_visible": 5
+      }
+    },
+    {
+      "seed": 16801,
+      "kind": "clear",
+      "nav_status": "TIMEOUT",
+      "counts": {
+        "full_projection": 2,
+        "clear_oracle_qualified": 2,
+        "actual_qualified": 0,
+        "any_visible": 0
+      }
+    },
+    {
+      "seed": 16802,
+      "kind": "clear",
+      "nav_status": "TIMEOUT",
+      "counts": {
+        "full_projection": 6,
+        "clear_oracle_qualified": 6,
+        "actual_qualified": 6,
+        "any_visible": 6
+      }
+    },
+    {
+      "seed": 16803,
+      "kind": "clear",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 3,
+        "clear_oracle_qualified": 3,
+        "actual_qualified": 0,
+        "any_visible": 0
+      }
+    },
+    {
+      "seed": 16804,
+      "kind": "oblique",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 6,
+        "clear_oracle_qualified": 6,
+        "actual_qualified": 0,
+        "any_visible": 0
+      }
+    },
+    {
+      "seed": 16805,
+      "kind": "oblique",
+      "nav_status": "TIMEOUT",
+      "counts": {
+        "full_projection": 14,
+        "clear_oracle_qualified": 13,
+        "actual_qualified": 5,
+        "any_visible": 9
+      }
+    },
+    {
+      "seed": 16806,
+      "kind": "oblique",
+      "nav_status": "TIMEOUT",
+      "counts": {
+        "full_projection": 2,
+        "clear_oracle_qualified": 2,
+        "actual_qualified": 0,
+        "any_visible": 0
+      }
+    },
+    {
+      "seed": 16807,
+      "kind": "oblique",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 2,
+        "clear_oracle_qualified": 2,
+        "actual_qualified": 0,
+        "any_visible": 3
+      }
+    },
+    {
+      "seed": 16808,
+      "kind": "occluded",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 5,
+        "clear_oracle_qualified": 5,
+        "actual_qualified": 0,
+        "any_visible": 7
+      }
+    },
+    {
+      "seed": 16809,
+      "kind": "occluded",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 5,
+        "clear_oracle_qualified": 5,
+        "actual_qualified": 0,
+        "any_visible": 6
+      }
+    },
+    {
+      "seed": 16810,
+      "kind": "occluded",
+      "nav_status": "TIMEOUT",
+      "counts": {
+        "full_projection": 5,
+        "clear_oracle_qualified": 5,
+        "actual_qualified": 0,
+        "any_visible": 4
+      }
+    },
+    {
+      "seed": 16811,
+      "kind": "occluded",
+      "nav_status": "REACHED",
+      "counts": {
+        "full_projection": 6,
+        "clear_oracle_qualified": 6,
+        "actual_qualified": 0,
+        "any_visible": 0
+      }
+    }
+  ],
+  "totals": {
+    "full_projection": 12,
+    "clear_oracle_qualified": 12,
+    "actual_qualified": 2,
+    "any_visible": 7
+  }
+}

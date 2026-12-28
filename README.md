@@ -4,6 +4,11 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v171 — simulated virtual pan and spatial observation opportunity (experimental)
+
+- 36 primary normal-origin runs / 572,650 physical substeps, 5,874 actual RGB renders; original/camera-augmentation traces and front-image hashes match in 8/8 development pairs. Independent 20 routes: front→equal-budget cyclic→3× view budget report 0→3→6/12 positive scenes, joint goal+report 0→2→5/12; 13/20 physical goals unchanged.
+- 9/12 positive scenes have a feasible sampled static grid viewpoint, but only 3/12 locked static reports. Positive-only raw diagnostic exposes recall/precision tradeoffs, not authorization to loosen the gate. Virtual marker only; not a person detector or hardware rescue. [Report](docs/V171_RESULTS.md) · [Native examples](assets/rescue_marker_pan_v171_examples.png) · [Actual selected 2 Hz replay](assets/rescue_marker_pan_v171_replay.mp4).
+
 ## v168 — native moving-camera rescue-marker observation (experimental)
 
 - 48 normal-origin MuJoCo attempts / 761,220 native physics substeps and 2,549 RGB renders. Matched original/visual/observer navigation and optical prototype/correction retain recorded physics, scan and command traces.

@@ -1,0 +1,13 @@
+{
+  "positive_scenes": 6,
+  "grid_goal_feasible": 5,
+  "candidate_scenes": 5,
+  "geometry_candidate_scenes": 5,
+  "actual_qualified_scenes": 5,
+  "actual_report_scenes": 4,
+  "obstacle_contact_static_candidates": 0,
+  "valid_static_candidates": 40,
+  "actual_rgb_renders": 40,
+  "actual_segmentation_renders": 80,
+  "dynamics_steps": 0
+}

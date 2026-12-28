@@ -1,0 +1,20 @@
+{
+  "seed": 17107,
+  "robot_seed": 18397,
+  "selected_example": true,
+  "independent": false,
+  "status": "REACHED",
+  "native_steps": 14340,
+  "numeric_valid": true,
+  "native_rgb_renders": 174,
+  "native_segmentation_renders": 348,
+  "video_frames": 58,
+  "video_fps": 2,
+  "all_pair_checks": {
+    "trace": true,
+    "physics": true,
+    "status": true,
+    "rgb_mask_all": true
+  },
+  "scope": "actual repeat 2 Hz native virtual optical views; no interpolation, no hardware or person detection"
+}
