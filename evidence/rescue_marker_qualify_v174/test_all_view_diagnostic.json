@@ -1,0 +1,239 @@
+{
+  "test_seeds": [
+    17400,
+    17401,
+    17402,
+    17403,
+    17404,
+    17405,
+    17406,
+    17407,
+    17408,
+    17409,
+    17410,
+    17411,
+    17412,
+    17413,
+    17414,
+    17415,
+    17416,
+    17417,
+    17418,
+    17419
+  ],
+  "selected_scheduler": "cyclic",
+  "selected_gate": {
+    "min_side_px": 12.0,
+    "max_rms_px": 1.0,
+    "min_border_px": 2.0,
+    "max_rms_per_side": null
+  },
+  "gate_eligible": true,
+  "test_qualification_fail": [],
+  "test_gain": [
+    17411
+  ],
+  "test_loss": [],
+  "per_scene_all_views": [
+    {
+      "seed": 17400,
+      "kind": "clear",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17401,
+      "kind": "clear",
+      "present": true,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17402,
+      "kind": "clear",
+      "present": true,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17403,
+      "kind": "clear",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17404,
+      "kind": "oblique",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 26,
+      "baseline_frames": 19,
+      "candidate_frames": 24,
+      "raw_rms_reject_frames": 7
+    },
+    {
+      "seed": 17405,
+      "kind": "oblique",
+      "present": true,
+      "status": "TIMEOUT",
+      "raw_frames": 5,
+      "baseline_frames": 3,
+      "candidate_frames": 3,
+      "raw_rms_reject_frames": 2
+    },
+    {
+      "seed": 17406,
+      "kind": "oblique",
+      "present": true,
+      "status": "TIMEOUT",
+      "raw_frames": 71,
+      "baseline_frames": 31,
+      "candidate_frames": 71,
+      "raw_rms_reject_frames": 40
+    },
+    {
+      "seed": 17407,
+      "kind": "oblique",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17408,
+      "kind": "occluded",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17409,
+      "kind": "occluded",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 4,
+      "baseline_frames": 2,
+      "candidate_frames": 4,
+      "raw_rms_reject_frames": 2
+    },
+    {
+      "seed": 17410,
+      "kind": "occluded",
+      "present": true,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17411,
+      "kind": "occluded",
+      "present": true,
+      "status": "REACHED",
+      "raw_frames": 4,
+      "baseline_frames": 1,
+      "candidate_frames": 3,
+      "raw_rms_reject_frames": 3
+    },
+    {
+      "seed": 17412,
+      "kind": "other",
+      "present": false,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17413,
+      "kind": "other",
+      "present": false,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17414,
+      "kind": "other",
+      "present": false,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17415,
+      "kind": "other",
+      "present": false,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17416,
+      "kind": "lookalike",
+      "present": false,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17417,
+      "kind": "lookalike",
+      "present": false,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17418,
+      "kind": "lookalike",
+      "present": false,
+      "status": "TIMEOUT",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    },
+    {
+      "seed": 17419,
+      "kind": "lookalike",
+      "present": false,
+      "status": "REACHED",
+      "raw_frames": 0,
+      "baseline_frames": 0,
+      "candidate_frames": 0,
+      "raw_rms_reject_frames": 0
+    }
+  ]
+}

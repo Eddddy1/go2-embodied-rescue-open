@@ -4,6 +4,11 @@
 
 Research code for quadruped navigation in disaster-response-inspired environments. This independent open release combines a project-owned navigation stack with a publicly licensed Unitree Go2 physics model and third-party PPO locomotion policy. The historical private research archive is not redistributed.
 
+## v174 — independent virtual optical report qualification (experimental)
+
+- 40 actual normal-origin simulations / 632,120 native steps, 7,617 RGB; 72 static groups / 216 RGB separate. Calibrated side≥12px, reprojection≤1px, border≥2px locked before test. Equal 2Hz cyclic reports 3→4/12 positive scenes, joint physical goal+report 2→3/12, no lost scene; conditional world XY P95 3.78→6.50cm, limited improvement not a default promotion.
+- Independent 8 absent dynamic and 24 exposed static non-target boards: zero reports; small scene groups remain insufficient for hardware safety. Cyclic retained; causal revisit no calibrated benefit. [Report](docs/V174_RESULTS.md) · [Actual RGB examples](assets/rescue_marker_qualify_v174_examples.png).
+
 ## v171 — simulated virtual pan and spatial observation opportunity (experimental)
 
 - 36 primary normal-origin runs / 572,650 physical substeps, 5,874 actual RGB renders; original/camera-augmentation traces and front-image hashes match in 8/8 development pairs. Independent 20 routes: front→equal-budget cyclic→3× view budget report 0→3→6/12 positive scenes, joint goal+report 0→2→5/12; 13/20 physical goals unchanged.

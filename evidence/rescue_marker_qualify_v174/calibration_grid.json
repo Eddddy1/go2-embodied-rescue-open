@@ -1,0 +1,6011 @@
+[
+  {
+    "grid_index": 0,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 1,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 2,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 3,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 4,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 5,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 6,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 7,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 8,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 9,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 10,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 11,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 12,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 13,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 14,
+    "gate": {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 15,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 16,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 17,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 19,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 18,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 19,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 20,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 21,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 22,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 23,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 24,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 25,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 26,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 27,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 28,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 29,
+    "gate": {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 30,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 18,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 31,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 18,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 32,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 18,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.01367364243868445,
+        "p95": 0.027518043278045405,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.08274529256591402,
+        "p95": 0.3125695704963511,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.014236697383715484,
+        "p95": 0.025115009339013655,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.013673639750495532,
+        "p95": 0.02751796233449647,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 33,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 34,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 35,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 35,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 36,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 37,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 38,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 39,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 40,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 41,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 42,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 43,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.014323717271524225,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.08667128527115009,
+        "p95": 0.300979352867342,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.014305117768746503,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 44,
+    "gate": {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 5,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.19326031365876087,
+        0.6804886874504443
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 5,
+        "median": 0.00822704772542876,
+        "p95": 0.027329125393903458,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 5,
+        "median": 0.09059727797638617,
+        "p95": 0.30380849568154966,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 5,
+        "median": 0.020836037809103262,
+        "p95": 0.025507593454099396,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 5,
+        "median": 0.008225674074530587,
+        "p95": 0.02732188861210085,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 36,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07669354325861039,
+        "max": 0.09774237452265909
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.0979826882867596,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 45,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [
+      "dynamic_positive_sample",
+      "world_sample"
+    ],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 2,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.046965142183855335,
+        0.44803086225296523
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 17,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 2,
+        "median": 0.021364976238329426,
+        "p95": 0.0282871766580099,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 2,
+        "median": 0.19721671888542297,
+        "p95": 0.324016713128302,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 2,
+        "median": 0.020280204025547803,
+        "p95": 0.025719360003196887,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 2,
+        "median": 0.021364930074940496,
+        "p95": 0.028287091366940964,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 46,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [
+      "dynamic_positive_sample",
+      "world_sample"
+    ],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 2,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.046965142183855335,
+        0.44803086225296523
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 17,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 2,
+        "median": 0.021364976238329426,
+        "p95": 0.0282871766580099,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 2,
+        "median": 0.19721671888542297,
+        "p95": 0.324016713128302,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 2,
+        "median": 0.020280204025547803,
+        "p95": 0.025719360003196887,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 2,
+        "median": 0.021364930074940496,
+        "p95": 0.028287091366940964,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 47,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [
+      "dynamic_positive_sample",
+      "world_sample"
+    ],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 2,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.046965142183855335,
+        0.44803086225296523
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 17,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 1,
+      "relative_position_error_m": {
+        "n": 2,
+        "median": 0.021364976238329426,
+        "p95": 0.0282871766580099,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 2,
+        "median": 0.19721671888542297,
+        "p95": 0.324016713128302,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 2,
+        "median": 0.020280204025547803,
+        "p95": 0.025719360003196887,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 2,
+        "median": 0.021364930074940496,
+        "p95": 0.028287091366940964,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 48,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 49,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 50,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 33,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 51,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 52,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 53,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 54,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.013091447035721446,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.12860867543704574,
+        "p95": 0.3123827721055399,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.012968241031847372,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 55,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 56,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.013091447035721446,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.12860867543704574,
+        "p95": 0.3123827721055399,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.012968241031847372,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 57,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.013091447035721446,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.12860867543704574,
+        "p95": 0.3123827721055399,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.012968241031847372,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 58,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 3,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.08894166839405723,
+        0.5323053349335581
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 31,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 2,
+      "relative_position_error_m": {
+        "n": 3,
+        "median": 0.02042038681761969,
+        "p95": 0.02819271771593893,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 3,
+        "median": 0.09059727797638617,
+        "p95": 0.3133547690373983,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 3,
+        "median": 0.022243124600976504,
+        "p95": 0.025915652060739758,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 3,
+        "median": 0.020384561462962417,
+        "p95": 0.028189054505743157,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  },
+  {
+    "grid_index": 59,
+    "gate": {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    "fail": [],
+    "dynamic": {
+      "present": 12,
+      "absent": 8,
+      "report_present": 4,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.13812009109121645,
+        0.6093779111271937
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.3244075648838681
+      ],
+      "raw_pose_present": 5,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 7,
+      "qualified_frames": 39,
+      "negative_board_qualified": null,
+      "captured_frames": 1270,
+      "present_frames": 763,
+      "absent_frames": 507,
+      "present_accepted_frames": 32,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": 3,
+      "relative_position_error_m": {
+        "n": 4,
+        "median": 0.013091447035721446,
+        "p95": 0.02776092155492119,
+        "max": 0.0290563100379744
+      },
+      "relative_bearing_error_deg": {
+        "n": 4,
+        "median": 0.12860867543704574,
+        "p95": 0.3123827721055399,
+        "max": 0.3381056013775108
+      },
+      "world_xy_error_m": {
+        "n": 4,
+        "median": 0.021539581205039883,
+        "p95": 0.025711622757419575,
+        "max": 0.02632371066738012
+      },
+      "offline_exact_world_xy_error_m": {
+        "n": 4,
+        "median": 0.012968241031847372,
+        "p95": 0.027755471558922003,
+        "max": 0.029056220399385463
+      }
+    },
+    "static": {
+      "present": 12,
+      "absent": 24,
+      "report_present": 12,
+      "report_absent": 0,
+      "present_wilson95": [
+        0.7575059933447693,
+        1.0
+      ],
+      "absent_wilson95": [
+        0.0,
+        0.13797620467497365
+      ],
+      "raw_pose_present": 12,
+      "raw_pose_absent": 0,
+      "actual_qualified_present": 12,
+      "qualified_frames": 36,
+      "negative_board_qualified": 24,
+      "captured_frames": 108,
+      "present_frames": 36,
+      "absent_frames": 72,
+      "present_accepted_frames": 34,
+      "absent_accepted_frames": 0,
+      "revisits": 0,
+      "joint_report_goal": null,
+      "relative_position_error_m": {
+        "n": 12,
+        "median": 0.01723295551789541,
+        "p95": 0.07085897910879543,
+        "max": 0.0847766764119592
+      },
+      "relative_bearing_error_deg": {
+        "n": 12,
+        "median": 0.07154003069861511,
+        "p95": 0.09558860456974475,
+        "max": 0.09798369723891485
+      },
+      "world_xy_error_m": null,
+      "offline_exact_world_xy_error_m": null
+    }
+  }
+]

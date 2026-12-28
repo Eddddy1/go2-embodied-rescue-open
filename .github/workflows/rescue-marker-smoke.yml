@@ -21,4 +21,5 @@ jobs:
           MESA_SHADER_CACHE_DIR: /tmp/go2_marker_mesa
       - run: python -m unittest discover -s tests -p 'test_rescue_marker_motion_v168.py' -v
       - run: python -m unittest discover -s tests -p 'test_rescue_marker_pan_v171.py' -v
+      - run: python -m unittest discover -s tests -p 'test_rescue_marker_qualify_v174.py' -v
       - run: python -m training_public.rescue_marker_report_v165 --path evidence/rescue_marker_v165

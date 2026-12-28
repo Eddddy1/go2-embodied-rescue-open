@@ -1,0 +1,525 @@
+{
+  "scope": "read-only instrumented simulated marker, no human/robot hardware, unchanged native physical navigation",
+  "dynamic_seeds": {
+    "cal": [
+      17200,
+      17201,
+      17202,
+      17203,
+      17204,
+      17205,
+      17206,
+      17207,
+      17208,
+      17209,
+      17210,
+      17211,
+      17212,
+      17213,
+      17214,
+      17215,
+      17216,
+      17217,
+      17218,
+      17219
+    ],
+    "test": [
+      17400,
+      17401,
+      17402,
+      17403,
+      17404,
+      17405,
+      17406,
+      17407,
+      17408,
+      17409,
+      17410,
+      17411,
+      17412,
+      17413,
+      17414,
+      17415,
+      17416,
+      17417,
+      17418,
+      17419
+    ]
+  },
+  "static_seeds": {
+    "cal": [
+      17280,
+      17281,
+      17282,
+      17283,
+      17284,
+      17285,
+      17286,
+      17287,
+      17288,
+      17289,
+      17290,
+      17291,
+      17292,
+      17293,
+      17294,
+      17295,
+      17296,
+      17297,
+      17298,
+      17299,
+      17300,
+      17301,
+      17302,
+      17303,
+      17304,
+      17305,
+      17306,
+      17307,
+      17308,
+      17309,
+      17310,
+      17311,
+      17312,
+      17313,
+      17314,
+      17315
+    ],
+    "test": [
+      17480,
+      17481,
+      17482,
+      17483,
+      17484,
+      17485,
+      17486,
+      17487,
+      17488,
+      17489,
+      17490,
+      17491,
+      17492,
+      17493,
+      17494,
+      17495,
+      17496,
+      17497,
+      17498,
+      17499,
+      17500,
+      17501,
+      17502,
+      17503,
+      17504,
+      17505,
+      17506,
+      17507,
+      17508,
+      17509,
+      17510,
+      17511,
+      17512,
+      17513,
+      17514,
+      17515
+    ]
+  },
+  "dynamic_types_per_four": [
+    "clear",
+    "oblique",
+    "occluded",
+    "other",
+    "lookalike"
+  ],
+  "static_types_per_four": [
+    "positive_near",
+    "positive_far",
+    "positive_oblique",
+    "other",
+    "one_bit",
+    "two_bit",
+    "random",
+    "other",
+    "one_bit"
+  ],
+  "dynamic_view_yaw_deg": [
+    0,
+    65,
+    -65
+  ],
+  "sample_seconds": 0.5,
+  "calibration_grid": [
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 0.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 8.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 12.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.25,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 0.75,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.0,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": null
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.02
+    },
+    {
+      "min_side_px": 16.0,
+      "max_rms_px": 1.5,
+      "min_border_px": 2.0,
+      "max_rms_per_side": 0.04
+    }
+  ],
+  "original_gate": {
+    "min_side_px": 0.0,
+    "max_rms_px": 0.25,
+    "min_border_px": 2.0,
+    "max_rms_per_side": null
+  },
+  "qualification": "zero false scenes in dynamic+static calibration, each >=3 positive reported scenes, relative position p95 <= .20m, bearing p95 <=5deg, dynamic world p95 <= .20m; strict positive superset required to choose revisit",
+  "scheduler": "fixed cyclic vs prior selected unique valid raw pose rejected by current gate triggers at most one same-view revisit, no unchosen observation inspected; return cyclic after report",
+  "source_sha256": {
+    "rescue_marker_qualify_v172.py": "71e820e3287f80182d23a1edfe8f0a4476781c25547a8c07bc2684de1628decc",
+    "rescue_marker_qualify_v173.py": "cc5926d36d992803a0647c29c13d87a5e6d62a321d472102a0713d4b62bb506d"
+  }
+}
