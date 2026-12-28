@@ -211,6 +211,10 @@ def run_one(task):
         timing_model_comparison=model_comparison(m,upm)
     else:timing_model_comparison=None
     timing_stages=[]
+    local_selector=None;local_residual=None
+    if options.get("local_selector_v188"):
+        from training_public.terrain_local_selector_v188 import OracleLocalSelector,add_optional_residual
+        local_selector=OracleLocalSelector(m,qa,va,aid,base,feet,strip,X1,H,EROSION)
     rows=[];solves=[];status="COMPLETE";error=None;steps=0;peak_nf=0.;peak_total=0.;clips=0;peak_req=0.;peak_applied=0.;peak_joint=0.;peak_edge=0.;rear_clear=False;peak_slip=0.;force=np.zeros(6);jac=np.zeros((3,m.nv))
     stop_receipt=None;predicted=None;snapshots=[];admissions=[];geometry_trace=[];end_states=[];entry_tracking=[]
     top_steps=np.zeros(4,dtype=int);side_steps=np.zeros(4,dtype=int);ground_steps=np.zeros(4,dtype=int);edge_loaded_steps=np.zeros(4,dtype=int);mismatch_steps=np.zeros(4,dtype=int);foot_peak_top=np.zeros(4)
@@ -258,6 +262,8 @@ def run_one(task):
                 cv=g["mpc"].getConvergenceData();v=cv[-1] if len(cv) else None
                 solves.append(dict(step=step,seconds=time.perf_counter()-t,max_iter_reached=bool(v.max_iter_reached) if v else None,loose_success=bool(v.loose_success) if v else None,stage_gap=float(v.trajectory_stage_gap) if v else None,constraint_violation=float(v.trajectory_constraint_violation) if v else None,iterations=int(v.iterations) if v else None))
                 predicted=[np.asarray(g["model"].forwardKinematics(x.stage(1)[:19],n)[0]).tolist() for n in g["foot_names"]]
+                if local_selector is not None:
+                    local_residual=local_selector.select(d,plan,stage,uk[6:18][reorder],xk[7:19],xk[25:])
                 if time_mode:
                     xstart=g["ssqp_to_mujoco_state"](x.stage(0))
                     timing_active=active_fr_descent(plan,stage,X1,H,EROSION)
@@ -276,6 +282,7 @@ def run_one(task):
         vel_pd=g["ssqp_to_mujoco_ctrl_kin"](g["Kd"]*(vref-state[25:]))
         ff=uk[6:18]
         req=(pos_pd+vel_pd+ff)[reorder]
+        if local_selector is not None:req=add_optional_residual(req,local_residual)
         if not np.isfinite(req).all():status="NUMERIC_INVALID";break
         applied=effort_limit(req,d.qvel[va],m.actuator_ctrlrange[aid]);clips+=int(np.count_nonzero(abs(req-applied)>1e-8));peak_req=max(peak_req,float(max(abs(req))));peak_applied=max(peak_applied,float(max(abs(applied))));peak_joint=max(peak_joint,float(max(abs(d.qvel[va]))));d.ctrl[aid]=applied
         entry_pre=None
@@ -288,7 +295,8 @@ def run_one(task):
             if options.get("record_torque_components"):
                 torque_lo=np.maximum(np.clip(-23.5*(1+d.qvel[va]/30.),-23.5,0.),m.actuator_ctrlrange[aid,0])
                 torque_hi=np.minimum(np.clip(23.5*(1-d.qvel[va]/30.),0.,23.5),m.actuator_ctrlrange[aid,1])
-                assert np.allclose((pos_pd+vel_pd+ff)[reorder],req,atol=1e-12,rtol=0)
+                assert np.allclose((pos_pd+vel_pd+ff)[reorder]+(local_residual if local_residual is not None else 0.),req,atol=1e-12,rtol=0)
+                if local_selector is not None:entry_pre["local_residual_Nm"]=(local_residual if local_residual is not None else np.zeros(12)).tolist()
                 assert np.allclose(np.clip(req,torque_lo,torque_hi),applied,atol=1e-12,rtol=0)
                 entry_pre.update(feedforward=ff[reorder].tolist(),pd_position=pos_pd[reorder].tolist(),pd_velocity=vel_pd[reorder].tolist(),
                     physical_lo=torque_lo.tolist(),physical_hi=torque_hi.tolist())
@@ -370,7 +378,7 @@ def run_one(task):
     flags=sum(bool(s["max_iter_reached"] and not s["loose_success"]) for s in solves);known=sum(s["max_iter_reached"] is not None for s in solves)
     ratio=float(np.mean([r["vx"] for r in steady])/.30) if steady else None
     ok=bool(status=="COMPLETE" and settled and rear_final and steady and min(r["upright"] for r in steady)>=GUARD["min_steady_upright"] and ratio>=GUARD["min_tracking_ratio"] and known==len(solves) and flags/max(1,known)<=GUARD["max_nonconverged_fraction"])
-    return dict(**({"timing_stages":timing_stages,"timing_model_comparison":timing_model_comparison} if time_mode else {}),**({"planner_limit_receipt":model_limit_receipt} if model_limit_receipt is not None else {}),**({"distance_certificate":certificate_capture.rows} if certificate_capture is not None else {}),**({"entry_tracking":entry_tracking} if options.get("record_entry_tracking") else {}),**({"end_state_history":end_states} if options.get("capture_end_state") else {}),**({"all_leg_trace":all_capture.finish()} if all_capture is not None else {}),**({"contact_sync":contact_sync.rows} if contact_sync is not None else {}),**({"contact_resolved":dict(rows=contact_resolver.rows,forward_calls=contact_resolver.forward_calls,distance_calls=contact_resolver.distance_calls)} if contact_resolver is not None else {}),split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace,**({"overlap_receipts":plan.receipts} if hasattr(plan,"receipts") else {})} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":list(STRIP_SPEC),"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
+    return dict(**({"local_selector_v188":local_selector.rows} if local_selector is not None else {}),**({"timing_stages":timing_stages,"timing_model_comparison":timing_model_comparison} if time_mode else {}),**({"planner_limit_receipt":model_limit_receipt} if model_limit_receipt is not None else {}),**({"distance_certificate":certificate_capture.rows} if certificate_capture is not None else {}),**({"entry_tracking":entry_tracking} if options.get("record_entry_tracking") else {}),**({"end_state_history":end_states} if options.get("capture_end_state") else {}),**({"all_leg_trace":all_capture.finish()} if all_capture is not None else {}),**({"contact_sync":contact_sync.rows} if contact_sync is not None else {}),**({"contact_resolved":dict(rows=contact_resolver.rows,forward_calls=contact_resolver.forward_calls,distance_calls=contact_resolver.distance_calls)} if contact_resolver is not None else {}),split=split,domain=domain,seed=seed,pose=pose,arm=arm,status=status,error=error,steps=steps,numeric_valid=status!="NUMERIC_INVALID",qualified=ok,settled=settled,rear_clear=rear_clear,rear_final=rear_final,tracking_ratio=ratio,terminal_peak_speed=max((r["speed"] for r in end),default=None),peak_nonfoot_N=peak_nf,peak_force_N=peak_total,peak_body_edge_m=peak_edge,peak_foot_slip_mps=peak_slip,peak_applied_Nm=peak_applied,peak_requested_Nm=peak_req,peak_joint_speed_rad_s=peak_joint,clip_count=clips,ground_steps=ground_steps.tolist(),top_steps=top_steps.tolist(),side_steps=side_steps.tolist(),edge_loaded_steps=edge_loaded_steps.tolist(),mismatch_steps=mismatch_steps.tolist(),foot_peak_top_N=foot_peak_top.tolist(),known_convergence=known,nonconverged=flags,solves=solves,rows=rows,terminal_events=plan.events,stop_receipt=stop_receipt,**({"snapshots":snapshots,"options":options,"admissions":admissions,"geometry_trace":geometry_trace,**({"overlap_receipts":plan.receipts} if hasattr(plan,"receipts") else {})} if options else {}),contract=contract|{"command_sha":packhash(cmd),"strip":list(STRIP_SPEC),"erosion_m":EROSION,"end_stage":END,"native_budget":STEPS})
 
 def tasks(a):
     if a.split=="design":groups=[(d,12700+i) for i,d in enumerate(DOMAINS)];poses=("mpc_nominal","reference_default");arms=ARMS

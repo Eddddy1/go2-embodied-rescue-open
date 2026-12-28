@@ -1,0 +1,97 @@
+{
+  "design": {
+    "cases": 8,
+    "stages": 16,
+    "receipt_substeps": 192,
+    "native_short_branch_steps": 768,
+    "corrected_vs_proxy_wins": 16,
+    "corrected_vs_ssqp_wins": 16,
+    "gate": true,
+    "metrics": {
+      "ssqp_end": {
+        "fr_v_error": 17.379893232505474,
+        "all_v_rmse": 5.778097822804336
+      },
+      "receipt_native": {
+        "fr_v_error": 1.8474111129762605e-13,
+        "all_v_rmse": 2.0204563458968594e-12,
+        "fr_z_error_m": 1.5543122344752192e-15,
+        "fr_z_signed_error_m": 0.0,
+        "cmd_rmse": 0.0,
+        "warning_stages": 0
+      },
+      "pd_proxy_damping": {
+        "fr_v_error": 14.5752650850573,
+        "all_v_rmse": 4.829891764374111,
+        "fr_z_error_m": 0.028325045733702488,
+        "fr_z_signed_error_m": -0.028325045733702488,
+        "cmd_rmse": 1.2039469233510114,
+        "warning_stages": 0
+      },
+      "pd_native": {
+        "fr_v_error": 1.0169642905566434e-13,
+        "all_v_rmse": 1.9737066612932204e-12,
+        "fr_z_error_m": 1.5404344466674047e-15,
+        "fr_z_signed_error_m": 2.7755575615628914e-17,
+        "cmd_rmse": 6.565003958706582e-13,
+        "warning_stages": 0
+      },
+      "pd_native_static": {
+        "fr_v_error": 0.3798494524710083,
+        "all_v_rmse": 0.11018366489829108,
+        "fr_z_error_m": 0.0006387419618050574,
+        "fr_z_signed_error_m": -0.0006387419618050574,
+        "cmd_rmse": 0.20052926444616187,
+        "warning_stages": 0
+      }
+    }
+  },
+  "heldout": {
+    "cases": 8,
+    "stages": 16,
+    "receipt_substeps": 192,
+    "native_short_branch_steps": 768,
+    "corrected_vs_proxy_wins": 16,
+    "corrected_vs_ssqp_wins": 16,
+    "gate": true,
+    "metrics": {
+      "ssqp_end": {
+        "fr_v_error": 17.379725471530648,
+        "all_v_rmse": 5.778051403078033
+      },
+      "receipt_native": {
+        "fr_v_error": 1.8340884366807586e-13,
+        "all_v_rmse": 2.0023267826936293e-12,
+        "fr_z_error_m": 1.6653345369377348e-15,
+        "fr_z_signed_error_m": 2.7755575615628914e-16,
+        "cmd_rmse": 0.0,
+        "warning_stages": 0
+      },
+      "pd_proxy_damping": {
+        "fr_v_error": 14.575208912715823,
+        "all_v_rmse": 4.830024489930167,
+        "fr_z_error_m": 0.028322867306901464,
+        "fr_z_signed_error_m": -0.028322867306901464,
+        "cmd_rmse": 1.2039360223597435,
+        "warning_stages": 0
+      },
+      "pd_native": {
+        "fr_v_error": 9.103828801926284e-14,
+        "all_v_rmse": 1.9576059663765576e-12,
+        "fr_z_error_m": 1.6375789613221059e-15,
+        "fr_z_signed_error_m": 2.7755575615628914e-16,
+        "cmd_rmse": 6.540968455510158e-13,
+        "warning_stages": 0
+      },
+      "pd_native_static": {
+        "fr_v_error": 0.37981459296588627,
+        "all_v_rmse": 0.11017357958355423,
+        "fr_z_error_m": 0.0006386597783284431,
+        "fr_z_signed_error_m": -0.0006386597783284431,
+        "cmd_rmse": 0.20050943491041365,
+        "warning_stages": 0
+      }
+    }
+  },
+  "admit_model_based_selector": true
+}
